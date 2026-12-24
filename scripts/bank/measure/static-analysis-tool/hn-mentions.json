@@ -1,7 +1,23 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "AppScan": [
+   "appscan",
+   1
+  ],
+  "Application Inspector": [
+   "microsoft application inspector",
+   1
+  ],
+  "ArchUnit": [
+   "archunit",
+   18
+  ],
+  "Black Duck": [
+   "blackduck",
+   10
+  ],
   "C Bounded Model Checker": [
    "cbmc",
    26
@@ -17,6 +33,14 @@
   "Checkmarx": [
    "checkmarx",
    34
+  ],
+  "Checkmarx CxSAST": [
+   "checkmarx",
+   34
+  ],
+  "Checkov": [
+   "checkov",
+   11
   ],
   "Checkstyle": [
    "checkstyle",
@@ -34,6 +58,14 @@
    "coccinelle",
    37
   ],
+  "Codacy": [
+   "codacy",
+   15
+  ],
+  "Code Climate": [
+   "codeclimate",
+   3
+  ],
   "CodePeer": [
    "codepeer",
    6
@@ -41,6 +73,10 @@
   "CodeQL": [
    "codeql",
    79
+  ],
+  "CodeRabbit": [
+   "coderabbit",
+   212
   ],
   "CodeScene": [
    "codescene",
@@ -50,9 +86,21 @@
    "codesonar",
    1
   ],
+  "Codiga": [
+   "codiga",
+   1
+  ],
   "ConQAT": [
    "conqat",
    1
+  ],
+  "Cookstyle": [
+   "cookstyle",
+   1
+  ],
+  "Corgea": [
+   "corgea",
+   5
   ],
   "Coverity": [
    "coverity",
@@ -70,9 +118,37 @@
    "cpplint",
    1
   ],
+  "DeepCode": [
+   "deepcode",
+   6
+  ],
+  "DeepSource": [
+   "deepsource",
+   5
+  ],
+  "DefenseCode ThunderScan": [
+   "thunderscan",
+   9
+  ],
+  "Deptrac": [
+   "deptrac",
+   1
+  ],
   "Detekt": [
    "detekt",
    7
+  ],
+  "Dialyxir": [
+   "dialyxir",
+   6
+  ],
+  "Dylint": [
+   "dylint",
+   1
+  ],
+  "ESBMC": [
+   "esbmc",
+   6
   ],
   "ESLint": [
    "eslint",
@@ -82,9 +158,21 @@
    "emmylua",
    1
   ],
+  "Error Prone": [
+   "errorprone",
+   14
+  ],
+  "Exakat": [
+   "exakat",
+   2
+  ],
   "FindBugs": [
    "spotbugs",
    5
+  ],
+  "FindSecBugs": [
+   "find security bugs",
+   18
   ],
   "Fluctuat": [
    "fluctuat",
@@ -102,40 +190,172 @@
    "-fanalyzer",
    9
   ],
+  "GitHub Advanced Security": [
+   "ghas",
+   15
+  ],
+  "GitLab SAST": [
+   "gitlab sast",
+   1
+  ],
+  "Gitleaks": [
+   "gitleaks",
+   36
+  ],
+  "Gixy": [
+   "gixy",
+   7
+  ],
+  "Goblint": [
+   "goblint",
+   1
+  ],
   "Gosec": [
    "gosec",
    3
+  ],
+  "HLint": [
+   "hlint",
+   3
+  ],
+  "HTML Inspector": [
+   "html inspector",
+   1
   ],
   "Infer": [
    "facebook infer",
    2
   ],
+  "JBMC": [
+   "jbmc",
+   4
+  ],
+  "JET.jl": [
+   "jet.jl",
+   6
+  ],
   "JSLint": [
    "jslint",
    18
+  ],
+  "JSONLint": [
+   "jsonlint",
+   3
+  ],
+  "Java Pathfinder": [
+   "java pathfinder",
+   1
   ],
   "Joern": [
    "joern",
    8
   ],
+  "KICS": [
+   "checkmarx kics",
+   2
+  ],
+  "Kimün": [
+   "kimün",
+   1
+  ],
+  "LDRA": [
+   "ldra",
+   1
+  ],
+  "LDRA Testbed": [
+   "ldra testbed",
+   1
+  ],
+  "Larastan": [
+   "larastan",
+   1
+  ],
+  "Lintian": [
+   "lintian",
+   5
+  ],
   "Liquid Haskell": [
    "liquid haskell",
    24
+  ],
+  "Luanalysis ⚠️": [
+   "luanalysis",
+   1
   ],
   "MALPAS": [
    "malpas",
    1
   ],
+  "Mariana Trench": [
+   "mariana trench",
+   40
+  ],
+  "MegaLinter": [
+   "megalinter",
+   2
+  ],
+  "MobSF": [
+   "mobsf",
+   2
+  ],
+  "Mythril": [
+   "mythril",
+   3
+  ],
   "NDepend": [
    "ndepend",
    5
+  ],
+  "NeuroLint CLI": [
+   "neurolint",
+   1
+  ],
+  "NilAway": [
+   "nilaway",
+   14
+  ],
+  "Nu Html Checker": [
+   "nu html checker",
+   1
   ],
   "NullAway": [
    "nullaway",
    8
   ],
+  "OpenTaint": [
+   "opentaint",
+   1
+  ],
+  "Oversecured": [
+   "oversecured",
+   1
+  ],
+  "Oxc": [
+   "oxidation compiler",
+   1
+  ],
   "PC-Lint": [
    "pc-lint",
+   2
+  ],
+  "PC-lint Plus": [
+   "pc-lint",
+   2
+  ],
+  "PHP Mess Detector": [
+   "php mess detector",
+   1
+  ],
+  "PHPMD": [
+   "phpmd",
+   1
+  ],
+  "PHPStan": [
+   "phpstan",
+   44
+  ],
+  "PHP_CodeSniffer": [
+   "phpcs",
    2
   ],
   "PREfast": [
@@ -146,9 +366,25 @@
    "pvs-studio",
    27
   ],
+  "Packj": [
+   "packj",
+   4
+  ],
+  "Parasoft": [
+   "parasoft",
+   4
+  ],
+  "Perfloop": [
+   "perfloop",
+   1
+  ],
   "Perl::Critic": [
    "perlcritic",
    2
+  ],
+  "PhASAR": [
+   "phasar",
+   1
   ],
   "Polyspace": [
    "polyspace",
@@ -158,9 +394,25 @@
    "prusti",
    10
   ],
+  "Putout": [
+   "putout",
+   1
+  ],
+  "Pyflakes": [
+   "pyflakes",
+   2
+  ],
   "Pylint": [
    "pylint",
    68
+  ],
+  "Pyre": [
+   "pyre-check",
+   1
+  ],
+  "Pyrefly": [
+   "pyrefly",
+   131
   ],
   "Pyright": [
    "pyright",
@@ -178,9 +430,33 @@
    "qodana",
    5
   ],
+  "QuantifiedCode": [
+   "quantifiedcode",
+   1
+  ],
+  "RSLint": [
+   "rslint",
+   3
+  ],
+  "ReSharper": [
+   "resharper",
+   63
+  ],
+  "Retire.js": [
+   "retirejs",
+   1
+  ],
+  "Rev-dep": [
+   "rev-dep",
+   1
+  ],
   "Roslyn analyzers": [
    "roslyn analyzers",
    11
+  ],
+  "Roslynator": [
+   "roslynator",
+   4
   ],
   "RuboCop": [
    "rubocop",
@@ -190,65 +466,277 @@
    "spark ada",
    39
   ],
+  "SQLFluff": [
+   "sqlfluff",
+   5
+  ],
+  "SafeQL": [
+   "safeql",
+   6
+  ],
   "Semgrep": [
    "semgrep",
    159
+  ],
+  "Semmle": [
+   "semmle",
+   1
   ],
   "Smatch": [
    "smatch",
    2
   ],
+  "Snyk": [
+   "snyk",
+   155
+  ],
   "Snyk Code": [
    "snyk code",
+   1
+  ],
+  "Sobelow": [
+   "sobelow",
    1
   ],
   "SofCheck Inspector": [
    "sofcheck",
    1
   ],
+  "Solium": [
+   "solium",
+   4
+  ],
+  "SonarLint": [
+   "sonarlint",
+   5
+  ],
   "SonarQube": [
    "sonarqube",
    95
+  ],
+  "Standard Ruby": [
+   "standard ruby",
+   10
+  ],
+  "Static Driver Verifier": [
+   "static driver verifier",
+   3
   ],
   "StyleCop": [
    "stylecop",
    6
   ],
+  "Stylelint": [
+   "stylelint",
+   7
+  ],
+  "Super-Linter": [
+   "super-linter",
+   1
+  ],
+  "SwiftLint": [
+   "swiftlint",
+   6
+  ],
+  "TFLint": [
+   "tflint",
+   2
+  ],
+  "TSLint": [
+   "tslint",
+   4
+  ],
+  "TangleGuard": [
+   "tangleguard",
+   1
+  ],
+  "Teamscale": [
+   "teamscale",
+   4
+  ],
+  "Terrascan": [
+   "terrascan",
+   2
+  ],
+  "Thunderscan SAST": [
+   "thunderscan",
+   9
+  ],
+  "Trivy": [
+   "trivy",
+   149
+  ],
+  "TruffleHog": [
+   "trufflehog",
+   41
+  ],
+  "TrustInSoft Analyzer": [
+   "trustinsoft",
+   2
+  ],
+  "Understand": [
+   "scitools understand",
+   2
+  ],
   "Veracode": [
    "veracode",
    26
+  ],
+  "Veracode Static Analysis": [
+   "veracode static analysis",
+   1
+  ],
+  "VeriFast": [
+   "verifast",
+   2
+  ],
+  "Verilator": [
+   "verilator",
+   46
+  ],
+  "Why3": [
+   "why3",
+   11
+  ],
+  "Xygeni": [
+   "xygeni",
+   3
   ],
   "Zoncolan": [
    "zoncolan",
    1
   ],
+  "abaplint": [
+   "abaplint",
+   1
+  ],
+  "actionlint": [
+   "actionlint",
+   7
+  ],
+  "angr": [
+   "angr",
+   9
+  ],
+  "ansible-lint": [
+   "ansible-lint",
+   4
+  ],
   "ast-grep": [
    "ast-grep",
    84
   ],
+  "bellybutton": [
+   "bellybutton",
+   9
+  ],
+  "bundler-audit": [
+   "bundler-audit",
+   1
+  ],
+  "cargo-audit": [
+   "cargo-audit",
+   39
+  ],
+  "cargo-geiger": [
+   "cargo-geiger",
+   7
+  ],
+  "cargo-semver-checks": [
+   "cargo-semver-checks",
+   3
+  ],
+  "cargo-udeps": [
+   "udeps",
+   2
+  ],
+  "cfn-lint": [
+   "cfn-lint",
+   2
+  ],
   "checkmake": [
    "checkmake",
+   3
+  ],
+  "checkpatch": [
+   "checkpatch",
    3
   ],
   "clazy": [
    "clazy",
    1
   ],
+  "codespell": [
+   "codespell",
+   4
+  ],
+  "deno_lint": [
+   "deno lint",
+   9
+  ],
   "deptry": [
    "deptry",
    2
+  ],
+  "detect-secrets": [
+   "detect-secrets",
+   9
+  ],
+  "diKTat": [
+   "diktat",
+   39
+  ],
+  "diesel-guard": [
+   "diesel-guard",
+   1
+  ],
+  "djLint": [
+   "djlint",
+   5
+  ],
+  "elm-review": [
+   "elm-review",
+   3
+  ],
+  "errcheck": [
+   "errcheck",
+   8
   ],
   "flake8": [
    "flake8",
    41
   ],
+  "flakeheaven": [
+   "flakeheaven",
+   1
+  ],
   "flawfinder": [
    "flawfinder",
    2
   ],
+  "forbidden-apis": [
+   "forbidden-apis",
+   1
+  ],
+  "go vet": [
+   "go vet",
+   32
+  ],
+  "go-critic": [
+   "gocritic",
+   1
+  ],
+  "gocyclo": [
+   "gocyclo",
+   1
+  ],
   "golangci-lint": [
    "golangci",
    54
+  ],
+  "golint": [
+   "golint",
+   3
   ],
   "govulncheck": [
    "govulncheck",
@@ -262,13 +750,49 @@
    "hadolint",
    2
   ],
+  "jQAssistant": [
+   "jqassistant",
+   1
+  ],
+  "jscpd": [
+   "jscpd",
+   12
+  ],
   "kondo": [
    "clj-kondo",
    9
   ],
+  "ktlint": [
+   "ktlint",
+   2
+  ],
+  "lockbud": [
+   "lockbud",
+   1
+  ],
+  "luacheck": [
+   "luacheck",
+   3
+  ],
+  "markdownlint": [
+   "markdownlint",
+   6
+  ],
   "mypy": [
    "mypy",
    359
+  ],
+  "pydocstyle": [
+   "pydocstyle",
+   1
+  ],
+  "quick-lint-js": [
+   "quick-lint-js",
+   5
+  ],
+  "rails_best_practices": [
+   "rails best practices",
+   1
   ],
   "rumdl": [
    "rumdl",
@@ -278,9 +802,41 @@
    "shellcheck",
    115
   ],
+  "shellharden": [
+   "shellharden",
+   2
+  ],
+  "standard": [
+   "standardjs",
+   3
+  ],
   "staticcheck": [
    "staticcheck",
    14
+  ],
+  "tfsec": [
+   "tfsec",
+   3
+  ],
+  "ty": [
+   "ruff and ty",
+   15
+  ],
+  "typescript-eslint": [
+   "typescript-eslint",
+   24
+  ],
+  "weggli": [
+   "weggli",
+   1
+  ],
+  "wemake-python-styleguide": [
+   "wemake-python-styleguide",
+   1
+  ],
+  "yamllint": [
+   "yamllint",
+   11
   ],
   "zizmor": [
    "zizmor",

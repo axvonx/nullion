@@ -1,10 +1,14 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Antora": [
    "antora",
    11
+  ],
+  "ApiGen": [
+   "apigen",
+   1
   ],
   "DITA Open Toolkit": [
    "dita-ot",
@@ -21,6 +25,10 @@
   "Docsify": [
    "docsify",
    5
+  ],
+  "Documenter.jl": [
+   "documenter.jl",
+   1
   ],
   "Docusaurus": [
    "docusaurus",
@@ -54,13 +62,25 @@
    "javadoc",
    91
   ],
+  "Jupyter Book": [
+   "jupyterbook",
+   6
+  ],
   "MkDocs": [
    "mkdocs",
    130
   ],
+  "NSwag": [
+   "nswag",
+   6
+  ],
   "Noweb": [
    "noweb",
    17
+  ],
+  "OCamldoc": [
+   "ocamldoc",
+   2
   ],
   "Pycco": [
    "pycco",
@@ -70,6 +90,14 @@
    "redoc",
    9
   ],
+  "Rspress": [
+   "rspress",
+   2
+  ],
+  "SassDoc": [
+   "sassdoc",
+   1
+  ],
   "Scaladoc": [
    "scaladoc",
    2
@@ -77,6 +105,14 @@
   "Sphinx": [
    "sphinx-doc",
    11
+  ],
+  "Starlight": [
+   "astro starlight",
+   13
+  ],
+  "Swag": [
+   "swaggo",
+   6
   ],
   "Swagger": [
    "swagger ui",
@@ -90,9 +126,17 @@
    "vitepress",
    37
   ],
+  "VuePress": [
+   "vuepress",
+   2
+  ],
   "godoc": [
    "godoc",
    13
+  ],
+  "helm-docs": [
+   "helm-docs",
+   4
   ],
   "help2man": [
    "help2man",
@@ -113,6 +157,10 @@
   "pdoc": [
    "pdoc3",
    2
+  ],
+  "perldoc": [
+   "perldoc",
+   45
   ],
   "phpDocumentor": [
    "phpdoc",
@@ -137,6 +185,10 @@
   "scdoc": [
    "scdoc",
    4
+  ],
+  "terraform-docs": [
+   "terraform-docs",
+   2
   ]
  },
  "since": "2024-12-01"

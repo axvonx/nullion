@@ -1,14 +1,26 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "A9": [
+   "a9 search",
+   1
+  ],
   "AOL Search": [
    "aol search",
    4
   ],
+  "Adzuna": [
+   "adzuna",
+   5
+  ],
   "Ahmia": [
    "ahmia",
    1
+  ],
+  "AlltheWeb": [
+   "alltheweb",
+   3
   ],
   "AltaVista": [
    "altavista",
@@ -18,9 +30,21 @@
    "ask jeeves",
    70
   ],
+  "BTDigg": [
+   "btdig",
+   8
+  ],
+  "BackRub": [
+   "backrub",
+   12
+  ],
   "Baidu": [
    "baidu",
    312
+  ],
+  "BinaryEdge": [
+   "binaryedge",
+   1
   ],
   "Bing": [
    "bing.com",
@@ -30,9 +54,57 @@
    "bing images",
    5
   ],
+  "Bing News": [
+   "bing news",
+   3
+  ],
+  "Bing Shopping": [
+   "bing shopping",
+   1
+  ],
+  "Bing Videos": [
+   "bing videos",
+   1
+  ],
+  "Blackle": [
+   "blackle",
+   2
+  ],
+  "Blekko": [
+   "blekko",
+   10
+  ],
+  "BookFinder.com": [
+   "bookfinder",
+   9
+  ],
   "Brave Search": [
    "brave search",
    205
+  ],
+  "CNKI": [
+   "cnki",
+   2
+  ],
+  "CORE": [
+   "core.ac.uk",
+   12
+  ],
+  "Censys": [
+   "censys",
+   34
+  ],
+  "ChaCha Search": [
+   "chacha search",
+   1
+  ],
+  "ChatNoir": [
+   "chatnoir",
+   2
+  ],
+  "Cheapflights": [
+   "cheapflights",
+   2
   ],
   "CiteSeerX": [
    "citeseerx",
@@ -42,6 +114,14 @@
    "cliqz",
    12
   ],
+  "Consensus": [
+   "consensus.app",
+   9
+  ],
+  "Cue": [
+   "greplin",
+   1
+  ],
   "Cuil": [
    "cuil",
    7
@@ -49,6 +129,14 @@
   "Daum": [
    "daum",
    4
+  ],
+  "Deja News": [
+   "dejanews",
+   14
+  ],
+  "Dimensions": [
+   "dimensions.ai",
+   2
   ],
   "Dogpile": [
    "dogpile.com",
@@ -62,6 +150,26 @@
    "ecosia",
    212
   ],
+  "Elicit": [
+   "elicit.com",
+   10
+  ],
+  "Eniro": [
+   "eniro",
+   3
+  ],
+  "Entrez": [
+   "entrez",
+   1
+  ],
+  "Europe PMC": [
+   "europepmc",
+   11
+  ],
+  "Exa": [
+   "exa.ai",
+   49
+  ],
   "Exalead": [
    "exalead",
    1
@@ -70,9 +178,33 @@
    "excite.com",
    5
   ],
+  "FOFA": [
+   "fofa",
+   1
+  ],
+  "Genspark": [
+   "genspark",
+   26
+  ],
+  "Gibiru": [
+   "gibiru",
+   5
+  ],
   "Gigablast": [
    "gigablast",
    4
+  ],
+  "GlobalSpec": [
+   "globalspec",
+   2
+  ],
+  "Go.com": [
+   "go.com",
+   337
+  ],
+  "GoTo": [
+   "goto.com",
+   1
   ],
   "Goo": [
    "goo.ne.jp",
@@ -110,13 +242,25 @@
    "google scholar",
    322
   ],
+  "Google Shopping": [
+   "google shopping",
+   75
+  ],
   "Google Video": [
    "google video",
    70
   ],
+  "Grokker": [
+   "grokker",
+   3
+  ],
   "Hakia": [
    "hakia",
    1
+  ],
+  "Hitta.se": [
+   "hitta.se",
+   5
   ],
   "HotBot": [
    "hotbot",
@@ -124,6 +268,14 @@
   ],
   "HotelsCombined": [
    "hotelscombined",
+   1
+  ],
+  "Indeed": [
+   "indeed.com",
+   72
+  ],
+  "Indian Kanoon": [
+   "indiankanoon",
    1
   ],
   "Info.com": [
@@ -142,9 +294,25 @@
    "inktomi",
    7
   ],
+  "Internet Archive Scholar": [
+   "scholar.archive.org",
+   1
+  ],
+  "Jooble": [
+   "jooble",
+   2
+  ],
+  "Just Hear It": [
+   "just hear it",
+   6
+  ],
   "Kagi": [
    "kagi.com",
    544
+  ],
+  "Kelkoo": [
+   "kelkoo",
+   2
   ],
   "Kiddle": [
    "kiddle",
@@ -154,9 +322,21 @@
    "koders",
    1
   ],
+  "LeakIX": [
+   "leakix",
+   3
+  ],
+  "Liligo": [
+   "liligo",
+   1
+  ],
   "Live Search": [
    "msn search",
    4
+  ],
+  "LookSmart": [
+   "looksmart",
+   1
   ],
   "Lycos": [
    "lycos",
@@ -186,6 +366,22 @@
    "momondo",
    2
   ],
+  "Mullvad Leta": [
+   "mullvad leta",
+   8
+  ],
+  "Mwmbl": [
+   "mwmbl",
+   8
+  ],
+  "Myriad Search": [
+   "myriad search",
+   1
+  ],
+  "Nate": [
+   "nate.com",
+   1
+  ],
   "Naver": [
    "naver",
    48
@@ -194,9 +390,29 @@
    "neeva",
    4
   ],
+  "Not Evil": [
+   "notevil",
+   2
+  ],
+  "Octopart": [
+   "octopart",
+   12
+  ],
+  "Onyphe": [
+   "onyphe",
+   2
+  ],
   "Openverse": [
    "cc search",
    6
+  ],
+  "Paperity": [
+   "paperity",
+   1
+  ],
+  "PeekYou": [
+   "peekyou",
+   1
   ],
   "Perplexity AI": [
    "perplexity.ai",
@@ -206,9 +422,37 @@
    "petal search",
    1
   ],
+  "Phind": [
+   "phind",
+   120
+  ],
+  "PimEyes": [
+   "pimeyes",
+   3
+  ],
+  "Powerset": [
+   "powerset",
+   20
+  ],
+  "PriEco": [
+   "prieco",
+   2
+  ],
+  "PriceRunner": [
+   "pricerunner",
+   11
+  ],
+  "Private.sh": [
+   "private.sh",
+   1
+  ],
   "PubMed": [
    "pubmed",
    1166
+  ],
+  "PublicWWW": [
+   "publicwww",
+   2
   ],
   "Quaero": [
    "quaero",
@@ -218,9 +462,41 @@
    "qwant",
    128
   ],
+  "RankDex": [
+   "rankdex",
+   3
+  ],
+  "RefSeek": [
+   "refseek",
+   1
+  ],
+  "Right Dao": [
+   "rightdao",
+   1
+  ],
+  "SAPO": [
+   "sapo.pt",
+   4
+  ],
+  "SavvySearch": [
+   "savvysearch",
+   1
+  ],
+  "Scopus": [
+   "scopus",
+   18
+  ],
   "SearXNG": [
    "searxng",
    180
+  ],
+  "SearchFox": [
+   "searchfox",
+   29
+  ],
+  "SearchGPT": [
+   "searchgpt",
+   6
   ],
   "Searx": [
    "searx",
@@ -238,6 +514,10 @@
    "shodan",
    166
   ],
+  "Singingfish": [
+   "singingfish",
+   1
+  ],
   "Skyscanner": [
    "skyscanner",
    45
@@ -250,9 +530,17 @@
    "sogou",
    7
   ],
+  "Soso": [
+   "sousou",
+   2
+  ],
   "Sourcegraph": [
    "sourcegraph",
    152
+  ],
+  "Spokeo": [
+   "spokeo",
+   2
   ],
   "Startpage": [
    "ixquick",
@@ -270,17 +558,57 @@
    "teoma",
    2
   ],
+  "The Lens": [
+   "lens.org",
+   1
+  ],
   "TinEye": [
    "tineye",
    16
+  ],
+  "TinyGem": [
+   "tinygem",
+   1
+  ],
+  "TorrentSpy": [
+   "torrentspy",
+   1
   ],
   "Trivago": [
    "trivago",
    9
   ],
+  "Wanfang Data": [
+   "wanfang",
+   1
+  ],
+  "Web of Science": [
+   "web of science",
+   12
+  ],
+  "Wiby": [
+   "wiby",
+   49
+  ],
+  "Wikia Search": [
+   "wikia search",
+   1
+  ],
+  "Wikilala": [
+   "wikilala",
+   1
+  ],
   "Wikiwix": [
    "wikiwix",
    2
+  ],
+  "Wine-Searcher": [
+   "wine-searcher",
+   1
+  ],
+  "World Wide Web Worm": [
+   "world wide web worm",
+   1
   ],
   "YaCy": [
    "yacy",
@@ -290,17 +618,61 @@
    "yahoo search",
    34
   ],
+  "Yahoo! Directory": [
+   "yahoo directory",
+   13
+  ],
+  "Yahoo! JAPAN": [
+   "yahoo japan",
+   18
+  ],
   "Yandex": [
    "yandex",
    876
+  ],
+  "Yioop": [
+   "yioop",
+   1
   ],
   "Yippy": [
    "yippy",
    3
   ],
+  "Yisou": [
+   "yisou",
+   1
+  ],
   "You.com": [
    "you.com",
    25
+  ],
+  "Youdao": [
+   "youdao",
+   6
+  ],
+  "ZoomEye": [
+   "zoomeye",
+   1
+  ],
+  "eTools": [
+   "etools.ch",
+   2
+  ],
+  "grep.app": [
+   "grep.app",
+   17
+  ],
+  "greppr": [
+   "greppr",
+   3
+  ],
+  "iAsk": [
+   "iask.ai",
+   2
+  ],
+  "isoHunt": [
+   "isohunt",
+   2
   ],
   "searchcode": [
    "searchcode",

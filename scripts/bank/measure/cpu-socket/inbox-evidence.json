@@ -181,12 +181,28 @@
    "when": "2026-12-22"
   }
  ],
+ "LGA 4129": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called LGA-4129, LGA4129, Loongson LGA 4129",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "LGA 4926": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Ampere Altra socket, LGA4926",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "LGA 5964": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called AmpereOne socket, LGA5964",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "LGA 771 (Socket J)": [
@@ -203,6 +219,14 @@
    "text": "LGA 775 / Socket T",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "LGA 9324": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called LGA9324, Socket LGA 9324",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "PGA132": [
@@ -323,18 +347,36 @@
    "when": "2026-12-22"
   }
  ],
+ "Socket S1": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Socket_S1",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called S1g1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called S1g3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called S1g3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Socket S1g2": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called S1g2",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "Socket S1g3": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called S1g3",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
   }
@@ -353,6 +395,28 @@
    "text": "SP4",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Socket SP7": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Epyc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Socket SP7",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Socket SP8": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called AMD SP8, SP8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "TR4": [

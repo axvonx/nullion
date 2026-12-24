@@ -24,3 +24,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - HID Bootloader (suggested: leak) — Generic descriptive name for an MCU flash-update loader, not an OS loader
 - IO.SYS (suggested: race) — IO.SYS is the DOS system file, not a bootloader
 - Luma3DS (suggested: heisenbug) — 3DS custom firmware, not a bootloader
+
+## 2026-12-24
+
+- Free McBoot (suggested: race) — Homebrew launcher exploit for PS2, not a loader of an OS
+- Ozmosis (suggested: heisenbug) — Ozmosis is modified UEFI firmware; firmware is out of scope
+- PC EFI (suggested: race) — PC EFI is EFI firmware implementation, out of scope

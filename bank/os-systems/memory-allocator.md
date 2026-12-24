@@ -45,7 +45,7 @@ id: memory-allocator · domain: os-systems · status: approved
 - TLSF | two-level segregated fit (auto)
 - Electric Fence | efence (auto)
 - Region-based memory management (auto)
-- PostgreSQL memory contexts (auto)
+- PostgreSQL memory contexts | MemoryContext (auto)
 - Fibonacci buddy system (auto)
 - FreeRTOS heap_1 | heap_1 (auto)
 - FreeRTOS heap_2 | heap_2 (auto)
@@ -70,6 +70,14 @@ id: memory-allocator · domain: os-systems · status: approved
 - nginx slab allocator (auto)
 - Sequential fit (auto)
 - wee_alloc (auto)
+- bsdmalloc (auto)
+- heap_5 (auto)
+- newlib nano-malloc (auto)
+- Cling (auto)
+- FreeRTOS heap_3 (auto)
+- GSlice | GLib slice allocator (auto)
+- ThreadX byte pool (auto)
+- Lockless allocator (auto)
 
 ## Heisenbug
 - zsmalloc (auto)
@@ -131,7 +139,7 @@ id: memory-allocator · domain: os-systems · status: approved
 - mapmalloc (auto)
 - memheap (auto)
 - memsys5 (auto)
-- nano malloc zone (auto)
+- nano malloc zone | nano zone (auto)
 - oldmalloc (auto)
 - Talc (auto)
 - tinyalloc (auto)
@@ -139,13 +147,20 @@ id: memory-allocator · domain: os-systems · status: approved
 - uClibc malloc-standard (auto)
 - Weighted buddy system | weighted buddy (auto)
 - xzone malloc (auto)
+- Heap Layers (auto)
+- MallocBinned2 (auto)
+- MallocBinned3 (auto)
+- MarkUs (auto)
+- PostgreSQL generation context (auto)
+- lol_alloc (auto)
+- lwIP mem pools (auto)
+- ptmalloc3 (auto)
+- rlsf (auto)
 
 ## Bit Flip
 - Mesh | Mesh allocator
   note: Mesh (Powers, Tench, Berger, Ma; PLDI 2019) compacts the heap of unmodified C/C++ programs without moving any pointers: it remaps physical pages whose live objects do not overlap onto a single page, and the paper reports Firefox memory cut by about 16% and Redis by about 39%.
 
 ## Inbox
-- bsdmalloc (suggested: race)
-- heap_5 (suggested: race)
 - lockfree-malloc (suggested: heisenbug)
-- newlib nano-malloc (suggested: race)
+- picolibc malloc (suggested: race)

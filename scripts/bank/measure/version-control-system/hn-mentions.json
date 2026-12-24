@@ -1,10 +1,18 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AccuRev": [
    "accurev",
    3
+  ],
+  "Alienbrain": [
+   "alienbrain",
+   5
+  ],
+  "Autodesk Vault": [
+   "autodesk vault",
+   2
   ],
   "BitKeeper": [
    "bitkeeper",
@@ -16,6 +24,10 @@
   ],
   "CA Harvest Software Change Manager": [
    "ca harvest",
+   1
+  ],
+  "CMVC": [
+   "cmvc",
    1
   ],
   "ChangeMan": [
@@ -30,9 +42,29 @@
    "codeville",
    3
   ],
+  "DVC": [
+   "data version control",
+   8
+  ],
+  "Dat": [
+   "dat protocol",
+   3
+  ],
+  "DataLad": [
+   "datalad",
+   4
+  ],
   "Dimensions CM": [
    "serena dimensions",
    1
+  ],
+  "Dolt": [
+   "dolthub",
+   51
+  ],
+  "ENVY/Developer": [
+   "envy/developer",
+   2
   ],
   "Fossil": [
    "fossil scm",
@@ -46,6 +78,10 @@
    "gnu arch",
    2
   ],
+  "Game of Trees": [
+   "game of trees",
+   16
+  ],
   "Gitless": [
    "gitless",
    8
@@ -54,9 +90,25 @@
    "cmvc",
    1
   ],
+  "IBM Rational Team Concert": [
+   "rational team concert",
+   2
+  ],
+  "Meta-CVS": [
+   "meta-cvs",
+   1
+  ],
+  "OSTree": [
+   "ostree",
+   113
+  ],
   "OpenCVS": [
    "opencvs",
    8
+  ],
+  "Oxen": [
+   "oxen.ai",
+   15
   ],
   "PVCS": [
    "pvcs",
@@ -74,6 +126,10 @@
    "qvcs",
    2
   ],
+  "QVCS Enterprise": [
+   "qvcs",
+   2
+  ],
   "RCS": [
    "revision control system",
    18
@@ -85,6 +141,10 @@
   "SCCS": [
    "sccs",
    93
+  ],
+  "Sablime": [
+   "sablime",
+   1
   ],
   "Source Depot": [
    "source depot",
@@ -106,6 +166,10 @@
    "surround scm",
    1
   ],
+  "Synergy": [
+   "telelogic synergy",
+   1
+  ],
   "Team Foundation Version Control": [
    "tfvc",
    6
@@ -114,9 +178,17 @@
    "plasticscm",
    8
   ],
+  "Vault": [
+   "sourcegear vault",
+   3
+  ],
   "Visual SourceSafe": [
    "sourcesafe",
    55
+  ],
+  "lakeFS": [
+   "lakefs",
+   17
   ]
  },
  "since": "2024-12-01"

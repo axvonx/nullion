@@ -48,6 +48,16 @@
    "verdict": "accept",
    "when": "2026-12-22 23:10 UTC",
    "why": "Bernstein's 1986 shift-and-add constant multiplication algorithm; a named multiplication method."
+  },
+  {
+   "first_why": "Bernstein's constant multiplication is real but is multiplication by constants; scope unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Bernstein's 1986 shift-add method for multiplying by integer constants; a named multiplication method."
   }
  ],
  "Bipartite modular multiplication": [
@@ -77,6 +87,18 @@
    "why": "Braun multiplier is a real hardware array multiplier design."
   }
  ],
+ "Brickell's method": [
+  {
+   "first_why": "Brickell's modular multiplication exists, but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Brickell's 1982 fast modular multiplication algorithm; a real named method."
+  }
+ ],
  "Bull-Horrocks algorithm": [
   {
    "first_why": "Bull-Horrocks is a real modular reduction/multiplication algorithm, rare; verify.",
@@ -87,6 +109,15 @@
    "verdict": "accept",
    "when": "2026-12-22 23:10 UTC",
    "why": "Bull–Horrocks is a named multiple-constant multiplication algorithm for adder graphs."
+  }
+ ],
+ "Cantor-Kaltofen multiplication": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Cantor–Kaltofen is a real polynomial multiplication algorithm over arbitrary algebras."
   }
  ],
  "Cantor–Kaltofen algorithm": [
@@ -164,6 +195,27 @@
    "why": "Digit-serial multiplier is a named hardware multiplier design."
   }
  ],
+ "Distributed arithmetic": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "reject",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Distributed arithmetic is a general DSP technique, not a named multiplication algorithm."
+  }
+ ],
+ "Fermat number transform multiplication": [
+  {
+   "first_why": "Fermat number transform multiplication is real but could be an alias of the transform methods.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Named transform-based multiplication using Fermat number transforms (Agarwal–Burrus)."
+  }
+ ],
  "Finely Integrated Operand Scanning": [
   {
    "outcome": "accepted",
@@ -223,6 +275,14 @@
    "verdict": "alias",
    "when": "2026-12-22 23:10 UTC",
    "why": "Same algorithm, shortened name."
+  },
+  {
+   "of": "Harvey–van der Hoeven",
+   "outcome": "left: alias of 'Harvey–van der Hoeven', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Same algorithm, shortened name; Wikipedia lists it."
   }
  ],
  "Harvey–van der Hoeven–Lecerf algorithm": [
@@ -241,6 +301,15 @@
    "verdict": "reject",
    "when": "2026-12-22 23:10 UTC",
    "why": "Hcub is a multiple constant multiplication heuristic, not a general multiplication algorithm."
+  }
+ ],
+ "Hybrid scanning multiplication": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Hybrid scanning is a named multiplication technique, in a Gura paper."
   }
  ],
  "Irrational base discrete weighted transform": [
@@ -279,6 +348,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:10 UTC",
    "why": "Same stick/line method under another name."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Line (stick) multiplication is a named hand method, like lattice."
   }
  ],
  "Log-antilog table multiplication": [
@@ -292,6 +368,16 @@
    "verdict": "alias",
    "when": "2026-12-22 23:10 UTC",
    "why": "Same historical method: multiplying with log and antilog tables."
+  },
+  {
+   "first_why": "Logarithm tables are a historical multiplication aid, but arguably not an integer algorithm.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Historical named method using log tables; also used for GF(2^8) field multiplication."
   }
  ],
  "Logarithm multiplication": [
@@ -306,6 +392,16 @@
    "why": "Multiplying with logarithm tables is a named historical multiplication method."
   }
  ],
+ "Logarithm table multiplication": [
+  {
+   "of": "Log-antilog table multiplication",
+   "outcome": "left: alias of 'Log-antilog table multiplication', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Same method, different spelling."
+  }
+ ],
  "López-Dahab multiplication": [
   {
    "of": "Comb method",
@@ -314,6 +410,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:10 UTC",
    "why": "López–Dahab multiplication is the comb method."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "López–Dahab is a named binary-field multiplication method in the literature."
   }
  ],
  "Middle product": [
@@ -396,6 +499,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:10 UTC",
    "why": "Same Vedic technique, Sutra naming."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Nikhilam sutra is a named Vedic multiplication method."
   }
  ],
  "Number-theoretic transform": [
@@ -408,6 +518,24 @@
    "verdict": "reject",
    "when": "2026-12-18 01:31 UTC",
    "why": "A transform used inside multiplication, not itself a multiplication algorithm."
+  }
+ ],
+ "Odd-even Karatsuba": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Odd-even Karatsuba is a named Karatsuba variant for polynomial multiplication."
+  }
+ ],
+ "Operand scanning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Operand scanning is a named multi-precision multiplication method, with product scanning."
   }
  ],
  "Overturned-stairs tree": [
@@ -428,6 +556,25 @@
    "why": "RAG-n is a constant multiplication adder graph algorithm, not general multiplication."
   }
  ],
+ "Radix-8 Booth multiplication": [
+  {
+   "of": "Booth's algorithm",
+   "outcome": "aliased to Booth's algorithm",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Radix-8 Booth is a variant of Booth recoding."
+  }
+ ],
+ "Reduced-area multiplier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Reduced-area multiplier is a named hardware design, Bickerstaff."
+  }
+ ],
  "Schönhage's triadic algorithm": [
   {
    "first_why": "Schönhage's triadic variant is real (ternary SSA) but naming uncertain.",
@@ -438,6 +585,17 @@
    "verdict": "accept",
    "when": "2026-12-22 23:10 UTC",
    "why": "Schönhage's 1977 triadic FFT algorithm multiplies polynomials over characteristic two."
+  },
+  {
+   "first_why": "Schönhage's triadic variant exists, but its status as a separate name is unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Schönhage–Strassen",
+   "outcome": "aliased to Schönhage–Strassen",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Schönhage's ternary-FFT variant for characteristic-2 polynomials; a Schönhage–Strassen variant."
   }
  ],
  "Separated Operand Scanning": [
@@ -447,6 +605,34 @@
    "verdict": "accept",
    "when": "2026-12-22 23:10 UTC",
    "why": "SOS is a named Montgomery multiplication variant."
+  }
+ ],
+ "Shoup's multiplication": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Shoup's modular multiplication with precomputation is a named method."
+  }
+ ],
+ "Signed Montgomery multiplication": [
+  {
+   "of": "Montgomery multiplication",
+   "outcome": "aliased to Montgomery multiplication",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Signed Montgomery is a variant of Montgomery multiplication."
+  }
+ ],
+ "Three-prime FFT multiplication": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Three-prime FFT multiplication is a named NTT and CRT method."
   }
  ],
  "Three-prime NTT multiplication": [
@@ -484,6 +670,15 @@
    "why": "Toom-8.5 is a GMP Toom–Cook variant."
   }
  ],
+ "Truncated multiplication": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Truncated multiplication is a named hardware method."
+  }
+ ],
  "Unbalanced Toom-Cook": [
   {
    "first_why": "Unbalanced Toom-Cook is a real variant; may count as Toom–Cook.",
@@ -504,6 +699,35 @@
    "verdict": "accept",
    "when": "2026-12-22 23:10 UTC",
    "why": "Vedic multiplier (Urdhva Tiryagbhyam) is a named hardware multiplier design."
+  }
+ ],
+ "consecutive operand caching": [
+  {
+   "of": "operand caching",
+   "outcome": "left: alias of 'operand caching', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Consecutive operand caching is a variant of operand caching by Hutter and Wenger."
+  }
+ ],
+ "hybrid multiplication": [
+  {
+   "of": "Hybrid scanning multiplication",
+   "outcome": "left: alias of 'Hybrid scanning multiplication', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Gura's hybrid multiplication is the hybrid scanning method."
+  }
+ ],
+ "operand caching": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:53 UTC",
+   "why": "Operand caching (Hutter–Wenger) is a named multiplication method."
   }
  ]
 }

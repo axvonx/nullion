@@ -224,3 +224,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/x86-cpu-feature-flag.md: 1.
 - Left for you in the Inbox: 13 (12 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 18:08 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.))
+
+- Accepted into their suggested tiers as (auto), no source names them (33): AMX-AVX512, FBSDP_NO, GDS_NO, PBRSB_NO, RFDS_NO, SBDR_SSDP_NO, Centaur MCR, Cyrix ARR, RNG, AMX-FP8, AMX-MOVRS, MSRLIST, PML, RSBA, ace2_en, ace_en, amd_dcm, cpb, cpuid_fault, extd_apicid, hwp_notify, lwp, misalignsse, nopl, phe_en, pmm_en, preemption_timer, rep_good, ring3mwait, rng_en, tsc_reliable, xtopology, xtpr.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/x86-cpu-feature-flag.md: 0.
+- Left for you in the Inbox: 4 (3 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -37,6 +37,12 @@
    "under": "named by claude-opus-5-6-r1; also called Bernstein constant multiplication, Bernstein's multiplication by constants",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-r1; also called Bernstein constant multiplication, Bernstein's multiplication by constants",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Bipartite modular multiplication": [
@@ -55,6 +61,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Booth's algorithm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Booth-3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Braun multiplier": [
   {
    "source": "model memory",
@@ -63,12 +77,28 @@
    "when": "2026-12-21"
   }
  ],
+ "Brickell's method": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Brickell modular multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Bull-Horrocks algorithm": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called BHA, BHM, Bull–Horrocks",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "Cantor-Kaltofen multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Cantor's additive FFT multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Cantor–Kaltofen algorithm": [
@@ -141,6 +171,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Fermat number transform multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called FNT multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Finely Integrated Operand Scanning": [
   {
    "source": "model memory",
@@ -181,6 +219,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Hybrid scanning multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called hybrid scanning",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Irish logarithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Irish_logarithm",
@@ -219,6 +265,12 @@
    "under": "named by claude-opus-5-5-r1; also called Chinese stick method, Japanese multiplication, stick multiplication",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called Chinese stick method, Chinese stick multiplication, Japanese multiplication, stick multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Log-antilog table multiplication": [
@@ -227,6 +279,12 @@
    "under": "named by claude-opus-5-6-r1; also called exp-log tables, log table multiplication, logarithm table method",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called exp-log tables, log table multiplication, logarithm table method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Logarithm multiplication": [
@@ -237,12 +295,28 @@
    "when": "2026-12-22"
   }
  ],
+ "Logarithm table multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called log/antilog multiplication, logarithm table multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "López-Dahab multiplication": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called Lopez-Dahab comb method, López–Dahab multiplier",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "Montgomery multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Seiler's signed Montgomery",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Mulders' short product": [
@@ -273,6 +347,28 @@
    "under": "named by claude-opus-5-5-r1; also called Nikhilam multiplication, all from 9 and the last from 10",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Nikhilam multiplication, all from 9 and the last from 10",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Odd-even Karatsuba": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called odd-even Karatsuba multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Operand scanning": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called operand-scanning method, row-wise multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Overturned-stairs tree": [
@@ -299,12 +395,12 @@
    "when": "2026-12-07"
   }
  ],
- "Schönhage's triadic algorithm": [
+ "Reduced-area multiplier": [
   {
    "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called Schönhage ternary multiplication, triadic Schönhage-Strassen",
+   "under": "named by claude-opus-5-5-fresh; also called Bickerstaff reduced area",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
+   "when": "2026-12-24"
   }
  ],
  "Schönhage–Strassen": [
@@ -319,6 +415,18 @@
    "text": "Schönhage",
    "via": "authority-finds.py (multiplication-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Schönhage ternary multiplication, triadic Schönhage-Strassen",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Schönhage ternary multiplication, triadic Schönhage-Strassen",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Separated Operand Scanning": [
@@ -335,6 +443,22 @@
    "text": "Shift-and-add algorithms",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Shoup's multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Shoup modular multiplication, Shoup's trick",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Three-prime FFT multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Pollard FFT multiplication, three-prime NTT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Three-prime NTT multiplication": [
@@ -379,12 +503,28 @@
    "when": "2026-12-06"
   }
  ],
+ "Truncated multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called truncated multiplier",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Vedic multiplier": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Urdhva Tiryagbhyam multiplier",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "consecutive operand caching": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called consecutive operand-caching multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "grid method": [
@@ -395,12 +535,28 @@
    "when": "2026-12-07"
   }
  ],
+ "hybrid multiplication": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Gura hybrid multiplication, hybrid method",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "long multiplication": [
   {
    "source": "https://en.wikipedia.org/wiki/Computational_complexity_of_mathematical_operations",
    "text": "Schoolbook long multiplication",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "operand caching": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Hutter-Wenger multiplication, operand-caching multiplication",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

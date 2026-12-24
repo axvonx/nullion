@@ -29,6 +29,22 @@
    "verdict": "not asked",
    "when": "2026-12-23 03:48 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/9",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:57 UTC",
+   "why": ""
+  }
+ ],
+ "AMTRAN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:57 UTC",
+   "why": "AMTRAN: Automatic Mathematical Translator, real 1960s NASA language."
   }
  ],
  "ARTEMIS (pentest platform)": [
@@ -52,6 +68,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 03:48 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/9",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:57 UTC",
+   "why": ""
   }
  ],
  "ASSIST": [
@@ -71,6 +94,15 @@
    "verdict": "reject",
    "when": "2026-12-22 05:48 UTC",
    "why": "ASSIST is an IBM 370 assembler/interpreter program for students, not a language."
+  }
+ ],
+ "Action Code Script": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:57 UTC",
+   "why": "Action Code Script (ACS) is the real scripting language for Hexen/ZDoom."
   }
  ],
  "Ante": [
@@ -98,6 +130,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:49 UTC",
    "why": "Bigloo is a Scheme implementation, counts as Scheme dialect"
+  }
+ ],
+ "BitBitJump": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:57 UTC",
+   "why": "BitBitJump is a real one-instruction-set esoteric language."
   }
  ],
  "Borgo": [
@@ -137,6 +178,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:48 UTC",
    "why": "CJam is a real golfing language"
+  }
+ ],
+ "COLASL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:57 UTC",
+   "why": "COLASL is a real early 1950s-60s Los Alamos programming language."
   }
  ],
  "CORN": [
@@ -240,6 +290,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 03:48 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: proposed as an alias of Fortran (a confirmed line: the owner applies); not asked again",
+   "run": "precision check 9/9",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:57 UTC",
+   "why": ""
   }
  ],
  "Gen": [
@@ -258,6 +315,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:48 UTC",
    "why": "Grain is a real language compiling to WebAssembly"
+  }
+ ],
+ "Hedy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:57 UTC",
+   "why": "Hedy is a real gradual programming language for education."
   }
  ],
  "Hexagony": [
@@ -308,6 +374,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 03:48 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/9",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:57 UTC",
+   "why": ""
   }
  ],
  "Inko": [
@@ -339,6 +412,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 03:48 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/9",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:57 UTC",
    "why": ""
   }
  ],
@@ -381,6 +461,15 @@
    "why": "Ket is a quantum programming language"
   }
  ],
+ "Koka": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:57 UTC",
+   "why": "Koka is a real Microsoft Research effect-typed functional language."
+  }
+ ],
  "Koto": [
   {
    "outcome": "accepted",
@@ -410,6 +499,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 03:48 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/9",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:57 UTC",
    "why": ""
   }
  ],
@@ -561,6 +657,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 03:48 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/9",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:57 UTC",
+   "why": ""
   }
  ],
  "OMNITAB": [
@@ -625,6 +728,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-23 03:48 UTC",
+   "why": "Psychology Experiment Building Language, an interpreted programming language"
+  },
+  {
+   "first_why": "PEBL is a software program with a scripting language; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:57 UTC",
    "why": "Psychology Experiment Building Language, an interpreted programming language"
   }
  ],
@@ -709,6 +822,24 @@
    "why": "Pyth is a real golfing language"
   }
  ],
+ "Quil": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:57 UTC",
+   "why": "Quil is a real quantum instruction language, programmable by users."
+  }
+ ],
+ "Quipper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:57 UTC",
+   "why": "Quipper is a real quantum programming language embedded in Haskell."
+  }
+ ],
  "SPL": [
   {
    "first_why": "SPL (Share Programming Language, Shakespeare PL) ambiguous; no clear single subject",
@@ -738,6 +869,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-23 03:48 UTC",
+   "why": "Names real languages: HP SPL, Shakespeare Programming Language"
+  },
+  {
+   "first_why": "SPL (Share Programming Language, Shakespeare PL) ambiguous; no clear single subject",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:57 UTC",
    "why": "Names real languages: HP SPL, Shakespeare Programming Language"
   }
  ],
@@ -852,6 +993,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:48 UTC",
    "why": "TidalCycles is a live coding language"
+  }
+ ],
+ "Trefunge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:57 UTC",
+   "why": "Trefunge is the 3D Funge-98 variant, a named esoteric language."
   }
  ],
  "Underload": [

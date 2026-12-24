@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AIM": [
@@ -10,21 +10,105 @@
    "adium",
    27
   ],
+  "Arattai": [
+   "arattai",
+   5
+  ],
+  "AstraChat": [
+   "astrachat",
+   1
+  ],
+  "BITNET Relay": [
+   "bitnet relay",
+   3
+  ],
+  "BeeBEEP": [
+   "beebeep",
+   1
+  ],
+  "Bitchat": [
+   "bitchat",
+   206
+  ],
+  "Bitmessage": [
+   "bitmessage",
+   10
+  ],
   "BlackBerry Messenger": [
    "blackberry messenger",
    15
+  ],
+  "Bloomberg Messaging": [
+   "instant bloomberg",
+   4
+  ],
+  "Bridgefy": [
+   "bridgefy",
+   11
+  ],
+  "CGI:IRC": [
+   "cgi:irc",
+   1
+  ],
+  "Camfrog": [
+   "camfrog",
+   1
   ],
   "Centericq": [
    "centerim",
    2
   ],
+  "ChatSecure": [
+   "chatsecure",
+   2
+  ],
+  "ChatZilla": [
+   "chatzilla",
+   2
+  ],
+  "Cisco Jabber": [
+   "cisco jabber",
+   4
+  ],
+  "Converse.js": [
+   "converse.js",
+   9
+  ],
+  "Cryptocat": [
+   "cryptocat",
+   4
+  ],
   "Digsby": [
    "digsby",
    1
   ],
+  "DingTalk": [
+   "dingtalk",
+   7
+  ],
+  "Eitaa": [
+   "eitaa",
+   1
+  ],
+  "EncroChat": [
+   "encrochat",
+   44
+  ],
   "Facebook Messenger": [
    "facebook messenger",
    225
+  ],
+  "FireChat": [
+   "firechat",
+   23
+  ],
+  "Flowdock": [
+   "flowdock",
+   1
+  ],
+  "Fractal": [
+   "gnome fractal",
+   1
   ],
   "Gadu-Gadu": [
    "gadu-gadu",
@@ -34,41 +118,145 @@
    "gajim",
    29
   ],
+  "Gitter": [
+   "gitter.im",
+   3
+  ],
+  "Google Allo": [
+   "google allo",
+   2
+  ],
+  "Google Chat": [
+   "google chat",
+   131
+  ],
+  "Google Messages": [
+   "google messages",
+   132
+  ],
+  "Google Spaces": [
+   "google spaces",
+   2
+  ],
   "Google Talk": [
    "google talk",
    71
+  ],
+  "GroupMe": [
+   "groupme",
+   22
+  ],
+  "Guilded": [
+   "guilded",
+   31
   ],
   "Hangouts": [
    "hangouts",
    183
   ],
+  "HexChat": [
+   "hexchat",
+   23
+  ],
+  "HipChat": [
+   "hipchat",
+   34
+  ],
   "IBM Sametime": [
    "sametime",
    22
+  ],
+  "IP Messenger": [
+   "ip messenger",
+   2
   ],
   "IRC": [
    "internet relay chat",
    19
   ],
+  "IRCCloud": [
+   "irccloud",
+   14
+  ],
+  "IRCX": [
+   "ircx",
+   2
+  ],
+  "Instagram Direct": [
+   "instagram dm",
+   8
+  ],
   "Instantbird": [
    "instantbird",
    1
+  ],
+  "Irssi": [
+   "irssi",
+   55
+  ],
+  "Jabber.org": [
+   "jabber.org",
+   5
+  ],
+  "Jami": [
+   "gnu ring",
+   1
+  ],
+  "Jitsi": [
+   "jitsi",
+   176
+  ],
+  "KVIrc": [
+   "kvirc",
+   4
   ],
   "KakaoTalk": [
    "kakaotalk",
    22
   ],
+  "Keybase": [
+   "keybase",
+   122
+  ],
   "Kik": [
    "kik messenger",
    2
+  ],
+  "Konversation": [
+   "konversation",
+   1
   ],
   "Kopete": [
    "kopete",
    3
   ],
+  "LAN Messenger": [
+   "lan messenger",
+   2
+  ],
+  "Lark": [
+   "feishu",
+   17
+  ],
+  "Linphone": [
+   "linphone",
+   7
+  ],
+  "MSN Chat": [
+   "msn chat",
+   6
+  ],
   "MSN Messenger": [
    "msn messenger",
    128
+  ],
+  "MSNP": [
+   "msnp",
+   1
+  ],
+  "MTProto": [
+   "mtproto",
+   33
   ],
   "Mattermost": [
    "mattermost",
@@ -82,6 +270,22 @@
    "msrp",
    495
   ],
+  "Messenger": [
+   "facebook messenger",
+   225
+  ],
+  "Messenger Kids": [
+   "messenger kids",
+   8
+  ],
+  "Microsoft Comic Chat": [
+   "comic chat",
+   39
+  ],
+  "Microsoft Kaizala": [
+   "kaizala",
+   1
+  ],
   "Microsoft Lync": [
    "microsoft lync",
    6
@@ -94,6 +298,14 @@
    "miranda im",
    5
   ],
+  "Monal IM": [
+   "monal im",
+   3
+  ],
+  "Movim": [
+   "movim",
+   14
+  ],
   "NeoChat": [
    "neochat",
    6
@@ -102,29 +314,125 @@
    "nimbuzz",
    1
   ],
+  "Odigo Messenger": [
+   "odigo",
+   2
+  ],
   "Olvid": [
    "olvid",
    5
   ],
+  "Palringo": [
+   "palringo",
+   1
+  ],
   "Paltalk": [
    "paltalk",
+   2
+  ],
+  "PictoChat": [
+   "pictochat",
    2
   ],
   "Pidgin": [
    "gaim",
    28
   ],
+  "Quassel IRC": [
+   "quassel irc",
+   1
+  ],
+  "RetroShare": [
+   "retroshare",
+   4
+  ],
+  "Rocket.Chat": [
+   "rocket.chat",
+   37
+  ],
+  "SIP/SIMPLE": [
+   "sip/simple",
+   1
+  ],
+  "Serval Project": [
+   "serval project",
+   2
+  ],
+  "SimpleX Chat": [
+   "simplex chat",
+   35
+  ],
+  "SiskinIM": [
+   "siskin im",
+   1
+  ],
   "Skype": [
    "skype",
    809
+  ],
+  "Skype for Business": [
+   "skype for business",
+   46
+  ],
+  "Skype protocol": [
+   "skype protocol",
+   2
+  ],
+  "Soroush Plus": [
+   "soroush",
+   1
+  ],
+  "Steam Chat": [
+   "steam chat",
+   11
+  ],
+  "TERM-talk": [
+   "term-talk",
+   7
+  ],
+  "TOC protocol": [
+   "toc protocol",
+   1
+  ],
+  "Talkomatic": [
+   "talkomatic",
+   1
+  ],
+  "Tawkers": [
+   "tawkers",
+   1
+  ],
+  "Teamwire": [
+   "teamwire",
+   1
+  ],
+  "TextSecure": [
+   "textsecure",
+   16
   ],
   "Threema": [
    "threema",
    65
   ],
+  "TigerConnect": [
+   "tigerconnect",
+   1
+  ],
   "Tkabber": [
    "tkabber",
    1
+  ],
+  "Tlen.pl": [
+   "tlen.pl",
+   1
+  ],
+  "ToTok": [
+   "totok",
+   1
+  ],
+  "TorChat": [
+   "torchat",
+   2
   ],
   "Vacuum-IM": [
    "vacuum-im",
@@ -138,6 +446,10 @@
    "wechat",
    431
   ],
+  "WeeChat": [
+   "weechat",
+   47
+  ],
   "WhatsApp": [
    "whatsapp",
    5246
@@ -146,9 +458,17 @@
    "wickr",
    11
   ],
+  "WinPopup": [
+   "winpopup",
+   1
+  ],
   "Windows Messenger": [
    "windows messenger",
    7
+  ],
+  "XChat": [
+   "xchat",
+   29
   ],
   "XMPP": [
    "xmpp",
@@ -166,9 +486,21 @@
    "yahoo messenger",
    39
   ],
+  "Zalo": [
+   "zalo",
+   13
+  ],
   "Zulip": [
    "zulip",
    448
+  ],
+  "aMSN": [
+   "amsn",
+   2
+  ],
+  "another.im": [
+   "another.im",
+   1
   ],
   "eBuddy": [
    "ebuddy",
@@ -182,6 +514,14 @@
    "imessage",
    1504
   ],
+  "imo": [
+   "imo.im",
+   2
+  ],
+  "ircII": [
+   "ircii",
+   6
+  ],
   "mIRC": [
    "mirc",
    124
@@ -190,9 +530,21 @@
    "mcabber",
    1
   ],
+  "net send": [
+   "net send",
+   20
+  ],
   "qTox": [
    "qtox",
    2
+  ],
+  "talk": [
+   "unix talk",
+   9
+  ],
+  "ytalk": [
+   "ytalk",
+   6
   ]
  },
  "since": "2024-12-01"

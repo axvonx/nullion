@@ -4,7 +4,7 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 
 ## Off-by-one
 - Spectre | Spectre (CVE-2017-5753, variant 1) | CVE-2017-5753 | Spectre variant 1 | Spectre-PHT-CA-OP | Spectre vulnerability | GPZ V1 | GPZ Variant 1 | Google Project Zero Variant 1 | Spectre bug | Spectre (CVE-2017-5715, variant 2) | CVE-2017-5715 | Spectre variant 2 (auto)
-- Meltdown | Rogue Data Cache Load | Meltdown (CVE-2017-5754) | CVE-2017-5754 | Meltdown v3 | Meltdown vulnerability | GPZ V3 | GPZ Variant 3 | Google Project Zero Variant 3 | Spectre3.0 | Meltdown bug | RDCL (auto)
+- Meltdown | Rogue Data Cache Load | Meltdown (CVE-2017-5754) | CVE-2017-5754 | Meltdown v3 | Meltdown vulnerability | GPZ V3 | GPZ Variant 3 | Google Project Zero Variant 3 | Spectre3.0 | Meltdown bug | RDCL | Meltdown-BR | Meltdown-PK | Meltdown-RW | Meltdown-US (auto)
 - Spectre-PHT (auto)
 
 ## Null pointer exception
@@ -31,6 +31,8 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Controlled-channel attack (auto)
 - KyberSlash (auto)
 - Template attack (auto)
+- AEPIC Leak (auto)
+- Double Page Fault attack (auto)
 
 ## Race condition
 - Speculative Return Stack Overflow | SRSO | Inception (auto)
@@ -71,6 +73,16 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - The Spy in the Sandbox (auto)
 - iLeakage (auto)
 - Flushgeist | Flushgeist: Cache Leaks from Beyond the Flush (auto)
+- Flush+Prefetch (auto)
+- AMD Prefetch Attacks through Power and Time | AMD Prefetch Attacks via Power and Time (auto)
+- CacheQuote (auto)
+- DrK (auto)
+- Post-Barrier Spectre (auto)
+- Prefetch+Prefetch (auto)
+- Prefetch+Reload (auto)
+- Prime+Prune+Probe (auto)
+- Simple Branch Prediction Analysis (auto)
+- Speculative interference attack (auto)
 
 ## Heisenbug
 - VMSCAPE (auto)
@@ -111,7 +123,7 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - GoFetch (auto)
 - TLBleed (auto)
 - PLATYPUS (auto)
-- Spectre v4 | Speculative store bypass | SSB (auto)
+- Spectre v4 | Speculative store bypass | SSB | Spectre-STL (auto)
 - Branch target injection | BTI (auto)
 - bounds check bypass | BCB (auto)
 - Microarchitectural Data Sampling | MDS (auto)
@@ -147,6 +159,9 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - TruSpy (auto)
 - Xlate (auto)
 - ÆPIC Leak (auto)
+- Data Bounce (auto)
+- EchoLoad (auto)
+- SysBumps (auto)
 
 ## Bit Flip
 - NetSpectre
@@ -155,8 +170,10 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 ## Inbox
 - LoongLeak (suggested: heisenbug)
 - RSA-PAD (suggested: heisenbug)
-- AEPIC Leak (suggested: leak)
-- Flush+Prefetch (suggested: race)
-- Spectre-STC (suggested: heisenbug)
 - Spectre v3a | __[CVE-2018-3640 (suggested: race)
 - Haruspex (suggested: heisenbug)
+- DROWN of TLB (suggested: heisenbug)
+- Leaky.page (suggested: race)
+- Percival's hyper-threading cache attack (suggested: race)
+- Spectre-BTB (suggested: leak)
+- ThermalBleed (suggested: heisenbug)

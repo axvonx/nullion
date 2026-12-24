@@ -1247,3 +1247,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Staging (suggested: leak) — Staging drivers is a gate grouping unrelated drivers.
 - video (suggested: npe) — Generic directory name, not a named feature.
 - virt (suggested: race) — Directory name; VIRT_DRIVERS is a menu grouping of drivers, not a feature
+
+## 2026-12-24
+
+- CONFIG_VIRTIO_BLK | virtio-blk (suggested: leak) — Single virtio block device driver; scope excludes individual drivers.
+- CONFIG_VIRTIO_NET | virtio-net (suggested: leak) — Single virtio network device driver; scope excludes individual drivers.
+- CONFIG_OF | of (suggested: npe) — OF is the Open Firmware symbol; 'of' is not a typable feature name.
+- RESET (suggested: heisenbug) — Directory-name fragment; the option is the reset controller framework (RESET_CONTROLLER).

@@ -1,26 +1,134 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Access to Foreign Data (ATFD)": [
+   "access to foreign data",
+   1
+  ],
   "Apdex": [
    "apdex",
    3
+  ],
+  "Bus factor": [
+   "bus factor",
+   357
   ],
   "CBO": [
    "coupling between objects",
    1
   ],
+  "COCOMO": [
+   "cocomo",
+   19
+  ],
+  "CPU utilization": [
+   "cpu utilization",
+   131
+  ],
+  "CRAP score": [
+   "crap metric",
+   3
+  ],
+  "Change entropy": [
+   "change entropy",
+   1
+  ],
+  "Code age": [
+   "code age",
+   8
+  ],
+  "Code ownership": [
+   "code ownership",
+   73
+  ],
+  "Comment density": [
+   "comment density",
+   5
+  ],
+  "Core Web Vitals": [
+   "core web vitals",
+   70
+  ],
+  "Corrective Commit Probability": [
+   "corrective commit probability",
+   1
+  ],
+  "Cost Variance": [
+   "cost variance",
+   5
+  ],
+  "Cost per line of code": [
+   "cost per line of code",
+   7
+  ],
+  "Cumulative Layout Shift (CLS)": [
+   "cumulative layout shift",
+   19
+  ],
   "DORA metrics": [
    "dora metrics",
    29
+  ],
+  "Defect leakage": [
+   "defect leakage",
+   2
+  ],
+  "Duplicated Lines": [
+   "duplicated lines",
+   5
+  ],
+  "Duplicated Lines and Blocks": [
+   "duplicated blocks",
+   1
+  ],
+  "Executable Lines of Code (ELOC)": [
+   "eloc",
+   1
+  ],
+  "First Contentful Paint (FCP)": [
+   "first contentful paint",
+   18
+  ],
+  "Four golden signals": [
+   "golden signals",
+   4
   ],
   "Halstead complexity measures": [
    "halstead metrics",
    1
   ],
+  "IFPUG function points": [
+   "ifpug",
+   1
+  ],
+  "Interaction to Next Paint (INP)": [
+   "interaction to next paint",
+   4
+  ],
+  "KLOC": [
+   "kloc",
+   153
+  ],
   "LCOM": [
    "lcom",
    2
+  ],
+  "Largest Contentful Paint (LCP)": [
+   "largest contentful paint",
+   12
+  ],
+  "Line coverage": [
+   "line coverage",
+   34
+  ],
+  "Lines of code (LOC)": [
+   "lines of code",
+   4297
+  ],
+  "Logical lines of code": [
+   "logical lines of code",
+   1
   ],
   "MC/DC coverage": [
    "mc/dc",
@@ -38,13 +146,73 @@
    "number of methods",
    19
   ],
+  "NPath complexity": [
+   "npath",
+   2
+  ],
+  "Nesting depth": [
+   "nesting depth",
+   33
+  ],
+  "Person-months": [
+   "man-months",
+   35
+  ],
+  "Queries per second": [
+   "queries per second",
+   56
+  ],
   "RFC": [
    "response for a class",
+   1
+  ],
+  "Reliability rating": [
+   "reliability rating",
+   11
+  ],
+  "Remediation effort": [
+   "remediation effort",
+   9
+  ],
+  "Rework ratio": [
+   "rework ratio",
    1
   ],
   "SNAP points": [
    "snap points",
    1
+  ],
+  "SQALE": [
+   "sqale",
+   1
+  ],
+  "Security rating": [
+   "security rating",
+   4
+  ],
+  "Technical debt": [
+   "technical debt",
+   1706
+  ],
+  "Temporal coupling": [
+   "temporal coupling",
+   7
+  ],
+  "Time to Interactive": [
+   "time to interactive",
+   20
+  ],
+  "Time to first byte (TTFB)": [
+   "ttfb",
+   57
+  ],
+  "Total Blocking Time": [
+   "total blocking time",
+   4
+  ],
+  "Work in progress": [
+   "wip limit",
+   5
   ],
   "availability": [
    "system availability",
@@ -57,6 +225,10 @@
   "burndown": [
    "burndown chart",
    7
+  ],
+  "change failure rate": [
+   "change failure rate",
+   12
   ],
   "code churn": [
    "code churn",

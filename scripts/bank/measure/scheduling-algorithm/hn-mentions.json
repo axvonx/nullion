@@ -1,10 +1,14 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "ALTQ": [
    "altq",
    1
+  ],
+  "Affinity scheduling": [
+   "affinity scheduling",
+   2
   ],
   "BEAM scheduler": [
    "beam scheduler",
@@ -22,6 +26,14 @@
    "cilk",
    5
   ],
+  "Clustered EDF": [
+   "c-edf",
+   1
+  ],
+  "Clutch scheduler": [
+   "clutch scheduler",
+   1
+  ],
   "CoDel": [
    "codel",
    27
@@ -30,9 +42,17 @@
    "completely fair scheduler",
    2
   ],
+  "Continuous batching": [
+   "continuous batching",
+   47
+  ],
   "Core scheduling": [
    "core scheduling",
    16
+  ],
+  "DRM scheduler": [
+   "drm/scheduler",
+   5
   ],
   "Deadline scheduler": [
    "mq-deadline",
@@ -74,6 +94,10 @@
    "fpps",
    1
   ],
+  "ForkJoinPool": [
+   "forkjoinpool",
+   3
+  ],
   "GMP scheduler": [
    "go scheduler",
    10
@@ -82,9 +106,17 @@
    "gang scheduling",
    7
   ],
+  "Generic Cell Rate Algorithm": [
+   "gcra",
+   9
+  ],
   "Global EDF": [
    "g-edf",
    1
+  ],
+  "Help-first scheduling": [
+   "help-first",
+   30
   ],
   "Hierarchical fair-service curve": [
    "hfsc",
@@ -93,6 +125,10 @@
   "LOOK": [
    "look algorithm",
    1
+  ],
+  "Leaky bucket": [
+   "leaky bucket",
+   38
   ],
   "Lottery scheduling": [
    "lottery scheduler",
@@ -110,9 +146,17 @@
    "o(n) scheduler",
    1
   ],
+  "Omega": [
+   "omega scheduler",
+   1
+  ],
   "Priority scheduling": [
    "priority scheduling",
    5
+  ],
+  "Processor sharing": [
+   "processor-sharing",
+   3
   ],
   "Proportional share scheduling": [
    "fair-share scheduling",
@@ -129,6 +173,10 @@
   "Round robin": [
    "round-robin scheduling",
    4
+  ],
+  "SCHED_BATCH": [
+   "sched_batch",
+   1
   ],
   "SCHED_DEADLINE": [
    "sched_deadline",
@@ -174,6 +222,10 @@
    "token bucket",
    42
   ],
+  "Tokio scheduler": [
+   "tokio scheduler",
+   3
+  ],
   "Weighted fair queueing": [
    "weighted fair queuing",
    1
@@ -185,6 +237,14 @@
   "Work stealing": [
    "work stealing",
    101
+  ],
+  "iSLIP": [
+   "islip",
+   1
+  ],
+  "mClock": [
+   "mclock",
+   1
   ],
   "scx_bpfland": [
    "scx_bpfland",

@@ -140,3 +140,7 @@ Scripts propose, the owner applies (2026-12-14). Each line is an Inbox line a ju
 ## lock (2026-12-23, accepted-audit)
 
 - Byte-range lock -> record lock
+
+## timekeeping-bug (2026-12-24)
+
+- Windows 95 49.7-day bug -> Windows NT 49.7-day rollover

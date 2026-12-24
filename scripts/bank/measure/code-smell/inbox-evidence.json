@@ -1,18 +1,38 @@
 {
- "31 Flavors": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-5-r1",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "Admin by Default": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Agent Obsession": [
+  {
+   "source": "github:lucasvegi/Elixir-Code-Smells README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Ambiguous Interface": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called Ambiguous Interfaces",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Ambiguous Viewpoint": [
@@ -71,6 +91,18 @@
    "under": "named by claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/antipatterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Busy Front End": [
@@ -85,6 +117,18 @@
    "under": "named by claude-opus-5-6-r1; also called Busy Frontend",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/antipatterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Busy Frontend",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Busy waiting": [
@@ -114,6 +158,18 @@
    "under": "named by claude-opus-5-5-r1; also called Chained Indexing",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://hynn01.github.io/ml-smells/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh; also called Chained Indexing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Chatty I/O": [
@@ -128,6 +184,18 @@
    "under": "named by claude-opus-5-6-r1; also called Chatty IO, Chatty Interface",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/antipatterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Chatty IO, Chatty Interface",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Circular Dependency": [
@@ -162,6 +230,36 @@
    "when": "2026-12-06"
   }
  ],
+ "Columns and DataType Not Explicitly Set": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Complex Extractions in Clauses": [
+  {
+   "source": "github:lucasvegi/Elixir-Code-Smells README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Complex Extraction in Clauses",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Connector Envy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Constructor Initialization": [
   {
    "source": "url:https://testsmells.org/pages/testsmells.html",
@@ -180,6 +278,14 @@
    "text": "Constructor Initialization",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "Correction Cascades": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Correction Cascade",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Cyclic Hierarchy": [
@@ -202,6 +308,20 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Dead Experimental Codepaths": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Dead Experimental Code Paths",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Default Test": [
@@ -224,6 +344,14 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "Dense Structure": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Dependent Test": [
@@ -256,6 +384,12 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Duplicate Assert": [
@@ -278,6 +412,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Duplicate Entity": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Durable Wakelock": [
   {
    "source": "model memory",
@@ -286,12 +428,32 @@
    "when": "2026-12-22"
   }
  ],
+ "Dynamic Atom Creation": [
+  {
+   "source": "github:lucasvegi/Elixir-Code-Smells README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Empty Password": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Empty Test": [
@@ -338,6 +500,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Extraneous Connector": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Extraneous Adjacent Connector",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Extraneous Fetching": [
   {
    "source": "url:https://learn.microsoft.com/en-us/azure/architecture/antipatterns/",
@@ -350,6 +520,26 @@
    "under": "named by claude-opus-5-6-r1; also called Over-fetching, Overfetching",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/antipatterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Over-fetching, Overfetching",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Feature Concentration": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Functional Decomposition": [
@@ -360,12 +550,48 @@
    "when": "2026-12-22"
   }
  ],
+ "GenServer Envy": [
+  {
+   "source": "github:lucasvegi/Elixir-Code-Smells README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Generous Leftovers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Get Method Does Not Return": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Glue Code": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "God Component": [
@@ -418,6 +644,12 @@
    "under": "named by claude-opus-5-5-r1; also called Hardcoded Secret",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called Hardcoded Secret",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Hardcoded Endpoints": [
@@ -426,6 +658,26 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Hardcoded Endpoints",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-r1; also called Hardcoded Endpoints",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "HashMap Usage": [
+  {
+   "source": "github:GeoffreyHecht/paprika README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Heavy AsyncTask": [
@@ -464,6 +716,18 @@
    "under": "named by claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://blog.codinghorror.com/new-programming-jargon/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Hyperparameter Not Explicitly Set": [
@@ -526,6 +790,18 @@
    "under": "named by claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/antipatterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "In-Place APIs Misused": [
@@ -540,6 +816,18 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://hynn01.github.io/ml-smells/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Inappropriate Service Intimacy": [
@@ -556,6 +844,12 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Indirect Testing": [
@@ -603,12 +897,28 @@
    "when": "2026-12-22"
   }
  ],
+ "Invalid IP Address Binding": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Is Returns More Than a Boolean": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "Jumble": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called The Jumble",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Keyless Entry": [
@@ -641,6 +951,12 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Magic Number Test": [
@@ -657,6 +973,14 @@
    "text": "Magic strings",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Megaservice": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Member Ignoring Method": [
@@ -681,6 +1005,12 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Missing Abstraction": [
@@ -689,6 +1019,14 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "Missing Default Case": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Monolithic Persistence": [
@@ -703,6 +1041,18 @@
    "under": "named by claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/antipatterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Multicolumn Attributes": [
@@ -731,6 +1081,20 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "Multipath Hierarchy": [
+  {
+   "source": "github:tushartushar/DesigniteJava README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "N+1 Query Problem": [
@@ -771,6 +1135,22 @@
    "when": "2026-12-22"
   }
  ],
+ "No API Gateway": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Not Having an API Gateway",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "No API Versioning": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "No Caching": [
   {
    "source": "url:https://learn.microsoft.com/en-us/azure/architecture/antipatterns/",
@@ -783,6 +1163,18 @@
    "under": "named by claude-opus-5-6-r1; also called Missing Caching",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/antipatterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Missing Caching",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "No Low Memory Resolver": [
@@ -827,6 +1219,22 @@
    "under": "named by claude-opus-5-6-r1; also called Qualified Selectors",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "Pipeline Jungles": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Pipeline Jungle",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Plain-Old-Data Type Smell": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Plain Old Data Smell",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Pokémon Exception Handling": [
@@ -997,6 +1405,18 @@
    "under": "named by claude-opus-5-6-r1; also called Retry Storms",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/antipatterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Retry Storms",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Says More Than It Does": [
@@ -1005,6 +1425,12 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Says One But Contains Many": [
@@ -1013,6 +1439,12 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Scattered Functionality": [
@@ -1021,6 +1453,12 @@
    "under": "named by claude-opus-5-6-r1; also called Scattered Parasitic Functionality",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Scattered Parasitic Functionality",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Set Method Returns": [
@@ -1029,6 +1467,12 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Shared Persistence": [
@@ -1125,6 +1569,26 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Synchronous I/O": [
+  {
+   "source": "url:https://learn.microsoft.com/en-us/azure/architecture/antipatterns/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Blocking I/O, Synchronous IO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Tag soup": [
@@ -1139,6 +1603,18 @@
    "under": "named by claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "wiki:Tag soup",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "The Liar": [
@@ -1177,6 +1653,26 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://hynn01.github.io/ml-smells/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Undeclared Consumers": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Undoing Styles": [
@@ -1191,6 +1687,28 @@
    "under": "named by claude-opus-5-6-r1; also called Undoing CSS",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "Unexploited Encapsulation": [
+  {
+   "source": "github:tushartushar/DesigniteJava README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Unguarded Variable": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Unknown Test": [
@@ -1213,6 +1731,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Unnecessary Abstraction": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Unnecessary Iteration": [
   {
    "source": "url:https://hynn01.github.io/ml-smells/",
@@ -1225,6 +1751,46 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://hynn01.github.io/ml-smells/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Unnecessary Macros": [
+  {
+   "source": "github:lucasvegi/Elixir-Code-Smells README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Unnecessary Macro",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Unrelated Multi-Clause Function": [
+  {
+   "source": "github:lucasvegi/Elixir-Code-Smells README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Complex Multi-Clause Function",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Unrestricted IP address": [
@@ -1233,6 +1799,12 @@
    "under": "named by claude-opus-5-5-r1; also called Invalid IP Address Binding",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Invalid IP Address Binding",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Unstable dependency": [
@@ -1241,6 +1813,20 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Unstable Dependencies",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "Unsupervised Process": [
+  {
+   "source": "github:lucasvegi/Elixir-Code-Smells README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Unsupervised Processes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Unutilized abstraction": [
@@ -1263,6 +1849,12 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Use of weak cryptography algorithms": [
@@ -1271,6 +1863,12 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Verbose Test": [
@@ -1281,12 +1879,34 @@
    "when": "2026-12-22"
   }
  ],
+ "Walking through a Minefield": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Walking Through a Mine Field",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Wide Hierarchy": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Wobbly Service Interaction": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Wrong cuts": [
@@ -1295,6 +1915,12 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Wrong Cut",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Wrong Cut",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "comments as deodorant": [

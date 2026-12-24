@@ -1,18 +1,42 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Abseil Logging": [
+   "absl::log",
+   1
+  ],
   "Apache Commons Logging": [
    "commons-logging",
    5
+  ],
+  "CocoaLumberjack": [
+   "ddlog",
+   2
+  ],
+  "ELMAH": [
+   "elmah",
+   1
   ],
   "Easylogging++": [
    "easylogging++",
    1
   ],
+  "Elixir Logger": [
+   "elixir logger",
+   3
+  ],
   "Logback": [
    "logback",
    17
+  ],
+  "Logfire": [
+   "logfire",
+   34
+  ],
+  "Logforth": [
+   "logforth",
+   1
   ],
   "Microsoft.Extensions.Logging": [
    "microsoft.extensions.logging",
@@ -38,6 +62,18 @@
    "serilog",
    6
   ],
+  "System.Logger": [
+   "system.logger",
+   1
+  ],
+  "charmbracelet/log": [
+   "charmbracelet/log",
+   3
+  ],
+  "defmt": [
+   "defmt",
+   7
+  ],
   "env_logger": [
    "env_logger",
    3
@@ -45,6 +81,10 @@
   "glog": [
    "glog",
    8
+  ],
+  "go-logging": [
+   "go-logging",
+   2
   ],
   "java.util.logging": [
    "java.util.logging",
@@ -86,6 +126,14 @@
    "loguru",
    13
   ],
+  "npmlog": [
+   "npmlog",
+   1
+  ],
+  "picologging": [
+   "picologging",
+   2
+  ],
   "reload4j": [
    "reload4j",
    1
@@ -98,9 +146,17 @@
    "spdlog",
    5
   ],
+  "std-logger": [
+   "std-logger",
+   1
+  ],
   "structlog": [
    "structlog",
    10
+  ],
+  "swift-log": [
+   "swift-log",
+   1
   ],
   "tracing": [
    "tracing crate",

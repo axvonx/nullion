@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AABB tree": [
@@ -10,6 +10,10 @@
    "bentley-ottmann",
    1
   ],
+  "Gilbert–Johnson–Keerthi distance algorithm": [
+   "gjk algorithm",
+   1
+  ],
   "I-COLLIDE": [
    "i-collide",
    1
@@ -18,9 +22,21 @@
    "lin-canny",
    1
   ],
+  "OPCODE": [
+   "optimized collision detection",
+   1
+  ],
   "SWIFT": [
    "swift++",
    2
+  ],
+  "SWIFT++": [
+   "swift++",
+   2
+  ],
+  "Speculative contacts": [
+   "speculative contacts",
+   1
   ],
   "V-Clip": [
    "v-clip",
@@ -41,6 +57,10 @@
   "octree": [
    "octree",
    40
+  ],
+  "openGJK": [
+   "opengjk",
+   3
   ],
   "quadtree": [
    "quadtree",

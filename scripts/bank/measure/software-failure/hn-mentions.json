@@ -1,7 +1,31 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "1983 Soviet nuclear false alarm incident": [
+   "stanislav petrov",
+   38
+  ],
+  "2010 Flash Crash": [
+   "flash crash",
+   25
+  ],
+  "2012 leap second bug": [
+   "leap second bug",
+   5
+  ],
+  "2024 CrowdStrike incident": [
+   "crowdstrike",
+   542
+  ],
+  "ACropalypse": [
+   "acropalypse",
+   4
+  ],
+  "AS 7007 incident": [
+   "as7007",
+   1
+  ],
   "Apollo 1202 alarm": [
    "1202 alarm",
    2
@@ -18,17 +42,45 @@
    "cve-2019-0708",
    1
   ],
+  "Boeing 737 MAX": [
+   "737 max",
+   320
+  ],
   "Boeing 737 MAX MCAS": [
    "maneuvering characteristics augmentation system",
    3
+  ],
+  "British Post Office scandal": [
+   "post office scandal",
+   71
+  ],
+  "Chrysler Comprehensive Compensation System": [
+   "chrysler comprehensive compensation",
+   2
   ],
   "Cloudbleed": [
    "cloudbleed",
    22
   ],
+  "Corrupted Blood incident": [
+   "corrupted blood",
+   1
+  ],
+  "Cover Oregon": [
+   "cover oregon",
+   1
+  ],
   "DROWN attack": [
    "drown attack",
    1
+  ],
+  "Death of Elaine Herzberg": [
+   "elaine herzberg",
+   2
+  ],
+  "Debian OpenSSL weak key bug": [
+   "debian openssl",
+   16
   ],
   "Dirty COW": [
    "dirty cow",
@@ -37,6 +89,10 @@
   "Dirty Pipe": [
    "dirty pipe",
    8
+  ],
+  "Donkey Kong kill screen": [
+   "donkey kong kill screen",
+   1
   ],
   "Downfall": [
    "gather data sampling",
@@ -49,6 +105,18 @@
   "GPS week number rollover": [
    "gps week number rollover",
    6
+  ],
+  "Hakuto-R Mission 1": [
+   "hakuto-r",
+   3
+  ],
+  "HealthCare.gov": [
+   "healthcare.gov",
+   77
+  ],
+  "Healthcare.gov launch failure": [
+   "healthcare.gov",
+   77
   ],
   "Heartbleed": [
    "heartbleed",
@@ -66,9 +134,25 @@
    "386 multiply bug",
    1
   ],
+  "Intel Atom C2000 clock failure": [
+   "atom c2000",
+   5
+  ],
+  "Intel Raptor Lake instability": [
+   "raptor lake instability",
+   2
+  ],
   "Knight Capital": [
    "knight capital",
    34
+  ],
+  "Knight Capital Group": [
+   "knight capital",
+   34
+  ],
+  "LASCAD": [
+   "lascad",
+   1
   ],
   "Log4Shell": [
    "log4shell",
@@ -78,9 +162,37 @@
    "climate orbiter",
    24
   ],
+  "Mars Global Surveyor": [
+   "mars global surveyor",
+   2
+  ],
   "Mars Polar Lander": [
    "mars polar lander",
    3
+  ],
+  "MissingNo.": [
+   "missingno",
+   9
+  ],
+  "Moth in the machine": [
+   "first actual case of bug being found",
+   2
+  ],
+  "NHS Connecting for Health": [
+   "national programme for it",
+   5
+  ],
+  "Northeast blackout of 2003": [
+   "northeast blackout",
+   9
+  ],
+  "Novopay": [
+   "novopay",
+   1
+  ],
+  "Pac-Man kill screen": [
+   "pac-man kill screen",
+   1
   ],
   "Pentium F00F bug": [
    "f00f",
@@ -90,6 +202,18 @@
    "fdiv bug",
    46
   ],
+  "Phobos-Grunt": [
+   "fobos-grunt",
+   1
+  ],
+  "Phoenix pay system": [
+   "phoenix pay",
+   5
+  ],
+  "Post Office Horizon scandal": [
+   "horizon scandal",
+   21
+  ],
   "PrintNightmare": [
    "printnightmare",
    2
@@ -98,9 +222,21 @@
    "qf72",
    1
   ],
+  "Queensland Health Payroll System": [
+   "queensland health payroll",
+   1
+  ],
+  "Red Ring of Death": [
+   "red ring of death",
+   11
+  ],
   "Retbleed": [
    "retbleed",
    5
+  ],
+  "Robodebt": [
+   "robodebt",
+   14
   ],
   "Rowhammer": [
    "rowhammer",
@@ -110,17 +246,57 @@
    "cve-2014-6271",
    1
   ],
+  "Sudden unintended acceleration": [
+   "sudden unintended acceleration",
+   1
+  ],
+  "The DAO": [
+   "dao hack",
+   20
+  ],
   "Therac-25": [
    "therac-25",
    209
+  ],
+  "Toyota unintended acceleration": [
+   "toyota unintended acceleration",
+   10
+  ],
+  "Vancouver Stock Exchange index rounding error": [
+   "vancouver stock exchange",
+   4
+  ],
+  "Windows 95 49.7 day bug": [
+   "49.7 day bug",
+   1
+  ],
+  "Windows Genuine Advantage": [
+   "windows genuine advantage",
+   2
   ],
   "Y2K bug": [
    "y2k bug",
    37
   ],
+  "Year 2038 problem": [
+   "year 2038 problem",
+   13
+  ],
+  "Zenbleed": [
+   "zenbleed",
+   2
+  ],
+  "goto fail": [
+   "goto fail",
+   34
+  ],
   "goto fail bug": [
    "goto fail",
    34
+  ],
+  "npm left-pad incident": [
+   "left-pad",
+   283
   ],
   "ping of death": [
    "ping of death",

@@ -7,7 +7,7 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Phong shading | phong
 - Gouraud shading | gouraud | Smooth shading
 - cel shading | toon shading | cel
-- ray tracing | raytracing | Ray tracing (graphics) (auto)
+- ray tracing | raytracing | Ray tracing (graphics) | Whitted ray tracing (auto)
   note: The photorealistic rendering buzzword everyone reaches for first.
 
 ## Null pointer exception
@@ -44,9 +44,13 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Screen-space subsurface scattering (auto)
 - Signed distance field global illumination | SDFGI (auto)
 - Surfel global illumination | Surfels (auto)
-- Voxel ambient occlusion (auto)
+- Voxel ambient occlusion | VXAO (auto)
 - Logarithmic Perspective Shadow Maps | LPSM "Logarithmic" http://gamma.cs.unc.edu/LOGSM/ (auto)
 - Lumen (auto)
+- Trapezoidal shadow maps (auto)
+- Deep shadow maps | DSM (auto)
+- High definition ambient occlusion (auto)
+- Light probes (auto)
 
 ## Race condition
 - subsurface scattering | sss
@@ -84,6 +88,10 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Forward shadow mapping (auto)
 - Lightcuts (auto)
 - Point-based global illumination | PBGI (auto)
+- Dipole diffusion (auto)
+- Irradiance environment mapping (auto)
+- Parallel-split shadow maps | PSSM (auto)
+- Split-sum approximation (auto)
 
 ## Heisenbug
 - visibility buffer | vbuffer
@@ -157,7 +165,7 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Hanrahan–Krueger model | Hanrahan–Krueger model of subsurface scattering (auto)
 - Shader lamps (auto)
 - Irradiance caching (auto)
-- ReSTIR GI (auto)
+- ReSTIR GI | ReSTIR global illumination (auto)
 - X-Toon (auto)
 - Deferred texturing (auto)
 - Dual scattering (auto)
@@ -167,14 +175,17 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Light space perspective shadow maps | LiSPSM (auto)
 - Manifold exploration | MEMLT (auto)
 - Moment shadow mapping | MSM (auto)
-- Multi-scale volumetric obscurance (auto)
-- Photon beam diffusion (auto)
+- Multi-scale volumetric obscurance | MSVO (auto)
+- Photon beam diffusion | PBD (auto)
 - Primary sample space Metropolis light transport | PSSMLT (auto)
 - Random walk subsurface scattering (auto)
 - Texture-space diffusion (auto)
 - Vertex connection and merging | VCM (auto)
 - Deep Adaptive Shadow Maps | DASM "Deep Adaptive" (auto)
 - Trapezoid shadow maps | TSM "Trapezoid" http://www.comp.nus.edu.sg/~tants/tsm.html (auto)
+- Global Illumination Based on Surfels (auto)
+- Delta tracking | Woodcock tracking (auto)
+- Ratio tracking (auto)
 
 ## Bit Flip
 - Lommel-Seeliger
@@ -183,12 +194,13 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 ## Inbox
 - Fast Phong shading (suggested: heisenbug)
 - Per-vertex lighting (suggested: npe)
-- Dipole diffusion (suggested: race)
-- Trapezoidal shadow maps (suggested: leak)
 - Blinn–Phong model (suggested: npe)
 - Cook–Torrance model (suggested: leak)
-- Global Illumination Based on Surfels (suggested: heisenbug)
 - Oren–Nayar model (suggested: race)
 - Phong reflectance model (suggested: off-by-one)
 - Spherical harmonics (suggested: leak)
 - Hardware shadow mapping | Hardware Shadow Mapping [ link removed ] (suggested: leak)
+- Beer shadow maps (suggested: leak)
+- Dipole diffusion approximation (suggested: heisenbug)
+- Henyey-Greenstein (suggested: race)
+- Henyey-Greenstein phase function (suggested: race)

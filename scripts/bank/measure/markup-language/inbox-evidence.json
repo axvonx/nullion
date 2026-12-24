@@ -45,6 +45,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Blueprint": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called GTK Blueprint",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "BulletML": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_markup_languages",
@@ -75,6 +89,32 @@
    "text": "CFML",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "COLLADA": [
+  {
+   "source": "local:refs/wikipedia-lists/List_of_file_formats.links.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:XML-based standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:COLLADA",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called DAE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "ChordPro": [
@@ -115,6 +155,20 @@
    "text": "Compiled Wireless Markup Language",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Cooklang": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Cook language, recipe markup language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "DFXML": [
@@ -169,6 +223,18 @@
    "under": "named by claude-opus-5-6-r1; also called Erlang EDoc",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Erlang EDoc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "EML": [
@@ -256,6 +322,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Foswiki TML": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Topic Markup Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Fuzzy Markup Language": [
   {
    "source": "https://en.wikipedia.org/wiki/Fuzzy_markup_language",
@@ -334,6 +408,20 @@
    "text": "HeaderDoc",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "IBM GML": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called GML (IBM), Generalized Markup Language",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "IMS VDEX": [
@@ -452,6 +540,18 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Kotlin KDoc",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Kotlin KDoc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "LZX": [
@@ -594,6 +694,18 @@
    "under": "named by claude-opus-5-6-r1; also called Adventure MiniMessage",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://docs.advntr.dev/minimessage/format.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Adventure MiniMessage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "MoinMoin markup": [
@@ -664,6 +776,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Oddmuse markup": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called Oddmuse",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Office Open XML PresentationML": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
@@ -716,6 +836,14 @@
    "when": "2026-12-07"
   }
  ],
+ "POD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Pod 6, Pod6",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "PUB": [
   {
    "source": "local:refs/foldoc-Dictionary.txt",
@@ -744,12 +872,28 @@
    "when": "2026-12-22"
   }
  ],
+ "PhpWiki markup": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called PhpWiki",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "PhyloXML": [
   {
    "source": "https://en.wikipedia.org/wiki/PhyloXML",
    "text": "XML language variant",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Pillar": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Pharo Pillar, Pillar markup",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "PmWiki markup": [
@@ -890,6 +1034,18 @@
    "under": "named by claude-opus-5-6-r1; also called Rich markup, Textual markup",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://rich.readthedocs.io/en/stable/markup.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Rich markup, Textual markup",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "S1000D": [
@@ -1025,6 +1181,12 @@
    "under": "named by claude-opus-5-6-r1; also called Spectre markup",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called Spectre markup",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "SpreadsheetML": [
@@ -1041,6 +1203,20 @@
    "text": "XML-based standard vocabulary and schema for the information",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "TMX": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_XML_markup_languages",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Translation Memory eXchange",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "TSDoc": [
@@ -1115,6 +1291,22 @@
    "when": "2026-12-06"
   }
  ],
+ "USFM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Unified Standard Format Markers",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "UXML": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Unity Extensible Markup Language, Unity UXML",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Unified Office Format": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
@@ -1143,6 +1335,12 @@
    "under": "named by claude-opus-5-6-r1; also called TMP rich text tags, TextMeshPro rich text",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TMP rich text tags, TextMeshPro rich text",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Universal Document Output": [
@@ -1151,6 +1349,26 @@
    "text": "Universal Document Output",
    "via": "unsure-recheck",
    "when": "2026-12-06"
+  }
+ ],
+ "Universal Subtitle Format": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Subtitles#Subtitle_formats",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Subtitle file formats",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called USF",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "UseModWiki markup": [
@@ -1231,6 +1449,46 @@
    "when": "2026-12-07"
   }
  ],
+ "WaterML": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_XML_markup_languages",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:XML-based standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:WaterML",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Water Markup Language, WaterML 2.0",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Waterloo SCRIPT": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/SCRIPT_(markup)",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Waterloo SCRIPT/GML",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "WebVTT": [
   {
    "source": "url:https://en.wikipedia.org/wiki/Subtitles",
@@ -1249,6 +1507,36 @@
    "under": "named by claude-opus-5-6-r1; also called VTT, Web Video Text Tracks",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Subtitles",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Subtitles#Subtitle_formats",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:Subtitle file formats",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Category:World Wide Web Consortium standards",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called VTT, Web Video Text Tracks",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Wikidot markup": [
@@ -1281,6 +1569,12 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "XBEL": [
@@ -1323,6 +1617,32 @@
    "when": "2026-12-06"
   }
  ],
+ "XLIFF": [
+  {
+   "source": "url:http://xml.coverpages.org/xmlApplications.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/List_of_XML_markup_languages",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:XLIFF",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called XML Localization Interchange File Format",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "XML Events": [
   {
    "source": "https://en.wikipedia.org/wiki/XML_Events",
@@ -1337,6 +1657,12 @@
    "under": "named by claude-opus-5-5-r1; also called C# XML doc comments",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called C# XML doc comments",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "XOXO": [
@@ -1372,6 +1698,14 @@
    "text": "XRC",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "XWiki syntax": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Xml:tm": [
@@ -1448,6 +1782,28 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "scdoc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called scdoc syntax",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "tbl": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

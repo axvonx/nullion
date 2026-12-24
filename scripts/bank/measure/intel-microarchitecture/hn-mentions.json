@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Airmont": [
@@ -10,6 +10,18 @@
    "alder lake",
    57
   ],
+  "Amber Lake": [
+   "amber lake",
+   1
+  ],
+  "Apollo Lake": [
+   "apollo lake",
+   3
+  ],
+  "Arrow Lake": [
+   "arrow lake",
+   61
+  ],
   "Broadwell": [
    "broadwell",
    43
@@ -17,6 +29,18 @@
   "Cascade Lake": [
    "cascade lake",
    9
+  ],
+  "Cedar Mill": [
+   "cedar mill",
+   2
+  ],
+  "Clarkdale": [
+   "clarkdale",
+   1
+  ],
+  "Clovertown": [
+   "clovertown",
+   1
   ],
   "Coffee Lake": [
    "coffee lake",
@@ -30,9 +54,37 @@
    "cooper lake",
    2
   ],
+  "Cougar Cove": [
+   "cougar cove",
+   1
+  ],
   "Crestmont": [
    "crestmont",
    4
+  ],
+  "Darkmont": [
+   "darkmont",
+   5
+  ],
+  "Diamond Rapids": [
+   "diamond rapids",
+   9
+  ],
+  "Dunnington": [
+   "dunnington",
+   1
+  ],
+  "Elkhart Lake": [
+   "elkhart lake",
+   2
+  ],
+  "Emerald Rapids": [
+   "emerald rapids",
+   11
+  ],
+  "Gemini Lake": [
+   "gemini lake",
+   3
   ],
   "Golden Cove": [
    "golden cove",
@@ -50,6 +102,10 @@
    "gracemont",
    13
   ],
+  "Granite Rapids": [
+   "granite rapids",
+   29
+  ],
   "Haswell": [
    "haswell",
    114
@@ -62,9 +118,17 @@
    "ivy bridge",
    46
   ],
+  "Jasper Lake": [
+   "jasper lake",
+   3
+  ],
   "Kaby Lake": [
    "kaby lake",
    29
+  ],
+  "Kentsfield": [
+   "kentsfield",
+   1
   ],
   "Knights Corner": [
    "knights corner",
@@ -72,6 +136,10 @@
   ],
   "Knights Ferry": [
    "knights ferry",
+   1
+  ],
+  "Knights Hill": [
+   "knights hill",
    1
   ],
   "Knights Landing": [
@@ -82,9 +150,21 @@
    "knights mill",
    2
   ],
+  "Lakemont": [
+   "lakemont",
+   2
+  ],
   "Lion Cove": [
    "lion cove",
    15
+  ],
+  "Lunar Lake": [
+   "lunar lake",
+   118
+  ],
+  "Meteor Lake": [
+   "meteor lake",
+   24
   ],
   "Nehalem": [
    "nehalem",
@@ -110,6 +190,18 @@
    "pentium pro",
    105
   ],
+  "Presler": [
+   "presler",
+   2
+  ],
+  "Quark": [
+   "intel quark",
+   11
+  ],
+  "Raptor Cove": [
+   "raptor cove",
+   2
+  ],
   "Raptor Lake": [
    "raptor lake",
    44
@@ -122,9 +214,21 @@
    "rocket lake",
    11
   ],
+  "Saltwell": [
+   "saltwell",
+   1
+  ],
   "Sandy Bridge": [
    "sandy bridge",
    62
+  ],
+  "Sapphire Rapids": [
+   "sapphire rapids",
+   24
+  ],
+  "Sierra Forest": [
+   "sierra forest",
+   10
   ],
   "Silvermont": [
    "silvermont",
@@ -154,6 +258,10 @@
    "tualatin",
    10
   ],
+  "Tukwila": [
+   "tukwila",
+   8
+  ],
   "Westmere": [
    "westmere",
    14
@@ -162,9 +270,25 @@
    "whiskeylake",
    1
   ],
+  "Wildcat Lake": [
+   "wildcat lake",
+   19
+  ],
   "Willamette": [
    "willamette",
    31
+  ],
+  "Wolfdale": [
+   "wolfdale",
+   1
+  ],
+  "Woodcrest": [
+   "woodcrest",
+   1
+  ],
+  "XScale": [
+   "xscale",
+   34
   ],
   "Yonah": [
    "yonah",
@@ -173,6 +297,18 @@
   "i486": [
    "i486",
    49
+  ],
+  "i860": [
+   "i860",
+   30
+  ],
+  "i960": [
+   "i960",
+   21
+  ],
+  "iAPX 432": [
+   "iapx 432",
+   22
   ]
  },
  "since": "2024-12-01"

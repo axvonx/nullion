@@ -47,6 +47,18 @@
    "why": "q-ABDHE: Gentry's 2006 IBE rests on this distinct named pairing assumption."
   }
  ],
+ "BASIS assumption": [
+  {
+   "first_why": "BASIS assumption exists (Bootstrappable/aggregate?), not confident of exact meaning.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Basis-augmented SIS assumption (Wee–Wu 2023), used for lattice commitments"
+  }
+ ],
  "Bilinear Diffie-Hellman Exponent": [
   {
    "outcome": "accepted",
@@ -64,6 +76,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:02 UTC",
    "why": "Braid DH is a conjugacy-based variant; unsure but related; weak"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Braid DH conjugacy problem, Ko-Lee braid cryptography assumption; real named problem."
   }
  ],
  "Circular security assumption": [
@@ -95,6 +114,13 @@
    "verdict": "alias",
    "when": "2026-12-22 23:02 UTC",
    "why": "Same problem, LEP, general name."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Code equivalence problem underlies LESS signatures; real named problem."
   }
  ],
  "Conjugacy Search Problem": [
@@ -104,6 +130,15 @@
    "verdict": "accept",
    "when": "2026-12-22 23:02 UTC",
    "why": "Conjugacy search problem is a named group-based cryptography assumption."
+  }
+ ],
+ "Decisional small polynomial ratio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "DSPR is the named assumption behind NTRU-based security proofs (López-Alt et al.)."
   }
  ],
  "Decomposition Search Problem": [
@@ -125,6 +160,18 @@
    "why": "Same assumption under another name; CDH/DDH are the separate variants."
   }
  ],
+ "Dual LPN": [
+  {
+   "first_why": "Dual LPN is a real variant but is it a distinct named answer from LPN?",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Named LPN variant relied on in pseudorandom correlation generator proofs"
+  }
+ ],
  "Evasive LWE": [
   {
    "outcome": "accepted",
@@ -132,6 +179,24 @@
    "verdict": "accept",
    "when": "2026-12-22 23:02 UTC",
    "why": "Evasive LWE is a named recent lattice assumption."
+  }
+ ],
+ "Fractional root assumption": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Fractional root assumption is a real named assumption (Boneh-Boyen style, Kiltz)."
+  }
+ ],
+ "Gap bilinear Diffie-Hellman": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Gap BDH is a named pairing-based assumption (Boneh-Franklin follow-ups)."
   }
  ],
  "General decoding problem": [
@@ -167,6 +232,17 @@
    "verdict": "alias",
    "when": "2026-12-22 23:02 UTC",
    "why": "Equivalent formulation of decoding random linear codes; same underlying problem"
+  },
+  {
+   "first_why": "General decoding problem overlaps syndrome decoding; may be an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "syndrome decoding",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Equivalent formulation of decoding random linear codes; same underlying problem"
   }
  ],
  "Goldreich's One-Way Function": [
@@ -188,6 +264,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "Goppa code distinguishing problem underlies McEliece security; named in the literature."
+  }
+ ],
+ "Graded decisional Diffie-Hellman": [
+  {
+   "first_why": "Graded DDH appears in graded encodings literature; uncertain it is standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "GDDH assumption from graded encodings/multilinear maps (GGH13)"
   }
  ],
  "Group Factorization Search Problem": [
@@ -229,6 +317,15 @@
    "why": "Hidden subset sum problem is a real named assumption (Boneh-Halevi-Howgrave-Graham)."
   }
  ],
+ "Ideal coset problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Ideal coset problem is Gentry's named assumption for ideal-lattice FHE."
+  }
+ ],
  "Inhomogeneous SIS": [
   {
    "first_why": "Inhomogeneous SIS is a SIS variant; may count as alias of SIS.",
@@ -239,6 +336,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "ISIS is a distinct named SIS variant, basis of GPV signatures"
+  }
+ ],
+ "Inverse Diffie-Hellman": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Inverse DH problem is a named assumption equivalent to CDH."
   }
  ],
  "KEA3": [
@@ -303,6 +409,17 @@
    "verdict": "alias",
    "when": "2026-12-22 23:02 UTC",
    "why": "In cryptography, knapsack problem means the subset-sum problem behind knapsack cryptosystems."
+  },
+  {
+   "first_why": "Generic knapsack problem; scope names subset sum and Merkle–Hellman knapsack, not this exact name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "subset sum",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "In cryptography, knapsack problem means the subset-sum problem behind knapsack cryptosystems."
   }
  ],
  "LRSW Assumption": [
@@ -330,6 +447,30 @@
    "verdict": "accept",
    "when": "2026-12-22 05:18 UTC",
    "why": "Learning With Rounding is a well-known named lattice assumption (Banerjee-Peikert-Rosen)."
+  }
+ ],
+ "Learning subspace with noise": [
+  {
+   "first_why": "Learning subspace with noise is obscure; uncertain it is an established name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "LSN assumption, Dodis–Kalai–Lovett auxiliary-input cryptography"
+  }
+ ],
+ "Learning with errors with rounding over fields": [
+  {
+   "first_why": "LWR over fields is a possible variant name; unclear it's established.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "reject",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Descriptive phrase, not an established assumption name; LWR is the answer"
   }
  ],
  "Legendre PRF Assumption": [
@@ -375,6 +516,15 @@
    "verdict": "accept",
    "when": "2026-12-22 23:02 UTC",
    "why": "Matrix DDH is a named assumption family (Escala et al.)."
+  }
+ ],
+ "Matsumoto-Imai problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Matsumoto-Imai C* problem is a named multivariate assumption."
   }
  ],
  "Middle-product learning with errors": [
@@ -428,6 +578,17 @@
    "verdict": "alias",
    "when": "2026-12-22 23:02 UTC",
    "why": "Cryptographic subset sum is normally the modular form"
+  },
+  {
+   "first_why": "Modular subset sum is a subset-sum variant; may be an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "subset sum",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Cryptographic subset sum is normally the modular form"
   }
  ],
  "Module-LWR": [
@@ -475,6 +636,15 @@
    "why": "One-more discrete logarithm is a named assumption, used for Schnorr-type proofs."
   }
  ],
+ "One-more-ISIS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "One-more-ISIS is a named lattice assumption used in blind signature proofs."
+  }
+ ],
  "One-way functions": [
   {
    "outcome": "rejected",
@@ -491,6 +661,15 @@
    "verdict": "accept",
    "when": "2026-12-22 23:02 UTC",
    "why": "Oracle DH is a named assumption (Abdalla et al.)."
+  }
+ ],
+ "Order assumption": [
+  {
+   "outcome": "left: the precision guard flagged it (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Order assumption is a named assumption in hidden-order groups (e.g., Wesolowski/Boneh)."
   }
  ],
  "PRF-ODH": [
@@ -529,6 +708,15 @@
    "why": "Permuted kernel problem is a classic hard problem behind PKP identification schemes and PERK."
   }
  ],
+ "Power knowledge of exponent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "q-PKE is a named knowledge assumption used in SNARKs."
+  }
+ ],
  "Regular syndrome decoding": [
   {
    "outcome": "accepted",
@@ -547,6 +735,15 @@
    "why": "Repeated squaring assumption underlies time-lock puzzles and VDFs; named assumption."
   }
  ],
+ "Representation problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Discrete log representation problem is a standard named assumption."
+  }
+ ],
  "Restricted syndrome decoding": [
   {
    "outcome": "accepted",
@@ -563,6 +760,18 @@
    "verdict": "accept",
    "when": "2026-12-22 23:02 UTC",
    "why": "Ring-LWR is a named lattice assumption."
+  }
+ ],
+ "Root problem": [
+  {
+   "first_why": "Root problem in braid groups real, but bare name generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Braid group root problem, basis of braid cryptography proposals"
   }
  ],
  "SIDH problem": [
@@ -598,6 +807,26 @@
    "verdict": "alias",
    "when": "2026-12-22 23:02 UTC",
    "why": "Names the isogeny problem SIDH relies on"
+  },
+  {
+   "first_why": "SIDH problem is not a standard name; scope lists supersingular isogeny problems.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "supersingular isogeny problem (SIDH)",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Names the isogeny problem SIDH relies on"
+  }
+ ],
+ "SelfTargetMSIS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "SelfTargetMSIS is a named assumption in Dilithium security proofs."
   }
  ],
  "Semidirect discrete logarithm problem": [
@@ -607,6 +836,15 @@
    "verdict": "accept",
    "when": "2026-12-22 23:02 UTC",
    "why": "Semidirect discrete log is a named problem for semidirect key exchange."
+  }
+ ],
+ "Semigroup action problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Semigroup action problem is a named assumption from Maze's cryptosystem work."
   }
  ],
  "Sequential squaring assumption": [
@@ -636,6 +874,18 @@
    "why": "Sparse LPN is a named LPN variant used in cryptographic constructions."
   }
  ],
+ "Sparse subset sum problem": [
+  {
+   "first_why": "Sparse subset sum is real in cryptography, but exact naming uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "SSSP assumption used in Gentry's FHE bootstrapping"
+  }
+ ],
  "Square Diffie-Hellman": [
   {
    "outcome": "accepted",
@@ -645,6 +895,15 @@
    "why": "Square Diffie-Hellman is a named DH variant assumption."
   }
  ],
+ "Static Diffie-Hellman problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Static DH problem is a named assumption (Brown–Gallant)."
+  }
+ ],
  "Strong Diffie-Hellman": [
   {
    "outcome": "accepted",
@@ -652,6 +911,19 @@
    "verdict": "accept",
    "when": "2026-12-22 23:02 UTC",
    "why": "Strong DH is a named assumption (Abdalla et al.)."
+  }
+ ],
+ "Strong RSA in class groups": [
+  {
+   "first_why": "Strong RSA in class groups is a variant of Strong RSA; alias or distinct unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Strong RSA",
+   "outcome": "aliased to strong RSA",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Strong RSA (strong root) assumption instantiated in class groups"
   }
  ],
  "Strong root assumption": [
@@ -690,6 +962,19 @@
    "why": "Supersingular decisional Diffie-Hellman is a named assumption for SIDH."
   }
  ],
+ "Supersingular isogeny Diffie-Hellman problem": [
+  {
+   "first_why": "SIDH problem is listed in scope; possible alias of supersingular isogeny problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "supersingular isogeny problem (SIDH)",
+   "outcome": "left: alias of 'supersingular isogeny problem (SIDH)', which is no tiered answer",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Same SIDH hardness problem under another name"
+  }
+ ],
  "Supersingular isogeny path problem": [
   {
    "outcome": "accepted",
@@ -697,6 +982,24 @@
    "verdict": "accept",
    "when": "2026-12-22 23:02 UTC",
    "why": "Supersingular isogeny path problem is a named problem underlying isogeny-based crypto."
+  }
+ ],
+ "Twin Diffie-Hellman": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Twin DH is a named assumption by Cash-Kiltz-Shoup."
+  }
+ ],
+ "Twisted conjugacy problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "Twisted conjugacy problem is a named group-based cryptography assumption."
   }
  ],
  "Uber assumption": [
@@ -715,6 +1018,13 @@
    "verdict": "accept",
    "when": "2026-12-22 23:02 UTC",
    "why": "UOV problem is a named multivariate hardness problem."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "UOV problem underlies Unbalanced Oil and Vinegar signatures; named multivariate assumption."
   }
  ],
  "Whipped MQ": [
@@ -745,6 +1055,15 @@
    "verdict": "accept",
    "when": "2026-12-22 23:02 UTC",
    "why": "k-SIS is a known SIS variant used in security proofs (e.g., traitor tracing)."
+  }
+ ],
+ "p-subgroup assumption": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:45 UTC",
+   "why": "p-subgroup assumption is a named assumption (Groth-Sahai/Bresson, Okamoto-Uchiyama)."
   }
  ],
  "parallelization problem": [

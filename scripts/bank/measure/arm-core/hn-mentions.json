@@ -1,10 +1,26 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "A64FX": [
+   "a64fx",
+   19
+  ],
   "ARM1176JZF-S": [
    "arm1176",
    1
+  ],
+  "ARM250": [
+   "arm250",
+   3
+  ],
+  "ARM610": [
+   "arm610",
+   1
+  ],
+  "ARM710": [
+   "arm710",
+   2
   ],
   "ARM7TDMI": [
    "arm7tdmi",
@@ -17,6 +33,14 @@
   "ARM946E-S": [
    "arm946e-s",
    2
+  ],
+  "ARM9EJ-S": [
+   "arm9ej-s",
+   1
+  ],
+  "Arm C1": [
+   "c1-ultra",
+   16
   ],
   "C1-Nano": [
    "c1-nano",
@@ -38,6 +62,10 @@
    "c2-ultra",
    5
   ],
+  "Cavium ThunderX": [
+   "thunderx",
+   1
+  ],
   "Cortex-A15": [
    "cortex-a15",
    4
@@ -49,6 +77,10 @@
   "Cortex-A320": [
    "cortex-a320",
    2
+  ],
+  "Cortex-A34": [
+   "cortex-a34",
+   1
   ],
   "Cortex-A35": [
    "cortex-a35",
@@ -158,6 +190,10 @@
    "cortex-m4",
    23
   ],
+  "Cortex-M52": [
+   "cortex-m52",
+   1
+  ],
   "Cortex-M55": [
    "cortex-m55",
    2
@@ -176,6 +212,10 @@
   ],
   "Cortex-R52": [
    "cortex-r52",
+   2
+  ],
+  "Cortex-R82": [
+   "cortex-r82",
    2
   ],
   "Cortex-X1": [
@@ -214,9 +254,17 @@
    "apple firestorm",
    1
   ],
+  "HiSilicon TaiShan v110": [
+   "taishan v110",
+   2
+  ],
   "Kryo": [
    "kryo",
    7
+  ],
+  "Lightning": [
+   "apple lightning",
+   31
   ],
   "Neoverse N1": [
    "neoverse-n1",
@@ -242,9 +290,17 @@
    "neoverse-v3",
    12
   ],
+  "Qualcomm Krait": [
+   "qualcomm krait",
+   2
+  ],
   "StrongARM": [
    "strongarm",
    114
+  ],
+  "X-Gene": [
+   "x-gene",
+   1
   ],
   "XScale": [
    "xscale",

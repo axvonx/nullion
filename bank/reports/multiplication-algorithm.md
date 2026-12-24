@@ -208,3 +208,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/multiplication-algorithm.md: 5.
 - Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:53 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 9/10; flagged (stayed in the Inbox): Bernstein's algorithm (Bernstein's constant-multiplication work is a vague name; 'Bernstein's algorithm' is ambiguous and not an established named multiplication method. No source.))
+
+- Accepted into their suggested tiers as (auto), no source names them (15): Line multiplication, Log-antilog table multiplication, López-Dahab multiplication, Nikhilam sutra, Brickell's method, Cantor-Kaltofen multiplication, Fermat number transform multiplication, Hybrid scanning multiplication, Odd-even Karatsuba, Operand scanning, Reduced-area multiplier, Shoup's multiplication, Three-prime FFT multiplication, operand caching, Truncated multiplication.
+- Folded into an existing answer as an alias (3): Schönhage's triadic algorithm -> Schönhage–Strassen, Radix-8 Booth multiplication -> Booth's algorithm, Signed Montgomery multiplication -> Montgomery multiplication.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/multiplication-algorithm.md: 1.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

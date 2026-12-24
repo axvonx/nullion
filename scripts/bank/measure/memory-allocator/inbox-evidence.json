@@ -51,6 +51,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Cling": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called cling allocator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "FFmalloc": [
   {
    "source": "github:daanx/mimalloc-bench README.md",
@@ -139,6 +147,14 @@
    "when": "2026-12-22"
   }
  ],
+ "FreeRTOS heap_3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called heap_3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "FreeRTOS heap_4": [
   {
    "source": "model memory",
@@ -153,6 +169,14 @@
    "under": "named by claude-opus-5-6-r1; also called heap_5",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "GSlice": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called GLib slice allocator, g_slice",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Guarder": [
@@ -181,6 +205,20 @@
    "under": "named by claude-opus-5-6-r1; also called halloc GPU allocator",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "Heap Layers": [
+  {
+   "source": "github:emeryberger/Heap-Layers README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Heap-Layers, heaplayers",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "IsoHeap": [
@@ -235,6 +273,38 @@
    "when": "2026-12-22"
   }
  ],
+ "Lockless allocator": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Lockless malloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MallocBinned2": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called FMallocBinned2, Unreal binned allocator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MallocBinned3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called FMallocBinned3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "MarkUs": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called MarkUs allocator, markus allocator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Memory Pool System": [
   {
    "source": "https://memory-pool-system.readthedocs.io/en/latest/mmref/alloc.html",
@@ -271,6 +341,14 @@
    "under": "named by claude-opus-5-6-r1; also called Ouroboros GPU allocator",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "PostgreSQL generation context": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called GenerationContext",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "PostgreSQL memory contexts": [
@@ -369,6 +447,14 @@
    "under": "named by claude-opus-5-6-r1; also called talc allocator",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "ThreadX byte pool": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called tx_byte_pool",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "UMA": [
@@ -597,6 +683,22 @@
    "when": "2026-12-22"
   }
  ],
+ "lol_alloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called lol alloc",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "lwIP mem pools": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called memp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "lwmem": [
   {
    "source": "model memory",
@@ -721,6 +823,36 @@
    "under": "named by claude-opus-5-5-r1; also called musl oldmalloc",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "picolibc malloc": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ptmalloc3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "rlsf": [
+  {
+   "source": "url:https://crates.io/api/v1/crates?q=allocator&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called rlsf allocator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "tinyalloc": [

@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AVX": [
@@ -70,6 +70,10 @@
    "f16c",
    7
   ],
+  "FEAT_SVE_BitPerm": [
+   "svebitperm",
+   1
+  ],
   "FMA3": [
    "fma3",
    4
@@ -86,6 +90,10 @@
    "lasx",
    3
   ],
+  "LRBni": [
+   "larrabee new instructions",
+   1
+  ],
   "MMX": [
    "mmx technology",
    4
@@ -97,6 +105,10 @@
   "NEON": [
    "advanced simd",
    7
+  ],
+  "RISC-V P extension": [
+   "risc-v p extension",
+   1
   ],
   "RVV": [
    "risc-v vector extension",
@@ -154,6 +166,10 @@
    "zvbc",
    1
   ],
+  "Zve32f": [
+   "zve32f",
+   2
+  ],
   "Zve32x": [
    "zve32x",
    1
@@ -161,6 +177,14 @@
   "Zve64d": [
    "zve64d",
    2
+  ],
+  "Zve64f": [
+   "zve64f",
+   1
+  ],
+  "Zve64x": [
+   "zve64x",
+   1
   ],
   "Zvfh": [
    "zvfh",

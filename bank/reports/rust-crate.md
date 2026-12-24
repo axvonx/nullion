@@ -1087,3 +1087,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/rust-crate.md: 0.
 - Left for you in the Inbox: 19 (19 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:58 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (28): AcceptXMR, OrbTK, ordered-hash-map, async-openai, bevy_rapier3d, deno_core, dfdx, embedded-graphics, floem, kira, leptos_router, lightningcss, napi-derive, oxc_allocator, oxc_parser, perseus, relm4, riscv-rt, rust-bert, stylist, subxt, swc_common, swc_ecma_ast, swc_ecma_parser, tract-onnx, worker, xilem, yew-router.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/rust-crate.md: 0.
+- Left for you in the Inbox: 16 (16 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

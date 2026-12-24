@@ -1,7 +1,19 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Ergonomica": [
+   "ergonomica",
+   1
+  ],
+  "Eshell": [
+   "eshell",
+   56
+  ],
+  "NGS": [
+   "next generation shell",
+   1
+  ],
   "Oils": [
    "oilshell",
    13
@@ -9,6 +21,14 @@
   "PowerShell": [
    "powershell",
    1207
+  ],
+  "Qshell": [
+   "qshell",
+   1
+  ],
+  "SHCL": [
+   "shcl",
+   1
   ],
   "ash": [
    "almquist shell",
@@ -22,6 +42,14 @@
    "debian almquist shell",
    3
   ],
+  "dgsh": [
+   "dgsh",
+   10
+  ],
+  "dtksh": [
+   "dtksh",
+   3
+  ],
   "elvish": [
    "elvish shell",
    3
@@ -29,6 +57,10 @@
   "es": [
    "es shell",
    2
+  ],
+  "execline": [
+   "execline",
+   9
   ],
   "fish": [
    "fish shell",
@@ -46,9 +78,17 @@
    "ion shell",
    3
   ],
+  "klish": [
+   "klish",
+   1
+  ],
   "ksh": [
    "korn shell",
    16
+  ],
+  "ksh2020": [
+   "ksh2020",
+   1
   ],
   "ksh88": [
    "ksh88",
@@ -97,6 +137,10 @@
   "tcsh": [
    "tcsh",
    42
+  ],
+  "toysh": [
+   "toysh",
+   1
   ],
   "xonsh": [
    "xonsh",

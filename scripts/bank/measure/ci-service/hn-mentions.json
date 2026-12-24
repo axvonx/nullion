@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AWS CodeBuild": [
@@ -22,6 +22,14 @@
    "argo workflows",
    30
   ],
+  "Azure DevOps": [
+   "azure devops",
+   270
+  ],
+  "Azure DevOps Server": [
+   "team foundation server",
+   11
+  ],
   "Azure Pipelines": [
    "azure pipelines",
    27
@@ -42,6 +50,10 @@
    "buildkite",
    94
   ],
+  "CODING CI": [
+   "coding ci",
+   2
+  ],
   "CircleCI": [
    "circleci",
    143
@@ -49,6 +61,10 @@
   "Cirrus CI": [
    "cirrus ci",
    11
+  ],
+  "Codefresh": [
+   "codefresh",
+   2
   ],
   "Codemagic": [
    "codemagic",
@@ -62,6 +78,10 @@
    "concourse ci",
    8
   ],
+  "Crow CI": [
+   "crowci",
+   5
+  ],
   "CruiseControl": [
    "cruisecontrol",
    8
@@ -70,9 +90,25 @@
    "drone ci",
    8
   ],
+  "EAS Build": [
+   "eas build",
+   5
+  ],
+  "Earthly CI": [
+   "earthly ci",
+   1
+  ],
+  "Expo Application Services": [
+   "expo application services",
+   4
+  ],
   "Forgejo Actions": [
    "forgejo actions",
    49
+  ],
+  "Garnix": [
+   "garnix",
+   29
   ],
   "GitHub Actions": [
    "github actions",
@@ -94,6 +130,10 @@
    "google cloud build",
    5
   ],
+  "Harness": [
+   "harness ci",
+   1
+  ],
   "Harness CI": [
    "harness ci",
    1
@@ -102,13 +142,53 @@
    "heroku ci",
    1
   ],
+  "IBM Rational Team Concert": [
+   "rational team concert",
+   2
+  ],
+  "Ionic Appflow": [
+   "ionic appflow",
+   2
+  ],
+  "Jaypore CI": [
+   "jaypore ci",
+   1
+  ],
   "Jenkins": [
    "jenkins ci",
    26
   ],
+  "Jenkins X": [
+   "jenkins x",
+   1
+  ],
+  "KernelCI": [
+   "kernelci",
+   2
+  ],
+  "LayerCI": [
+   "layer ci",
+   3
+  ],
+  "OCaml-CI": [
+   "ocaml-ci",
+   1
+  ],
+  "OneDev": [
+   "onedev",
+   20
+  ],
+  "OpenShift Pipelines": [
+   "openshift pipelines",
+   1
+  ],
   "QuickBuild": [
    "quickbuild",
    1
+  ],
+  "Radicle CI": [
+   "radicle ci",
+   10
   ],
   "Semaphore CI": [
    "semaphore ci",
@@ -130,6 +210,10 @@
    "travis-ci",
    23
   ],
+  "Unity Build Automation": [
+   "unity cloud build",
+   1
+  ],
   "Visual Studio App Center": [
    "visual studio app center",
    1
@@ -141,6 +225,10 @@
   "Xcode Cloud": [
    "xcode cloud",
    31
+  ],
+  "Xcode Server": [
+   "xcode server",
+   3
   ],
   "Zuul": [
    "zuul ci",

@@ -232,3 +232,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/cpu-socket.md: 2.
 - Left for you in the Inbox: 11 (3 unsure, 0 proposed aliases, 8 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:44 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): LGA 4129, LGA 5964, LGA 9324, Socket SP7, Socket SP8.
+- Folded into an existing answer as an alias (2): Socket S1g3 -> Socket S1, Socket S1G1 -> Socket S1.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cpu-socket.md: 2.
+- Left for you in the Inbox: 10 (2 unsure, 0 proposed aliases, 8 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

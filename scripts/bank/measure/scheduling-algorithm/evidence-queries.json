@@ -1392,5 +1392,1088 @@
    "ipact",
    "polling"
   ]
+ ],
+ "NVNLF": [
+  [
+   "nvnlf",
+   null
+  ]
+ ],
+ "CC-EDF": [
+  [
+   "cycle-conserving edf",
+   null
+  ],
+  [
+   "cc-edf",
+   null
+  ]
+ ],
+ "Virtual Token Counter": [
+  [
+   "virtual token counter",
+   null
+  ],
+  [
+   "vtc",
+   "fairness"
+  ]
+ ],
+ "dmClock": [
+  [
+   "dmclock",
+   null
+  ]
+ ],
+ "Maple": [
+  [
+   "maple",
+   "scheduling"
+  ],
+  [
+   "maple",
+   "scheduler"
+  ]
+ ],
+ "Affinity scheduling": [
+  [
+   "affinity scheduling",
+   null
+  ],
+  [
+   "processor affinity scheduling",
+   null
+  ]
+ ],
+ "Generic Cell Rate Algorithm": [
+  [
+   "generic cell rate algorithm",
+   null
+  ],
+  [
+   "gcra",
+   null
+  ],
+  [
+   "virtual scheduling algorithm",
+   null
+  ]
+ ],
+ "PDS": [
+  [
+   "pds",
+   "kolivas"
+  ],
+  [
+   "pds",
+   "scheduler"
+  ]
+ ],
+ "Sparrow": [
+  [
+   "sparrow scheduler",
+   null
+  ],
+  [
+   "sparrow",
+   "scheduler"
+  ],
+  [
+   "sparrow",
+   "decentralized"
+  ]
+ ],
+ "Staircase scheduler": [
+  [
+   "staircase scheduler",
+   null
+  ],
+  [
+   "staircase cpu scheduler",
+   null
+  ]
+ ],
+ "Work sharing": [
+  [
+   "work sharing",
+   "scheduler"
+  ],
+  [
+   "work-sharing",
+   "scheduler"
+  ]
+ ],
+ "Blind Equal Throughput": [
+  [
+   "blind equal throughput",
+   null
+  ]
+ ],
+ "PARDA": [
+  [
+   "parda",
+   "storage"
+  ]
+ ],
+ "Total bandwidth server": [
+  [
+   "total bandwidth server",
+   null
+  ],
+  [
+   "tbs",
+   "deadline"
+  ]
+ ],
+ "MLLF": [
+  [
+   "mllf",
+   null
+  ],
+  [
+   "modified least laxity first",
+   null
+  ]
+ ],
+ "EDF-US": [
+  [
+   "edf-us",
+   null
+  ]
+ ],
+ "ROW": [
+  [
+   "row",
+   "iosched"
+  ],
+  [
+   "row i/o scheduler",
+   null
+  ]
+ ],
+ "EDZL": [
+  [
+   "edzl",
+   null
+  ],
+  [
+   "edf with zero laxity",
+   null
+  ]
+ ],
+ "Partitioned Rate Monotonic": [
+  [
+   "partitioned rate monotonic",
+   null
+  ],
+  [
+   "partitioned rate-monotonic",
+   null
+  ]
+ ],
+ "LSTR": [
+  [
+   "lstr",
+   "laxity"
+  ]
+ ],
+ "CacULE": [
+  [
+   "cacule",
+   null
+  ]
+ ],
+ "Leaky bucket": [
+  [
+   "leaky bucket",
+   null
+  ],
+  [
+   "leaky bucket counter",
+   null
+  ]
+ ],
+ "ER-PD2": [
+  [
+   "er-pd2",
+   null
+  ]
+ ],
+ "Zen I/O scheduler": [
+  [
+   "zen i/o scheduler",
+   null
+  ],
+  [
+   "zen io scheduler",
+   null
+  ]
+ ],
+ "Sporadic server": [
+  [
+   "sporadic server",
+   null
+  ]
+ ],
+ "Group Ratio Round Robin": [
+  [
+   "group ratio round robin",
+   null
+  ],
+  [
+   "gr3",
+   "scheduler"
+  ]
+ ],
+ "Null scheduler": [
+  [
+   "xen null scheduler",
+   null
+  ],
+  [
+   "null scheduler",
+   "xen"
+  ]
+ ],
+ "iSLIP": [
+  [
+   "islip",
+   null
+  ]
+ ],
+ "Trapezoid self-scheduling": [
+  [
+   "trapezoid self-scheduling",
+   null
+  ],
+  [
+   "tss",
+   "loop"
+  ]
+ ],
+ "SIO": [
+  [
+   "sio",
+   "scheduler"
+  ],
+  [
+   "sio",
+   "android"
+  ]
+ ],
+ "Quincy": [
+  [
+   "quincy scheduler",
+   null
+  ],
+  [
+   "quincy",
+   "scheduler"
+  ],
+  [
+   "quincy",
+   "fairness"
+  ]
+ ],
+ "Cello": [
+  [
+   "cello",
+   "disk"
+  ],
+  [
+   "cello",
+   "scheduling"
+  ]
+ ],
+ "Parallel depth-first scheduling": [
+  [
+   "parallel depth-first",
+   null
+  ],
+  [
+   "parallel depth first",
+   null
+  ],
+  [
+   "parallel depth-first scheduler",
+   null
+  ]
+ ],
+ "Top-nodes algorithm": [
+  [
+   "top-nodes algorithm",
+   null
+  ],
+  [
+   "rayrole's algorithm",
+   null
+  ],
+  [
+   "rayrole algorithm",
+   null
+  ]
+ ],
+ "CapacityScheduler": [
+  [
+   "capacityscheduler",
+   null
+  ],
+  [
+   "capacity scheduler",
+   "yarn"
+  ],
+  [
+   "yarn capacity scheduler",
+   null
+  ]
+ ],
+ "Two-level scheduling": [
+  [
+   "two-level scheduling",
+   null
+  ],
+  [
+   "two level scheduling",
+   null
+  ]
+ ],
+ "Fixed-priority preemptive": [
+  [
+   "fixed-priority preemptive",
+   null
+  ],
+  [
+   "fixed priority preemptive",
+   null
+  ],
+  [
+   "fixed-priority scheduling",
+   null
+  ]
+ ],
+ "Core-stateless fair queueing": [
+  [
+   "core-stateless fair queueing",
+   null
+  ],
+  [
+   "csfq",
+   null
+  ]
+ ],
+ "EASY backfilling": [
+  [
+   "easy backfilling",
+   null
+  ],
+  [
+   "easy backfill",
+   null
+  ],
+  [
+   "easy",
+   "backfilling"
+  ]
+ ],
+ "Partitioned EDF": [
+  [
+   "partitioned edf",
+   null
+  ],
+  [
+   "p-edf",
+   null
+  ]
+ ],
+ "Themis": [
+  [
+   "themis",
+   "gpu"
+  ]
+ ],
+ "U-EDF": [
+  [
+   "u-edf",
+   null
+  ]
+ ],
+ "Hyper-V classic scheduler": [
+  [
+   "hyper-v classic scheduler",
+   null
+  ],
+  [
+   "classic scheduler",
+   "hyper-v"
+  ]
+ ],
+ "Relaxed co-scheduling": [
+  [
+   "relaxed co-scheduling",
+   null
+  ],
+  [
+   "relaxed coscheduling",
+   null
+  ]
+ ],
+ "Frame-based fair queueing": [
+  [
+   "frame-based fair queueing",
+   null
+  ],
+  [
+   "frame based fair queueing",
+   null
+  ]
+ ],
+ "Tokio scheduler": [
+  [
+   "tokio scheduler",
+   null
+  ],
+  [
+   "tokio",
+   "work-stealing"
+  ]
+ ],
+ "BMQ": [
+  [
+   "bmq",
+   "scheduler"
+  ],
+  [
+   "bitmap queue",
+   "scheduler"
+  ]
+ ],
+ "SP-PIFO": [
+  [
+   "sp-pifo",
+   null
+  ]
+ ],
+ "YFQ": [
+  [
+   "yfq",
+   "scheduler"
+  ]
+ ],
+ "scx_rustland": [
+  [
+   "scx_rustland",
+   null
+  ]
+ ],
+ "RUN": [
+  [
+   "run",
+   "uniprocessor"
+  ]
+ ],
+ "Shortest positioning time first": [
+  [
+   "shortest positioning time first",
+   null
+  ],
+  [
+   "sptf",
+   "disk"
+  ]
+ ],
+ "Surplus Fair Scheduling": [
+  [
+   "surplus fair scheduling",
+   null
+  ]
+ ],
+ "DP-WRAP": [
+  [
+   "dp-wrap",
+   null
+  ]
+ ],
+ "Interactive class": [
+  [
+   "interactive class",
+   "solaris"
+  ],
+  [
+   "interactive scheduling class",
+   null
+  ]
+ ],
+ "SCHED_BATCH": [
+  [
+   "sched_batch",
+   null
+  ]
+ ],
+ "EDF-VD": [
+  [
+   "edf-vd",
+   null
+  ],
+  [
+   "edf with virtual deadlines",
+   null
+  ]
+ ],
+ "Omega": [
+  [
+   "omega scheduler",
+   null
+  ],
+  [
+   "omega",
+   "borg"
+  ]
+ ],
+ "EKG": [
+  [
+   "ekg",
+   "multiprocessor"
+  ],
+  [
+   "ekg",
+   "scheduling"
+  ]
+ ],
+ "RTDS": [
+  [
+   "rtds",
+   "xen"
+  ],
+  [
+   "rtds scheduler",
+   null
+  ]
+ ],
+ "Work-first": [
+  [
+   "work-first",
+   "scheduling"
+  ],
+  [
+   "work first",
+   "cilk"
+  ]
+ ],
+ "Factoring": [
+  [
+   "factoring",
+   "self-scheduling"
+  ],
+  [
+   "factoring",
+   "loop"
+  ]
+ ],
+ "Clutch scheduler": [
+  [
+   "clutch scheduler",
+   null
+  ],
+  [
+   "clutch",
+   "xnu"
+  ]
+ ],
+ "Transposition-driven scheduling": [
+  [
+   "transposition-driven scheduling",
+   null
+  ]
+ ],
+ "LRE-TL": [
+  [
+   "lre-tl",
+   null
+  ]
+ ],
+ "Guaranteed scheduling": [
+  [
+   "guaranteed scheduling",
+   null
+  ]
+ ],
+ "Parallel iterative matching": [
+  [
+   "parallel iterative matching",
+   null
+  ],
+  [
+   "pim",
+   "matching"
+  ]
+ ],
+ "pFabric": [
+  [
+   "pfabric",
+   null
+  ]
+ ],
+ "LLREF": [
+  [
+   "llref",
+   null
+  ],
+  [
+   "largest local remaining execution first",
+   null
+  ]
+ ],
+ "ForkJoinPool": [
+  [
+   "forkjoinpool",
+   null
+  ]
+ ],
+ "Firmament": [
+  [
+   "firmament",
+   "scheduler"
+  ]
+ ],
+ "G-FL": [
+  [
+   "g-fl",
+   "edf"
+  ],
+  [
+   "global fair lateness",
+   null
+  ]
+ ],
+ "Max-weight scheduling": [
+  [
+   "max-weight scheduling",
+   null
+  ],
+  [
+   "maxweight scheduling",
+   null
+  ],
+  [
+   "max weight scheduling",
+   null
+  ]
+ ],
+ "Continuous batching": [
+  [
+   "continuous batching",
+   null
+  ],
+  [
+   "in-flight batching",
+   null
+  ],
+  [
+   "iteration-level scheduling",
+   null
+  ]
+ ],
+ "4BSD scheduler": [
+  [
+   "4bsd scheduler",
+   null
+  ],
+  [
+   "sched_4bsd",
+   null
+  ]
+ ],
+ "Solaris fixed-priority class": [
+  [
+   "solaris fixed-priority class",
+   null
+  ],
+  [
+   "fixed priority class",
+   "solaris"
+  ]
+ ],
+ "EDCL": [
+  [
+   "edcl",
+   null
+  ]
+ ],
+ "BF": [],
+ "ARINC 653 scheduler": [
+  [
+   "arinc 653 scheduler",
+   null
+  ],
+  [
+   "arinc 653",
+   "scheduling"
+  ]
+ ],
+ "Time-driven priority": [
+  [
+   "time-driven priority",
+   null
+  ],
+  [
+   "time driven priority",
+   null
+  ]
+ ],
+ "Sarathi-Serve": [
+  [
+   "sarathi-serve",
+   null
+  ]
+ ],
+ "Gavel": [
+  [
+   "gavel",
+   "gpu"
+  ]
+ ],
+ "EDHS": [
+  [
+   "edhs",
+   null
+  ]
+ ],
+ "z/OS Workload Manager": [
+  [
+   "z/os workload manager",
+   null
+  ]
+ ],
+ "Solaris time-sharing class": [
+  [
+   "solaris time-sharing class",
+   null
+  ],
+  [
+   "time-sharing class",
+   "solaris"
+  ]
+ ],
+ "Conservative backfilling": [
+  [
+   "conservative backfilling",
+   null
+  ],
+  [
+   "conservative backfill",
+   null
+  ]
+ ],
+ "FIOS": [
+  [
+   "fios",
+   "flash"
+  ]
+ ],
+ "FlashFQ": [
+  [
+   "flashfq",
+   null
+  ]
+ ],
+ "Hadoop Fair Scheduler": [
+  [
+   "hadoop fair scheduler",
+   null
+  ],
+  [
+   "fair scheduler",
+   "hadoop"
+  ]
+ ],
+ "Help-first scheduling": [
+  [
+   "help-first scheduling",
+   null
+  ],
+  [
+   "help-first",
+   null
+  ],
+  [
+   "help first",
+   "stealing"
+  ]
+ ],
+ "Drift plus penalty": [
+  [
+   "drift-plus-penalty",
+   null
+  ],
+  [
+   "drift plus penalty",
+   null
+  ]
+ ],
+ "Credit2": [
+  [
+   "xen credit2",
+   null
+  ],
+  [
+   "credit2",
+   "xen"
+  ],
+  [
+   "credit2 scheduler",
+   null
+  ]
+ ],
+ "PD2": [
+  [
+   "pd2",
+   "pfair"
+  ],
+  [
+   "pd2",
+   "scheduling"
+  ]
+ ],
+ "scx_nest": [
+  [
+   "scx_nest",
+   null
+  ]
+ ],
+ "Windows NT thread scheduler": [
+  [
+   "windows thread scheduler",
+   null
+  ],
+  [
+   "windows nt thread scheduler",
+   null
+  ],
+  [
+   "windows scheduler",
+   "quantum"
+  ]
+ ],
+ "PriD": [
+  [
+   "prid",
+   "priority"
+  ]
+ ],
+ "Deferrable server": [
+  [
+   "deferrable server",
+   null
+  ]
+ ],
+ "Pollux": [
+  [
+   "pollux",
+   "scheduler"
+  ],
+  [
+   "pollux",
+   "goodput"
+  ]
+ ],
+ "mClock": [
+  [
+   "mclock",
+   null
+  ]
+ ],
+ "Guided self-scheduling": [
+  [
+   "guided self-scheduling",
+   null
+  ],
+  [
+   "guided self scheduling",
+   null
+  ],
+  [
+   "gss",
+   "loop"
+  ]
+ ],
+ "TT scheduler": [
+  [
+   "time-triggered scheduler",
+   null
+  ],
+  [
+   "time triggered scheduler",
+   null
+  ],
+  [
+   "tt scheduler",
+   null
+  ]
+ ],
+ "FIOPS": [
+  [
+   "fiops",
+   "scheduler"
+  ]
+ ],
+ "FastServe": [
+  [
+   "fastserve",
+   null
+  ]
+ ],
+ "Low-latency queuing": [
+  [
+   "low latency queuing",
+   null
+  ],
+  [
+   "low-latency queuing",
+   null
+  ],
+  [
+   "llq",
+   "queuing"
+  ]
+ ],
+ "DRM scheduler": [
+  [
+   "drm scheduler",
+   null
+  ],
+  [
+   "drm gpu scheduler",
+   null
+  ],
+  [
+   "drm/scheduler",
+   null
+  ]
+ ],
+ "Processor sharing": [
+  [
+   "processor sharing",
+   null
+  ],
+  [
+   "processor-sharing",
+   null
+  ]
+ ],
+ "Gandiva": [
+  [
+   "gandiva",
+   "gpu"
+  ]
+ ],
+ "Tiresias": [
+  [
+   "tiresias",
+   "gpu"
+  ],
+  [
+   "tiresias",
+   "scheduler"
+  ]
+ ],
+ "Start-time fair queueing": [
+  [
+   "start-time fair queueing",
+   null
+  ],
+  [
+   "start-time fair queuing",
+   null
+  ]
+ ],
+ "Hilbert curve scheduling": [
+  [
+   "hilbert curve scheduling",
+   null
+  ]
+ ],
+ "BORE": [
+  [
+   "bore",
+   "scheduler"
+  ],
+  [
+   "burst-oriented response enhancer",
+   null
+  ]
+ ],
+ "Solaris fair share scheduler": [
+  [
+   "solaris fair share scheduler",
+   null
+  ],
+  [
+   "fair share scheduler",
+   "solaris"
+  ],
+  [
+   "fss",
+   "solaris"
+  ]
+ ],
+ "Project C": [
+  [
+   "project c",
+   "scheduler"
+  ],
+  [
+   "project c",
+   "bmq"
+  ]
+ ],
+ "EPDF": [
+  [
+   "earliest pseudo-deadline first",
+   null
+  ],
+  [
+   "epdf",
+   "pfair"
+  ]
+ ],
+ "SEDF": [
+  [
+   "sedf",
+   "xen"
+  ],
+  [
+   "simple earliest deadline first",
+   null
+  ]
+ ],
+ "Clustered EDF": [
+  [
+   "clustered edf",
+   null
+  ],
+  [
+   "c-edf",
+   null
+  ]
+ ],
+ "SCAN-EDF": [
+  [
+   "scan-edf",
+   null
+  ],
+  [
+   "scan edf",
+   null
+  ]
+ ],
+ "Aging": [
+  [
+   "aging",
+   "scheduling"
+  ],
+  [
+   "priority aging",
+   null
+  ]
  ]
 }

@@ -26,6 +26,15 @@
    "why": "ARGON is a CIA satellite mapping program."
   }
  ],
+ "ASTRAL PROJECTION": [
+  {
+   "outcome": "left: the precision guard flagged it (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "GCHQ JTRIG tool in the leaked tools list."
+  }
+ ],
  "AUTOASSOC": [
   {
    "first_why": "Plausible NSA tool, but no source and not confirmed.",
@@ -35,6 +44,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
+   "why": "Cannot confirm a leaked source for AUTOASSOC."
+  },
+  {
+   "first_why": "Plausible NSA tool, but no source and not confirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
    "why": "Cannot confirm a leaked source for AUTOASSOC."
   }
  ],
@@ -60,6 +79,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Unknown label from the electrospaces list; possibly a JTRIG tool, cannot confirm."
+  },
+  {
+   "first_why": "Probably a service label; origin unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Unknown label from the electrospaces list; possibly a JTRIG tool, cannot confirm."
   }
  ],
  "Atom": [
@@ -72,6 +101,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Unknown codeword; the Wikipedia article is a chemistry namesake."
+  },
+  {
+   "first_why": "Can't verify Atom as a leaked NSA/GCHQ codename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Unknown codeword; the Wikipedia article is a chemistry namesake."
   }
  ],
  "BANANAGLEE": [
@@ -81,6 +120,18 @@
    "verdict": "accept",
    "when": "2026-12-22 21:45 UTC",
    "why": "NSA Cisco ASA implant in the Shadow Brokers leak."
+  }
+ ],
+ "BANYAN": [
+  {
+   "first_why": "Possibly a leaked JTRIG or NSA name, unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "NSA tactical geospatial correlation database from Snowden documents."
   }
  ],
  "BATON": [
@@ -110,6 +161,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
+   "why": "Possibly an NSA analysis tool, but I cannot confirm it."
+  },
+  {
+   "first_why": "BLACKBOOK may be a leaked analysis system; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
    "why": "Possibly an NSA analysis tool, but I cannot confirm it."
   }
  ],
@@ -141,6 +202,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Cannot confirm which agency or program this names."
+  },
+  {
+   "first_why": "Can't verify CATALYST.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Cannot confirm which agency or program this names."
   }
  ],
  "CATSMI Project": [
@@ -163,6 +234,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Listed covername; nature and owning agency unverified."
+  },
+  {
+   "first_why": "CATSMI Project is a listed name, but its nature and leak status are unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Listed covername; nature and owning agency unverified."
   }
  ],
  "CHANGELING": [
@@ -175,6 +256,13 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Cannot confirm CHANGELING as a leaked NSA/GCHQ tool."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "GCHQ JTRIG email-spoofing tool named in Snowden documents."
   }
  ],
  "CHIMNEYPOT": [
@@ -194,6 +282,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Cannot place CHIMNEYPOT; may be confused with ANT's CHIMNEYPOOL."
+  },
+  {
+   "first_why": "Possibly a real leaked NSA/GCHQ codename, but no source confirms what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Cannot place CHIMNEYPOT; may be confused with ANT's CHIMNEYPOOL."
   }
  ],
  "CLEAN SWEEP": [
@@ -208,6 +306,27 @@
    "why": "GCHQ JTRIG tool for masquerading Facebook wall posts."
   }
  ],
+ "CONCRETE DONKEY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "GCHQ JTRIG audio-message distribution tool from Snowden leak."
+  }
+ ],
+ "CONTRAOCTAVE": [
+  {
+   "first_why": "Seems a leaked NSA/GCHQ system, but unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "NSA telephony tasking database named in leaked documents."
+  }
+ ],
  "CONVEYANCE": [
   {
    "outcome": "accepted",
@@ -215,6 +334,15 @@
    "verdict": "accept",
    "when": "2026-12-22 21:45 UTC",
    "why": "NSA upstream collection program, listed on Wikipedia's PRISM page."
+  }
+ ],
+ "CORALREEF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "CORALREEF traffic analysis of VPN traffic appears in Snowden documents."
   }
  ],
  "CROSSHAIR": [
@@ -238,6 +366,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
+   "why": "Role on the PRISM page is unknown; cannot confirm it is a codename."
+  },
+  {
+   "first_why": "Columbus's role in the PRISM page is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
    "why": "Role on the PRISM page is unknown; cannot confirm it is a codename."
   }
  ],
@@ -283,6 +421,15 @@
    "why": "DRYAD is a public numeral cipher system."
   }
  ],
+ "DarkPulsar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Shadow Brokers leaked NSA implant."
+  }
+ ],
  "EARLYSHOVEL": [
   {
    "outcome": "accepted",
@@ -310,6 +457,18 @@
    "why": "Shadow Brokers Samba exploit."
   }
  ],
+ "ELECTRICSLIDE": [
+  {
+   "first_why": "Cannot verify as a leaked tool.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Cannot confirm ELECTRICSLIDE as a leaked NSA or GCHQ codename."
+  }
+ ],
  "ELIGIBLEBACHELOR": [
   {
    "outcome": "accepted",
@@ -317,6 +476,15 @@
    "verdict": "accept",
    "when": "2026-12-22 21:45 UTC",
    "why": "Shadow Brokers Fortinet exploit."
+  }
+ ],
+ "ELIGIBLEBOMBSHELL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Shadow Brokers leaked Equation Group exploit tool."
   }
  ],
  "ELIGIBLECANDIDATE": [
@@ -335,6 +503,18 @@
    "verdict": "accept",
    "when": "2026-12-22 21:45 UTC",
    "why": "Shadow Brokers Equation Group tool."
+  }
+ ],
+ "ENVOYTOMATO": [
+  {
+   "first_why": "Cannot verify as a leaked tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Cannot confirm ENVOYTOMATO in leaked documents."
   }
  ],
  "ESCALATEPLOWMAN": [
@@ -376,6 +556,24 @@
    "why": "Two codenames joined in one entry; each is a separate answer."
   }
  ],
+ "EnglishmansDentist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Shadow Brokers leaked Exchange exploit."
+  }
+ ],
+ "EskimoRoll": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Shadow Brokers leaked Kerberos exploit."
+  }
+ ],
  "ExSp00k": [
   {
    "first_why": "Can't verify ExSp00k.",
@@ -385,6 +583,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
+   "why": "Unknown name; cannot verify agency or kind."
+  },
+  {
+   "first_why": "Can't verify ExSp00k.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
    "why": "Unknown name; cannot verify agency or kind."
   }
  ],
@@ -415,6 +623,15 @@
    "why": "FISHBOWL was an openly acknowledged secure phone program."
   }
  ],
+ "FOGGYBOTTOM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "GCHQ JTRIG tool in leaked documents."
+  }
+ ],
  "FROSTBURG": [
   {
    "first_why": "FROSTBURG appears in PRISM context; role unclear.",
@@ -425,6 +642,15 @@
    "verdict": "reject",
    "when": "2026-12-22 21:45 UTC",
    "why": "NSA supercomputer that was declassified, not leaked."
+  }
+ ],
+ "Falsemorel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Shadow Brokers leaked Equation Group tool."
   }
  ],
  "GAMBIT": [
@@ -473,6 +699,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Cannot place GHOSTWOLF in leaked documents."
+  },
+  {
+   "first_why": "Cannot confirm a leaked NSA or GCHQ GHOSTWOLF program.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Cannot recall GHOSTWOLF in NSA or GCHQ leaks; no source."
   }
  ],
  "GILGAMESH": [
@@ -553,6 +789,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Unsourced model memory; no known leaked NSA/GCHQ program by this name."
+  },
+  {
+   "first_why": "HUSH PUPPY is not a known leaked NSA/GCHQ codename; possibly a misremembering.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Unsourced model memory; no known leaked NSA/GCHQ program by this name."
   }
  ],
  "Hammerchant / Hammerstein": [
@@ -586,6 +832,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Unknown codeword; cannot confirm agency or kind."
+  },
+  {
+   "first_why": "Can't verify INDRA.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Unknown codeword; cannot confirm agency or kind."
   }
  ],
  "INTRUDER": [
@@ -610,6 +866,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Navy/NSA cable tap exposed by spying and press, not leaked documents."
+  },
+  {
+   "first_why": "Cold War tapping operation; not clearly leaked documents.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Navy/NSA cable tap exposed by spying and press, not leaked documents."
   }
  ],
  "JOURNEYMAN": [
@@ -621,6 +887,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
+   "why": "Possibly an NSA tool, but I cannot confirm it."
+  },
+  {
+   "first_why": "JOURNEYMAN may be a leaked tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
    "why": "Possibly an NSA tool, but I cannot confirm it."
   }
  ],
@@ -642,6 +918,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
+   "why": "Wikipedia article is a radio station namesake; the codeword is unknown."
+  },
+  {
+   "first_why": "Can't verify KODA.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
    "why": "Wikipedia article is a radio station namesake; the codeword is unknown."
   }
  ],
@@ -666,6 +952,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
+   "why": "Cannot confirm agency or kind."
+  },
+  {
+   "first_why": "Can't verify LACONIC.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
    "why": "Cannot confirm agency or kind."
   }
  ],
@@ -723,6 +1019,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
+   "why": "A real nickname, but its agency and kind are unclear."
+  },
+  {
+   "first_why": "Real nickname, but unclear whether NSA/GCHQ leaked program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
    "why": "A real nickname, but its agency and kind are unclear."
   }
  ],
@@ -790,6 +1096,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Possibly an internal wiki rather than a program; cannot verify."
+  },
+  {
+   "first_why": "Likely an internal wiki name, not a surveillance program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Possibly an internal wiki rather than a program; cannot verify."
   }
  ],
  "NOCON": [
@@ -832,6 +1148,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Possibly an NSA telephony database; leak origin unclear."
+  },
+  {
+   "first_why": "Possible leaked signals-intelligence name, but unverified.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "NSA telephony selector tasking system named in Snowden documents."
   }
  ],
  "ODDJOB": [
@@ -877,6 +1203,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Cannot identify the program or its leak source."
+  },
+  {
+   "first_why": "Real nickname, but program and leak status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Cannot identify the program or its leak source."
   }
  ],
  "Olympic Games": [
@@ -899,6 +1235,16 @@
    "verdict": "accept",
    "when": "2026-12-22 21:45 UTC",
    "why": "Joint NSA/Israel Stuxnet operation codename, made public through leaks."
+  },
+  {
+   "first_why": "Olympic Games is the Stuxnet operation, a US program that leaked, but NSA involvement is unclear and it is not an SIGINT codename.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Joint NSA/Israel Stuxnet operation codename, made public through leaks."
   }
  ],
  "Operation Ivy Bells": [
@@ -919,6 +1265,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
+   "why": "NSA text-analysis tool known from 1990s reporting; leak origin unclear."
+  },
+  {
+   "first_why": "Possibly an NSA analysis tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
    "why": "NSA text-analysis tool known from 1990s reporting; leak origin unclear."
   }
  ],
@@ -953,6 +1309,18 @@
    "why": "Presidential directives abbreviation, not a program codename."
   }
  ],
+ "PICARESQUE": [
+  {
+   "first_why": "Cannot confirm origin.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Cannot confirm PICARESQUE in leaked documents."
+  }
+ ],
  "PITCHIMPAIR": [
   {
    "first_why": "Not confirmed.",
@@ -977,6 +1345,36 @@
    "why": "NRO/NRL ELINT satellite program, declassified rather than leaked."
   }
  ],
+ "PRESSUREWAVE": [
+  {
+   "first_why": "Cannot confirm origin.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "NSA cloud storage system for SIGINT data, in Snowden documents."
+  }
+ ],
+ "PeddleCheap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "DanderSpritz implant framework in Shadow Brokers dump."
+  }
+ ],
+ "Polarsneeze": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Shadow Brokers leaked Equation Group tool."
+  }
+ ],
  "Proceso": [
   {
    "outcome": "rejected",
@@ -984,6 +1382,15 @@
    "verdict": "reject",
    "when": "2026-12-22 21:45 UTC",
    "why": "Mexican magazine, not a codename."
+  }
+ ],
+ "QUANTUMBISCUIT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "QUANTUM family variant from Snowden documents."
   }
  ],
  "QUANTUMBOT": [
@@ -1023,6 +1430,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Cannot identify the program or its leak source."
+  },
+  {
+   "first_why": "Real nickname, but program and leak status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Cannot identify the program or its leak source."
   }
  ],
  "QUILL": [
@@ -1046,6 +1463,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
+   "why": "Pine Gap/Rhyolite-related codename; may be a facility name, leak status unclear."
+  },
+  {
+   "first_why": "Real nickname, but program and leak status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
    "why": "Pine Gap/Rhyolite-related codename; may be a facility name, leak status unclear."
   }
  ],
@@ -1156,6 +1583,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Cannot place SKIDROWE."
+  },
+  {
+   "first_why": "Recall a leaked SKIDROWE mention but can't confirm it.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "NSA satellite collection system tied to XKeyscore, in Snowden-era reporting."
   }
  ],
  "SLIPSTREAM": [
@@ -1200,6 +1637,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
+   "why": "GCSB cable program; extent of NSA participation unclear."
+  },
+  {
+   "first_why": "Cable-tapping program run by GCSB; NSA involvement unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
    "why": "GCSB cable program; extent of NSA participation unclear."
   }
  ],
@@ -1280,6 +1727,37 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Possibly a data-model name from a Snowden slide; unclear whether it is a program."
+  },
+  {
+   "first_why": "Real nickname, but program and leak status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Possibly a data-model name from a Snowden slide; unclear whether it is a program."
+  }
+ ],
+ "Shifting Shadow": [
+  {
+   "first_why": "Cannot verify as a leaked name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.)",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "NSA mobile location collection program, reported from Snowden documents."
+  }
+ ],
+ "Silverlord": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "GCHQ JTRIG video-site disruption tool from leaked documents."
   }
  ],
  "Slate": [
@@ -1289,6 +1767,18 @@
    "verdict": "reject",
    "when": "2026-12-22 21:45 UTC",
    "why": "Generic word from a PRISM page list, not a codename."
+  }
+ ],
+ "Social Animal": [
+  {
+   "first_why": "Cannot verify as a leaked name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Cannot confirm Social Animal as a leaked NSA or GCHQ codename."
   }
  ],
  "Social Rebranding": [
@@ -1301,6 +1791,25 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Unknown label from the electrospaces list; possibly a JTRIG tool, cannot confirm."
+  },
+  {
+   "first_why": "Probably a service label; origin unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Unknown label from the electrospaces list; possibly a JTRIG tool, cannot confirm."
+  }
+ ],
+ "Straitbizarre": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "NSA TAO implant from leaked documents."
   }
  ],
  "TICKETWINDOW": [
@@ -1334,6 +1843,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
+   "why": "Multibeam satellite antenna; may be a commercial product name, not codename."
+  },
+  {
+   "first_why": "Listed on electrospaces; the leak and agency are unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
    "why": "Multibeam satellite antenna; may be a commercial product name, not codename."
   }
  ],
@@ -1383,6 +1902,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 21:45 UTC",
    "why": "Unknown label from the electrospaces list; agency and kind unclear."
+  },
+  {
+   "first_why": "Probably a service label; origin unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:06 UTC",
+   "why": "Unknown label from the electrospaces list; agency and kind unclear."
   }
  ],
  "UNDERPASS": [
@@ -1416,6 +1945,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 21:45 UTC",
+   "why": "Named NSA targeting tool revealed by Snowden leaks."
+  },
+  {
+   "first_why": "Unified Targeting Tool is a leaked NSA tool, but a descriptive name rather than a codename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 9/10; flagged (stayed in the Inbox): SKIDROWE (No source line names it. I can't confirm from memory that it is a leaked NSA or GCHQ codename.); BANYAN (The sources show nothing. I am not sure it is a leaked NSA or GCHQ program, so I'm rejecting it.); Shifting Shadow (I can't confirm from memory that it is a leaked NSA or GCHQ codename, and the sources show nothing.); ASTRAL PROJECTION (Not sure it exists as an NSA/GCHQ leaked codename; there is no source and the name looks like a generic phrase.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:06 UTC",
    "why": "Named NSA targeting tool revealed by Snowden leaks."
   }
  ],

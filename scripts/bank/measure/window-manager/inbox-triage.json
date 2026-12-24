@@ -1,4 +1,13 @@
 {
+ "CLFSWM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "CLFSWM is a real Common Lisp X11 window manager."
+  }
+ ],
  "Deepin KWin": [
   {
    "of": "dde-kwin",
@@ -7,6 +16,26 @@
    "verdict": "alias",
    "when": "2026-12-23 04:43 UTC",
    "why": "Deepin KWin is the same as dde-kwin."
+  },
+  {
+   "first_why": "Deepin's KWin fork (dde-kwin); unclear whether it counts separately from KWin.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "KWin",
+   "outcome": "aliased to KWin",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "alias",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "dde-kwin is KWin with Deepin plugins, a variant of KWin."
+  }
+ ],
+ "FancyWM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "FancyWM is a real tiling window manager for Windows."
   }
  ],
  "GNOME Kiosk": [
@@ -68,6 +97,25 @@
    "verdict": "accept",
    "when": "2026-12-23 04:43 UTC",
    "why": "GNOME's Mutter-based compositor that manages windows; listed among X window managers"
+  },
+  {
+   "first_why": "GNOME Shell is the shell; its window manager is Mutter. Owner should rule.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "GNOME's Mutter-based compositor that manages windows; listed among X window managers"
+  }
+ ],
+ "Guile WM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "guile-wm is a real window manager written in Guile Scheme."
   }
  ],
  "HashTWM": [
@@ -77,6 +125,16 @@
    "verdict": "accept",
    "when": "2026-12-23 04:43 UTC",
    "why": "HashTWM is a real Haskell tiling window manager for X11."
+  },
+  {
+   "first_why": "No source; cannot confirm a window manager called HashTWM exists.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source, and I cannot recall a window manager by this name; unsure it exists.)",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "HashTWM is a real tiling window manager for Windows."
   }
  ],
  "Hildon Desktop": [
@@ -101,6 +159,16 @@
    "verdict": "accept",
    "when": "2026-12-23 04:43 UTC",
    "why": "Lipstick: Sailfish/Nemo Wayland compositor managing windows; counts as Wayland WM."
+  },
+  {
+   "first_why": "Sailfish/Nemo Wayland compositor and home-screen framework; borderline as a window manager.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.)",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "Sailfish/Nemo Wayland compositor that manages app windows; the Wikipedia article is a namesake."
   }
  ],
  "Mahogany": [
@@ -229,6 +297,16 @@
    "verdict": "accept",
    "when": "2026-12-23 04:43 UTC",
    "why": "UDE ships its own window manager; Arch lists it among window managers"
+  },
+  {
+   "first_why": "UDE is Ultimate Desktop Environment, a desktop with its own WM; entry is a URL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "UDE ships its own window manager; Arch lists it among window managers"
   }
  ],
  "Vivarium": [
@@ -241,6 +319,16 @@
    "verdict": "accept",
    "when": "2026-12-23 04:43 UTC",
    "why": "Vivarium: real dynamic tiling Wayland compositor project."
+  },
+  {
+   "first_why": "Possibly a Wayland compositor, but I can't confirm; the source line says None.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "Vivarium is a wlroots-based dynamic tiling Wayland compositor; the Wikipedia article is a namesake."
   }
  ],
  "Way Cooler": [
@@ -302,6 +390,16 @@
    "verdict": "accept",
    "when": "2026-12-23 04:43 UTC",
    "why": "ZWM is a real listed X window manager; the trailing colon is incidental"
+  },
+  {
+   "first_why": "ZWM is listed on xwinman others page, but name has trailing colon; likely real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "ZWM is a real listed X window manager; the trailing colon is incidental"
   }
  ],
  "catwm": [
@@ -338,6 +436,18 @@
    "verdict": "accept",
    "when": "2026-12-23 04:43 UTC",
    "why": "howm is a real vim-like tiling X11 window manager."
+  }
+ ],
+ "hpwm": [
+  {
+   "first_why": "Cannot confirm a window manager named hpwm exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.)",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "HP's historical X window manager; Motif's mwm derived from it."
   }
  ],
  "https://github.com/codic12/worm": [
@@ -389,6 +499,16 @@
    "run": "precision check 7/10; flagged (stayed in the Inbox): Vivarium (Source line is just 'None'; Wikipedia article is a namesake (enclosure for animals). Can't confirm a window manager.); HashTWM (No source line and I can't confirm a window manager by this name exists; unsure, so reject.); Lipstick (Lipstick is a Sailfish/Nemo UI homescreen framework built on a Qt Wayland compositor; it is more shell than a named window manager, and the Wikipedia article is a namesake.)",
    "verdict": "accept",
    "when": "2026-12-23 04:43 UTC",
+   "why": "worm, a real X11 window manager; store it under the name worm"
+  },
+  {
+   "first_why": "worm is a real X11 WM by codic12, but entry is a URL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
    "why": "worm, a real X11 window manager; store it under the name worm"
   }
  ],
@@ -442,6 +562,16 @@
    "verdict": "accept",
    "when": "2026-12-23 04:43 UTC",
    "why": "pila, a Wayland compositor listed on Arch Wayland page; store it as pila"
+  },
+  {
+   "first_why": "Pila is a Wayland compositor, but entry is a URL; name needs confirming.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "pila, a Wayland compositor listed on Arch Wayland page; store it as pila"
   }
  ],
  "https://github.com/jcs/progman": [
@@ -493,6 +623,16 @@
    "run": "precision check 7/10; flagged (stayed in the Inbox): Vivarium (Source line is just 'None'; Wikipedia article is a namesake (enclosure for animals). Can't confirm a window manager.); HashTWM (No source line and I can't confirm a window manager by this name exists; unsure, so reject.); Lipstick (Lipstick is a Sailfish/Nemo UI homescreen framework built on a Qt Wayland compositor; it is more shell than a named window manager, and the Wikipedia article is a namesake.)",
    "verdict": "accept",
    "when": "2026-12-23 04:43 UTC",
+   "why": "progman, a real X11 window manager by jcs; store it as progman"
+  },
+  {
+   "first_why": "progman is a real X11 WM by jcs, but entry is a URL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
    "why": "progman, a real X11 window manager by jcs; store it as progman"
   }
  ],
@@ -546,6 +686,34 @@
    "verdict": "accept",
    "when": "2026-12-23 04:43 UTC",
    "why": "mango (mangowc), a Wayland tiling compositor; store it as mango"
+  },
+  {
+   "first_why": "Mango (mangowc) is a Wayland compositor; entry is a URL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "mango (mangowc), a Wayland tiling compositor; store it as mango"
+  }
+ ],
+ "katriawm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "katriawm is a real minimalist X11 tiling window manager."
+  }
+ ],
+ "mcwm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "mcwm is a real small X11 window manager built on XCB."
   }
  ],
  "olvwm": [
@@ -569,6 +737,29 @@
    "why": "SteamOS compositing window manager that manages window focus and stacking"
   }
  ],
+ "sxmo-dwm": [
+  {
+   "of": "dwm",
+   "outcome": "aliased to dwm",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "alias",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "Sxmo's patched build of dwm, a variant of dwm."
+  }
+ ],
+ "ukui-kwin": [
+  {
+   "first_why": "UKUI's KWin-based window manager; unclear whether it counts separately from KWin.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "KWin",
+   "outcome": "aliased to KWin",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "alias",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "UKUI's KWin fork, a variant of KWin."
+  }
+ ],
  "ukwm": [
   {
    "first_why": "ukwm is UKUI's Mutter-derived window manager, but I'm not certain of the name.",
@@ -579,6 +770,15 @@
    "verdict": "accept",
    "when": "2026-12-23 04:43 UTC",
    "why": "ukwm: UKUI's Mutter-derived window manager, real project."
+  }
+ ],
+ "windowchef": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10; flagged (stayed in the Inbox): Lipstick (The Wikipedia article is about cosmetics. Lipstick is a Sailfish/Nemo UI framework, not a window manager.); hpwm (No source, and I am unsure it exists as a named window manager. HP's window manager was called vuewm/hpwm-like Motif variants, so it is unverifiable.); HashTWM (No source, and I cannot recall a window manager by this name; unsure it exists.); Vivarium (Source lines read 'None'; the Wikipedia article is about the enclosure, not a window manager. Not a known WM.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:07 UTC",
+   "why": "windowchef is a real minimal X11 floating window manager."
   }
  ]
 }

@@ -80,7 +80,7 @@ id: dns-record-type · domain: os-systems · status: approved
 - TALINK | Trust Anchor Link (auto)
 - UINFO (auto)
 - GID | Group Identifier (auto)
-- DOA (auto)
+- DOA | Distributed Object Address (auto)
 - TA | DNSSEC Trust Authorities (auto)
 - NBSTAT (auto)
 - HINFO | host info | host information (auto)
@@ -108,6 +108,8 @@ id: dns-record-type · domain: os-systems · status: approved
 - X25 (auto)
   note: RFC 1183's record mapping a name to an X.25 packet-switched network address.
 - DELEG (auto)
+- CLA (auto)
+- IPN (auto)
 
 ## Bit Flip
 - NULL
@@ -116,6 +118,4 @@ id: dns-record-type · domain: os-systems · status: approved
 ## Inbox
 - AIDISCA (suggested: heisenbug)
 - AIINDEX (suggested: heisenbug)
-- CLA (suggested: heisenbug)
-- IPN (suggested: heisenbug)
 - NXNAME | NXNAME/nxname-completed-template (suggested: heisenbug)

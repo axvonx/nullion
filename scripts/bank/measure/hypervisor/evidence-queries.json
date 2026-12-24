@@ -564,5 +564,790 @@
    "xcp",
    "xen"
   ]
+ ],
+ "SmartOS": [
+  [
+   "smartos",
+   null
+  ]
+ ],
+ "Terra": [
+  [
+   "terra",
+   "trusted"
+  ]
+ ],
+ "GiantVM": [
+  [
+   "giantvm",
+   null
+  ]
+ ],
+ "applepie": [
+  [
+   "applepie",
+   "hypervisor"
+  ]
+ ],
+ "COQOS Hypervisor": [
+  [
+   "coqos hypervisor",
+   null
+  ],
+  [
+   "coqos",
+   null
+  ]
+ ],
+ "Oracle VM Server for x86": [
+  [
+   "oracle vm server for x86",
+   null
+  ],
+  [
+   "oracle vm server",
+   "xen"
+  ]
+ ],
+ "Solo5": [
+  [
+   "solo5",
+   "unikernel"
+  ],
+  [
+   "solo5",
+   "hvt"
+  ]
+ ],
+ "hvpp": [
+  [
+   "hvpp",
+   null
+  ]
+ ],
+ "Microsoft Virtual Server 2005 R2": [
+  [
+   "microsoft virtual server 2005 r2",
+   null
+  ],
+  [
+   "virtual server 2005 r2",
+   null
+  ]
+ ],
+ "MicroV": [
+  [
+   "microv",
+   "bareflank"
+  ]
+ ],
+ "Bao": [
+  [
+   "bao",
+   "hypervisor"
+  ]
+ ],
+ "Uhyve": [
+  [
+   "uhyve",
+   null
+  ]
+ ],
+ "TrustVisor": [
+  [
+   "trustvisor",
+   null
+  ]
+ ],
+ "gbhv": [
+  [
+   "gbhv",
+   null
+  ]
+ ],
+ "Samsung RKP": [
+  [
+   "samsung rkp",
+   null
+  ],
+  [
+   "real-time kernel protection",
+   null
+  ]
+ ],
+ "KQEMU": [
+  [
+   "kqemu",
+   null
+  ]
+ ],
+ "Parallels Workstation Extreme": [
+  [
+   "parallels workstation extreme",
+   null
+  ]
+ ],
+ "Barbervisor": [
+  [
+   "barbervisor",
+   null
+  ]
+ ],
+ "Cellular Disco": [
+  [
+   "cellular disco",
+   null
+  ]
+ ],
+ "Proxmox VE": [
+  [
+   "proxmox",
+   null
+  ],
+  [
+   "proxmox ve",
+   null
+  ]
+ ],
+ "H3C CAS": [
+  [
+   "h3c cas",
+   null
+  ],
+  [
+   "cas",
+   "h3c"
+  ]
+ ],
+ "Amdahl Multiple Domain Facility": [
+  [
+   "amdahl multiple domain facility",
+   null
+  ],
+  [
+   "mdf",
+   "amdahl"
+  ]
+ ],
+ "OpenVMM": [
+  [
+   "openvmm",
+   null
+  ]
+ ],
+ "SecVisor": [
+  [
+   "secvisor",
+   null
+  ]
+ ],
+ "Microsoft Hyper-V Server": [
+  [
+   "microsoft hyper-v server",
+   null
+  ],
+  [
+   "hyper-v server",
+   null
+  ]
+ ],
+ "rustyvisor": [
+  [
+   "rustyvisor",
+   null
+  ]
+ ],
+ "vkernel": [
+  [
+   "vkernel",
+   "dragonfly"
+  ]
+ ],
+ "VivienneVMM": [
+  [
+   "viviennevmm",
+   null
+  ]
+ ],
+ "Hyperlight": [
+  [
+   "hyperlight",
+   "hypervisor"
+  ]
+ ],
+ "VOSYSmonitor": [
+  [
+   "vosysmonitor",
+   null
+  ]
+ ],
+ "TRANGO Virtual Processors": [
+  [
+   "trango",
+   "hypervisor"
+  ],
+  [
+   "trango virtual processors",
+   null
+  ]
+ ],
+ "Mentor Embedded Hypervisor": [
+  [
+   "mentor embedded hypervisor",
+   null
+  ]
+ ],
+ "IBM CP-40": [
+  [
+   "cp-40",
+   "ibm"
+  ],
+  [
+   "ibm cp-40",
+   null
+  ]
+ ],
+ "Virtual Server 2005 R2": [
+  [
+   "virtual server 2005 r2",
+   null
+  ],
+  [
+   "virtual server 2005",
+   null
+  ]
+ ],
+ "Proxmox Virtual Environment": [
+  [
+   "proxmox virtual environment",
+   null
+  ],
+  [
+   "pve",
+   "proxmox"
+  ]
+ ],
+ "Red Hat Virtualization": [
+  [
+   "red hat virtualization",
+   null
+  ],
+  [
+   "rhv",
+   "virtualization"
+  ]
+ ],
+ "Alioth": [
+  [
+   "alioth",
+   "hypervisor"
+  ]
+ ],
+ "Huawei FusionCompute": [
+  [
+   "fusioncompute",
+   null
+  ],
+  [
+   "huawei fusioncompute",
+   null
+  ]
+ ],
+ "SeKVM": [
+  [
+   "sekvm",
+   null
+  ]
+ ],
+ "VirtualLogix VLX": [
+  [
+   "virtuallogix vlx",
+   null
+  ],
+  [
+   "vlx",
+   "hypervisor"
+  ]
+ ],
+ "Boxy": [
+  [
+   "boxy",
+   "hypervisor"
+  ]
+ ],
+ "UTM": [
+  [
+   "utm",
+   "qemu"
+  ],
+  [
+   "utm",
+   "macos"
+  ]
+ ],
+ "Vitriol": [
+  [
+   "vitriol",
+   "hypervisor"
+  ]
+ ],
+ "Blue Pill": [
+  [
+   "blue pill",
+   "rootkit"
+  ],
+  [
+   "blue pill",
+   "hypervisor"
+  ]
+ ],
+ "CP/CMS": [
+  [
+   "cp/cms",
+   null
+  ],
+  [
+   "cambridge monitor system",
+   null
+  ]
+ ],
+ "HyperPlatform": [
+  [
+   "hyperplatform",
+   null
+  ]
+ ],
+ "CHARON": [
+  [
+   "charon",
+   "emulator"
+  ],
+  [
+   "charon",
+   "stromasys"
+  ]
+ ],
+ "Wind River Hypervisor": [
+  [
+   "wind river hypervisor",
+   null
+  ]
+ ],
+ "Veertu Desktop": [
+  [
+   "veertu desktop",
+   null
+  ],
+  [
+   "veertu",
+   null
+  ]
+ ],
+ "Palacios": [
+  [
+   "palacios",
+   "vmm"
+  ]
+ ],
+ "User Mode Linux": [
+  [
+   "user mode linux",
+   null
+  ],
+  [
+   "uml",
+   "linux"
+  ],
+  [
+   "user-mode linux",
+   null
+  ]
+ ],
+ "XMHF": [
+  [
+   "xmhf",
+   null
+  ],
+  [
+   "extensible modular hypervisor framework",
+   null
+  ]
+ ],
+ "VM/XA": [
+  [
+   "vm/xa",
+   null
+  ]
+ ],
+ "zpp_hypervisor": [
+  [
+   "zpp_hypervisor",
+   null
+  ]
+ ],
+ "PHYP": [
+  [
+   "power hypervisor",
+   null
+  ],
+  [
+   "phyp",
+   null
+  ]
+ ],
+ "Propolis": [
+  [
+   "propolis",
+   "bhyve"
+  ],
+  [
+   "propolis",
+   "oxide"
+  ]
+ ],
+ "XenClient": [
+  [
+   "xenclient",
+   null
+  ],
+  [
+   "citrix xenclient",
+   null
+  ]
+ ],
+ "VxWorks MILS Platform": [
+  [
+   "vxworks mils platform",
+   null
+  ],
+  [
+   "vxworks mils",
+   null
+  ]
+ ],
+ "CloudVisor": [
+  [
+   "cloudvisor",
+   "hypervisor"
+  ]
+ ],
+ "Hedron": [
+  [
+   "hedron",
+   "hypervisor"
+  ]
+ ],
+ "PR/SM": [
+  [
+   "pr/sm",
+   null
+  ],
+  [
+   "processor resource/systems manager",
+   null
+  ]
+ ],
+ "HyperKit": [
+  [
+   "hyperkit",
+   null
+  ]
+ ],
+ "SimpleVisor": [
+  [
+   "simplevisor",
+   null
+  ]
+ ],
+ "kvmtool": [
+  [
+   "kvmtool",
+   null
+  ],
+  [
+   "lkvm",
+   "kvm"
+  ]
+ ],
+ "Mac-on-Linux": [
+  [
+   "mac-on-linux",
+   null
+  ],
+  [
+   "mol",
+   "powerpc"
+  ]
+ ],
+ "SVISTA": [
+  [
+   "svista",
+   null
+  ],
+  [
+   "svista 2004",
+   null
+  ]
+ ],
+ "Cooperative Linux": [
+  [
+   "colinux",
+   null
+  ],
+  [
+   "cooperative linux",
+   null
+  ]
+ ],
+ "libkrun": [
+  [
+   "libkrun",
+   null
+  ]
+ ],
+ "NoirVisor": [
+  [
+   "noirvisor",
+   null
+  ]
+ ],
+ "HP Integrity Virtual Machines": [
+  [
+   "hp integrity virtual machines",
+   null
+  ],
+  [
+   "integrity vm",
+   "hp"
+  ]
+ ],
+ "Qualcomm Hypervisor Execution Environment": [
+  [
+   "qualcomm hypervisor execution environment",
+   null
+  ],
+  [
+   "qhee",
+   "qualcomm"
+  ]
+ ],
+ "Salus": [
+  [
+   "salus",
+   "risc-v"
+  ]
+ ],
+ "Hitachi Virtage": [
+  [
+   "hitachi virtage",
+   null
+  ],
+  [
+   "virtage",
+   "hitachi"
+  ]
+ ],
+ "Diosix": [
+  [
+   "diosix",
+   null
+  ]
+ ],
+ "StratoVirt": [
+  [
+   "stratovirt",
+   null
+  ]
+ ],
+ "Dragonball": [
+  [
+   "dragonball",
+   "sandbox"
+  ],
+  [
+   "dragonball",
+   "hypervisor"
+  ]
+ ],
+ "Sun xVM": [
+  [
+   "sun xvm",
+   null
+  ],
+  [
+   "xvm",
+   "sun"
+  ]
+ ],
+ "HyperBone": [
+  [
+   "hyperbone",
+   null
+  ]
+ ],
+ "Oracle VM Server for SPARC": [
+  [
+   "oracle vm server for sparc",
+   null
+  ],
+  [
+   "ldoms",
+   null
+  ],
+  [
+   "logical domains",
+   "sparc"
+  ]
+ ],
+ "Disco": [
+  [
+   "disco",
+   "vmm"
+  ],
+  [
+   "disco",
+   "stanford"
+  ]
+ ],
+ "napoca": [
+  [
+   "napoca",
+   "hypervisor"
+  ]
+ ],
+ "CertiKOS": [
+  [
+   "certikos",
+   null
+  ]
+ ],
+ "IBM M44/44X": [
+  [
+   "m44/44x",
+   null
+  ],
+  [
+   "ibm m44",
+   null
+  ]
+ ],
+ "kHypervisor": [
+  [
+   "khypervisor",
+   null
+  ]
+ ],
+ "EmbeddedXEN": [
+  [
+   "embeddedxen",
+   null
+  ]
+ ],
+ "Ramooflax": [
+  [
+   "ramooflax",
+   null
+  ]
+ ],
+ "SimpleSvm": [
+  [
+   "simplesvm",
+   null
+  ]
+ ],
+ "Virtual PC 7 for Mac": [
+  [
+   "virtual pc 7 for mac",
+   null
+  ],
+  [
+   "virtual pc",
+   "mac"
+  ]
+ ],
+ "illusion-rs": [
+  [
+   "illusion-rs",
+   null
+  ]
+ ],
+ "Sangfor aSV": [
+  [
+   "sangfor asv",
+   null
+  ],
+  [
+   "asv",
+   "sangfor"
+  ]
+ ],
+ "RTS Hypervisor": [
+  [
+   "rts hypervisor",
+   null
+  ]
+ ],
+ "VxWorks Hypervisor": [
+  [
+   "vxworks hypervisor",
+   null
+  ]
+ ],
+ "MiniVisorPkg": [
+  [
+   "minivisorpkg",
+   null
+  ]
+ ],
+ "orange_slice": [],
+ "Bromium Microvisor": [
+  [
+   "bromium microvisor",
+   null
+  ],
+  [
+   "microvisor",
+   "bromium"
+  ]
+ ],
+ "BitVisor": [
+  [
+   "bitvisor",
+   null
+  ]
+ ],
+ "hvisor": [
+  [
+   "hvisor",
+   null
+  ]
+ ],
+ "SIMMON": [
+  [
+   "simmon",
+   "monitor"
+  ]
+ ],
+ "MemoryRanger": [
+  [
+   "memoryranger",
+   null
+  ]
+ ],
+ "Parallels Server for Mac": [
+  [
+   "parallels server for mac",
+   null
+  ],
+  [
+   "parallels server",
+   "mac"
+  ]
+ ],
+ "mythril": [
+  [
+   "mythril",
+   "hypervisor"
+  ]
  ]
 }

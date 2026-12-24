@@ -700,5 +700,99 @@
    "6lowpan",
    null
   ]
+ ],
+ "bnep": [
+  [
+   "bnep",
+   "bluetooth"
+  ],
+  [
+   "bluetooth network encapsulation protocol",
+   null
+  ]
+ ],
+ "AP/VLAN": [
+  [
+   "ap/vlan",
+   null
+  ],
+  [
+   "ap_vlan",
+   "wireless"
+  ]
+ ],
+ "IrDA": [
+  [
+   "irda",
+   "linux"
+  ],
+  [
+   "infrared data association",
+   "linux"
+  ]
+ ],
+ "P2P-device": [
+  [
+   "p2p-device",
+   "wireless"
+  ]
+ ],
+ "bpqether": [
+  [
+   "bpqether",
+   null
+  ],
+  [
+   "bpq ethernet",
+   "ax25"
+  ]
+ ],
+ "6pack": [
+  [
+   "6pack",
+   "linux"
+  ],
+  [
+   "6pack",
+   "ax25"
+  ]
+ ],
+ "Cisco HDLC": [
+  [
+   "cisco hdlc",
+   "linux"
+  ],
+  [
+   "chdlc",
+   "linux"
+  ]
+ ],
+ "HIPPI": [
+  [
+   "hippi",
+   "linux"
+  ],
+  [
+   "high-performance parallel interface",
+   null
+  ],
+  [
+   "high performance parallel interface",
+   "hippi"
+  ]
+ ],
+ "IEEE 1394": [
+  [
+   "ieee 1394",
+   "linux"
+  ],
+  [
+   "firewire",
+   "linux"
+  ],
+  [
+   "i.link",
+   "firewire"
+  ]
  ]
 }

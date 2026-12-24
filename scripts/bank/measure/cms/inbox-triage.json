@@ -461,6 +461,15 @@
    "why": "Hotel website platform on W3Techs' CMS list."
   }
  ],
+ "Blocs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Blocs is a real Mac visual website builder app."
+  }
+ ],
  "BlogEngine.NET": [
   {
    "outcome": "accepted",
@@ -684,6 +693,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:40 UTC",
    "why": "Unknown product; only a bare W3Techs listing."
+  },
+  {
+   "first_why": "CLUB View is obscure; unclear product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Unknown product; only a bare W3Techs listing."
   }
  ],
  "CM News": [
@@ -747,6 +766,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:40 UTC",
    "why": "Caisy is a headless CMS."
+  }
+ ],
+ "Camaleon CMS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Camaleon CMS is a real Ruby on Rails CMS."
   }
  ],
  "Canva Website Builder": [
@@ -1349,6 +1377,18 @@
    "why": "DataLife Engine is a well-known Russian CMS."
   }
  ],
+ "Datenstrom Yellow": [
+  {
+   "first_why": "Datenstrom Yellow is a flat-file CMS but also described as a static generator; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Flat-file CMS with a web editor for small sites; a real CMS."
+  }
+ ],
  "Dealer Spike": [
   {
    "first_why": "Dealer Spike is a dealership website platform; unclear fit.",
@@ -1503,6 +1543,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:40 UTC",
    "why": "W3Techs-listed site/store platform; obscure named product"
+  }
+ ],
+ "Durable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Durable is a real AI website builder."
   }
  ],
  "Dynamicweb": [
@@ -1888,6 +1937,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:40 UTC",
    "why": "Flok seems to be a loyalty-app company; its product's CMS status is unclear."
+  },
+  {
+   "first_why": "Flok is a company; unclear whether product is a CMS.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Flok seems to be a loyalty-app company; its product's CMS status is unclear."
   }
  ],
  "Flotiq": [
@@ -2214,6 +2273,15 @@
    "why": "Restaurant website builder; W3Techs lists it as a CMS."
   }
  ],
+ "Gnuboard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Gnuboard is a real Korean PHP CMS/board system."
+  }
+ ],
  "Go3Technology": [
   {
    "first_why": "Obscure; can't confirm.",
@@ -2431,6 +2499,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Mintlify (Mintlify is a documentation platform (docs hosting/generator), listed by w3techs, but scope puts documentation generators out; though knowledge-base publishers like GitBook are listed as sub-kind, so borderline. Real product, hosted docs builder with web editor; accept as knowledge-base publisher.)",
    "verdict": "accept",
    "when": "2026-12-23 03:40 UTC",
+   "why": "Helpjuice publishes hosted knowledge-base sites; the knowledge-base publisher sub-kind covers it."
+  },
+  {
+   "first_why": "Helpjuice is a knowledge base software; borderline, not clearly a site CMS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
    "why": "Helpjuice publishes hosted knowledge-base sites; the knowledge-base publisher sub-kind covers it."
   }
  ],
@@ -3302,6 +3380,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:40 UTC",
    "why": "Possibly a gambling-site platform; cannot confirm it is a CMS."
+  },
+  {
+   "first_why": "Obscure; can't identify the product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Possibly a gambling-site platform; cannot confirm it is a CMS."
   }
  ],
  "Maakum": [
@@ -3554,6 +3642,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Mintlify (Mintlify is a documentation platform (docs hosting/generator), listed by w3techs, but scope puts documentation generators out; though knowledge-base publishers like GitBook are listed as sub-kind, so borderline. Real product, hosted docs builder with web editor; accept as knowledge-base publisher.)",
    "verdict": "accept",
    "when": "2026-12-23 03:40 UTC",
+   "why": "Hosted documentation publishing platform; W3Techs lists it as a CMS."
+  },
+  {
+   "first_why": "Docs platform; fits documentation publishers sub-kind but not clearly a CMS.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
    "why": "Hosted documentation publishing platform; W3Techs lists it as a CMS."
   }
  ],
@@ -4211,6 +4309,18 @@
    "why": "Pico is a flat-file CMS."
   }
  ],
+ "Pika": [
+  {
+   "first_why": "Pika (pika.page) is a small site/link page builder; obscure, can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Pika (pika.page) is a hosted blogging platform and simple website builder."
+  }
+ ],
  "Pinegrow": [
   {
    "first_why": "Pinegrow is a visual web editor; CMS/builder status borderline.",
@@ -4591,6 +4701,16 @@
    "verdict": "accept",
    "when": "2026-12-23 03:40 UTC",
    "why": "ReadMe (readme.com) is a hosted developer documentation publisher, an in-scope sub-kind."
+  },
+  {
+   "first_why": "ReadMe (readme.com) is a docs platform; evidence is only a namesake README article.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "ReadMe (readme.com) is a hosted developer documentation publisher, an in-scope sub-kind."
   }
  ],
  "Ready Pro": [
@@ -4860,6 +4980,18 @@
    "why": "SeeCMS is a real CMS."
   }
  ],
+ "Sellfy": [
+  {
+   "first_why": "Sellfy is an e-commerce store builder for digital products; borderline content management.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Hosted e-commerce storefront builder for creators; fits the e-commerce platform sub-kind."
+  }
+ ],
  "Selly": [
   {
    "outcome": "accepted",
@@ -4906,6 +5038,16 @@
    "run": "precision check 9/10; flagged (stayed in the Inbox): Mintlify (Mintlify is a documentation platform (docs hosting/generator), listed by w3techs, but scope puts documentation generators out; though knowledge-base publishers like GitBook are listed as sub-kind, so borderline. Real product, hosted docs builder with web editor; accept as knowledge-base publisher.)",
    "verdict": "unsure",
    "when": "2026-12-23 03:40 UTC",
+   "why": "Only mentioned on a talk page; cannot verify the product."
+  },
+  {
+   "first_why": "Shaoshiva is a Java CMS mentioned only on a talk page; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:33 UTC",
    "why": "Only mentioned on a talk page; cannot verify the product."
   }
  ],
@@ -5513,6 +5655,15 @@
    "why": "SupeSite is a Comsenz content portal CMS."
   }
  ],
+ "Super": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Super.so is a real Notion-based website builder."
+  }
+ ],
  "Superdesk": [
   {
    "outcome": "accepted",
@@ -5798,6 +5949,15 @@
    "why": "Russian commercial CMS, listed by W3Techs."
   }
  ],
+ "Twill": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Twill is a real open-source Laravel CMS toolkit by Area 17."
+  }
+ ],
  "Tymbrel": [
   {
    "first_why": "Obscure; not confirmed.",
@@ -5826,6 +5986,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:40 UTC",
    "why": "No-code website builder."
+  }
+ ],
+ "Typemill": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Typemill is a real flat-file CMS for Markdown."
   }
  ],
  "Typesetter CMS": [

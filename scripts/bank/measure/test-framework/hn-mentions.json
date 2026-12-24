@@ -1,18 +1,42 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "API Sanity Checker": [
+   "api-sanity-checker",
+   1
+  ],
+  "ASTUce": [
+   "astuce",
+   2
+  ],
   "ATF": [
    "automated testing framework",
    4
+  ],
+  "AVA": [
+   "avajs",
+   1
+  ],
+  "Arquillian": [
+   "arquillian",
+   2
   ],
   "Bats": [
    "bats-core",
    2
   ],
+  "Behat": [
+   "behat",
+   4
+  ],
   "Boost.Test": [
    "boost.test",
    2
+  ],
+  "CLUnit": [
+   "clunit",
+   1
   ],
   "CUnit": [
    "cunit",
@@ -21,6 +45,26 @@
   "Catch2": [
    "catch2",
    8
+  ],
+  "Ceedling": [
+   "ceedling",
+   3
+  ],
+  "Cgreen": [
+   "cgreen",
+   3
+  ],
+  "CodeceptJS": [
+   "codeceptjs",
+   1
+  ],
+  "Codeception": [
+   "codeception",
+   1
+  ],
+  "CppUnit": [
+   "cppunit",
+   3
   ],
   "Cypress": [
    "cypress.io",
@@ -34,6 +78,26 @@
    "exunit",
    8
   ],
+  "FCTX": [
+   "fctx",
+   1
+  ],
+  "FitNesse": [
+   "fitnesse",
+   8
+  ],
+  "FiveAM": [
+   "fiveam",
+   1
+  ],
+  "Fluint": [
+   "fluint",
+   1
+  ],
+  "FsCheck": [
+   "fscheck",
+   3
+  ],
   "Go testing": [
    "go testing",
    17
@@ -42,13 +106,45 @@
    "junit",
    113
   ],
+  "JavaTest harness": [
+   "javatest",
+   1
+  ],
+  "KUTTL": [
+   "kuttl",
+   1
+  ],
   "KUnit": [
    "kunit",
    1
   ],
+  "Kahlan": [
+   "kahlan",
+   1
+  ],
+  "Karate": [
+   "karate dsl",
+   1
+  ],
+  "Karma": [
+   "testacular",
+   3
+  ],
+  "Katalon Studio": [
+   "katalon",
+   4
+  ],
+  "Kotest": [
+   "kotest",
+   5
+  ],
   "Kyua": [
    "kyua",
    1
+  ],
+  "LLVM lit": [
+   "llvm lit",
+   3
   ],
   "LeanCheck": [
    "leancheck",
@@ -66,6 +162,10 @@
    "minitest",
    21
   ],
+  "MyTAP": [
+   "mytap",
+   1
+  ],
   "NUnit": [
    "nunit",
    16
@@ -73,6 +173,10 @@
   "Nightwatch.js": [
    "nightwatch",
    20
+  ],
+  "PHPSpec": [
+   "phpspec",
+   1
   ],
   "PHPUnit": [
    "phpunit",
@@ -90,9 +194,21 @@
    "rspec",
    81
   ],
+  "RackUnit": [
+   "rackunit",
+   2
+  ],
   "Robot Framework": [
    "robot framework",
    17
+  ],
+  "SUnit": [
+   "sunit",
+   2
+  ],
+  "ScalaCheck": [
+   "scalacheck",
+   4
   ],
   "ScalaTest": [
    "scalatest",
@@ -102,49 +218,169 @@
    "shellspec",
    5
   ],
+  "Shoulda": [
+   "shoulda",
+   100
+  ],
+  "Simulink Test": [
+   "simulink test",
+   1
+  ],
   "SmallCheck": [
    "smallcheck",
+   1
+  ],
+  "SoapUI": [
+   "soapui",
+   8
+  ],
+  "Spec Explorer": [
+   "spec explorer",
    1
   ],
   "SpecFlow": [
    "specflow",
    5
   ],
+  "Swift Testing": [
+   "swift-testing",
+   15
+  ],
+  "Terratest": [
+   "terratest",
+   2
+  ],
+  "Test Kitchen": [
+   "test kitchen",
+   33
+  ],
+  "TestApe": [
+   "testape",
+   1
+  ],
+  "TestCafe": [
+   "testcafe",
+   3
+  ],
+  "TestComplete": [
+   "testcomplete",
+   1
+  ],
   "TestNG": [
    "testng",
    7
+  ],
+  "TestStand": [
+   "teststand",
+   2
+  ],
+  "Testim": [
+   "testim",
+   3
+  ],
+  "Testinfra": [
+   "testinfra",
+   2
+  ],
+  "UI Automator": [
+   "uiautomator",
+   9
+  ],
+  "UVM": [
+   "universal verification methodology",
+   2
   ],
   "Vitest": [
    "vitest",
    225
   ],
+  "WebdriverIO": [
+   "webdriverio",
+   10
+  ],
+  "XCTest": [
+   "xctest",
+   11
+  ],
+  "cargo-nextest": [
+   "nextest",
+   31
+  ],
+  "clojure.test": [
+   "clojure.test",
+   1
+  ],
+  "cocotb": [
+   "cocotb",
+   12
+  ],
   "doctest": [
    "doctest",
    28
+  ],
+  "elk-test": [
+   "elk-test",
+   1
   ],
   "fast-check": [
    "fast-check",
    22
   ],
+  "go test": [
+   "golang testing",
+   2
+  ],
+  "gocheck": [
+   "go-check",
+   471
+  ],
   "googletest": [
    "gtest",
    20
   ],
+  "jqwik": [
+   "jqwik",
+   53
+  ],
   "kselftest": [
    "kselftest",
+   1
+  ],
+  "kvm-unit-tests": [
+   "kvm-unit-tests",
    1
   ],
   "nose": [
    "nose2",
    1
   ],
+  "nose2": [
+   "nose2",
+   1
+  ],
+  "pgTAP": [
+   "pgtap",
+   12
+  ],
   "pytest": [
    "pytest",
    381
   ],
+  "rstest": [
+   "rstest",
+   4
+  ],
   "shunit2": [
    "shunit2",
    1
+  ],
+  "specs2": [
+   "specs2",
+   1
+  ],
+  "tSQLt": [
+   "tsqlt",
+   2
   ],
   "tcltest": [
    "tcltest",
@@ -157,6 +393,10 @@
   "xUnit": [
    "xunit",
    25
+  ],
+  "xfstests": [
+   "xfstests",
+   2
   ]
  },
  "since": "2024-12-01"

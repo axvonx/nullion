@@ -556,5 +556,479 @@
    "ie join",
    "inequality"
   ]
+ ],
+ "PANDA": [
+  [
+   "panda",
+   "submodular"
+  ]
+ ],
+ "TwigStack": [
+  [
+   "twigstack",
+   null
+  ]
+ ],
+ "Partition-wise join": [
+  [
+   "partition-wise join",
+   null
+  ],
+  [
+   "partitionwise join",
+   null
+  ]
+ ],
+ "Plane-sweep join": [
+  [
+   "plane-sweep join",
+   null
+  ],
+  [
+   "plane sweep join",
+   null
+  ],
+  [
+   "plane-sweep",
+   "spatial"
+  ]
+ ],
+ "TOUCH": [
+  [
+   "touch",
+   "spatial"
+  ]
+ ],
+ "Timeline join": [
+  [
+   "timeline join",
+   "interval"
+  ],
+  [
+   "timeline index",
+   "join"
+  ]
+ ],
+ "Endpoint-Based Interval Join (EBI)": [
+  [
+   "endpoint-based interval join",
+   null
+  ],
+  [
+   "ebi join",
+   "interval"
+  ]
+ ],
+ "Stack-Tree-Anc": [
+  [
+   "stack-tree-anc",
+   null
+  ],
+  [
+   "stacktreeanc",
+   null
+  ]
+ ],
+ "Lazy Endpoint-Based Interval Join": [
+  [
+   "lazy endpoint-based interval join",
+   null
+  ],
+  [
+   "lazy ebi",
+   "interval"
+  ]
+ ],
+ "MPMGJN": [
+  [
+   "mpmgjn",
+   null
+  ]
+ ],
+ "ScaleJoin": [
+  [
+   "scalejoin",
+   null
+  ]
+ ],
+ "SplitJoin": [
+  [
+   "splitjoin",
+   "stream"
+  ]
+ ],
+ "Colocated join": [
+  [
+   "colocated join",
+   null
+  ],
+  [
+   "colocate join",
+   null
+  ],
+  [
+   "co-located join",
+   null
+  ]
+ ],
+ "Ed-Join": [
+  [
+   "ed-join",
+   null
+  ],
+  [
+   "edjoin",
+   "edit"
+  ]
+ ],
+ "PartEnum": [
+  [
+   "partenum",
+   null
+  ]
+ ],
+ "Forward scan join": [
+  [
+   "forward scan join",
+   null
+  ],
+  [
+   "fs-join",
+   "interval"
+  ]
+ ],
+ "BiGJoin": [
+  [
+   "bigjoin",
+   "dataflow"
+  ],
+  [
+   "bigjoin",
+   "worst-case"
+  ]
+ ],
+ "MPJoin": [
+  [
+   "mpjoin",
+   "similarity"
+  ]
+ ],
+ "Minesweeper": [
+  [
+   "minesweeper",
+   "join"
+  ]
+ ],
+ "Cached Leapfrog Triejoin": [
+  [
+   "cached leapfrog triejoin",
+   null
+  ],
+  [
+   "clftj",
+   null
+  ]
+ ],
+ "Size Separation Spatial Join": [
+  [
+   "size separation spatial join",
+   null
+  ],
+  [
+   "s3j",
+   "spatial"
+  ]
+ ],
+ "Concise hash table join": [
+  [
+   "concise hash table",
+   "join"
+  ],
+  [
+   "chtj",
+   "join"
+  ]
+ ],
+ "Pass-Join": [
+  [
+   "pass-join",
+   null
+  ],
+  [
+   "passjoin",
+   "similarity"
+  ]
+ ],
+ "PPJoin+": [
+  [
+   "ppjoin+",
+   null
+  ]
+ ],
+ "Tetris": [
+  [
+   "tetris",
+   "join"
+  ]
+ ],
+ "Quickjoin": [
+  [
+   "quickjoin",
+   "similarity"
+  ]
+ ],
+ "Overlap interval partition join": [
+  [
+   "overlap interval partition join",
+   null
+  ],
+  [
+   "oip join",
+   null
+  ]
+ ],
+ "Slot index spatial join": [
+  [
+   "slot index spatial join",
+   null
+  ]
+ ],
+ "AllPairs": [
+  [
+   "allpairs",
+   "similarity"
+  ],
+  [
+   "all-pairs",
+   "similarity"
+  ]
+ ],
+ "Handshake join": [
+  [
+   "handshake join",
+   null
+  ]
+ ],
+ "Staircase join": [
+  [
+   "staircase join",
+   null
+  ]
+ ],
+ "Rank join": [
+  [
+   "rank join",
+   "top-k"
+  ],
+  [
+   "rank-join",
+   "top-k"
+  ]
+ ],
+ "Scalable Sweeping-Based Spatial Join": [
+  [
+   "scalable sweeping-based spatial join",
+   null
+  ],
+  [
+   "sssj",
+   "spatial"
+  ]
+ ],
+ "exclusion merge join": [
+  [
+   "exclusion merge join",
+   null
+  ],
+  [
+   "exclusion join",
+   "merge"
+  ]
+ ],
+ "Parallel hash join": [
+  [
+   "parallel hash join",
+   null
+  ]
+ ],
+ "Hash trie join": [
+  [
+   "hash trie join",
+   null
+  ]
+ ],
+ "PPJoin": [
+  [
+   "ppjoin",
+   null
+  ]
+ ],
+ "Invisible join": [
+  [
+   "invisible join",
+   null
+  ]
+ ],
+ "Partial merge join": [
+  [
+   "partial merge join",
+   null
+  ]
+ ],
+ "Rate-based progressive join": [
+  [
+   "rate-based progressive join",
+   null
+  ],
+  [
+   "rpj",
+   "progressive"
+  ]
+ ],
+ "Early hash join": [
+  [
+   "early hash join",
+   null
+  ]
+ ],
+ "Hash teams": [
+  [
+   "hash teams",
+   "join"
+  ]
+ ],
+ "Trie-Join": [
+  [
+   "trie-join",
+   "edit"
+  ],
+  [
+   "triejoin",
+   "similarity"
+  ]
+ ],
+ "Cyclo-Join": [
+  [
+   "cyclo-join",
+   null
+  ],
+  [
+   "cyclojoin",
+   null
+  ]
+ ],
+ "Disjoint Interval Partitioning (DIP) join": [
+  [
+   "disjoint interval partitioning",
+   null
+  ],
+  [
+   "dip join",
+   "interval"
+  ]
+ ],
+ "hybrid join": [
+  [
+   "hybrid hash join",
+   null
+  ],
+  [
+   "hybrid join",
+   "database"
+  ]
+ ],
+ "R-tree join": [
+  [
+   "r-tree join",
+   null
+  ],
+  [
+   "rtree join",
+   "spatial"
+  ]
+ ],
+ "CellJoin": [
+  [
+   "celljoin",
+   null
+  ]
+ ],
+ "PRPD": [
+  [
+   "prpd",
+   "join"
+  ],
+  [
+   "partial redistribution and partial duplication",
+   null
+  ]
+ ],
+ "PathStack": [
+  [
+   "pathstack",
+   null
+  ]
+ ],
+ "diag-join": [
+  [
+   "diag-join",
+   null
+  ],
+  [
+   "diagjoin",
+   "join"
+  ]
+ ],
+ "Jive join": [
+  [
+   "jive join",
+   null
+  ]
+ ],
+ "MESHJOIN": [
+  [
+   "meshjoin",
+   null
+  ]
+ ],
+ "Seeded tree join": [
+  [
+   "seeded tree join",
+   null
+  ],
+  [
+   "seeded tree",
+   "spatial"
+  ]
+ ],
+ "Stack-Tree join": [
+  [
+   "stack-tree join",
+   null
+  ],
+  [
+   "stacktree join",
+   "xml"
+  ]
+ ],
+ "TreeTracker join": [
+  [
+   "treetracker join",
+   null
+  ],
+  [
+   "tree-tracker join",
+   null
+  ],
+  [
+   "treetracker",
+   "join"
+  ]
+ ],
+ "Flow-Join": [
+  [
+   "flow-join",
+   null
+  ]
  ]
 }

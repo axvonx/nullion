@@ -1,26 +1,266 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "API Gateway": [
+   "api gateway",
+   360
+  ],
+  "Backend for Frontends": [
+   "backend for frontend",
+   37
+  ],
+  "Broker": [
+   "broker pattern",
+   2
+  ],
   "CQRS": [
    "cqrs",
    148
+  ],
+  "Cache-Aside": [
+   "cache-aside",
+   2
   ],
   "Clean architecture": [
    "clean architecture",
    200
   ],
+  "Client-side discovery": [
+   "client-side discovery",
+   1
+  ],
+  "Competing Consumers": [
+   "competing consumers",
+   1
+  ],
+  "Component-based architecture": [
+   "component-based architecture",
+   15
+  ],
+  "Data fabric": [
+   "data fabric",
+   13
+  ],
+  "Data lakehouse": [
+   "data lakehouse",
+   44
+  ],
+  "Database per Service": [
+   "database-per-service",
+   2
+  ],
+  "Database-centric architecture": [
+   "database-centric architecture",
+   1
+  ],
+  "Dataflow architecture": [
+   "dataflow architecture",
+   9
+  ],
+  "Domain inventory": [
+   "domain inventory",
+   1
+  ],
+  "Exokernel": [
+   "exokernel",
+   22
+  ],
+  "Federated Identity": [
+   "federated identity",
+   30
+  ],
+  "Federated architecture": [
+   "federated architecture",
+   1
+  ],
   "Flux": [
    "flux architecture",
    11
+  ],
+  "Front controller": [
+   "front controller",
+   3
+  ],
+  "Functional core, imperative shell": [
+   "functional core, imperative shell",
+   69
+  ],
+  "Gateway Routing": [
+   "gateway routing",
+   4
+  ],
+  "Geode": [
+   "apache geode",
+   1
+  ],
+  "Group chat orchestration": [
+   "group chat orchestration",
+   1
+  ],
+  "Hub-and-spoke architecture": [
+   "hub-and-spoke architecture",
+   4
+  ],
+  "Hybrid kernel": [
+   "hybrid kernel",
+   18
+  ],
+  "Hybrid transactional/analytical processing": [
+   "htap",
+   47
+  ],
+  "Islands architecture": [
+   "islands architecture",
+   16
+  ],
+  "JAMstack": [
+   "jamstack",
+   30
   ],
   "MVC": [
    "model-view-controller",
    18
   ],
+  "Medallion architecture": [
+   "medallion architecture",
+   11
+  ],
+  "Message broker": [
+   "message broker",
+   73
+  ],
+  "Monolithic kernel": [
+   "monolithic kernel",
+   89
+  ],
+  "Multikernel": [
+   "multikernel",
+   19
+  ],
+  "Naked Objects": [
+   "naked objects",
+   2
+  ],
+  "Nanokernel": [
+   "nanokernel",
+   7
+  ],
+  "Orchestrator-workers": [
+   "orchestrator-worker",
+   8
+  ],
+  "Polyglot persistence": [
+   "polyglot persistence",
+   1
+  ],
+  "Primary-backup": [
+   "primary-backup",
+   10
+  ],
+  "Primary-replica": [
+   "primary-secondary",
+   100
+  ],
   "REST": [
    "representational state transfer",
    13
+  ],
+  "Reactive architecture": [
+   "reactive architecture",
+   4
+  ],
+  "Repository architecture": [
+   "repository architecture",
+   2
+  ],
+  "Resource-oriented architecture": [
+   "resource-oriented architecture",
+   1
+  ],
+  "Retrieval-augmented generation": [
+   "retrieval-augmented generation",
+   275
+  ],
+  "Saga": [
+   "saga pattern",
+   10
+  ],
+  "Separation kernel": [
+   "separation kernel",
+   6
+  ],
+  "Serverless deployment": [
+   "serverless deployment",
+   11
+  ],
+  "Service layer": [
+   "service layer",
+   83
+  ],
+  "Service mesh": [
+   "service mesh",
+   106
+  ],
+  "Sharding": [
+   "sharding",
+   596
+  ],
+  "Shared database": [
+   "integration database",
+   5
+  ],
+  "Shared-everything architecture": [
+   "shared-everything architecture",
+   2
+  ],
+  "Sidecar": [
+   "sidecar pattern",
+   5
+  ],
+  "Sidecar proxy": [
+   "sidecar proxy",
+   7
+  ],
+  "Single-page application": [
+   "single-page application",
+   64
+  ],
+  "Software bus": [
+   "software bus",
+   2
+  ],
+  "State machine replication": [
+   "state machine replication",
+   8
+  ],
+  "Static Content Hosting": [
+   "static content hosting",
+   2
+  ],
+  "Subsumption architecture": [
+   "subsumption architecture",
+   8
+  ],
+  "System prevalence": [
+   "prevayler",
+   2
+  ],
+  "Transactional inbox and outbox": [
+   "inbox and outbox",
+   7
+  ],
+  "Transactional outbox": [
+   "outbox pattern",
+   41
+  ],
+  "Unidirectional data flow": [
+   "unidirectional data flow",
+   20
+  ],
+  "Unikernel": [
+   "unikernel",
+   120
   ],
   "actor model": [
    "actor model",

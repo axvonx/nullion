@@ -249,6 +249,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/timekeeping-bug.md: 11.
 - Left for you in the Inbox: 13 (13 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-24 18:07 UTC (Sonnet; its 10 unsure to Opus, which answered 8; precision check 9/10; flagged (stayed in the Inbox): Domain/OS 1997 date bug (Not sure it exists as a named bug; Apollo Domain/OS 'year 1997' clock overflow is not something I can confirm. Memory-only evidence.))
+
+- Accepted into their suggested tiers as (auto), no source names them (26): Android 4.2 missing December bug, Boeing 787 51-day bug, Crucial M4 5184-hour bug, EA Sports WRC leap day bug, Motorola Oncore leap second bug, Theatrhythm Final Bar Line leap day bug, TomTom leap year bug, Unix billennium, 2004 Los Angeles air traffic control shutdown, 2016 GPS 13-microsecond error, GPS week rollover (2038), AMD EPYC Rome 1044-day bug, DATE75, Deep Impact spacecraft time overflow, Honda clock bug, Japanese era change problem, Linux 497-day jiffies wraparound, OpenVMS 10,000-day bug, Patriot missile failure, Year 2020 problem, Year 2040 problem, Year 2079 problem, Year 292,277,026,596 problem, gpsd October 2021 rollover bug, iOS 6 Do Not Disturb bug, iPhone New Year alarm bug.
+- Folded into an existing answer as an alias (2): Garmin GPS week rollover -> GPS week number rollover, iPhone 5 GPS rollover bug -> GPS week number rollover.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (1): Windows 95 49.7-day bug -> Windows NT 49.7-day rollover.
+- Rejected to design/inbox-rejected/timekeeping-bug.md: 3.
+- Left for you in the Inbox: 11 (10 unsure, 1 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 11/12 sampled answers are members (92%); 9/12 also have an acceptable tier. Not members: NTP era rollover (Duplicate of the NTP era rollover 2036 entry. It names the same family with the year dropped, so it is a variant of an existing answer.).

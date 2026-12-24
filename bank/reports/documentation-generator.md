@@ -242,3 +242,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/documentation-generator.md: 1.
 - Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:49 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): AutoDuck, Document! X, PlDoc, Puppet Strings, SourceDocs, Zensical, postgresql_autodoc, raml2html, tbls.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/documentation-generator.md: 2.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

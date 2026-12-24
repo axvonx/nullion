@@ -1,10 +1,14 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Amdahl's law": [
    "amdahls law",
    205
+  ],
+  "Boy Scout Rule": [
+   "boy scout rule",
+   11
   ],
   "Brooks's law": [
    "brooks' law",
@@ -34,6 +38,10 @@
    "conways law",
    215
   ],
+  "Crash-only software": [
+   "crash-only software",
+   5
+  ],
   "DRY": [
    "don't repeat yourself",
    64
@@ -46,6 +54,22 @@
    "dependency inversion",
    27
   ],
+  "Design by contract": [
+   "design by contract",
+   54
+  ],
+  "Do One Thing and Do It Well": [
+   "do one thing well",
+   128
+  ],
+  "Do The Simplest Thing That Could Possibly Work": [
+   "simplest thing that could possibly work",
+   38
+  ],
+  "Doherty Threshold": [
+   "doherty threshold",
+   7
+  ],
   "Economy of mechanism": [
    "economy of mechanism",
    1
@@ -54,9 +78,25 @@
    "end-to-end principle",
    28
   ],
+  "Fate-sharing": [
+   "fate-sharing",
+   1
+  ],
+  "Favor composition over inheritance": [
+   "composition over inheritance",
+   68
+  ],
+  "Fitts's Law": [
+   "fitts' law",
+   68
+  ],
   "Form follows function": [
    "form follows function",
    45
+  ],
+  "Fundamental theorem of software engineering": [
+   "fundamental theorem of software engineering",
+   5
   ],
   "Gall's law": [
    "galls law",
@@ -70,9 +110,21 @@
    "gustafsons law",
    4
   ],
+  "Handle text streams": [
+   "handle text streams",
+   12
+  ],
+  "High cohesion": [
+   "high cohesion",
+   28
+  ],
   "Hollywood principle": [
    "don't call us, we'll call you",
    9
+  ],
+  "Horton principle": [
+   "horton principle",
+   2
   ],
   "Hyrum's law": [
    "hyrums law",
@@ -94,6 +146,10 @@
    "kerckhoffs principle",
    16
   ],
+  "Kernighan's Law": [
+   "kernighans law",
+   29
+  ],
   "Law of Demeter": [
    "law of demeter",
    2
@@ -102,13 +158,49 @@
    "law of leaky abstractions",
    25
   ],
+  "Lehman's laws of software evolution": [
+   "laws of software evolution",
+   7
+  ],
+  "Let it crash": [
+   "let-it-crash",
+   107
+  ],
   "Liskov substitution principle": [
    "liskov substitution",
    36
   ],
+  "Local-first software": [
+   "local-first",
+   2447
+  ],
+  "Locality of behaviour": [
+   "locality of behavior",
+   29
+  ],
+  "Low Coupling": [
+   "loose coupling",
+   56
+  ],
+  "Make illegal states unrepresentable": [
+   "make invalid states unrepresentable",
+   49
+  ],
+  "Make it work, make it right, make it fast": [
+   "make it work, make it right, make it fast",
+   19
+  ],
+  "Mooers's law": [
+   "mooers's law",
+   2
+  ],
   "Occam's razor": [
    "occams razor",
    734
+  ],
+  "Offensive programming": [
+   "offensive programming",
+   7
   ],
   "Orthogonality": [
    "orthogonality principle",
@@ -117,6 +209,10 @@
   "PACELC": [
    "pacelc",
    6
+  ],
+  "Parse, don't validate": [
+   "parse, don't validate",
+   131
   ],
   "Postel's law": [
    "postel's law",
@@ -134,21 +230,53 @@
    "locality of reference",
    18
   ],
+  "Privacy by default": [
+   "privacy by default",
+   54
+  ],
   "Privacy by design": [
    "privacy by design",
    63
+  ],
+  "Privilege separation": [
+   "privilege separation",
+   48
+  ],
+  "Program to an interface": [
+   "programming to an interface",
+   2
   ],
   "Progressive enhancement": [
    "progressive enhancement",
    194
   ],
+  "Recognition rather than recall": [
+   "recognition over recall",
+   1
+  ],
   "Rule of least power": [
    "principle of least power",
    11
   ],
+  "Rule of silence": [
+   "rule of silence",
+   1
+  ],
   "SOLID": [
    "solid principles",
    57
+  ],
+  "Secure by default": [
+   "secure-by-default",
+   180
+  ],
+  "Secure by design": [
+   "secure-by-design",
+   91
+  ],
+  "Separation of Privilege": [
+   "separation of privilege",
+   1
   ],
   "Separation of concerns": [
    "separation of concerns",
@@ -165,6 +293,10 @@
   "Separation of policy and mechanism": [
    "separation of policy and mechanism",
    1
+  ],
+  "Service autonomy principle": [
+   "service autonomy",
+   2
   ],
   "Shannon's maxim": [
    "shannons maxim",
@@ -186,6 +318,10 @@
    "teslers law",
    8
   ],
+  "The Zen of Python": [
+   "zen of python",
+   79
+  ],
   "Twelve-Factor App methodology": [
    "12-factor app",
    16
@@ -202,9 +338,17 @@
    "yagni",
    264
   ],
+  "Zero trust": [
+   "zero-trust",
+   872
+  ],
   "Zero, one, infinity rule": [
    "zero-one-infinity",
    11
+  ],
+  "Zero-overhead principle": [
+   "zero-overhead principle",
+   4
   ],
   "defence in depth": [
    "defense in depth",

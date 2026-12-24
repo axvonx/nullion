@@ -1,10 +1,22 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "1-Wire": [
    "1-wire",
    25
+  ],
+  "AC'97": [
+   "ac97",
+   22
+  ],
+  "ACCESS.bus": [
+   "access.bus",
+   7
+  ],
+  "ADAT Lightpipe": [
+   "adat lightpipe",
+   2
   ],
   "ADB": [
    "apple desktop bus",
@@ -18,25 +30,85 @@
    "advanced microcontroller bus architecture",
    1
   ],
+  "ARINC 429": [
+   "arinc 429",
+   5
+  ],
+  "ARINC 629": [
+   "arinc 629",
+   1
+  ],
+  "AS-Interface": [
+   "as-interface",
+   41
+  ],
   "ATA": [
    "parallel ata",
    7
+  ],
+  "ATA over Ethernet": [
+   "ata over ethernet",
+   2
+  ],
+  "ATAPI": [
+   "atapi",
+   17
   ],
   "AXI": [
    "amba axi",
    2
   ],
+  "Atari SIO": [
+   "atari sio",
+   3
+  ],
+  "Attachment Unit Interface (AUI)": [
+   "attachment unit interface",
+   1
+  ],
+  "BiSS interface": [
+   "biss-c",
+   1
+  ],
+  "Bus and Tag": [
+   "bus-and-tag",
+   1
+  ],
+  "CAMAC": [
+   "camac",
+   1
+  ],
   "CAN bus": [
    "can bus",
    164
+  ],
+  "CC-Link": [
+   "cc-link",
+   2
   ],
   "CEC": [
    "hdmi-cec",
    136
   ],
+  "CNVi": [
+   "cnvi",
+   2
+  ],
+  "CRUVI FPGA card": [
+   "cruvi",
+   1
+  ],
   "CXL": [
    "compute express link",
    3
+  ],
+  "Camera Link": [
+   "cameralink",
+   1
+  ],
+  "Camera Serial Interface (CSI)": [
+   "mipi csi",
+   14
   ],
   "CardBus": [
    "cardbus",
@@ -46,6 +118,30 @@
    "centronics",
    18
   ],
+  "Commodore Serial Bus": [
+   "commodore serial bus",
+   2
+  ],
+  "CoreConnect": [
+   "coreconnect",
+   1
+  ],
+  "DVI": [
+   "dvi-d",
+   15
+  ],
+  "DeviceNet": [
+   "devicenet",
+   1
+  ],
+  "Display Data Channel": [
+   "display data channel",
+   2
+  ],
+  "Display Serial Interface": [
+   "mipi dsi",
+   11
+  ],
   "DisplayPort": [
    "displayport",
    447
@@ -54,13 +150,57 @@
    "eisa",
    26
   ],
+  "ESDI": [
+   "esdi",
+   9
+  ],
+  "EtherCAT": [
+   "ethercat",
+   10
+  ],
+  "ExpEther": [
+   "expether",
+   3
+  ],
+  "ExpressCard": [
+   "expresscard",
+   11
+  ],
+  "External PCI Express": [
+   "external pcie",
+   18
+  ],
+  "FMC": [
+   "fpga mezzanine card",
+   1
+  ],
+  "Fibre Channel": [
+   "fibre channel",
+   21
+  ],
   "FireWire": [
    "firewire",
    189
   ],
+  "Fireplane": [
+   "fireplane",
+   1
+  ],
+  "FlexRay": [
+   "flexray",
+   5
+  ],
+  "Front-side bus": [
+   "front-side bus",
+   15
+  ],
   "GPIB": [
    "gpib",
    33
+  ],
+  "Game port": [
+   "game port",
+   23
   ],
   "HD Audio": [
    "high definition audio",
@@ -70,9 +210,29 @@
    "hdmi",
    2068
   ],
+  "HIPPI": [
+   "hippi",
+   3
+  ],
+  "HP Precision Bus": [
+   "hp-pb",
+   1
+  ],
+  "HiSLIP": [
+   "hislip",
+   1
+  ],
   "HyperTransport": [
    "hypertransport",
    12
+  ],
+  "IEEE 1355": [
+   "ieee 1355",
+   1
+  ],
+  "IO-Link": [
+   "io-link",
+   13
   ],
   "IPMB": [
    "ipmb",
@@ -82,9 +242,33 @@
    "isa bus",
    34
   ],
+  "ISO 11992": [
+   "iso 11992",
+   1
+  ],
   "InfiniBand": [
    "infiniband",
    162
+  ],
+  "Infinity Fabric": [
+   "infinity fabric",
+   24
+  ],
+  "Intel High Definition Audio": [
+   "intel hd audio",
+   2
+  ],
+  "Intel QuickPath Interconnect": [
+   "quickpath",
+   2
+  ],
+  "IrDA": [
+   "irda",
+   28
+  ],
+  "JTAG": [
+   "jtag",
+   172
   ],
   "LPC": [
    "low pin count",
@@ -94,9 +278,37 @@
    "lightning connector",
    65
   ],
+  "Local Interconnect Network": [
+   "lin bus",
+   4
+  ],
+  "Low Pin Count (LPC)": [
+   "low pin count",
+   2
+  ],
+  "M.2": [
+   "ngff",
+   3
+  ],
+  "MASSBUS": [
+   "massbus",
+   1
+  ],
+  "MBus": [
+   "meter-bus",
+   1
+  ],
   "MDIO": [
    "mdio",
    3
+  ],
+  "MIDI": [
+   "midi",
+   1209
+  ],
+  "MIL-STD-1553": [
+   "mil-std-1553",
+   2
   ],
   "MIPI": [
    "mipi",
@@ -118,9 +330,37 @@
    "microchannel",
    16
   ],
+  "Micro Channel Architecture (MCA)": [
+   "microchannel",
+   16
+  ],
+  "MicroTCA": [
+   "microtca",
+   1
+  ],
+  "Modbus": [
+   "modbus",
+   64
+  ],
   "Multibus": [
    "multibus",
    5
+  ],
+  "NMEA 2000": [
+   "nmea2000",
+   2
+  ],
+  "NUMAlink": [
+   "numalink",
+   3
+  ],
+  "NVLink": [
+   "nvlink",
+   244
+  ],
+  "NVM Express": [
+   "nvme",
+   1709
   ],
   "NVMe": [
    "nvme",
@@ -130,9 +370,17 @@
    "nubus",
    22
   ],
+  "PC/104": [
+   "pc104",
+   3
+  ],
   "PCI": [
    "peripheral component interconnect",
    2
+  ],
+  "PCI-X": [
+   "pci-x",
+   8
   ],
   "PCIe": [
    "pcie",
@@ -146,21 +394,81 @@
    "pmbus",
    2
   ],
+  "PROFIBUS": [
+   "profibus",
+   2
+  ],
   "PS/2": [
    "ps/2 port",
    10
+  ],
+  "Parallel SCSI": [
+   "parallel scsi",
+   5
+  ],
+  "Parallel port": [
+   "parallel port",
+   114
+  ],
+  "Pmod interface": [
+   "pmod",
+   6
+  ],
+  "PoweredUSB": [
+   "powered usb",
+   33
+  ],
+  "RDRAM": [
+   "rdram",
+   22
+  ],
+  "RGMII": [
+   "rgmii",
+   18
+  ],
+  "RMII": [
+   "rmii",
+   7
   ],
   "RS-232": [
    "rs232",
    101
   ],
+  "RS-422": [
+   "rs-422",
+   7
+  ],
+  "RS-423": [
+   "rs423",
+   3
+  ],
   "RS-485": [
    "rs485",
    37
   ],
+  "Reflective Memory (RFM2)": [
+   "reflective memory",
+   3
+  ],
+  "S-100 bus": [
+   "s-100 bus",
+   20
+  ],
+  "S/PDIF": [
+   "spdif",
+   30
+  ],
+  "SAE J1939": [
+   "j1939",
+   9
+  ],
   "SATA": [
    "sata",
    687
+  ],
+  "SATA Express": [
+   "sata express",
+   1
   ],
   "SCSI": [
    "scsi",
@@ -182,25 +490,105 @@
    "spmi",
    1
   ],
+  "SS-50 Bus": [
+   "ss-50",
+   3
+  ],
+  "ST-506": [
+   "st-506",
+   8
+  ],
+  "ST-506/ST-412": [
+   "st-506",
+   8
+  ],
+  "STD Bus": [
+   "std bus",
+   2
+  ],
+  "ServerNet": [
+   "servernet",
+   1
+  ],
+  "Shugart bus": [
+   "shugart bus",
+   1
+  ],
   "SoundWire": [
    "soundwire",
+   4
+  ],
+  "SpaceWire": [
+   "spacewire",
+   3
+  ],
+  "Synchronous Serial Interface": [
+   "synchronous serial interface",
+   1
+  ],
+  "TOSLINK": [
+   "toslink",
+   59
+  ],
+  "TURBOchannel": [
+   "turbochannel",
    4
   ],
   "Thunderbolt": [
    "thunderbolt 4",
    98
   ],
+  "TileLink": [
+   "tilelink",
+   3
+  ],
+  "U.2": [
+   "sff-8639",
+   1
+  ],
+  "U.3": [
+   "sff-ta-1001",
+   1
+  ],
+  "UALink": [
+   "ualink",
+   16
+  ],
   "UART": [
    "uart",
    368
+  ],
+  "UCIe": [
+   "ucie",
+   4
   ],
   "USB": [
    "usb-c",
    2786
   ],
+  "USB Attached SCSI": [
+   "usb attached scsi",
+   4
+  ],
+  "USB Mass Storage Class": [
+   "usb mass storage",
+   44
+  ],
+  "USB On-The-Go": [
+   "usb otg",
+   35
+  ],
+  "USB4": [
+   "usb4",
+   213
+  ],
   "Unibus": [
    "unibus",
    11
+  ],
+  "V-by-One US": [
+   "v-by-one",
+   1
   ],
   "VESA Local Bus": [
    "vesa local bus",
@@ -208,6 +596,10 @@
   ],
   "VGA": [
    "video graphics array",
+   1
+  ],
+  "VLYNQ": [
+   "vlynq",
    1
   ],
   "VMBus": [
@@ -221,6 +613,42 @@
   "Virtio": [
    "virtio",
    178
+  ],
+  "Wiegand": [
+   "wiegand",
+   2
+  ],
+  "Wireless USB": [
+   "wireless usb",
+   35
+  ],
+  "Wishbone": [
+   "wishbone bus",
+   3
+  ],
+  "Zoomed Video port": [
+   "zoomed video",
+   1
+  ],
+  "Zorro II": [
+   "zorro ii",
+   1
+  ],
+  "eSATA": [
+   "esata",
+   11
+  ],
+  "iSCSI": [
+   "iscsi",
+   122
+  ],
+  "mSATA": [
+   "msata",
+   14
+  ],
+  "xHCI": [
+   "xhci",
+   23
   ]
  },
  "since": "2024-12-01"

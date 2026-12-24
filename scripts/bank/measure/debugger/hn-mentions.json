@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Arm DDT": [
@@ -10,9 +10,29 @@
    "bugstalker",
    2
   ],
+  "CDB": [
+   "microsoft console debugger",
+   1
+  ],
+  "Cheat Engine": [
+   "cheat engine",
+   40
+  ],
+  "Chrome DevTools": [
+   "chrome devtools",
+   262
+  ],
   "CodeView": [
    "codeview",
    11
+  ],
+  "CodeXL": [
+   "codexl",
+   1
+  ],
+  "Cortex-Debug": [
+   "cortex-debug",
+   2
   ],
   "DEBUG": [
    "debug.exe",
@@ -26,12 +46,24 @@
    "edebug",
    6
   ],
+  "Firefox Developer Tools": [
+   "firefox devtools",
+   27
+  ],
   "GUD": [
    "grand unified debugger",
    1
   ],
+  "Intel Distribution for GDB": [
+   "intel gdb",
+   1
+  ],
   "Jasik Debugger": [
    "jasik",
+   2
+  ],
+  "Java Platform Debugger Architecture": [
+   "jpda",
    2
   ],
   "KD": [
@@ -50,9 +82,25 @@
    "lauterbach",
    10
   ],
+  "MDbg": [
+   "mdbg",
+   2
+  ],
   "MacsBug": [
    "macsbug",
    4
+  ],
+  "Mono Debugger": [
+   "mono debugger",
+   1
+  ],
+  "No$GBA": [
+   "no$gba",
+   4
+  ],
+  "Node Inspector": [
+   "node-inspector",
+   2
   ],
   "OllyDbg": [
    "ollydbg",
@@ -66,6 +114,10 @@
    "openocd",
    11
   ],
+  "PIX": [
+   "pix for windows",
+   2
+  ],
   "Pernosco": [
    "pernosco",
    8
@@ -74,13 +126,33 @@
    "pudb",
    8
   ],
+  "RAD Debugger": [
+   "rad debugger",
+   16
+  ],
   "ROCgdb": [
    "rocgdb",
    3
   ],
+  "RemedyBG": [
+   "remedybg",
+   8
+  ],
   "RenderDoc": [
    "renderdoc",
    25
+  ],
+  "SOS": [
+   "sos.dll",
+   1
+  ],
+  "Simics": [
+   "simics",
+   6
+  ],
+  "Time Travel Debugging (TTD)": [
+   "time travel debugging",
+   66
   ],
   "TotalView": [
    "totalview",
@@ -122,6 +194,14 @@
    "cuda-gdb",
    6
   ],
+  "debugpy": [
+   "debugpy",
+   8
+  ],
+  "dnSpy": [
+   "dnspy",
+   9
+  ],
   "drgn": [
    "drgn",
    1
@@ -142,13 +222,41 @@
    "lldb",
    134
   ],
+  "netcoredbg": [
+   "netcoredbg",
+   6
+  ],
+  "pdb++": [
+   "pdbpp",
+   1
+  ],
+  "phpdbg": [
+   "phpdbg",
+   1
+  ],
+  "probe-rs": [
+   "probe-rs",
+   16
+  ],
+  "pry-byebug": [
+   "pry-byebug",
+   1
+  ],
   "pwndbg": [
    "pwndbg",
    3
   ],
+  "pyOCD": [
+   "pyocd",
+   1
+  ],
   "pyclewn": [
    "pyclewn",
    1
+  ],
+  "radare2": [
+   "radare2",
+   31
   ],
   "x64dbg": [
    "x64dbg",

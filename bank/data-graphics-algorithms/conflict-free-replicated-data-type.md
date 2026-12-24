@@ -14,7 +14,7 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - LWW-Element-Set | last-writer-wins element set (auto)
 - G-Counter | grow-only counter | GCounter design (auto)
 - PN-Counter | positive-negative counter (auto)
-- OR-Set | Observed-remove set | CmRDT OR-Set | CRDT.Cm.ORSet | CvRDT OR-Set | CRDT.Cv.ORSet | Add-wins set (auto)
+- OR-Set | Observed-remove set | CmRDT OR-Set | CRDT.Cm.ORSet | CvRDT OR-Set | CRDT.Cv.ORSet | Add-wins set | AWORSet | RWORSet (auto)
 - counter (auto)
 - RW-Set | Remove-wins set (auto)
 
@@ -39,6 +39,7 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - Recursive resets map (auto)
 - Remove-wins map (auto)
 - Flag (auto)
+- Pure operation-based CRDT (auto)
 
 ## Heisenbug
 - Riak DT map | Riak data type map (auto)
@@ -74,7 +75,7 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - Causal counter (auto)
 - Computational CRDT (auto)
 - FugueMax (auto)
-- G-Flag (auto)
+- G-Flag | Grow-only flag (auto)
 - Handoff counter (auto)
 - Lexicographic counter (auto)
 - OD-Flag (auto)
@@ -82,6 +83,10 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - Pure op-based CRDT (auto)
 - Riak EMCNTR (auto)
 - Sync9 (auto)
+- AWLWWMap (auto)
+- EMCounter (auto)
+- IVar (auto)
+- RGATreeSplit (auto)
 
 ## Bit Flip
 - Kleppmann's replicated tree
@@ -92,5 +97,9 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - G-Graph (suggested: race)
 - Grow-only map (suggested: race)
 - MV-Map (suggested: heisenbug)
-- Pure operation-based CRDT (suggested: race)
 - Replicated tree with move (suggested: heisenbug)
+- Grow-only boolean (suggested: leak)
+- HyperLogLog CRDT (suggested: heisenbug)
+- Lexicographic pair (suggested: race)
+- Min-Register (suggested: race)
+- Remove-resets map (suggested: heisenbug)

@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "A* parsing": [
+   "a* parsing",
+   87
+  ],
   "ALL(*) parsing": [
    "all(*) parsing",
    17
@@ -9,6 +13,10 @@
   "CYK algorithm": [
    "cyk algorithm",
    1
+  ],
+  "Canonical LR(1) parser": [
+   "canonical lr(1)",
+   2
   ],
   "Earley parser": [
    "earley parser",
@@ -34,6 +42,10 @@
    "ll(k)",
    3
   ],
+  "LR": [
+   "lr parser",
+   18
+  ],
   "LR parser": [
    "lr parser",
    18
@@ -46,6 +58,10 @@
    "lr(k)",
    2
   ],
+  "Left-corner chart parser": [
+   "left-corner parser",
+   1
+  ],
   "Marpa": [
    "marpa parser",
    1
@@ -53,6 +69,26 @@
   "PEG parsing": [
    "peg parser",
    19
+  ],
+  "Parsing with zippers": [
+   "parsing with zippers",
+   1
+  ],
+  "RNGLR": [
+   "rnglr",
+   1
+  ],
+  "Samelson–Bauer algorithm": [
+   "samelson-bauer",
+   1
+  ],
+  "Scannerless parsing": [
+   "scannerless parsing",
+   2
+  ],
+  "Simple precedence parser": [
+   "simple precedence parser",
+   1
   ],
   "canonical LR parser": [
    "lr(1) parser",

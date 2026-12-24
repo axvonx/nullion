@@ -1,22 +1,154 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "AKiPS Network Monitor": [
+   "akips",
+   1
+  ],
+  "AWS X-Ray": [
+   "aws x-ray",
+   4
+  ],
+  "Airbrake": [
+   "airbrake",
+   3
+  ],
+  "Amazon Managed Service for Prometheus": [
+   "amazon managed prometheus",
+   2
+  ],
+  "Apica": [
+   "apica",
+   1
+  ],
+  "Apitally": [
+   "apitally",
+   3
+  ],
   "AppDynamics": [
    "appdynamics",
    3
+  ],
+  "AppOptics": [
+   "appoptics",
+   2
+  ],
+  "AppSignal": [
+   "appsignal",
+   20
+  ],
+  "Arize Phoenix": [
+   "arize phoenix",
+   10
+  ],
+  "Atatus": [
+   "atatus",
+   1
+  ],
+  "Auvik": [
+   "auvik",
+   2
+  ],
+  "Azure Application Insights": [
+   "application insights",
+   12
+  ],
+  "Azure Log Analytics": [
+   "azure log analytics",
+   1
+  ],
+  "Azure Monitor": [
+   "azure monitor",
+   8
+  ],
+  "Beszel": [
+   "beszel",
+   18
+  ],
+  "Better Stack": [
+   "better uptime",
+   103
+  ],
+  "BetterDB Monitor": [
+   "betterdb",
+   3
+  ],
+  "BlueWave Uptime": [
+   "bluewave uptime",
+   1
+  ],
+  "Borgmon": [
+   "borgmon",
+   10
+  ],
+  "BugSense": [
+   "bugsense",
+   3
+  ],
+  "Bugsnag": [
+   "bugsnag",
+   12
+  ],
+  "CA Unicenter": [
+   "ca unicenter",
+   2
+  ],
+  "Catchpoint": [
+   "catchpoint",
+   5
+  ],
+  "Centreon": [
+   "centreon",
+   1
+  ],
+  "Checkly": [
+   "checkly",
+   5
   ],
   "Checkmk": [
    "checkmk",
    5
   ],
+  "Chronosphere": [
+   "chronosphere",
+   8
+  ],
+  "Circonus": [
+   "circonus",
+   1
+  ],
   "CloudWatch": [
    "cloudwatch",
    231
   ],
+  "Cloudprober": [
+   "cloudprober",
+   3
+  ],
+  "Coroot": [
+   "coroot",
+   19
+  ],
+  "Cronitor": [
+   "cronitor",
+   7
+  ],
+  "Dash0": [
+   "dash0",
+   24
+  ],
   "Datadog": [
    "datadog",
    783
+  ],
+  "DeepFlow": [
+   "deepflow",
+   4
+  ],
+  "Domotz": [
+   "domotz",
+   1
   ],
   "Dynatrace": [
    "dynatrace",
@@ -26,6 +158,34 @@
    "elk stack",
    48
   ],
+  "ElastAlert": [
+   "elastalert",
+   1
+  ],
+  "Elastic APM": [
+   "elastic apm",
+   3
+  ],
+  "Eye-on Bandwidth": [
+   "eye-on bandwidth",
+   2
+  ],
+  "Firebase Crashlytics": [
+   "crashlytics",
+   16
+  ],
+  "Fivenines": [
+   "fivenines",
+   1
+  ],
+  "Foglight": [
+   "foglight",
+   4
+  ],
+  "FortiSIEM": [
+   "fortisiem",
+   3
+  ],
   "GKrellM": [
    "gkrellm",
    19
@@ -34,13 +194,37 @@
    "gatus",
    8
   ],
+  "GlassWire": [
+   "glasswire",
+   13
+  ],
+  "GlitchTip": [
+   "glitchtip",
+   19
+  ],
+  "Glowroot": [
+   "glowroot",
+   1
+  ],
   "Grafana": [
    "grafana",
    1113
   ],
+  "Grafana Cloud": [
+   "grafana cloud",
+   40
+  ],
   "Grafana Loki": [
    "grafana loki",
    49
+  ],
+  "Grafana Mimir": [
+   "grafana mimir",
+   6
+  ],
+  "Grafana Tempo": [
+   "grafana tempo",
+   8
   ],
   "Graylog": [
    "graylog",
@@ -50,9 +234,37 @@
    "hp openview",
    1
   ],
+  "Hard Disk Sentinel": [
+   "hard disk sentinel",
+   2
+  ],
   "Healthchecks.io": [
    "healthchecks.io",
    25
+  ],
+  "Helicone": [
+   "helicone",
+   31
+  ],
+  "HertzBeat": [
+   "hertzbeat",
+   2
+  ],
+  "Honeybadger": [
+   "honeybadger.io",
+   11
+  ],
+  "Humio": [
+   "humio",
+   1
+  ],
+  "HyperDX": [
+   "hyperdx",
+   39
+  ],
+  "IBM OMEGAMON": [
+   "omegamon",
+   1
   ],
   "IBM Tivoli Monitoring": [
    "tivoli monitoring",
@@ -62,13 +274,49 @@
    "icinga",
    10
   ],
+  "IncidentHub": [
+   "incidenthub",
+   2
+  ],
   "Instana": [
    "instana",
    7
   ],
+  "Kapacitor": [
+   "kapacitor",
+   2
+  ],
+  "Kentik": [
+   "kentik",
+   14
+  ],
+  "Kiali": [
+   "kiali",
+   1
+  ],
   "Kibana": [
    "kibana",
    82
+  ],
+  "Kuberhealthy": [
+   "kuberhealthy",
+   1
+  ],
+  "Langfuse": [
+   "langfuse",
+   213
+  ],
+  "Langtrace": [
+   "langtrace",
+   3
+  ],
+  "Last9": [
+   "last9",
+   5
+  ],
+  "Librato": [
+   "librato",
+   2
   ],
   "LibreNMS": [
    "librenms",
@@ -78,9 +326,33 @@
    "lightstep",
    6
   ],
+  "LogDNA": [
+   "mezmo",
+   6
+  ],
+  "Loggly": [
+   "loggly",
+   4
+  ],
+  "Logz.io": [
+   "logz.io",
+   2
+  ],
+  "M3": [
+   "m3db",
+   3
+  ],
   "MRTG": [
    "mrtg",
    6
+  ],
+  "Middleware": [
+   "middleware.io",
+   2
+  ],
+  "MonALISA": [
+   "monalisa",
+   11
   ],
   "Monit": [
    "m/monit",
@@ -94,9 +366,33 @@
    "munin",
    15
   ],
+  "Muscula": [
+   "muscula",
+   2
+  ],
+  "N-central": [
+   "n-central",
+   2
+  ],
+  "NMIS": [
+   "nmis",
+   3
+  ],
   "Nagios": [
    "nagios",
    44
+  ],
+  "NerveCenter": [
+   "nervecenter",
+   1
+  ],
+  "NetBeez": [
+   "netbeez",
+   2
+  ],
+  "NetScout": [
+   "netscout",
+   5
   ],
   "Netdata": [
    "netdata",
@@ -110,13 +406,85 @@
    "observium",
    1
   ],
+  "Omnipeek": [
+   "etherpeek",
+   2
+  ],
+  "Open NerveCenter": [
+   "nervecenter",
+   1
+  ],
+  "OpenLIT": [
+   "openlit",
+   4
+  ],
   "OpenNMS": [
    "opennms",
    2
   ],
+  "OpenObserve": [
+   "openobserve",
+   27
+  ],
+  "OpenTelemetry": [
+   "opentelemetry",
+   592
+  ],
+  "OutageDeck": [
+   "outagedeck",
+   1
+  ],
+  "PRTG Network Monitor": [
+   "prtg",
+   4
+  ],
+  "Papertrail": [
+   "papertrail",
+   34
+  ],
+  "Performance Monitor": [
+   "perfmon",
+   9
+  ],
+  "PingPlotter": [
+   "pingplotter",
+   1
+  ],
   "Pingdom": [
    "pingdom",
    19
+  ],
+  "Prometheus Alertmanager": [
+   "alertmanager",
+   27
+  ],
+  "Pulsetic": [
+   "pulsetic",
+   1
+  ],
+  "Pydantic Logfire": [
+   "pydantic logfire",
+   12
+  ],
+  "Raygun": [
+   "raygun",
+   24
+  ],
+  "Robusta": [
+   "robusta.dev",
+   5
+  ],
+  "Rollbar": [
+   "rollbar",
+   22
+  ],
+  "Runscope": [
+   "runscope",
+   3
+  ],
+  "Scalyr": [
+   "scalyr",
+   4
   ],
   "Scout APM": [
    "scoutapm",
@@ -126,6 +494,26 @@
    "sensu",
    15
   ],
+  "Seq": [
+   "datalust seq",
+   1
+  ],
+  "Server Density": [
+   "server density",
+   1
+  ],
+  "SigNoz": [
+   "signoz",
+   93
+  ],
+  "SignalFx": [
+   "signalfx",
+   3
+  ],
+  "Site24x7": [
+   "site24x7",
+   1
+  ],
   "SkyWalking": [
    "skywalking",
    4
@@ -133,6 +521,22 @@
   "SmokePing": [
    "smokeping",
    19
+  ],
+  "SolarWinds": [
+   "solarwinds",
+   85
+  ],
+  "SolarWinds Orion": [
+   "solarwinds orion",
+   1
+  ],
+  "SolidPing": [
+   "solidping",
+   2
+  ],
+  "Spiceworks": [
+   "spiceworks",
+   20
   ],
   "Splunk": [
    "splunk",
@@ -142,9 +546,57 @@
    "stackdriver",
    7
   ],
+  "Stackify": [
+   "stackify",
+   5
+  ],
+  "StatsD": [
+   "statsd",
+   22
+  ],
+  "StatusGator": [
+   "statusgator",
+   16
+  ],
+  "Sumo Logic": [
+   "sumologic",
+   7
+  ],
+  "ThousandEyes": [
+   "thousandeyes",
+   11
+  ],
+  "Torrus": [
+   "torrus",
+   1
+  ],
+  "TrackJS": [
+   "trackjs",
+   3
+  ],
   "Uptime Kuma": [
    "uptime kuma",
    53
+  ],
+  "Uptime.com": [
+   "uptime.com",
+   2
+  ],
+  "UptimeRobot": [
+   "uptimerobot",
+   22
+  ],
+  "Uptrends": [
+   "uptrends",
+   5
+  ],
+  "VictoriaMetrics": [
+   "victoriametrics",
+   81
+  ],
+  "VoIPmonitor": [
+   "voipmonitor",
+   2
   ],
   "Zabbix": [
    "zabbix",
@@ -157,6 +609,38 @@
   "collectd": [
    "collectd",
    5
+  ],
+  "eG Enterprise": [
+   "eginnovations",
+   1
+  ],
+  "exit1.dev": [
+   "exit1.dev",
+   1
+  ],
+  "groundcover": [
+   "groundcover",
+   12
+  ],
+  "iGLASS": [
+   "iglass",
+   2
+  ],
+  "ntopng": [
+   "ntopng",
+   5
+  ],
+  "qryn": [
+   "qryn",
+   3
+  ],
+  "traceroot": [
+   "traceroot",
+   5
+  ],
+  "vKernel": [
+   "vkernel",
+   2
   ]
  },
  "since": "2024-12-01"

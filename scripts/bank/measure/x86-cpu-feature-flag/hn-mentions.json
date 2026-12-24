@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "1 GB pages": [
@@ -10,6 +10,10 @@
    "3dnow!",
    20
   ],
+  "ACPI": [
+   "advanced configuration and power interface",
+   1
+  ],
   "ADX": [
    "adcx",
    3
@@ -18,9 +22,17 @@
    "aes-ni",
    42
   ],
+  "AMD Secure Memory Encryption": [
+   "secure memory encryption",
+   2
+  ],
   "AMX": [
    "intel amx",
    7
+  ],
+  "APX": [
+   "advanced performance extensions",
+   6
   ],
   "AVX": [
    "advanced vector extensions",
@@ -29,6 +41,14 @@
   "AVX-512": [
    "avx-512",
    270
+  ],
+  "AVX10": [
+   "avx10",
+   38
+  ],
+  "AVX10.2": [
+   "avx10.2",
+   7
   ],
   "AVX2": [
    "avx2",
@@ -54,6 +74,10 @@
    "bmi2",
    12
   ],
+  "CLFLUSH": [
+   "clflush",
+   7
+  ],
   "CLFLUSHOPT": [
    "clflushopt",
    3
@@ -62,9 +86,29 @@
    "clwb",
    1
   ],
+  "CMOV": [
+   "cmov",
+   57
+  ],
+  "CPPC": [
+   "cppc",
+   3
+  ],
+  "CX8": [
+   "cmpxchg8b",
+   29
+  ],
+  "Control-flow Enforcement Technology": [
+   "control-flow enforcement technology",
+   1
+  ],
   "EPT": [
    "extended page tables",
    1
+  ],
+  "Enhanced SpeedStep": [
+   "speedstep",
+   8
   ],
   "Extended MMX": [
    "mmxext",
@@ -77,6 +121,18 @@
   "FMA": [
    "fma3",
    4
+  ],
+  "FRED": [
+   "flexible return and event delivery",
+   2
+  ],
+  "FXSR": [
+   "fxsr",
+   2
+  ],
+  "FlushByAsid": [
+   "flushbyasid",
+   1
   ],
   "HLE": [
    "hardware lock elision",
@@ -94,13 +150,49 @@
    "ibrs",
    2
   ],
+  "INVPCID": [
+   "invpcid",
+   1
+  ],
+  "Intel Processor Trace": [
+   "intel processor trace",
+   6
+  ],
+  "Intel Trust Domain Extensions": [
+   "intel tdx",
+   24
+  ],
   "LA57": [
    "5-level paging",
    6
   ],
+  "LAM": [
+   "linear address masking",
+   2
+  ],
+  "LASS": [
+   "linear address space separation",
+   2
+  ],
+  "LZCNT": [
+   "lzcnt",
+   19
+  ],
   "MMX": [
    "multimedia extensions",
    3
+  ],
+  "MOVBE": [
+   "movbe",
+   4
+  ],
+  "Machine Check Exception": [
+   "machine check exception",
+   1
+  ],
+  "Memory Type Range Registers": [
+   "mtrr",
+   5
   ],
   "NPT": [
    "nested page tables",
@@ -122,16 +214,36 @@
    "clmul",
    12
   ],
+  "PCOMMIT": [
+   "pcommit",
+   1
+  ],
   "POPCNT": [
    "popcnt",
    49
+  ],
+  "PREFETCHW": [
+   "prefetchw",
+   2
   ],
   "PSE-36": [
    "pse36",
    2
   ],
+  "PTI": [
+   "kpti",
+   4
+  ],
+  "PTWRITE": [
+   "ptwrite",
+   3
+  ],
   "PadLock": [
    "via padlock",
+   2
+  ],
+  "Processor Serial Number": [
+   "processor serial number",
    2
   ],
   "RDPID": [
@@ -146,9 +258,29 @@
    "rdseed",
    21
   ],
+  "RDTSCP": [
+   "rdtscp",
+   10
+  ],
+  "SEV": [
+   "amd sev",
+   59
+  ],
+  "SEV-ES": [
+   "sev-es",
+   3
+  ],
+  "SEV-SNP": [
+   "sev-snp",
+   50
+  ],
   "SGX": [
    "intel sgx",
    59
+  ],
+  "SHA": [
+   "sha-ni",
+   2
   ],
   "SHA extensions": [
    "sha-ni",
@@ -206,6 +338,10 @@
    "total memory encryption",
    5
   ],
+  "TSC_KNOWN_FREQ": [
+   "tsc_known_freq",
+   1
+  ],
   "TSX": [
    "intel tsx",
    2
@@ -214,9 +350,29 @@
    "intel txt",
    4
   ],
+  "Time Stamp Counter": [
+   "timestamp counter",
+   5
+  ],
+  "UMIP": [
+   "umip",
+   1
+  ],
+  "VAES": [
+   "vaes",
+   41
+  ],
+  "VMFUNC": [
+   "vmfunc",
+   19
+  ],
   "VMX": [
    "vt-x",
    25
+  ],
+  "VPCLMULQDQ": [
+   "vpclmulqdq",
+   1
   ],
   "WAITPKG": [
    "umwait",
@@ -226,17 +382,65 @@
    "xop instruction set",
    1
   ],
+  "XSAVE": [
+   "xsave",
+   5
+  ],
+  "XSAVEC": [
+   "xsavec",
+   2
+  ],
   "XSAVEOPT": [
    "xsaveopt",
    3
+  ],
+  "amx_bf16": [
+   "amx-bf16",
+   2
+  ],
+  "amx_fp16": [
+   "amx-fp16",
+   1
   ],
   "avx512_bf16": [
    "avx512_bf16",
    3
   ],
+  "avx512_fp16": [
+   "avx512-fp16",
+   3
+  ],
+  "avx512_vbmi": [
+   "avx512vbmi",
+   1
+  ],
+  "avx512_vpopcntdq": [
+   "vpopcntdq",
+   2
+  ],
+  "avx512bw": [
+   "avx512bw",
+   4
+  ],
+  "avx512cd": [
+   "avx512cd",
+   1
+  ],
+  "avx512dq": [
+   "avx512dq",
+   1
+  ],
+  "avx512ifma": [
+   "avx512ifma",
+   1
+  ],
   "avx_vnni": [
    "avx vnni",
    1
+  ],
+  "bts": [
+   "branch trace store",
+   2
   ],
   "constant_tsc": [
    "constant_tsc",
@@ -246,9 +450,17 @@
    "cmpxchg16b",
    12
   ],
+  "decodeassists": [
+   "decodeassists",
+   1
+  ],
   "fma4": [
    "fma4",
    1
+  ],
+  "fsgsbase": [
+   "fsgsbase",
+   2
   ],
   "gfni": [
    "gfni",
@@ -258,16 +470,64 @@
    "invariant tsc",
    7
   ],
+  "longrun": [
+   "longrun",
+   15
+  ],
+  "nonstop_tsc": [
+   "nonstop_tsc",
+   1
+  ],
+  "nrip_save": [
+   "nrip_save",
+   1
+  ],
   "pcid": [
    "pcid",
    3
+  ],
+  "pebs": [
+   "precise event-based sampling",
+   1
+  ],
+  "perfctr_core": [
+   "perfctr_core",
+   1
+  ],
+  "pfthreshold": [
+   "pfthreshold",
+   1
+  ],
+  "phe": [
+   "padlock hash engine",
+   1
+  ],
+  "shadow stack": [
+   "shstk",
+   1
+  ],
+  "shadow_vmcs": [
+   "vmcs shadowing",
+   1
   ],
   "sse4a": [
    "sse4a",
    3
   ],
+  "unrestricted_guest": [
+   "unrestricted guest",
+   3
+  ],
+  "vmcb_clean": [
+   "vmcb_clean",
+   1
+  ],
   "x2APIC": [
    "x2apic",
+   1
+  ],
+  "x2AVIC": [
+   "x2avic",
    1
   ]
  },

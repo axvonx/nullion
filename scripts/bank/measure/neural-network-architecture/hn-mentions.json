@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "ADALINE": [
@@ -10,29 +10,85 @@
    "alexnet",
    131
   ],
+  "AutoInt": [
+   "autoint",
+   1
+  ],
   "BERT": [
    "bidirectional encoder representations from transformers",
    4
+  ],
+  "BEiT": [
+   "beit",
+   11
   ],
   "Bidirectional RNN": [
    "birnn",
    1
   ],
+  "BigBird": [
+   "bigbird",
+   2
+  ],
   "Boltzmann machine": [
    "boltzmann machine",
    10
+  ],
+  "Brain-State-in-a-Box": [
+   "brain-state-in-a-box",
+   1
+  ],
+  "CCNet": [
+   "criss-cross attention",
+   1
   ],
   "ConvNeXt": [
    "convnext",
    7
   ],
+  "DCGAN": [
+   "dcgan",
+   2
+  ],
+  "DLinear": [
+   "dlinear",
+   1
+  ],
+  "DeBERTa": [
+   "deberta",
+   22
+  ],
+  "Dehaene–Changeux model": [
+   "global neuronal workspace",
+   2
+  ],
   "DenseNet": [
    "densenet",
    3
   ],
+  "Detection Transformer (DETR)": [
+   "detection transformer",
+   1
+  ],
+  "ESRGAN": [
+   "esrgan",
+   15
+  ],
   "EfficientNet": [
    "efficientnet",
    8
+  ],
+  "FastViT": [
+   "fastvit",
+   1
+  ],
+  "Faster R-CNN": [
+   "faster rcnn",
+   1
+  ],
+  "Flow-based generative model": [
+   "normalizing flows",
+   14
   ],
   "GAT": [
    "graph attention network",
@@ -42,9 +98,21 @@
    "graph convolutional network",
    1
   ],
+  "GhostNet": [
+   "ghostnet",
+   2
+  ],
   "GraphSAGE": [
    "graphsage",
    2
+  ],
+  "HiFi-GAN": [
+   "hifi-gan",
+   1
+  ],
+  "Holographic associative memory": [
+   "holographic associative memory",
+   3
   ],
   "Hopfield network": [
    "hopfield network",
@@ -54,17 +122,69 @@
    "googlenet",
    2
   ],
+  "KANAD": [
+   "kanad",
+   1
+  ],
   "Kolmogorov–Arnold network": [
    "kolmogorov-arnold networks",
    10
+  ],
+  "Latent diffusion model": [
+   "latent diffusion",
+   34
   ],
   "LeNet": [
    "lenet",
    9
   ],
+  "LeViT": [
+   "levit",
+   6
+  ],
+  "LightGCN": [
+   "lightgcn",
+   1
+  ],
+  "Linformer": [
+   "linformer",
+   1
+  ],
+  "Liquid neural network": [
+   "liquid neural networks",
+   4
+  ],
   "Longformer": [
    "longformer",
    2
+  ],
+  "MAE": [
+   "masked autoencoders",
+   1
+  ],
+  "MLP-Mixer": [
+   "mlp-mixer",
+   1
+  ],
+  "Mask R-CNN": [
+   "mask rcnn",
+   3
+  ],
+  "Mask2Former": [
+   "mask2former",
+   1
+  ],
+  "McCulloch–Pitts neural network": [
+   "mcculloch-pitts neuron",
+   4
+  ],
+  "MelGAN": [
+   "melgan",
+   1
+  ],
+  "Mixture of experts": [
+   "mixture-of-experts",
+   412
   ],
   "MobileNet": [
    "mobilenet",
@@ -78,6 +198,10 @@
    "mobilenetv3",
    1
   ],
+  "MobileViT": [
+   "mobilevit",
+   1
+  ],
   "NASNet": [
    "nasnet",
    2
@@ -86,13 +210,49 @@
    "neocognitron",
    5
   ],
+  "Neural field": [
+   "implicit neural representation",
+   1
+  ],
+  "Neural operators": [
+   "neural operators",
+   11
+  ],
+  "Neuro-fuzzy": [
+   "neuro-fuzzy",
+   2
+  ],
+  "Optical neural network": [
+   "optical neural network",
+   2
+  ],
+  "PSPNet": [
+   "pspnet",
+   1
+  ],
+  "PatchTST": [
+   "patchtst",
+   1
+  ],
+  "Pix2pix": [
+   "pix2pix",
+   2
+  ],
   "PixelCNN": [
    "pixelcnn",
    2
   ],
+  "Point Transformer": [
+   "point transformer",
+   1
+  ],
   "RWKV": [
    "rwkv",
    77
+  ],
+  "RealNVP": [
+   "realnvp",
+   1
   ],
   "Receptron": [
    "receptron",
@@ -102,6 +262,34 @@
    "regnet",
    2
   ],
+  "Reservoir computing": [
+   "reservoir computing",
+   10
+  ],
+  "RetNet": [
+   "retnet",
+   3
+  ],
+  "SCINet": [
+   "scinet",
+   3
+  ],
+  "SENet": [
+   "squeeze-and-excitation",
+   2
+  ],
+  "SKNet": [
+   "sknet",
+   1
+  ],
+  "SegFormer": [
+   "segformer",
+   1
+  ],
+  "Seq2seq": [
+   "sequence-to-sequence",
+   26
+  ],
   "ShuffleNetV2": [
    "shufflenet v2",
    1
@@ -110,13 +298,41 @@
    "siamese network",
    2
   ],
+  "Sparse Distributed Memory": [
+   "sparse distributed memory",
+   2
+  ],
+  "Sparse autoencoder": [
+   "sparse autoencoders",
+   29
+  ],
   "SqueezeNet": [
    "squeezenet",
    1
   ],
+  "StyleGAN": [
+   "stylegan",
+   9
+  ],
   "Swin Transformer": [
    "swin transformer",
    2
+  ],
+  "T5": [
+   "flan-t5",
+   8
+  ],
+  "Tacotron": [
+   "tacotron",
+   4
+  ],
+  "Temporal Fusion Transformer": [
+   "temporal fusion transformer",
+   1
+  ],
+  "TinyViT": [
+   "tinyvit",
+   1
   ],
   "Transformer-XL": [
    "transformer-xl",
@@ -134,9 +350,33 @@
    "wgan",
    1
   ],
+  "WaveGrad": [
+   "wavegrad",
+   1
+  ],
   "WaveNet": [
    "wavenet",
    14
+  ],
+  "WaveRNN": [
+   "wavernn",
+   1
+  ],
+  "Word2Vec": [
+   "word2vec",
+   146
+  ],
+  "XCiT": [
+   "xcit",
+   1
+  ],
+  "XLNet": [
+   "xlnet",
+   1
+  ],
+  "YOLO": [
+   "you only look once",
+   2
   ],
   "adaptive resonance theory": [
    "adaptive resonance theory",
@@ -189,6 +429,10 @@
   "hierarchical temporal memory": [
    "hierarchical temporal memory",
    2
+  ],
+  "iTransformer": [
+   "itransformer",
+   1
   ],
   "liquid state machine": [
    "liquid state machine",
@@ -265,6 +509,10 @@
   "vision transformer": [
    "vision transformer",
    28
+  ],
+  "xLSTM": [
+   "xlstm",
+   15
   ]
  },
  "since": "2024-12-01"

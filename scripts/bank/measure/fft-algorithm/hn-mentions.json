@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Additive FFT": [
+   "additive fft",
+   1
+  ],
   "Cooley-Tukey": [
    "cooley-tukey",
    11
@@ -22,6 +26,10 @@
    "good-thomas",
    3
   ],
+  "Nonuniform FFT": [
+   "nonuniform fft",
+   1
+  ],
   "Schönhage-Strassen": [
    "schönhage–strassen",
    4
@@ -29,6 +37,18 @@
   "Schönhage-Strassen transform": [
    "schönhage–strassen",
    4
+  ],
+  "Split-radix": [
+   "split-radix",
+   1
+  ],
+  "Tangent FFT": [
+   "tangent fft",
+   1
+  ],
+  "Truncated Fourier transform": [
+   "truncated fourier transform",
+   1
   ],
   "mixed-radix FFT": [
    "mixed-radix",

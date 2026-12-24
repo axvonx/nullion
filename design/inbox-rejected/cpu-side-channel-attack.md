@@ -190,3 +190,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - Cascade — Cascade is a RISC-V CPU fuzzer, a testing tool, not an attack
+
+## 2026-12-24
+
+- Spectre-STC (suggested: heisenbug) — No known Spectre-STC; likely a garbled Spectre-STL (store-to-load).

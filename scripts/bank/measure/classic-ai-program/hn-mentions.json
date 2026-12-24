@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "1K ZX Chess": [
+   "zx chess",
+   2
+  ],
   "ACL2": [
    "acl2",
    31
@@ -34,21 +38,53 @@
    "akinator",
    15
   ],
+  "Apache OpenNLP": [
+   "opennlp",
+   2
+  ],
+  "Apertium": [
+   "apertium",
+   3
+  ],
+  "Automated Mathematician": [
+   "automated mathematician",
+   8
+  ],
   "Automath": [
    "automath",
    6
+  ],
+  "CALO": [
+   "cognitive assistant that learns and organizes",
+   1
   ],
   "CMU Sphinx": [
    "cmu sphinx",
    1
   ],
+  "Chess Genius": [
+   "chess genius",
+   5
+  ],
+  "Chessmaster": [
+   "chessmaster",
+   10
+  ],
   "Cleverbot": [
    "cleverbot",
    15
   ],
+  "ConceptNet": [
+   "conceptnet",
+   4
+  ],
   "Coq": [
    "coq proof assistant",
    8
+  ],
+  "Cray Blitz": [
+   "cray blitz",
+   1
   ],
   "Cyc": [
    "opencyc",
@@ -74,6 +110,10 @@
    "dragon dictate",
    5
   ],
+  "Drools": [
+   "drools",
+   29
+  ],
   "ELIZA": [
    "eliza effect",
    70
@@ -82,13 +122,41 @@
    "elki",
    2
   ],
+  "EURISKO": [
+   "eurisko",
+   24
+  ],
+  "Emily Howell": [
+   "emily howell",
+   1
+  ],
   "Eugene Goostman": [
    "eugene goostman",
    3
   ],
+  "FreeLing": [
+   "freeling",
+   1
+  ],
   "Fritz": [
    "deep fritz",
    1
+  ],
+  "GNU Backgammon": [
+   "gnubg",
+   1
+  ],
+  "GNU Chess": [
+   "gnu chess",
+   4
+  ],
+  "GNU Go": [
+   "gnugo",
+   4
+  ],
+  "Gecode": [
+   "gecode",
+   11
   ],
   "General Problem Solver": [
    "general problem solver",
@@ -97,6 +165,14 @@
   "Google Translate": [
    "google translate",
    816
+  ],
+  "Graphplan": [
+   "graphplan",
+   1
+  ],
+  "HIARCS": [
+   "hiarcs",
+   2
   ],
   "HOL Light": [
    "hol light",
@@ -110,9 +186,17 @@
    "infer.net",
    2
   ],
+  "Infobot": [
+   "infobot",
+   6
+  ],
   "Information Processing Language": [
    "information processing language",
    1
+  ],
+  "Interlisp": [
+   "interlisp",
+   52
   ],
   "Isabelle": [
    "isabelle/hol",
@@ -129,6 +213,10 @@
   "KNIME": [
    "knime",
    9
+  ],
+  "KnightCap": [
+   "knightcap",
+   1
   ],
   "Kuki": [
    "mitsuku",
@@ -158,6 +246,18 @@
    "mace4",
    1
   ],
+  "MAD-SLIP": [
+   "mad-slip",
+   2
+  ],
+  "MChess Pro": [
+   "mchess",
+   2
+  ],
+  "MENACE": [
+   "matchbox educable noughts and crosses engine",
+   3
+  ],
   "MegaHAL": [
    "megahal",
    11
@@ -166,29 +266,77 @@
    "metamath",
    40
   ],
+  "Microchess": [
+   "microchess",
+   9
+  ],
+  "MiniSat": [
+   "minisat",
+   5
+  ],
   "Mizar": [
    "mizar",
    20
+  ],
+  "NLTK": [
+   "nltk",
+   32
   ],
   "Neocognitron": [
    "neocognitron",
    5
   ],
+  "Nqthm": [
+   "boyer-moore theorem prover",
+   2
+  ],
   "Nuprl": [
    "nuprl",
    4
+  ],
+  "OBJ": [
+   "obj3",
+   2
   ],
   "OCRopus": [
    "ocropus",
    2
   ],
+  "OPS5": [
+   "ops5",
+   4
+  ],
+  "Open Mind Common Sense": [
+   "open mind common sense",
+   1
+  ],
   "OpenCV": [
    "opencv",
    423
   ],
+  "OpenCog": [
+   "opencog",
+   5
+  ],
+  "Orocos": [
+   "orocos",
+   2
+  ],
+  "POP-2": [
+   "pop-2",
+   15
+  ],
   "Parlog": [
    "parlog",
    3
+  ],
+  "Player/Stage": [
+   "player/stage",
+   1
+  ],
+  "Pocket Fritz": [
+   "pocket fritz",
+   1
   ],
   "ProbLog": [
    "problog",
@@ -198,6 +346,10 @@
    "procedural reasoning system",
    1
   ],
+  "Progol": [
+   "progol",
+   1
+  ],
   "Prolog": [
    "prolog",
    838
@@ -205,6 +357,10 @@
   "Prover9": [
    "prover9",
    2
+  ],
+  "ROS": [
+   "robot operating system",
+   12
   ],
   "Racter": [
    "racter",
@@ -221,6 +377,10 @@
   "Rog-O-Matic": [
    "rogomatic",
    2
+  ],
+  "Rybka": [
+   "rybka",
+   7
   ],
   "SHRDLU": [
    "shrdlu",
@@ -242,25 +402,73 @@
    "swi-prolog",
    53
   ],
+  "SYSTRAN": [
+   "systran",
+   4
+  ],
+  "Samuel Checkers-playing Program": [
+   "samuel's checkers",
+   1
+  ],
   "Samuel's checkers program": [
    "samuel's checkers",
    1
+  ],
+  "Sjeng": [
+   "sjeng",
+   2
   ],
   "SmarterChild": [
    "smarterchild",
    19
   ],
+  "SpamAssassin": [
+   "spamassassin",
+   66
+  ],
+  "Speaktoit": [
+   "speaktoit",
+   1
+  ],
+  "Stanford CoreNLP": [
+   "corenlp",
+   1
+  ],
+  "TALE-SPIN": [
+   "tale-spin",
+   1
+  ],
   "TD-Gammon": [
    "td-gammon",
    7
+  ],
+  "Tesseract": [
+   "tesseract ocr",
+   32
   ],
   "Theano": [
    "theano",
    21
   ],
+  "Theorem Proving System": [
+   "theorem proving system",
+   1
+  ],
+  "Toledo Nanochess": [
+   "nanochess",
+   20
+  ],
   "Torch": [
    "torch7",
    2
+  ],
+  "True Knowledge": [
+   "true knowledge",
+   45
+  ],
+  "Turochamp": [
+   "turochamp",
+   3
   ],
   "Twelf": [
    "twelf",
@@ -278,9 +486,33 @@
    "vowpal wabbit",
    6
   ],
+  "WISARD": [
+   "wisard",
+   2
+  ],
+  "WalkSAT": [
+   "walksat",
+   3
+  ],
   "Watson": [
    "ibm watson",
    76
+  ],
+  "WolframAlpha": [
+   "wolfram alpha",
+   156
+  ],
+  "Yices": [
+   "yices",
+   1
+  ],
+  "Z3": [
+   "z3 theorem prover",
+   5
+  ],
+  "Zillions of Games": [
+   "zillions of games",
+   3
   ],
   "perceptron": [
    "rosenblatt perceptron",

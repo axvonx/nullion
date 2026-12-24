@@ -890,5 +890,1299 @@
    "scanlines",
    "shader"
   ]
+ ],
+ "Omniscale": [
+  [
+   "omniscale",
+   "scaler"
+  ],
+  [
+   "omniscale",
+   "pixel"
+  ],
+  [
+   "omniscale",
+   "upscaling"
+  ]
+ ],
+ "Sato filter": [
+  [
+   "sato filter",
+   null
+  ],
+  [
+   "sato",
+   "ridge"
+  ],
+  [
+   "sato",
+   "skimage"
+  ]
+ ],
+ "geometric mean filter": [
+  [
+   "geometric mean filter",
+   null
+  ]
+ ],
+ "Frangi filter": [
+  [
+   "frangi filter",
+   null
+  ],
+  [
+   "frangi vesselness",
+   null
+  ],
+  [
+   "frangi",
+   "vessel"
+  ]
+ ],
+ "RotSprite": [
+  [
+   "rotsprite",
+   null
+  ]
+ ],
+ "Percentile filter": [
+  [
+   "percentile filter",
+   "image"
+  ],
+  [
+   "percentile filter",
+   "ndimage"
+  ],
+  [
+   "percentile",
+   "rank"
+  ]
+ ],
+ "Adaptive median filter": [
+  [
+   "adaptive median filter",
+   null
+  ],
+  [
+   "adaptive median",
+   null
+  ]
+ ],
+ "Crystallize": [
+  [
+   "crystallize",
+   "filter"
+  ],
+  [
+   "crystallize",
+   "photoshop"
+  ],
+  [
+   "crystallize",
+   "effect"
+  ]
+ ],
+ "Wiener deconvolution": [
+  [
+   "wiener deconvolution",
+   null
+  ],
+  [
+   "wiener filter",
+   "image"
+  ]
+ ],
+ "Area averaging": [
+  [
+   "area averaging",
+   "resize"
+  ],
+  [
+   "area averaging",
+   "image"
+  ],
+  [
+   "area averaging",
+   "interpolation"
+  ]
+ ],
+ "Anime4K": [
+  [
+   "anime4k",
+   null
+  ]
+ ],
+ "Sierra dithering": [
+  [
+   "sierra dithering",
+   null
+  ],
+  [
+   "sierra",
+   "dither"
+  ],
+  [
+   "sierra lite",
+   "dither"
+  ]
+ ],
+ "xSoft": [
+  [
+   "xsoft",
+   null
+  ],
+  [
+   "xsoft",
+   "shader"
+  ],
+  [
+   "xsoft",
+   "scaler"
+  ]
+ ],
+ "hqx": [
+  [
+   "hqx",
+   "image"
+  ],
+  [
+   "hq2x",
+   null
+  ],
+  [
+   "hq4x",
+   null
+  ]
+ ],
+ "Nevatia-Babu": [
+  [
+   "nevatia-babu",
+   null
+  ],
+  [
+   "nevatia babu",
+   null
+  ]
+ ],
+ "General mn-type image filter": [
+  [
+   "general mn-type image filter",
+   null
+  ],
+  [
+   "mn-type filter",
+   "image"
+  ]
+ ],
+ "Robinson compass mask": [
+  [
+   "robinson compass mask",
+   null
+  ],
+  [
+   "robinson",
+   "compass"
+  ]
+ ],
+ "Weighted median filter": [
+  [
+   "weighted median filter",
+   null
+  ],
+  [
+   "weighted median",
+   "image"
+  ]
+ ],
+ "ScaleFX": [
+  [
+   "scalefx",
+   null
+  ],
+  [
+   "scalefx",
+   "shader"
+  ],
+  [
+   "scalefx",
+   "pixel"
+  ]
+ ],
+ "Kuan filter": [
+  [
+   "kuan filter",
+   null
+  ],
+  [
+   "kuan",
+   "speckle"
+  ]
+ ],
+ "Spline36": [
+  [
+   "spline36",
+   null
+  ],
+  [
+   "spline36",
+   "resize"
+  ]
+ ],
+ "Entropy filter": [
+  [
+   "entropy filter",
+   "image"
+  ],
+  [
+   "skimage.filters.rank.entropy",
+   null
+  ],
+  [
+   "entropy",
+   "rank"
+  ]
+ ],
+ "Meijering filter": [
+  [
+   "meijering filter",
+   null
+  ],
+  [
+   "meijering",
+   "neurite"
+  ],
+  [
+   "meijering",
+   "skimage"
+  ]
+ ],
+ "Laplacian": [
+  [
+   "laplacian",
+   "image"
+  ],
+  [
+   "laplacian",
+   "edge"
+  ],
+  [
+   "laplace operator",
+   "image"
+  ]
+ ],
+ "nnEDI3": [
+  [
+   "nnedi3",
+   null
+  ],
+  [
+   "nnedi 3",
+   null
+  ],
+  [
+   "nnedi3",
+   "upscaling"
+  ]
+ ],
+ "Ideal low-pass filter": [
+  [
+   "ideal low-pass filter",
+   null
+  ],
+  [
+   "ideal lowpass filter",
+   null
+  ],
+  [
+   "ilpf",
+   null
+  ]
+ ],
+ "Jinc": [
+  [
+   "jinc",
+   "resize"
+  ],
+  [
+   "jinc",
+   "filter"
+  ],
+  [
+   "jinc",
+   "lanczos"
+  ]
+ ],
+ "COSFIRE": [
+  [
+   "cosfire",
+   null
+  ],
+  [
+   "combination of shifted filter responses",
+   null
+  ]
+ ],
+ "Line integral convolution": [
+  [
+   "line integral convolution",
+   null
+  ],
+  [
+   "lic",
+   "visualization"
+  ],
+  [
+   "lic",
+   "vector"
+  ]
+ ],
+ "Modal filter": [
+  [
+   "modal filter",
+   "image"
+  ],
+  [
+   "modal filter",
+   "pixel"
+  ],
+  [
+   "modal filter",
+   "raster"
+  ]
+ ],
+ "Lens blur": [
+  [
+   "lens blur",
+   "depth"
+  ],
+  [
+   "lens blur",
+   "image"
+  ]
+ ],
+ "Contrast Adaptive Sharpening": [
+  [
+   "contrast adaptive sharpening",
+   null
+  ],
+  [
+   "fidelityfx cas",
+   null
+  ],
+  [
+   "cas",
+   "sharpening"
+  ]
+ ],
+ "high-pass filter": [
+  [
+   "high-pass filter",
+   "image"
+  ],
+  [
+   "highpass filter",
+   "image"
+  ],
+  [
+   "high pass filter",
+   "image"
+  ]
+ ],
+ "Super xBR": [
+  [
+   "super xbr",
+   null
+  ],
+  [
+   "super-xbr",
+   null
+  ]
+ ],
+ "Blackman": [
+  [
+   "blackman",
+   "resize"
+  ],
+  [
+   "blackman filter",
+   "image"
+  ],
+  [
+   "blackman",
+   "resampling"
+  ]
+ ],
+ "MLAA": [
+  [
+   "mlaa",
+   null
+  ],
+  [
+   "morphological anti-aliasing",
+   null
+  ]
+ ],
+ "xSAL": [
+  [
+   "xsal",
+   null
+  ],
+  [
+   "xsal",
+   "shader"
+  ],
+  [
+   "xsal",
+   "scaler"
+  ]
+ ],
+ "Super Eagle": [
+  [
+   "super eagle",
+   null
+  ],
+  [
+   "super eagle",
+   "scaler"
+  ],
+  [
+   "supereagle",
+   null
+  ]
+ ],
+ "Lanczos-2": [
+  [
+   "lanczos-2",
+   null
+  ],
+  [
+   "lanczos2",
+   null
+  ]
+ ],
+ "Mean shift": [
+  [
+   "mean shift",
+   "image"
+  ],
+  [
+   "mean shift",
+   "segmentation"
+  ],
+  [
+   "meanshift",
+   "image"
+  ]
+ ],
+ "Sinc interpolation": [
+  [
+   "sinc interpolation",
+   null
+  ],
+  [
+   "sinc",
+   "resampling"
+  ],
+  [
+   "sinc",
+   "resize"
+  ]
+ ],
+ "Total variation denoising": [
+  [
+   "total variation denoising",
+   null
+  ],
+  [
+   "tv denoising",
+   null
+  ],
+  [
+   "rof model",
+   null
+  ],
+  [
+   "rudin-osher-fatemi",
+   null
+  ]
+ ],
+ "Kawase blur": [
+  [
+   "kawase blur",
+   null
+  ],
+  [
+   "dual kawase",
+   null
+  ],
+  [
+   "kawase",
+   "bloom"
+  ]
+ ],
+ "Homomorphic filtering": [
+  [
+   "homomorphic filtering",
+   null
+  ],
+  [
+   "homomorphic filter",
+   "image"
+  ]
+ ],
+ "L0 smoothing": [
+  [
+   "l0 smoothing",
+   null
+  ],
+  [
+   "l0 gradient minimization",
+   null
+  ]
+ ],
+ "SUSAN": [
+  [
+   "susan",
+   "corner"
+  ],
+  [
+   "susan",
+   "edge"
+  ],
+  [
+   "smallest univalue segment assimilating nucleus",
+   null
+  ]
+ ],
+ "Deriche edge detector": [
+  [
+   "deriche edge detector",
+   null
+  ],
+  [
+   "deriche",
+   "edge"
+  ],
+  [
+   "deriche filter",
+   null
+  ]
+ ],
+ "Phase congruency": [
+  [
+   "phase congruency",
+   null
+  ],
+  [
+   "phasecong",
+   null
+  ]
+ ],
+ "Frei-Chen": [
+  [
+   "frei-chen",
+   null
+  ],
+  [
+   "frei chen",
+   "edge"
+  ],
+  [
+   "frei-chen mask",
+   null
+  ]
+ ],
+ "Notch filter": [
+  [
+   "notch filter",
+   "image"
+  ],
+  [
+   "band-reject filter",
+   "image"
+  ],
+  [
+   "band reject filter",
+   "image"
+  ],
+  [
+   "band-stop filter",
+   "image"
+  ]
+ ],
+ "Frei–Chen operator": [
+  [
+   "frei-chen",
+   null
+  ],
+  [
+   "frei chen",
+   "edge"
+  ],
+  [
+   "frei-chen operator",
+   null
+  ]
+ ],
+ "mwsr": [
+  [
+   "mwsr",
+   "upscaling"
+  ],
+  [
+   "mwsr",
+   "super-resolution"
+  ]
+ ],
+ "B-spline": [
+  [
+   "b-spline",
+   "resize"
+  ],
+  [
+   "b-spline",
+   "interpolation"
+  ],
+  [
+   "bspline",
+   "resampling"
+  ]
+ ],
+ "XDoG": [
+  [
+   "xdog",
+   null
+  ],
+  [
+   "extended difference of gaussians",
+   null
+  ]
+ ],
+ "Frost filter": [
+  [
+   "frost filter",
+   "speckle"
+  ],
+  [
+   "frost filter",
+   "sar"
+  ],
+  [
+   "frost filter",
+   "image"
+  ]
+ ],
+ "Robidoux Sharp": [
+  [
+   "robidoux sharp",
+   null
+  ],
+  [
+   "robidouxsharp",
+   null
+  ]
+ ],
+ "Shen-Castan": [
+  [
+   "shen-castan",
+   null
+  ],
+  [
+   "isef",
+   "edge"
+  ],
+  [
+   "shen castan",
+   null
+  ]
+ ],
+ "cleanEdge": [
+  [
+   "cleanedge",
+   "pixel"
+  ],
+  [
+   "cleanedge",
+   "upscale"
+  ]
+ ],
+ "Symmetric nearest neighbour": [
+  [
+   "symmetric nearest neighbour",
+   null
+  ],
+  [
+   "symmetric nearest neighbor",
+   null
+  ],
+  [
+   "snn",
+   "filter"
+  ]
+ ],
+ "Fattal tone mapping": [
+  [
+   "fattal tone mapping",
+   null
+  ],
+  [
+   "fattal",
+   "tone"
+  ],
+  [
+   "fattal",
+   "gradient"
+  ]
+ ],
+ "FSR": [
+  [
+   "fsr 1",
+   null
+  ],
+  [
+   "fidelityfx super resolution 1",
+   null
+  ],
+  [
+   "fsr",
+   "upscaling"
+  ],
+  [
+   "fsr",
+   "amd"
+  ]
+ ],
+ "Steerable filter": [
+  [
+   "steerable filter",
+   null
+  ],
+  [
+   "steerable filters",
+   null
+  ]
+ ],
+ "YCbCr transform": [
+  [
+   "ycbcr transform",
+   null
+  ],
+  [
+   "ycbcr",
+   "color"
+  ],
+  [
+   "ycc",
+   "color"
+  ]
+ ],
+ "feConvolveMatrix": [
+  [
+   "feconvolvematrix",
+   null
+  ]
+ ],
+ "NIS": [
+  [
+   "nvidia image scaling",
+   null
+  ],
+  [
+   "nis",
+   "nvidia"
+  ],
+  [
+   "nis",
+   "upscaling"
+  ]
+ ],
+ "Rolling guidance filter": [
+  [
+   "rolling guidance filter",
+   null
+  ],
+  [
+   "rolling guidance",
+   null
+  ]
+ ],
+ "Oriented energy filters": [
+  [
+   "oriented energy filters",
+   null
+  ],
+  [
+   "oriented energy",
+   "filter"
+  ],
+  [
+   "oriented energy",
+   "texture"
+  ]
+ ],
+ "Kaiser filter": [
+  [
+   "kaiser filter",
+   "image"
+  ],
+  [
+   "kaiser",
+   "resize"
+  ],
+  [
+   "kaiser window",
+   "resampling"
+  ]
+ ],
+ "xBRZ": [
+  [
+   "xbrz",
+   null
+  ]
+ ],
+ "Deblocking filter": [
+  [
+   "deblocking filter",
+   null
+  ],
+  [
+   "deblocking",
+   "video"
+  ],
+  [
+   "deblocking",
+   "codec"
+  ]
+ ],
+ "Holistically-nested edge detection": [
+  [
+   "holistically-nested edge detection",
+   null
+  ],
+  [
+   "holistically nested edge detection",
+   null
+  ],
+  [
+   "hed",
+   "edge"
+  ]
+ ],
+ "Mean shift filtering": [
+  [
+   "mean shift filtering",
+   null
+  ],
+  [
+   "pyrmeanshiftfiltering",
+   null
+  ]
+ ],
+ "SMAA": [
+  [
+   "smaa",
+   null
+  ],
+  [
+   "subpixel morphological anti-aliasing",
+   null
+  ]
+ ],
+ "NEDI": [
+  [
+   "nedi",
+   "interpolation"
+  ],
+  [
+   "new edge-directed interpolation",
+   null
+  ],
+  [
+   "nedi",
+   "upscaling"
+  ]
+ ],
+ "Durand bilateral tone mapping": [
+  [
+   "durand bilateral tone mapping",
+   null
+  ],
+  [
+   "durand",
+   "tone"
+  ],
+  [
+   "bilateral tone mapping",
+   null
+  ]
+ ],
+ "BM3D": [
+  [
+   "bm3d",
+   null
+  ],
+  [
+   "block-matching and 3d filtering",
+   null
+  ]
+ ],
+ "Area opening": [
+  [
+   "area opening",
+   null
+  ],
+  [
+   "area opening",
+   "morphology"
+  ]
+ ],
+ "Gaussian high-pass filter": [
+  [
+   "gaussian high-pass filter",
+   null
+  ],
+  [
+   "gaussian highpass filter",
+   null
+  ],
+  [
+   "gaussian high pass",
+   null
+  ]
+ ],
+ "Optimum \"L\" filter": [
+  [
+   "optimum l filter",
+   null
+  ],
+  [
+   "legendre-papoulis filter",
+   null
+  ],
+  [
+   "legendre filter",
+   "papoulis"
+  ]
+ ],
+ "Tilt-shift": [
+  [
+   "tilt-shift",
+   null
+  ],
+  [
+   "tilt shift",
+   "blur"
+  ],
+  [
+   "miniature effect",
+   "tilt"
+  ]
+ ],
+ "Lee filter": [
+  [
+   "lee filter",
+   "speckle"
+  ],
+  [
+   "lee filter",
+   "sar"
+  ],
+  [
+   "lee filter",
+   "image"
+  ]
+ ],
+ "ScaleNx": [
+  [
+   "scalenx",
+   null
+  ],
+  [
+   "scale2x",
+   "scale3x"
+  ],
+  [
+   "scale2x",
+   null
+  ]
+ ],
+ "Census transform": [
+  [
+   "census transform",
+   null
+  ],
+  [
+   "census transform",
+   "stereo"
+  ]
+ ],
+ "Log-Gabor filter": [
+  [
+   "log-gabor",
+   null
+  ],
+  [
+   "log gabor filter",
+   null
+  ],
+  [
+   "loggabor",
+   null
+  ]
+ ],
+ "feMorphology": [
+  [
+   "femorphology",
+   null
+  ]
+ ],
+ "Scharr": [
+  [
+   "scharr",
+   "sobel"
+  ],
+  [
+   "scharr",
+   "gradient"
+  ],
+  [
+   "scharr operator",
+   null
+  ]
+ ],
+ "mean shift filter": [
+  [
+   "mean shift filter",
+   null
+  ],
+  [
+   "pyrmeanshiftfiltering",
+   null
+  ]
+ ],
+ "Ostromoukhov dithering": [
+  [
+   "ostromoukhov dithering",
+   null
+  ],
+  [
+   "ostromoukhov",
+   "dither"
+  ],
+  [
+   "ostromoukhov",
+   "error"
+  ]
+ ],
+ "vectorscale": [
+  [
+   "vectorscale",
+   "image"
+  ],
+  [
+   "vectorscale",
+   "upscaling"
+  ],
+  [
+   "vectorscale",
+   "shader"
+  ]
+ ],
+ "Quadrature filter": [
+  [
+   "quadrature filter",
+   null
+  ],
+  [
+   "quadrature filters",
+   "image"
+  ],
+  [
+   "quadrature filter",
+   "phase"
+  ]
+ ],
+ "Robidoux": [
+  [
+   "robidoux",
+   "filter"
+  ],
+  [
+   "robidoux",
+   "resize"
+  ],
+  [
+   "robidoux",
+   "imagemagick"
+  ]
+ ],
+ "Hann": [
+  [
+   "hann",
+   "resize"
+  ],
+  [
+   "hann filter",
+   "image"
+  ],
+  [
+   "hanning",
+   "resampling"
+  ]
+ ],
+ "Haralick edge detector": [
+  [
+   "haralick edge detector",
+   null
+  ],
+  [
+   "haralick",
+   "edge"
+  ]
+ ],
+ "FXAA": [
+  [
+   "fxaa",
+   null
+  ],
+  [
+   "fast approximate anti-aliasing",
+   null
+  ]
+ ],
+ "Phase stretch transform": [
+  [
+   "phase stretch transform",
+   null
+  ],
+  [
+   "pst",
+   "phase"
+  ]
+ ],
+ "Majority filter": [
+  [
+   "majority filter",
+   "pixel"
+  ],
+  [
+   "majority filter",
+   "raster"
+  ]
+ ],
+ "Kopf-Lischinski": [
+  [
+   "kopf-lischinski",
+   null
+  ],
+  [
+   "kopf lischinski",
+   "pixel"
+  ],
+  [
+   "depixelizing pixel art",
+   null
+  ]
+ ],
+ "Charcoal": [
+  [
+   "charcoal",
+   "imagemagick"
+  ],
+  [
+   "charcoal",
+   "filter"
+  ],
+  [
+   "charcoal",
+   "effect"
+  ]
+ ],
+ "ArtCNN": [
+  [
+   "artcnn",
+   null
+  ],
+  [
+   "artcnn",
+   "anime4k"
+  ]
+ ],
+ "SABR": [
+  [
+   "sabr",
+   "shader"
+  ],
+  [
+   "sabr",
+   "upscaling"
+  ],
+  [
+   "sabr",
+   "scaler"
+  ]
+ ],
+ "Farid": [
+  [
+   "farid",
+   "simoncelli"
+  ],
+  [
+   "farid",
+   "derivative"
+  ],
+  [
+   "farid filter",
+   "image"
+  ]
+ ],
+ "Hessian filter": [
+  [
+   "hessian filter",
+   "vessel"
+  ],
+  [
+   "hessian filter",
+   "image"
+  ],
+  [
+   "hessian",
+   "skimage"
+  ]
+ ],
+ "Farid vertical": [
+  [
+   "farid_v",
+   null
+  ],
+  [
+   "farid vertical",
+   null
+  ]
+ ],
+ "Bloom": [
+  [
+   "bloom",
+   "shader"
+  ],
+  [
+   "bloom",
+   "hdr"
+  ],
+  [
+   "bloom",
+   "glow"
+  ]
+ ],
+ "Alpha-trimmed mean filter": [
+  [
+   "alpha-trimmed mean filter",
+   null
+  ],
+  [
+   "alpha trimmed mean",
+   null
+  ]
  ]
 }

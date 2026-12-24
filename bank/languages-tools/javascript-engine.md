@@ -7,7 +7,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 
 ## Null pointer exception
 - SpiderMonkey | Mozilla SpiderMonkey | Firefox SpiderMonkey (auto)
-- JavaScriptCore | JSCore | JSC | WebKit JavaScriptCore | Safari JSC (auto)
+- JavaScriptCore | JSCore | JSC | WebKit JavaScriptCore | Safari JSC | SquirrelFish (auto)
 
 ## Memory leak
 - QuickJS | QuickJS engine | QuickJS-WASI (auto)
@@ -15,7 +15,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - JerryScript (auto)
 - QtScript (auto)
 - ChakraCore (auto)
-- GraalJS | GraalVM JavaScript (auto)
+- GraalJS | GraalVM JavaScript | Truffle/JS (auto)
 - Jint (auto)
 - Duktape (auto)
 - ExtendScript | Adobe ExtendScript (auto)
@@ -36,7 +36,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Ejscript (auto)
 - IronJS (auto)
 - DMDScript (auto)
-- FESI (auto)
+- FESI | Free ECMAScript Interpreter (auto)
 - Hop.js (auto)
 - JE (auto)
 - Microvium (auto)
@@ -45,6 +45,9 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Sobek (auto)
 - Sval (auto)
 - es6draft (auto)
+- JSRef (auto)
+- ArkCompiler JS Runtime (auto)
+- Managed JScript (auto)
 
 ## Heisenbug
 - Tamarin | Tamarin Tracing (auto)
@@ -86,6 +89,11 @@ id: javascript-engine · domain: languages-tools · status: approved
 - InScript (auto)
 - Tachyon (auto)
 - eval5 (auto)
+- Brimstone (auto)
+- JSExplain (auto)
+- MetaES (auto)
+- Quad Wheel (auto)
+- S5 (auto)
 
 ## Bit Flip
 - Nashorn | Nashorn JavaScript engine
@@ -97,10 +105,11 @@ id: javascript-engine · domain: languages-tools · status: approved
 - mtjs | https://github.com/akakist/mtjs (suggested: heisenbug)
 - PerryTS | https://perryts.com/ (suggested: heisenbug)
 - ScriptC | https://scriptc.dev (suggested: heisenbug)
-- Brimstone (suggested: heisenbug)
 - Continuum (suggested: heisenbug)
-- ESMeta (suggested: race)
-- JSRef (suggested: race)
 - Photon (suggested: heisenbug)
 - SableJS (suggested: race)
 - Echo (suggested: heisenbug)
+- Bali (suggested: heisenbug)
+- NGS JavaScript (suggested: heisenbug)
+- NGS JavaScript Interpreter (suggested: heisenbug)
+- Rhino-ng (suggested: race)

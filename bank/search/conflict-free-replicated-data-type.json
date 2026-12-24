@@ -27,6 +27,7 @@
  "Recursive resets map": "recursive resets map CRDT",
  "Remove-wins map": "remove wins map CRDT",
  "Flag": "flag CRDT boolean replicated data type",
+ "Pure operation-based CRDT": "pure operation-based CRDT replicated data type",
  "Riak DT map": "Riak DT map convergent replicated data type",
  "Bounded counter": "bounded counter CRDT",
  "Chronofold": "Chronofold CRDT replicated sequence",
@@ -68,5 +69,9 @@
  "Pure op-based CRDT": "pure operation-based CRDT replicated data type",
  "Riak EMCNTR": "Riak EMCNTR CRDT counter",
  "Sync9": "Sync9 CRDT replicated data type",
+ "AWLWWMap": "AWLWWMap add-wins last-writer-wins map CRDT",
+ "EMCounter": "EMCounter CRDT counter",
+ "IVar": "IVar write-once variable CRDT",
+ "RGATreeSplit": "RGATreeSplit replicated growable array CRDT",
  "Kleppmann's replicated tree": "Kleppmann replicated tree move operation CRDT"
 }

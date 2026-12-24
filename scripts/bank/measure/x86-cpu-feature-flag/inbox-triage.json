@@ -18,6 +18,31 @@
    "verdict": "accept",
    "when": "2026-12-23 03:35 UTC",
    "why": "Real Intel AMX-AVX512 CPUID feature."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Real Intel AMX-AVX512 CPUID feature bit."
+  }
+ ],
+ "AMX-FP8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Real Intel AMX-FP8 CPUID feature bit."
+  }
+ ],
+ "AMX-MOVRS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Real Intel AMX-MOVRS CPUID feature bit."
   }
  ],
  "AMX-TF32": [
@@ -99,6 +124,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:35 UTC",
    "why": "Linux cpuinfo flag cqm_mbm_total."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Linux cqm_mbm_total cpuinfo flag."
   }
  ],
  "CX8": [
@@ -126,6 +158,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:35 UTC",
    "why": "Linux flag centaur_mcr, Centaur feature."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Linux centaur_mcr cpuinfo flag."
   }
  ],
  "Cyrix ARR": [
@@ -135,6 +174,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:35 UTC",
    "why": "Linux cpuinfo flag cyrix_arr."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Linux cyrix_arr cpuinfo flag."
   }
  ],
  "DEBUG_SWAP": [
@@ -180,6 +226,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:35 UTC",
    "why": "Real ARCH_CAPABILITIES immunity bit, like RDCL_NO."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "ARCH_CAPABILITIES immunity bit, like RDCL_NO."
   }
  ],
  "FCMOV": [
@@ -228,6 +281,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:35 UTC",
    "why": "Real GDS_NO immunity bit."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "ARCH_CAPABILITIES immunity bit (Gather Data Sampling), like RDCL_NO."
   }
  ],
  "HFI": [
@@ -297,6 +357,16 @@
    "verdict": "accept",
    "when": "2026-12-23 03:35 UTC",
    "why": "Documented CPUID leaf 6 feature bit; Linux shows it as ida."
+  },
+  {
+   "first_why": "Brand-level feature; related flag is ida/ turbo, not itself a flag",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Documented CPUID leaf 6 feature bit; Linux shows it as ida."
   }
  ],
  "LAM": [
@@ -345,6 +415,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:35 UTC",
    "why": "Cannot confirm this name as a CPUID feature bit."
+  },
+  {
+   "first_why": "Can't confirm MONOCUB as a real CPUID feature flag name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Cannot confirm this name as a CPUID feature bit."
   }
  ],
  "MOVRS": [
@@ -356,6 +436,15 @@
    "why": "Real CPUID feature bit (MOVRS)."
   }
  ],
+ "MSRLIST": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Real CPUID bit for the RDMSRLIST/WRMSRLIST instructions."
+  }
+ ],
  "PBRSB_NO": [
   {
    "outcome": "left: the precision guard flagged it (It is an IA32_ARCH_CAPABILITIES MSR bit (post-barrier return stack buffer immunity), not a CPUID flag. Out as an MSR/control-bit name.)",
@@ -363,6 +452,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:35 UTC",
    "why": "Real PBRSB_NO immunity bit."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "ARCH_CAPABILITIES immunity bit, like RDCL_NO."
   }
  ],
  "PGE": [
@@ -372,6 +468,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:09 UTC",
    "why": "Page Global Enable, real CPUID and cpuinfo flag."
+  }
+ ],
+ "PML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Page modification logging, Linux vmx flag pml."
   }
  ],
  "PSCHANGE_MC_NO": [
@@ -431,6 +536,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:35 UTC",
    "why": "Real RFDS_NO immunity bit."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "ARCH_CAPABILITIES immunity bit, like RDCL_NO."
   }
  ],
  "RNG": [
@@ -440,6 +552,22 @@
    "verdict": "accept",
    "when": "2026-12-23 03:35 UTC",
    "why": "Linux cpuinfo 'rng' flag for VIA/Centaur PadLock random number generator."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "VIA PadLock RNG, Linux flag rng; listed on the CPUID page."
+  }
+ ],
+ "RSBA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "ARCH_CAPABILITIES RSBA bit, a speculative-execution flag."
   }
  ],
  "RTM_ALWAYS_ABORT": [
@@ -458,6 +586,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:35 UTC",
    "why": "Real SBDR_SSDP_NO immunity bit."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "ARCH_CAPABILITIES immunity bit, like RDCL_NO."
   }
  ],
  "SEV": [
@@ -493,6 +628,13 @@
    "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (61 more, 7 more flagged); flagged (stayed in the Inbox): Centaur MCR (Memory Configuration Registers on Centaur/WinChip are MSR-like registers, not a CPUID feature flag; out per register rule.); AMX-AVX512 (Not a real CPUID flag; AMX has amx_tile/int8/bf16/fp16, and AMX-AVX512 is not a Linux flag. Model memory only, no source.); Cyrix ARR (Cyrix ARRs are Address Range Registers, a register/MSR-like mechanism. Linux cpuinfo does list a 'cyrix_arr' flag, but 'Cyrix ARR' with a space is a prose-style name for the registers, not the flag; out under the register rule.); RNG (Listed on the Wikipedia CPUID page, but it is the VIA PadLock RNG feature name, which Linux calls rng/xstore. It is borderline, and as a common-word-like short generic name it is better rejected as too generic; the real flag players would name is RDRAND.); SBDR_SSDP_NO (It is an IA32_ARCH_CAPABILITIES MSR bit, not a CPUID or cpuinfo flag. Out as an MSR bit.); PBRSB_NO (It is an IA32_ARCH_CAPABILITIES MSR bit (post-barrier return stack buffer immunity), not a CPUID flag. Out as an MSR/control-bit name.); GDS_NO (It is an IA32_ARCH_CAPABILITIES MSR bit (Gather Data Sampling immunity), not a CPUID leaf flag. The spec's RDCL_NO example is borderline, but these _NO bits are mostly MSR bits, not flags in /proc/cpuinfo.); RFDS_NO (It is an IA32_ARCH_CAPABILITIES MSR bit (Register File Data Sampling immunity), not a CPUID feature flag. Out as an MSR bit.); FBSDP_NO (It is a bit in the IA32_ARCH_CAPABILITIES MSR (fast-store-forwarding/FBSDP immunity), not a CPUID feature flag. Linux does not list it in cpuinfo flags. Falls under the Out rule on register/MSR bits, although the hardware-immunity bit RDCL_NO is cited as an example.); CQM MBM total (Kernel name is cqm_mbm_total (Memory Bandwidth Monitoring total). The spaced form 'CQM MBM total' is a spelling variant of that flag, so it is not a clean name, and its sibling cqm_mbm_local points the same way. Treat as punctuation variant, not a distinct entry.); Intel Turbo Boost (Turbo Boost is a marketing name for dynamic frequency scaling, not a CPUID feature flag or /proc/cpuinfo flag. The CPUID Wikipedia page mentions it (the related CPUID bit is IDA, Intel Dynamic Acceleration, or 'turbo'/'ida' in cpuinfo), but the brand name itself is not the flag. Out as a brand/marketing name.)",
    "verdict": "not asked",
    "when": "2026-12-23 03:35 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "not asked",
+   "when": "2026-12-24 18:08 UTC",
    "why": ""
   }
  ],
@@ -659,6 +801,33 @@
    "verdict": "accept",
    "when": "2026-12-23 03:35 UTC",
    "why": "Linux cpuinfo flag for VIA PadLock ACE2."
+  }
+ ],
+ "ace2_en": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "VIA PadLock ACE2 enabled, Linux flag."
+  }
+ ],
+ "ace_en": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "VIA PadLock ACE enabled, Linux flag."
+  }
+ ],
+ "amd_dcm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Linux amd_dcm cpuinfo flag."
   }
  ],
  "amd_ssbd": [
@@ -859,6 +1028,24 @@
    "why": "Linux cpuinfo flag bts."
   }
  ],
+ "cpb": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Core Performance Boost, Linux cpb flag."
+  }
+ ],
+ "cpuid_fault": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Linux cpuid_fault cpuinfo flag."
+  }
+ ],
  "decodeassists": [
   {
    "outcome": "accepted",
@@ -886,6 +1073,15 @@
    "why": "Linux vmx flag ept_mode_based_exec"
   }
  ],
+ "extd_apicid": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Linux extd_apicid cpuinfo flag."
+  }
+ ],
  "flexpriority": [
   {
    "outcome": "accepted",
@@ -911,6 +1107,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:09 UTC",
    "why": "Real cpuinfo flag for FS/GS base instructions."
+  }
+ ],
+ "hwp_notify": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Linux hwp_notify cpuinfo flag."
   }
  ],
  "ibrs_enhanced": [
@@ -949,6 +1154,15 @@
    "why": "Transmeta lrti cpuinfo flag"
   }
  ],
+ "lwp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "AMD Lightweight Profiling, Linux flag lwp."
+  }
+ ],
  "mba": [
   {
    "outcome": "accepted",
@@ -976,6 +1190,15 @@
    "why": "Hardware-immunity bit like RDCL_NO; in scope."
   }
  ],
+ "misalignsse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "AMD misaligned SSE mode, Linux flag misalignsse."
+  }
+ ],
  "nonstop_tsc": [
   {
    "outcome": "accepted",
@@ -983,6 +1206,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:09 UTC",
    "why": "Real cpuinfo flag nonstop_tsc, invariant TSC."
+  }
+ ],
+ "nopl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Linux nopl cpuinfo flag."
   }
  ],
  "nrip_save": [
@@ -1075,6 +1307,15 @@
    "why": "VIA PadLock hash engine cpuinfo flag"
   }
  ],
+ "phe_en": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "VIA PadLock PHE enabled, Linux flag."
+  }
+ ],
  "ple": [
   {
    "outcome": "accepted",
@@ -1102,6 +1343,15 @@
    "why": "VIA PadLock Montgomery multiplier cpuinfo flag"
   }
  ],
+ "pmm_en": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "VIA PadLock PMM enabled, Linux flag."
+  }
+ ],
  "posted_intr": [
   {
    "outcome": "accepted",
@@ -1111,6 +1361,15 @@
    "why": "Linux vmx flag posted_intr"
   }
  ],
+ "preemption_timer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Linux vmx flag preemption_timer."
+  }
+ ],
  "prefetchi": [
   {
    "outcome": "accepted",
@@ -1118,6 +1377,33 @@
    "verdict": "accept",
    "when": "2026-12-23 03:35 UTC",
    "why": "Linux prefetchi flag, own CPUID bit"
+  }
+ ],
+ "rep_good": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Linux rep_good cpuinfo flag."
+  }
+ ],
+ "ring3mwait": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Linux ring3mwait cpuinfo flag."
+  }
+ ],
+ "rng_en": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "VIA PadLock RNG enabled, Linux flag rng_en."
   }
  ],
  "sep": [
@@ -1175,6 +1461,15 @@
    "verdict": "accept",
    "when": "2026-12-22 06:09 UTC",
    "why": "Hardware-immunity bit like RDCL_NO; in scope."
+  }
+ ],
+ "tsc_reliable": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Linux tsc_reliable cpuinfo flag."
   }
  ],
  "unrestricted_guest": [
@@ -1247,6 +1542,24 @@
    "verdict": "accept",
    "when": "2026-12-23 03:35 UTC",
    "why": "Linux xstore flag, PadLock RNG"
+  }
+ ],
+ "xtopology": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Linux xtopology cpuinfo flag."
+  }
+ ],
+ "xtpr": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): CQM MBM total (A descriptive phrase for cqm_mbm_total (kernel flag), not the flag's own name; written as a prose fragment with spaces, so it is a variant of cqm_mbm_total.)",
+   "verdict": "accept",
+   "when": "2026-12-24 18:08 UTC",
+   "why": "Linux xtpr cpuinfo flag (xTPR update control)."
   }
  ]
 }

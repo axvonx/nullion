@@ -1,16 +1,24 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "ABCL": [
    "abcl",
    20
   ],
+  "ACK": [
+   "amsterdam compiler kit",
+   5
+  ],
   "ALGOL 68S": [
    "algol 68s",
    1
   ],
   "AMD Optimizing C/C++ Compiler": [
+   "aocc",
+   3
+  ],
+  "AOCC": [
    "aocc",
    3
   ],
@@ -22,6 +30,10 @@
    "amsterdam compiler kit",
    5
   ],
+  "Apache TVM": [
+   "apache tvm",
+   6
+  ],
   "Apple Dylan": [
    "apple dylan",
    2
@@ -30,9 +42,21 @@
    "arm compiler",
    7
   ],
+  "AssemblyScript": [
+   "assemblyscript",
+   38
+  ],
+  "Atari Pascal": [
+   "atari pascal",
+   1
+  ],
   "Aztec C": [
    "aztec c",
    13
+  ],
+  "BASIC-PLUS": [
+   "basic-plus",
+   10
   ],
   "BDS C": [
    "bds c",
@@ -54,6 +78,26 @@
    "blitzmax",
    6
   ],
+  "Boriel ZX Basic": [
+   "zxbasic",
+   2
+  ],
+  "Borland C++": [
+   "borland c++",
+   68
+  ],
+  "Brython": [
+   "brython",
+   6
+  ],
+  "C++Builder": [
+   "c++ builder",
+   34
+  ],
+  "C4wa": [
+   "c4wa",
+   4
+  ],
   "CCL": [
    "clozure cl",
    5
@@ -74,9 +118,25 @@
    "cfront",
    42
   ],
+  "Cheerp": [
+   "cheerp",
+   1
+  ],
+  "CheerpJ": [
+   "cheerpj",
+   28
+  ],
   "Chez Scheme": [
    "chez scheme",
    70
+  ],
+  "Ciao Prolog": [
+   "ciao prolog",
+   1
+  ],
+  "Circom": [
+   "circom",
+   8
   ],
   "Classic Flang": [
    "classic flang",
@@ -85,6 +145,14 @@
   "ClojureScript": [
    "clojurescript",
    174
+  ],
+  "Closure Compiler": [
+   "closure compiler",
+   34
+  ],
+  "CodeWarrior": [
+   "codewarrior",
+   46
   ],
   "CoffeeScript": [
    "coffeescript",
@@ -101,6 +169,10 @@
   "CoreRT": [
    "corert",
    2
+  ],
+  "Cyclone Scheme": [
+   "cyclone scheme",
+   1
   ],
   "Cython": [
    "cython",
@@ -122,9 +194,25 @@
    "dart2js",
    2
   ],
+  "Deep Blue C": [
+   "deep blue c",
+   4
+  ],
   "Delphi": [
    "delphi",
    740
+  ],
+  "Delphi Prism": [
+   "delphi prism",
+   1
+  ],
+  "Digital Mars": [
+   "digital mars",
+   11
+  ],
+  "Digital Mars C/C++": [
+   "digital mars",
+   11
   ],
   "Digital Mars DMC": [
    "digital mars",
@@ -138,6 +226,10 @@
    "embeddable common lisp",
    7
   ],
+  "EDG C++ Front End": [
+   "edg c++ front end",
+   3
+  ],
   "EDG C/C++": [
    "edg c++",
    6
@@ -146,9 +238,21 @@
    "easy-islisp",
    1
   ],
+  "EiffelStudio": [
+   "eiffelstudio",
+   2
+  ],
+  "Elements": [
+   "remobjects",
+   13
+  ],
   "Emscripten": [
    "emscripten",
    244
+  ],
+  "Excelsior JET": [
+   "excelsior jet",
+   4
   ],
   "FASM": [
    "fasm",
@@ -162,6 +266,18 @@
    "freebasic",
    23
   ],
+  "Futhark": [
+   "futhark",
+   74
+  ],
+  "FutureBASIC": [
+   "futurebasic",
+   1
+  ],
+  "GBDK": [
+   "gbdk",
+   7
+  ],
   "GCC": [
    "gnu compiler collection",
    11
@@ -170,13 +286,45 @@
    "gnu common lisp",
    2
   ],
+  "GDC": [
+   "gnu d compiler",
+   2
+  ],
+  "GFA BASIC": [
+   "gfa basic",
+   8
+  ],
   "GHC": [
    "glasgow haskell compiler",
    10
   ],
+  "GHCJS": [
+   "ghcjs",
+   3
+  ],
+  "GNU Guile": [
+   "gnu guile",
+   24
+  ],
   "GNU Pascal": [
    "gnu pascal",
    2
+  ],
+  "GNU Prolog": [
+   "gprolog",
+   2
+  ],
+  "GNU Smalltalk": [
+   "gnu smalltalk",
+   4
+  ],
+  "GPC": [
+   "gnu pascal",
+   2
+  ],
+  "Gambas": [
+   "gambas",
+   32
   ],
   "Gambit": [
    "gambit scheme",
@@ -186,6 +334,10 @@
    "gerbil scheme",
    7
   ],
+  "Gforth": [
+   "gforth",
+   22
+  ],
   "GnuCOBOL": [
    "gnucobol",
    9
@@ -194,23 +346,43 @@
    "golang",
    2494
   ],
+  "GopherJS": [
+   "gopherjs",
+   4
+  ],
   "GraalVM": [
    "graalvm",
    238
   ],
+  "Guile Hoot": [
+   "guile hoot",
+   7
+  ],
   "Gwydion Dylan": [
    "gwydion dylan",
+   1
+  ],
+  "HI-TECH C": [
+   "hi-tech c",
    1
   ],
   "Haxe": [
    "haxe",
    100
   ],
+  "High Level Assembly": [
+   "high level assembly",
+   35
+  ],
   "IBM COBOL": [
    "ibm cobol",
    3
   ],
   "IBM XL C++": [
+   "xl c/c++",
+   1
+  ],
+  "IBM XL C/C++ Compilers": [
    "xl c/c++",
    1
   ],
@@ -226,6 +398,18 @@
    "il2cpp",
    37
   ],
+  "IREE": [
+   "iree",
+   16
+  ],
+  "ISPC": [
+   "ispc",
+   70
+  ],
+  "Icarus Verilog": [
+   "icarus verilog",
+   5
+  ],
   "Idris 2": [
    "idris 2",
    27
@@ -234,9 +418,41 @@
    "intel fortran compiler",
    4
   ],
+  "Intel Fortran Compiler Classic": [
+   "ifort",
+   4
+  ],
+  "IronPython": [
+   "ironpython",
+   39
+  ],
+  "IronRuby": [
+   "ironruby",
+   7
+  ],
+  "IronScheme": [
+   "ironscheme",
+   4
+  ],
+  "JRuby": [
+   "jruby",
+   67
+  ],
+  "JWebAssembly": [
+   "jwebassembly",
+   2
+  ],
+  "Jakt": [
+   "jakt",
+   27
+  ],
   "Janus/Ada": [
    "janus/ada",
    2
+  ],
+  "Javy": [
+   "javy",
+   7
   ],
   "Jikes": [
    "jikes",
@@ -245,6 +461,14 @@
   "Jython": [
    "jython",
    40
+  ],
+  "Keil C51": [
+   "keil c51",
+   3
+  ],
+  "KickC": [
+   "kickc",
+   1
   ],
   "LFortran": [
    "lfortran",
@@ -262,9 +486,25 @@
    "lattice c",
    10
   ],
+  "Liberty BASIC": [
+   "liberty basic",
+   2
+  ],
   "LibertyEiffel": [
    "liberty eiffel",
    1
+  ],
+  "LispWorks": [
+   "lispworks",
+   45
+  ],
+  "M2-Planet": [
+   "m2-planet",
+   3
+  ],
+  "MIT/GNU Scheme": [
+   "mit scheme",
+   26
   ],
   "MLton": [
    "mlton",
@@ -286,6 +526,10 @@
    "macintosh common lisp",
    7
   ],
+  "Megamax C": [
+   "megamax",
+   7
+  ],
   "MesCC": [
    "mescc",
    3
@@ -298,9 +542,33 @@
    "microsoft pascal",
    3
   ],
+  "MinGW": [
+   "mingw",
+   146
+  ],
+  "MoonBit": [
+   "moonbit",
+   43
+  ],
+  "MoonScript": [
+   "moonscript",
+   20
+  ],
   "NAG Fortran Compiler": [
    "nagfor",
    1
+  ],
+  "NLVM": [
+   "nlvm",
+   4
+  ],
+  "NativeAOT-LLVM": [
+   "nativeaot-llvm",
+   4
+  ],
+  "Nelua": [
+   "nelua",
+   6
   ],
   "Nuitka": [
    "nuitka",
@@ -318,6 +586,10 @@
    "ocaml",
    1260
   ],
+  "OTCC": [
+   "otcc",
+   2
+  ],
   "Open Watcom": [
    "watcom",
    55
@@ -325,6 +597,14 @@
   "Open64": [
    "open64",
    2
+  ],
+  "Oracle Developer Studio": [
+   "sun studio",
+   2
+  ],
+  "Oscar64": [
+   "oscar64",
+   4
   ],
   "Otterkit": [
    "otterkit",
@@ -338,13 +618,29 @@
    "pascal-p",
    6
   ],
+  "PascalABC.NET": [
+   "pascalabc.net",
+   3
+  ],
+  "PathScale": [
+   "pathscale",
+   2
+  ],
   "PeachPie": [
    "peachpie",
+   1
+  ],
+  "PlaidML": [
+   "plaidml",
    1
   ],
   "Poly/ML": [
    "poly/ml",
    7
+  ],
+  "Porffor": [
+   "porffor",
+   18
   ],
   "Portable C Compiler": [
    "portable c compiler",
@@ -358,6 +654,10 @@
    "powerbasic",
    11
   ],
+  "Prog8": [
+   "prog8",
+   3
+  ],
   "PureBasic": [
    "purebasic",
    17
@@ -365,6 +665,18 @@
   "PureScript": [
    "purescript",
    81
+  ],
+  "PyPy": [
+   "pypy",
+   341
+  ],
+  "Pyccel": [
+   "pyccel",
+   1
+  ],
+  "Pythran": [
+   "pythran",
+   7
   ],
   "QB64": [
    "qb64",
@@ -378,6 +690,22 @@
    "quickc",
    9
   ],
+  "RPython": [
+   "rpython",
+   43
+  ],
+  "Rakudo": [
+   "rakudo",
+   8
+  ],
+  "ReScript": [
+   "bucklescript",
+   9
+  ],
+  "RealView Compilation Tools": [
+   "rvct",
+   1
+  ],
   "RemObjects C#": [
    "remobjects c#",
    1
@@ -390,6 +718,10 @@
    "rustc",
    469
   ],
+  "SAS/C": [
+   "sas/c",
+   5
+  ],
   "SBCL": [
    "sbcl",
    257
@@ -398,13 +730,33 @@
    "spitbol",
    8
   ],
+  "STklos": [
+   "stklos",
+   5
+  ],
+  "SWC": [
+   "speedy web compiler",
+   3
+  ],
   "Scala": [
    "scalac",
+   3
+  ],
+  "Scala.js": [
+   "scala.js",
+   21
+  ],
+  "Scheme 48": [
+   "scheme48",
    3
   ],
   "Shed Skin": [
    "shedskin",
    11
+  ],
+  "Silverfrost": [
+   "silverfrost",
+   1
   ],
   "Silverfrost FTN95": [
    "silverfrost",
@@ -422,6 +774,10 @@
    "sml/nj",
    16
   ],
+  "Sucrase": [
+   "sucrase",
+   9
+  ],
   "Swift": [
    "swiftc",
    13
@@ -429,6 +785,14 @@
   "SwiftForth": [
    "swiftforth",
    5
+  ],
+  "SwiftWasm": [
+   "swiftwasm",
+   7
+  ],
+  "TACO": [
+   "tensor algebra compiler",
+   1
   ],
   "TCC": [
    "tinycc",
@@ -438,9 +802,25 @@
    "think c",
    125
   ],
+  "TeaVM": [
+   "teavm",
+   34
+  ],
   "TenDRA": [
    "tendra",
    3
+  ],
+  "TenDRA Compiler": [
+   "tendra",
+   3
+  ],
+  "TinyGo": [
+   "tinygo",
+   97
+  ],
+  "Traceur": [
+   "traceur",
+   1
   ],
   "True BASIC": [
    "true basic",
@@ -462,6 +842,26 @@
    "turbo pascal for windows",
    5
   ],
+  "Turbo51": [
+   "turbo51",
+   2
+  ],
+  "TypeScriptToLua": [
+   "typescripttolua",
+   8
+  ],
+  "V": [
+   "vlang",
+   70
+  ],
+  "VAX BASIC": [
+   "vax basic",
+   2
+  ],
+  "VAX Common Lisp": [
+   "vax lisp",
+   3
+  ],
   "VBCC": [
    "vbcc",
    5
@@ -470,12 +870,36 @@
    "visual c#",
    3
   ],
+  "Visual J++": [
+   "visual j++",
+   15
+  ],
   "Vyper": [
    "vyper",
    3
   ],
+  "WAForth": [
+   "waforth",
+   6
+  ],
   "WATBOL": [
    "watbol",
+   1
+  ],
+  "WATFIV": [
+   "watfiv",
+   1
+  ],
+  "Wa": [
+   "wa-lang",
+   1
+  ],
+  "Watcom C": [
+   "watcom",
+   55
+  ],
+  "WebAssemblyCompiler.jl": [
+   "webassemblycompiler.jl",
    1
   ],
   "Whitesmiths C compiler": [
@@ -486,9 +910,21 @@
    "xl fortran",
    1
   ],
+  "XLA": [
+   "accelerated linear algebra",
+   2
+  ],
+  "Xojo": [
+   "realbasic",
+   22
+  ],
   "Yosys": [
    "yosys",
    55
+  ],
+  "Z88DK": [
+   "z88dk",
+   4
   ],
   "Zig": [
    "zig cc",
@@ -498,9 +934,17 @@
    "zortech",
    14
   ],
+  "armcc": [
+   "armcc",
+   4
+  ],
   "arocc": [
    "arocc",
    5
+  ],
+  "batariBASIC": [
+   "batari basic",
+   2
   ],
   "cc65": [
    "cc65",
@@ -522,13 +966,37 @@
    "gfortran",
    23
   ],
+  "glslang": [
+   "glslang",
+   5
+  ],
+  "hipcc": [
+   "hipcc",
+   5
+  ],
   "javac": [
    "javac",
    81
   ],
+  "js_of_ocaml": [
+   "js_of_ocaml",
+   13
+  ],
   "kotlinc": [
    "kotlin compiler",
    23
+  ],
+  "llvm-mos": [
+   "llvm-mos",
+   20
+  ],
+  "luac": [
+   "lua compiler",
+   3
+  ],
+  "mruby": [
+   "mruby",
+   50
   ],
   "mypyc": [
    "mypyc",
@@ -537,6 +1005,26 @@
   "ocamlc": [
    "ocamlopt",
    5
+  ],
+  "pForth": [
+   "pforth",
+   2
+  ],
+  "quilc": [
+   "quilc",
+   1
+  ],
+  "shc": [
+   "shell script compiler",
+   1
+  ],
+  "slimcc": [
+   "slimcc",
+   9
+  ],
+  "solc": [
+   "solidity compiler",
+   4
   ],
   "tsc": [
    "typescript compiler",

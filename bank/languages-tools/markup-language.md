@@ -28,7 +28,7 @@ id: markup-language · domain: languages-tools · status: approved
 - BBCode | Bulletin Board Code | BBC code (auto)
 - AsciiDoc | AsciiDoc markup (auto)
 - wikitext | MediaWiki markup | MediaWiki wikitext | Wiki markup (auto)
-- POD | Plain Old Documentation | Perl POD (auto)
+- POD | Plain Old Documentation | Perl POD | RakuDoc (auto)
 - Texinfo | GNU Texinfo (auto)
 - MathML | Mathematical Markup Language (auto)
 - MusicXML (auto)
@@ -61,6 +61,7 @@ id: markup-language · domain: languages-tools · status: approved
 - Compact HTML (auto)
 - EMMA | Extensible MultiModal Annotation (auto)
 - MXML (auto)
+- COLLADA (auto)
 
 ## Race condition
 - Txt2tags (auto)
@@ -78,7 +79,7 @@ id: markup-language · domain: languages-tools · status: approved
 - DrawingML (auto)
 - EmotionML | Emotion Markup Language (auto)
 - GuideML | Guide Markup Language (auto)
-- Halibut (auto)
+- Halibut | Alaskan halibut (auto)
 - InkML | Ink Markup Language (auto)
 - Maker Interchange Format (auto)
 - PresentationML (auto)
@@ -121,6 +122,13 @@ id: markup-language · domain: languages-tools · status: approved
 - TwiML | Twilio Markup Language (auto)
 - WXML | WeChat Markup Language (auto)
 - ARINC 661 (auto)
+- KDoc (auto)
+- MiniMessage (auto)
+- Blueprint (auto)
+- Cooklang (auto)
+- IBM GML (auto)
+- UXML (auto)
+- XLIFF | XML Localization Interchange File Format (auto)
 
 ## Heisenbug
 - ZimWiki (auto)
@@ -324,7 +332,7 @@ id: markup-language · domain: languages-tools · status: approved
 - Markdoc (auto)
 - NeXML (auto)
 - NewsML (auto)
-- Norg (auto)
+- Norg | Neorg (auto)
 - PUB (auto)
 - Pollen (auto)
 - Quarkdown (auto)
@@ -338,6 +346,18 @@ id: markup-language · domain: languages-tools · status: approved
 - ZUML (auto)
 - mzML (auto)
 - HeaderDoc (auto)
+- EDoc (auto)
+- Foswiki TML | Topic Markup Language (auto)
+- PhpWiki markup (auto)
+- Pillar (auto)
+- TMX | Translation Memory eXchange (auto)
+- USFM | Unified Standard Format Markers (auto)
+- Universal Subtitle Format | USF (auto)
+- WaterML (auto)
+- Waterloo SCRIPT (auto)
+- XWiki syntax (auto)
+- scdoc (auto)
+- tbl (auto)
 
 ## Bit Flip
 - IBM Generalized Markup Language
@@ -345,9 +365,6 @@ id: markup-language · domain: languages-tools · status: approved
 
 ## Inbox
 - RFT (suggested: heisenbug)
-- EDoc (suggested: heisenbug)
-- KDoc (suggested: race)
-- MiniMessage (suggested: race)
 - Rich console markup (suggested: race)
 - Spectre.Console markup (suggested: race)
 - Unity rich text (suggested: npe)
@@ -356,3 +373,4 @@ id: markup-language · domain: languages-tools · status: approved
 - XML documentation comments (suggested: race)
 - GtkBuilder (Glade XML) | GladeXML (suggested: race)
 - OpenLaszlo (suggested: race)
+- Oddmuse markup (suggested: heisenbug)

@@ -9,7 +9,7 @@ id: bootloader · domain: hardware-security-history · status: approved
 - systemd-boot | gummiboot | sd-boot (auto)
 - NTLDR | NT Loader | NT OS Loader (auto)
 - LILO | Linux Loader (auto)
-- U-Boot | Das U-Boot (auto)
+- U-Boot | Das U-Boot | ARMboot | PPCBoot (auto)
 - SYSLINUX | isolinux | extlinux (auto)
 - Windows Boot Manager | bootmgr (auto)
 - GRUB Legacy (auto)
@@ -24,17 +24,20 @@ id: bootloader · domain: hardware-security-history · status: approved
 - Grub2Win (auto)
 - FreeBSD loader (auto)
 - ABL (auto)
-- BootIt Next Generation (auto)
+- BootIt Next Generation | BootIt NG (auto)
 - BootMii (auto)
 - Caterina (auto)
 - FSBL (auto)
 - HBOOT | HTC Bootloader (auto)
 - Optiboot (auto)
 - haiku_loader (auto)
+- OpenBSD boot (auto)
+- Ranish Partition Manager (auto)
+- osloader (auto)
 
 ## Race condition
 - ZFSBootMenu | ZBM (auto)
-- GRUB4DOS (auto)
+- GRUB4DOS | GRUB for DOS (auto)
 - m1n1 (auto)
 - barebox (auto)
 - OpeniBoot (auto)
@@ -60,6 +63,9 @@ id: bootloader · domain: hardware-security-history · status: approved
 - fusée (auto)
 - iBEC (auto)
 - iBSS (auto)
+- Ataboot (auto)
+- MXS Bootlets (auto)
+- YAMON | Yet Another Monitor (auto)
 
 ## Heisenbug
 - rEFInd (auto)
@@ -140,6 +146,12 @@ id: bootloader · domain: hardware-security-history · status: approved
 - kboot (auto)
 - lk2nd (auto)
 - nvtboot (auto)
+- AFBoot-STM32 (auto)
+- DELO (auto)
+- Gumboot (auto)
+- SIBYL (auto)
+- sash (auto)
+- towboot (auto)
 
 ## Bit Flip
 - iBoot
@@ -148,4 +160,7 @@ id: bootloader · domain: hardware-security-history · status: approved
 ## Inbox
 - LinuxBoot (suggested: heisenbug)
 - Ventoy (suggested: leak)
-- Ataboot (suggested: race)
+- NetBSD boot (suggested: leak)
+- SYSBOOT (suggested: heisenbug)
+- arm9loaderhax (suggested: heisenbug)
+- boot9strap (suggested: heisenbug)

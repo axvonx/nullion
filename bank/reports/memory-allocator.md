@@ -127,3 +127,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/memory-allocator.md: 16.
 - Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:52 UTC (Sonnet; its 8 unsure to Opus, which answered 8; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (17): bsdmalloc, heap_5, newlib nano-malloc, Cling, FreeRTOS heap_3, GSlice, Heap Layers, MallocBinned2, MallocBinned3, MarkUs, PostgreSQL generation context, ThreadX byte pool, Lockless allocator, lol_alloc, lwIP mem pools, ptmalloc3, rlsf.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/memory-allocator.md: 4.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

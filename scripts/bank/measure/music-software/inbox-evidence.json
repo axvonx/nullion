@@ -29,6 +29,20 @@
    "when": "2026-12-22"
   }
  ],
+ "Absynth": [
+  {
+   "source": "url:https://www.kvraudio.com/plugins/instruments",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called NI Absynth",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Acoustica": [
   {
    "source": "batch-00.txt line 122",
@@ -156,6 +170,20 @@
    "text": "Music sequencer app for the Apple iPad",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Avenger": [
+  {
+   "source": "url:https://www.kvraudio.com/plugins/instruments",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called VPS Avenger, Vengeance Producer Suite Avenger",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "B-Step Sequencer": [
@@ -323,6 +351,12 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Chrome Music Lab Song Maker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Cmajor": [
@@ -389,6 +423,14 @@
    "when": "2026-12-07"
   }
  ],
+ "DeepVocal": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "DefleMask": [
   {
    "source": "model memory",
@@ -442,6 +484,20 @@
    "text": "DIVA software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Domino": [
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/Category:音楽ソフトウェア",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Domino MIDI sequencer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Dr.T's KCS": [
@@ -515,6 +571,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Emvoice One": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Emvoice",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Endlesss": [
   {
    "source": "model memory",
@@ -537,6 +601,20 @@
    "text": "Experiments in Musical Intelligence",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "FamiStudio": [
+  {
+   "source": "url:https://battleofthebits.com/lyceum/View/Trackers",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Fami Studio",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "FamiTracker": [
@@ -685,6 +763,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Hookpad": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Incredibox": [
   {
    "source": "https://en.wikipedia.org/wiki/Incredibox",
@@ -718,6 +804,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Jam2go": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "JamKazam": [
   {
    "source": "https://en.wikipedia.org/wiki/JamKazam",
@@ -738,6 +832,20 @@
    "text": "Jokosher",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Keyscape": [
+  {
+   "source": "url:https://www.kvraudio.com/plugins/instruments",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called Spectrasonics Keyscape",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Klystrack": [
@@ -803,6 +911,14 @@
    "under": "Wikipedia Category:Software synthesizers (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "LittleGPTracker": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called LGPT, Little Piggy Tracker, Piggy Tracker",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Logic Express": [
@@ -1019,6 +1135,12 @@
    "under": "named by claude-opus-5-5-r1; also called Music",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Music",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Music 11": [
@@ -1058,6 +1180,14 @@
    "text": "Music Kit",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "MusicWorks": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Hayden MusicWorks",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "NIAONiao Virtual Singer": [
@@ -1219,6 +1349,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Patchwork": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Patch Work",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "PetSynth": [
   {
    "source": "https://en.wikipedia.org/wiki/PetSynth",
@@ -1277,6 +1415,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Pixitracker": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Power Tab Editor": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_music_software",
@@ -1313,6 +1459,14 @@
    "text": "Pyramix",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Recomposer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called RCP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Renardo": [
@@ -1487,6 +1641,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Singer Song Writer": [
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/Category:音楽ソフトウェア",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called SSW",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Sinsy": [
   {
    "source": "batch-00.txt line 306",
@@ -1615,6 +1783,14 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Symbolic Composer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called SCOM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Symphonic Choirs": [
@@ -1885,6 +2061,20 @@
    "when": "2026-12-06"
   }
  ],
+ "XGworks": [
+  {
+   "source": "url:https://ja.wikipedia.org/wiki/Category:音楽ソフトウェア",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Xwax": [
   {
    "source": "https://en.wikipedia.org/wiki/Xwax",
@@ -1989,6 +2179,20 @@
    "under": "named by claude-opus-5-6-r1; also called open DAW",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "ppmck": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Music_Macro_Language",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

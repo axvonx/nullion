@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AAAI Conference on Artificial Intelligence": [
@@ -34,16 +34,68 @@
    "national computer conference",
    1
   ],
+  "AI Engineer World's Fair": [
+   "ai engineer world's fair",
+   10
+  ],
   "AISTATS": [
    "aistats",
    2
+  ],
+  "Adobe MAX": [
+   "adobe max",
+   3
+  ],
+  "Akademy": [
+   "kde akademy",
+   1
+  ],
+  "AmiWest": [
+   "amiwest",
+   3
+  ],
+  "AofA": [
+   "aofa",
+   3
+  ],
+  "AsiaBSDCon": [
+   "asiabsdcon",
+   2
+  ],
+  "BSDCan": [
+   "bsdcan",
+   23
+  ],
+  "BarCamp": [
+   "barcamp",
+   2
+  ],
+  "Beyond HOPE": [
+   "beyond hope",
+   34
+  ],
+  "BigComp": [
+   "bigcomp",
+   1
+  ],
+  "Blender Conference": [
+   "blender conference",
+   8
   ],
   "BlizzCon": [
    "blizzcon",
    16
   ],
+  "BlueHat": [
+   "bluehat",
+   5
+  ],
   "CASCON": [
    "cascon",
+   1
+  ],
+  "CC": [
+   "international conference on compiler construction",
    1
   ],
   "CES": [
@@ -65,6 +117,10 @@
   "CSCW": [
    "cscw",
    4
+  ],
+  "CSUN Assistive Technology Conference": [
+   "csun assistive technology conference",
+   1
   ],
   "Campus Party": [
    "campus party",
@@ -97,6 +153,10 @@
   "Classic Gaming Expo": [
    "classic gaming expo",
    1
+  ],
+  "Clojure/conj": [
+   "clojure/conj",
+   21
   ],
   "Code Camp": [
    "code camp",
@@ -134,6 +194,14 @@
    "neurips",
    282
   ],
+  "CppCon": [
+   "cppcon",
+   72
+  ],
+  "CypherCon": [
+   "cyphercon",
+   1
+  ],
   "DEF CON": [
    "defcon",
    329
@@ -141,6 +209,10 @@
   "DebConf": [
    "debconf",
    23
+  ],
+  "DeepSec": [
+   "deepsec",
+   7
   ],
   "DerbyCon": [
    "derbycon",
@@ -150,6 +222,10 @@
    "devconf.cz",
    2
   ],
+  "DevOpsDays": [
+   "devopsdays",
+   2
+  ],
   "Developer! Developer! Developer!": [
    "developer developer developer",
    2
@@ -157,6 +233,10 @@
   "Devoxx": [
    "devoxx",
    10
+  ],
+  "DjangoCon": [
+   "djangocon",
+   14
   ],
   "DreamHack": [
    "dreamhack",
@@ -168,6 +248,10 @@
   ],
   "Droidcon": [
    "droidcon",
+   2
+  ],
+  "DrupalCon": [
+   "drupalcon",
    2
   ],
   "EACL": [
@@ -186,9 +270,41 @@
    "eurocrypt",
    7
   ],
+  "ElixirConf": [
+   "elixirconf",
+   20
+  ],
+  "Embedded Systems Conference": [
+   "embedded systems conference",
+   1
+  ],
+  "Embedded World": [
+   "embedded world",
+   106
+  ],
+  "EmberConf": [
+   "emberconf",
+   1
+  ],
   "Empirical Methods in Natural Language Processing": [
    "emnlp",
    48
+  ],
+  "EuroBSDCon": [
+   "eurobsdcon",
+   15
+  ],
+  "EuroPython": [
+   "europython",
+   15
+  ],
+  "EuroRust": [
+   "eurorust",
+   3
+  ],
+  "EuroS&P": [
+   "euros&p",
+   1
   ],
   "EuroSys": [
    "eurosys",
@@ -197,6 +313,10 @@
   "EuroVis": [
    "eurovis",
    1
+  ],
+  "Eurographics": [
+   "eurographics",
+   3
   ],
   "European Conference on Artificial Intelligence": [
    "ecai",
@@ -225,6 +345,10 @@
   "FOSDEM": [
    "fosdem",
    372
+  ],
+  "FOSS4G": [
+   "foss4g",
+   4
   ],
   "Facebook F8": [
    "facebook f8",
@@ -262,13 +386,45 @@
    "gecco",
    3
   ],
+  "GitHub Universe": [
+   "github universe",
+   16
+  ],
+  "Global Game Jam": [
+   "global game jam",
+   7
+  ],
+  "Google Cloud Next": [
+   "google cloud next",
+   9
+  ],
   "Google I/O": [
    "google i/o",
    69
   ],
+  "GopherCon": [
+   "gophercon",
+   14
+  ],
   "Grace Hopper Celebration of Women in Computing": [
    "grace hopper celebration",
    10
+  ],
+  "HITCON": [
+   "hitcon",
+   1
+  ],
+  "HOTI": [
+   "hot interconnects",
+   2
+  ],
+  "HPE Discover": [
+   "hpe discover",
+   3
+  ],
+  "Hack the North": [
+   "hack the north",
+   4
   ],
   "Hack.lu": [
    "hack.lu",
@@ -278,17 +434,49 @@
    "hackmit",
    6
   ],
+  "Hackaday Supercon": [
+   "hackaday supercon",
+   6
+  ],
+  "Hackers Conference": [
+   "hackers conference",
+   4
+  ],
   "Hackers on Planet Earth": [
    "hackers on planet earth",
    4
+  ],
+  "Hannover Messe": [
+   "hannover messe",
+   1
+  ],
+  "Hardwear.io": [
+   "hardwear.io",
+   1
+  ],
+  "HashiConf": [
+   "hashiconf",
+   1
   ],
   "Hawaii International Conference on System Sciences": [
    "hicss",
    2
   ],
+  "Hexacon": [
+   "hexacon",
+   4
+  ],
   "History of Programming Languages Conference": [
    "hopl",
    41
+  ],
+  "Hot Chips": [
+   "hot chips",
+   59
+  ],
+  "Hot Interconnects": [
+   "hot interconnects",
+   2
   ],
   "HotCloud": [
    "hotcloud",
@@ -302,11 +490,19 @@
    "hotos",
    20
   ],
+  "IBM Think": [
+   "ibm think",
+   3
+  ],
   "ICWSM": [
    "icwsm",
    3
   ],
   "IEEE Global Communications Conference": [
+   "globecom",
+   1
+  ],
+  "IEEE Global Communications Conference (GLOBECOM)": [
    "globecom",
    1
   ],
@@ -325,6 +521,10 @@
   "INTERSPEECH": [
    "interspeech",
    4
+  ],
+  "ISCAS": [
+   "international symposium on circuits and systems",
+   2
   ],
   "ISMAR": [
    "ismar",
@@ -348,6 +548,10 @@
   ],
   "Intel Developer Forum": [
    "intel developer forum",
+   1
+  ],
+  "Intel Innovation": [
+   "intel innovation",
    1
   ],
   "Intelligent Systems for Molecular Biology": [
@@ -418,6 +622,10 @@
    "icse",
    11
   ],
+  "International Conference on Theory and Practice of Electronic Governance (ICEGOV)": [
+   "icegov",
+   1
+  ],
   "International Electron Devices Meeting": [
    "iedm",
    13
@@ -446,6 +654,10 @@
    "internet identity workshop",
    1
   ],
+  "JSConf": [
+   "jsconf",
+   10
+  ],
   "JavaOne": [
    "javaone",
    15
@@ -454,13 +666,37 @@
    "joint computer conference",
    2
   ],
+  "Kafka Summit": [
+   "kafka summit",
+   2
+  ],
   "Kawaiicon": [
    "kawaiicon",
    3
   ],
+  "Kernel Recipes": [
+   "kernel recipes",
+   11
+  ],
+  "Kiwicon": [
+   "kiwicon",
+   1
+  ],
+  "KotlinConf": [
+   "kotlinconf",
+   5
+  ],
   "KubeCon": [
    "kubecon",
    67
+  ],
+  "Laracon": [
+   "laracon",
+   6
+  ],
+  "LeHack": [
+   "lehack",
+   1
   ],
   "Linux Kernel Developers Summit": [
    "maintainers summit",
@@ -506,6 +742,10 @@
    "microsoft mix",
    1
   ],
+  "MLH Hackathons": [
+   "mlh hackathons",
+   1
+  ],
   "MWC": [
    "mobile world congress",
    3
@@ -526,6 +766,18 @@
    "maker faire",
    14
   ],
+  "Mensch und Computer": [
+   "mensch computer",
+   1
+  ],
+  "Meta Connect": [
+   "meta connect",
+   18
+  ],
+  "Microprocessor Forum": [
+   "microprocessor forum",
+   2
+  ],
   "Microsoft Build": [
    "microsoft build",
    35
@@ -542,6 +794,22 @@
    "mobisys",
    1
   ],
+  "Monitorama": [
+   "monitorama",
+   2
+  ],
+  "NAB Show": [
+   "nab show",
+   5
+  ],
+  "NATO Software Engineering Conferences": [
+   "nato software engineering conference",
+   2
+  ],
+  "NDC": [
+   "ndc oslo",
+   4
+  ],
   "Network and Distributed System Security": [
    "ndss",
    38
@@ -550,6 +818,30 @@
    "nime",
    5
   ],
+  "Next.js Conf": [
+   "nextjs conf",
+   1
+  ],
+  "NixCon": [
+   "nixcon",
+   10
+  ],
+  "NodeConf": [
+   "nodeconf",
+   7
+  ],
+  "NorthSec": [
+   "northsec",
+   2
+  ],
+  "Notacon": [
+   "notacon",
+   2
+  ],
+  "Nullcon": [
+   "nullcon",
+   1
+  ],
   "Nvidia GTC": [
    "gpu technology conference",
    1
@@ -557,6 +849,14 @@
   "O'Reilly Open Source Convention": [
    "oscon",
    9
+  ],
+  "OCP Global Summit": [
+   "ocp summit",
+   6
+  ],
+  "ODSC": [
+   "odsc",
+   1
   ],
   "OOPSLA": [
    "oopsla",
@@ -570,13 +870,41 @@
    "ozchi",
    1
   ],
+  "OffensiveCon": [
+   "offensivecon",
+   5
+  ],
+  "Open Hardware Summit": [
+   "open hardware summit",
+   2
+  ],
   "Open Source Summit": [
    "open source summit",
    11
   ],
+  "OpenAI DevDay": [
+   "openai devday",
+   25
+  ],
   "Operating Systems Design and Implementation": [
    "osdi",
    20
+  ],
+  "Oracle OpenWorld": [
+   "oracle openworld",
+   2
+  ],
+  "P99 CONF": [
+   "p99 conf",
+   2
+  ],
+  "PC Expo": [
+   "pc expo",
+   1
+  ],
+  "PGConf": [
+   "pgconf",
+   12
   ],
   "PPoPP": [
    "ppopp",
@@ -585,6 +913,10 @@
   "Pacific Symposium on Biocomputing": [
    "pacific symposium on biocomputing",
    1
+  ],
+  "PennApps": [
+   "pennapps",
+   2
   ],
   "PerCom": [
    "percom",
@@ -610,25 +942,97 @@
    "pycon",
    133
   ],
+  "PyData": [
+   "pydata",
+   53
+  ],
+  "PyTorch Conference": [
+   "pytorch conference",
+   5
+  ],
   "QCE": [
    "ieee quantum week",
    1
+  ],
+  "QCon": [
+   "qcon",
+   8
   ],
   "QuakeCon": [
    "quakecon",
    8
   ],
+  "RISC-V Summit": [
+   "risc-v summit",
+   7
+  ],
+  "ROOTCON": [
+   "rootcon",
+   1
+  ],
+  "RP": [
+   "reachability problems",
+   1
+  ],
   "RSA Conference": [
    "rsac",
    15
+  ],
+  "RailsConf": [
+   "railsconf",
+   43
+  ],
+  "Ray Summit": [
+   "ray summit",
+   3
   ],
   "Re:publica": [
    "re:publica",
    1
   ],
+  "React Conf": [
+   "react conf",
+   6
+  ],
+  "Red Hat Summit": [
+   "red hat summit",
+   2
+  ],
+  "RightsCon": [
+   "rightscon",
+   11
+  ],
   "RootedCON": [
    "rootedcon",
    6
+  ],
+  "RubyConf": [
+   "rubyconf",
+   14
+  ],
+  "RubyKaigi": [
+   "rubykaigi",
+   12
+  ],
+  "Russian Internet Forum": [
+   "russian internet forum",
+   2
+  ],
+  "Rust Nation UK": [
+   "rust nation uk",
+   1
+  ],
+  "RustConf": [
+   "rustconf",
+   32
+  ],
+  "SAPO Codebits": [
+   "codebits",
+   1
+  ],
+  "SEMICON West": [
+   "semicon west",
+   4
   ],
   "SIBGRAPI": [
    "sibgrapi",
@@ -658,6 +1062,18 @@
    "sigmod",
    20
   ],
+  "SOURCE Conference": [
+   "source boston",
+   1
+  ],
+  "SREcon": [
+   "srecon",
+   4
+  ],
+  "SSTIC": [
+   "sstic",
+   3
+  ],
   "Search Engine Strategies": [
    "search engine strategies",
    1
@@ -674,13 +1090,37 @@
    "shmoocon",
    5
   ],
+  "Snapdragon Summit": [
+   "snapdragon summit",
+   8
+  ],
+  "Snowflake Summit": [
+   "snowflake summit",
+   4
+  ],
+  "Solskogen": [
+   "solskogen",
+   1
+  ],
   "South by Southwest": [
    "sxsw",
    46
   ],
+  "Spring Joint Computer Conference": [
+   "spring joint computer conference",
+   1
+  ],
+  "Startup Weekend": [
+   "startup weekend",
+   7
+  ],
   "Storage Decisions": [
    "storage decisions",
    2
+  ],
+  "Storage Developer Conference": [
+   "snia sdc",
+   1
   ],
   "Summer Game Fest": [
    "summer game fest",
@@ -722,9 +1162,37 @@
    "symposium on theory of computing",
    2
   ],
+  "TENCON": [
+   "ieee tencon",
+   1
+  ],
   "THOTCON": [
    "thotcon",
    6
+  ],
+  "TPHOLs": [
+   "tphols",
+   1
+  ],
+  "TechCrunch Disrupt": [
+   "techcrunch disrupt",
+   17
+  ],
+  "Teknofest": [
+   "teknofest",
+   3
+  ],
+  "The AI Summit": [
+   "the ai summit",
+   4
+  ],
+  "The Hackers Conference": [
+   "the hackers conference",
+   2
+  ],
+  "The Next Web Conference": [
+   "tnw conference",
+   1
   ],
   "The Web Conference": [
    "world wide web conference",
@@ -733,6 +1201,10 @@
   "Tokyo Game Show": [
    "tokyo game show",
    3
+  ],
+  "TreeHacks": [
+   "treehacks",
+   7
   ],
   "USENIX Annual Technical Conference": [
    "usenix atc",
@@ -750,6 +1222,18 @@
    "unix expo",
    2
   ],
+  "VCF East": [
+   "vcf east",
+   14
+  ],
+  "VCF Midwest": [
+   "vcf midwest",
+   8
+  ],
+  "VCF West": [
+   "vcf west",
+   9
+  ],
   "VL/HCC": [
    "vl/hcc",
    2
@@ -761,6 +1245,22 @@
   "VMworld": [
    "vmware explore",
    2
+  ],
+  "VidCon": [
+   "vidcon",
+   2
+  ],
+  "Vintage Computer Festival": [
+   "vintage computer festival",
+   14
+  ],
+  "VivaTech": [
+   "vivatech",
+   4
+  ],
+  "VueConf": [
+   "vueconf",
+   1
   ],
   "WACV": [
    "wacv",
@@ -805,6 +1305,10 @@
   "Wizards of OS": [
    "wizards of os",
    2
+  ],
+  "WordCamp": [
+   "wordcamp",
+   19
   ],
   "World Artificial Intelligence Conference": [
    "world artificial intelligence conference",

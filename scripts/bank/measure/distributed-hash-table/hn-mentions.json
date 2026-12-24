@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "BitTorrent Mainline DHT": [
@@ -18,6 +18,18 @@
    "amazon dynamo",
    10
   ],
+  "GNUnet": [
+   "gnunet",
+   14
+  ],
+  "Holochain": [
+   "holochain",
+   2
+  ],
+  "HyperDHT": [
+   "hyperdht",
+   3
+  ],
   "Hyperswarm": [
    "hyperswarm",
    9
@@ -25,6 +37,10 @@
   "IPFS Kademlia DHT": [
    "ipfs dht",
    4
+  ],
+  "Kad network": [
+   "kad network",
+   2
   ],
   "Kademlia": [
    "kademlia",
@@ -45,6 +61,10 @@
   "Riak": [
    "riak",
    35
+  ],
+  "ScyllaDB": [
+   "scylladb",
+   111
   ],
   "Voldemort": [
    "project voldemort",

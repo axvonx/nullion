@@ -996,5 +996,1512 @@
    "36-bit page size extension",
    null
   ]
+ ],
+ "AMX-TF32": [
+  [
+   "amx-tf32",
+   null
+  ],
+  [
+   "amx_tf32",
+   null
+  ]
+ ],
+ "VNMI": [
+  [
+   "vnmi",
+   null
+  ],
+  [
+   "virtual nmi",
+   null
+  ]
+ ],
+ "md_clear": [
+  [
+   "md_clear",
+   null
+  ]
+ ],
+ "Instruction Based Sampling (IBS)": [
+  [
+   "ibs",
+   "amd"
+  ],
+  [
+   "instruction based sampling",
+   null
+  ],
+  [
+   "instruction-based sampling",
+   null
+  ]
+ ],
+ "CAT_L3": [
+  [
+   "cat_l3",
+   null
+  ],
+  [
+   "l3 cat",
+   "intel"
+  ]
+ ],
+ "SHA": [
+  [
+   "sha-ni",
+   null
+  ],
+  [
+   "sha extensions",
+   "x86"
+  ]
+ ],
+ "Machine Check Architecture": [
+  [
+   "mca",
+   "machine"
+  ],
+  [
+   "machine check architecture",
+   null
+  ]
+ ],
+ "amd_ssbd": [
+  [
+   "amd_ssbd",
+   null
+  ]
+ ],
+ "VIRT_SSBD": [
+  [
+   "virt_ssbd",
+   null
+  ]
+ ],
+ "HRESET": [
+  [
+   "hreset",
+   null
+  ],
+  [
+   "history reset",
+   "intel"
+  ]
+ ],
+ "pdcm": [
+  [
+   "pdcm",
+   null
+  ],
+  [
+   "performance and debug capability msr",
+   null
+  ]
+ ],
+ "Intel Trust Domain Extensions": [
+  [
+   "intel tdx",
+   null
+  ],
+  [
+   "trust domain extensions",
+   null
+  ],
+  [
+   "tdx",
+   "intel"
+  ]
+ ],
+ "mba": [
+  [
+   "memory bandwidth allocation",
+   null
+  ],
+  [
+   "mba",
+   "rdt"
+  ]
+ ],
+ "ospke": [
+  [
+   "ospke",
+   null
+  ]
+ ],
+ "AVX10.2": [
+  [
+   "avx10.2",
+   null
+  ]
+ ],
+ "pebs": [
+  [
+   "pebs",
+   "perf"
+  ],
+  [
+   "precise event-based sampling",
+   null
+  ]
+ ],
+ "amx_fp16": [
+  [
+   "amx_fp16",
+   null
+  ],
+  [
+   "amx-fp16",
+   null
+  ]
+ ],
+ "VPID": [
+  [
+   "vpid",
+   "vmx"
+  ],
+  [
+   "virtual processor identifiers",
+   null
+  ]
+ ],
+ "posted_intr": [
+  [
+   "posted_intr",
+   null
+  ],
+  [
+   "posted interrupts",
+   null
+  ]
+ ],
+ "arch_perfmon": [
+  [
+   "arch_perfmon",
+   null
+  ],
+  [
+   "architectural performance monitoring",
+   null
+  ]
+ ],
+ "shadow_vmcs": [
+  [
+   "shadow_vmcs",
+   null
+  ],
+  [
+   "vmcs shadowing",
+   null
+  ]
+ ],
+ "decodeassists": [
+  [
+   "decodeassists",
+   null
+  ],
+  [
+   "decode assists",
+   "svm"
+  ]
+ ],
+ "Enhanced SpeedStep": [
+  [
+   "speedstep",
+   null
+  ],
+  [
+   "enhanced speedstep",
+   null
+  ],
+  [
+   "eist",
+   "intel"
+  ]
+ ],
+ "avx_vnni_int8": [
+  [
+   "avx_vnni_int8",
+   null
+  ],
+  [
+   "avx-vnni-int8",
+   null
+  ]
+ ],
+ "shadow stack": [
+  [
+   "shadow stack",
+   "cet"
+  ],
+  [
+   "user_shstk",
+   null
+  ],
+  [
+   "shstk",
+   null
+  ]
+ ],
+ "amx_complex": [
+  [
+   "amx_complex",
+   null
+  ],
+  [
+   "amx-complex",
+   null
+  ]
+ ],
+ "VAES": [
+  [
+   "vaes",
+   null
+  ],
+  [
+   "vector aes",
+   null
+  ]
+ ],
+ "FXSR": [
+  [
+   "fxsr",
+   null
+  ],
+  [
+   "fxsave",
+   "fxrstor"
+  ]
+ ],
+ "arch_capabilities": [
+  [
+   "arch_capabilities",
+   null
+  ],
+  [
+   "ia32_arch_capabilities",
+   null
+  ]
+ ],
+ "mds_no": [
+  [
+   "mds_no",
+   null
+  ]
+ ],
+ "APIC": [
+  [
+   "apic",
+   "interrupt"
+  ],
+  [
+   "advanced programmable interrupt controller",
+   null
+  ]
+ ],
+ "APX": [
+  [
+   "intel apx",
+   null
+  ],
+  [
+   "advanced performance extensions",
+   null
+  ],
+  [
+   "apx",
+   "intel"
+  ]
+ ],
+ "XSAVEC": [
+  [
+   "xsavec",
+   null
+  ]
+ ],
+ "avic": [
+  [
+   "avic",
+   "amd"
+  ],
+  [
+   "advanced virtual interrupt controller",
+   null
+  ]
+ ],
+ "fsgsbase": [
+  [
+   "fsgsbase",
+   null
+  ]
+ ],
+ "nrip_save": [
+  [
+   "nrip_save",
+   null
+  ],
+  [
+   "nrip save",
+   "svm"
+  ]
+ ],
+ "SSB_NO": [
+  [
+   "ssb_no",
+   null
+  ]
+ ],
+ "flush_l1d": [
+  [
+   "flush_l1d",
+   null
+  ],
+  [
+   "l1d_flush",
+   null
+  ]
+ ],
+ "DTHERM": [
+  [
+   "dtherm",
+   null
+  ],
+  [
+   "digital thermal sensor",
+   null
+  ]
+ ],
+ "PREFETCHWT1": [
+  [
+   "prefetchwt1",
+   null
+  ]
+ ],
+ "Processor Serial Number": [
+  [
+   "processor serial number",
+   null
+  ],
+  [
+   "psn",
+   "pentium"
+  ]
+ ],
+ "AVX10": [
+  [
+   "avx10",
+   null
+  ],
+  [
+   "avx-10",
+   null
+  ]
+ ],
+ "Machine Check Exception": [
+  [
+   "mce",
+   "machine"
+  ],
+  [
+   "machine check exception",
+   null
+  ]
+ ],
+ "avx512cd": [
+  [
+   "avx512cd",
+   null
+  ],
+  [
+   "avx512_cd",
+   null
+  ],
+  [
+   "avx-512 cd",
+   null
+  ]
+ ],
+ "avx_ne_convert": [
+  [
+   "avx_ne_convert",
+   null
+  ],
+  [
+   "avx-ne-convert",
+   null
+  ]
+ ],
+ "ibt": [
+  [
+   "ibt",
+   "cet"
+  ],
+  [
+   "indirect branch tracking",
+   null
+  ]
+ ],
+ "SEV-SNP": [
+  [
+   "sev-snp",
+   null
+  ],
+  [
+   "secure nested paging",
+   null
+  ]
+ ],
+ "PREFETCHW": [
+  [
+   "prefetchw",
+   null
+  ]
+ ],
+ "longrun": [
+  [
+   "longrun",
+   null
+  ]
+ ],
+ "taa_no": [],
+ "pause_filter": [
+  [
+   "pause filter",
+   "svm"
+  ]
+ ],
+ "CLFLUSH": [
+  [
+   "clflush",
+   null
+  ]
+ ],
+ "TSC_ADJUST": [
+  [
+   "tsc_adjust",
+   null
+  ],
+  [
+   "ia32_tsc_adjust",
+   null
+  ]
+ ],
+ "x2AVIC": [
+  [
+   "x2avic",
+   null
+  ]
+ ],
+ "PCONFIG": [
+  [
+   "pconfig",
+   null
+  ]
+ ],
+ "LKGS": [
+  [
+   "lkgs",
+   null
+  ]
+ ],
+ "MOVBE": [
+  [
+   "movbe",
+   null
+  ]
+ ],
+ "avx_ifma": [
+  [
+   "avx_ifma",
+   null
+  ],
+  [
+   "avx-ifma",
+   null
+  ]
+ ],
+ "ace": [
+  [
+   "padlock ace",
+   null
+  ],
+  [
+   "via ace",
+   "padlock"
+  ],
+  [
+   "advanced cryptography engine",
+   null
+  ]
+ ],
+ "Hardware Duty Cycling": [
+  [
+   "hardware duty cycling",
+   null
+  ],
+  [
+   "hdc",
+   "intel"
+  ],
+  [
+   "duty cycling",
+   "cpu"
+  ]
+ ],
+ "CPPC": [
+  [
+   "cppc",
+   null
+  ]
+ ],
+ "avx512_vpopcntdq": [
+  [
+   "avx512_vpopcntdq",
+   null
+  ],
+  [
+   "avx512vpopcntdq",
+   null
+  ],
+  [
+   "vpopcntdq",
+   null
+  ]
+ ],
+ "sep": [
+  [
+   "fast system call",
+   null
+  ],
+  [
+   "sep",
+   "sysenter"
+  ]
+ ],
+ "Memory Type Range Registers": [
+  [
+   "mtrr",
+   null
+  ],
+  [
+   "memory type range registers",
+   null
+  ]
+ ],
+ "HWP": [
+  [
+   "hwp",
+   "intel"
+  ],
+  [
+   "intel speed shift",
+   null
+  ],
+  [
+   "hardware p-states",
+   null
+  ]
+ ],
+ "unrestricted_guest": [
+  [
+   "unrestricted guest",
+   null
+  ]
+ ],
+ "XSAVE": [
+  [
+   "xsave",
+   null
+  ]
+ ],
+ "aperfmperf": [
+  [
+   "aperfmperf",
+   null
+  ],
+  [
+   "aperf",
+   "mperf"
+  ]
+ ],
+ "avx512dq": [
+  [
+   "avx512dq",
+   null
+  ],
+  [
+   "avx512_dq",
+   null
+  ],
+  [
+   "avx-512 dq",
+   null
+  ]
+ ],
+ "Control-flow Enforcement Technology": [
+  [
+   "cet",
+   "intel"
+  ],
+  [
+   "control-flow enforcement technology",
+   null
+  ],
+  [
+   "control flow enforcement technology",
+   null
+  ]
+ ],
+ "ept_ad": [
+  [
+   "ept_ad",
+   null
+  ]
+ ],
+ "bts": [
+  [
+   "bts",
+   "branch"
+  ],
+  [
+   "branch trace store",
+   null
+  ]
+ ],
+ "avx512_vbmi": [
+  [
+   "avx512vbmi",
+   null
+  ],
+  [
+   "avx512_vbmi",
+   null
+  ],
+  [
+   "avx-512 vbmi",
+   null
+  ]
+ ],
+ "SM3": [
+  [
+   "sm3",
+   "hash"
+  ],
+  [
+   "sm3",
+   "avx"
+  ]
+ ],
+ "WBNOINVD": [
+  [
+   "wbnoinvd",
+   null
+  ]
+ ],
+ "amx_bf16": [
+  [
+   "amx_bf16",
+   null
+  ],
+  [
+   "amx-bf16",
+   null
+  ]
+ ],
+ "ple": [
+  [
+   "pause loop exiting",
+   null
+  ],
+  [
+   "ple",
+   "pause"
+  ]
+ ],
+ "IDA": [
+  [
+   "intel dynamic acceleration",
+   null
+  ],
+  [
+   "ida",
+   "turbo"
+  ]
+ ],
+ "SEV": [
+  [
+   "amd sev",
+   null
+  ],
+  [
+   "sev",
+   "amd"
+  ],
+  [
+   "secure encrypted virtualization",
+   null
+  ]
+ ],
+ "arat": [
+  [
+   "arat",
+   "apic"
+  ],
+  [
+   "always running apic timer",
+   null
+  ]
+ ],
+ "pln": [
+  [
+   "power limit notification",
+   null
+  ],
+  [
+   "pln",
+   "thermal"
+  ]
+ ],
+ "phe": [
+  [
+   "padlock hash engine",
+   null
+  ],
+  [
+   "phe",
+   "padlock"
+  ]
+ ],
+ "Intel Processor Trace": [
+  [
+   "intel pt",
+   "trace"
+  ],
+  [
+   "intel processor trace",
+   null
+  ],
+  [
+   "processor trace",
+   "intel"
+  ]
+ ],
+ "TSC": [
+  [
+   "tsc",
+   "rdtsc"
+  ],
+  [
+   "tsc",
+   "clocksource"
+  ]
+ ],
+ "CX8": [
+  [
+   "cx8",
+   "cpuid"
+  ],
+  [
+   "cmpxchg8b",
+   null
+  ]
+ ],
+ "PTWRITE": [
+  [
+   "ptwrite",
+   null
+  ]
+ ],
+ "SPEC_CTRL": [
+  [
+   "spec_ctrl",
+   null
+  ]
+ ],
+ "VMFUNC": [
+  [
+   "vmfunc",
+   null
+  ],
+  [
+   "vm functions",
+   "vmx"
+  ]
+ ],
+ "UMIP": [
+  [
+   "umip",
+   null
+  ]
+ ],
+ "nonstop_tsc": [
+  [
+   "nonstop_tsc",
+   null
+  ],
+  [
+   "nonstop tsc",
+   null
+  ]
+ ],
+ "RDTSCP": [
+  [
+   "rdtscp",
+   null
+  ]
+ ],
+ "TPR_SHADOW": [
+  [
+   "tpr_shadow",
+   null
+  ],
+  [
+   "tpr shadow",
+   "vmx"
+  ]
+ ],
+ "LZCNT": [
+  [
+   "lzcnt",
+   null
+  ]
+ ],
+ "Trailing Bit Manipulation": [
+  [
+   "tbm",
+   "amd"
+  ],
+  [
+   "trailing bit manipulation",
+   null
+  ]
+ ],
+ "arch_lbr": [
+  [
+   "arch_lbr",
+   null
+  ],
+  [
+   "architectural last branch record",
+   null
+  ]
+ ],
+ "ABM": [
+  [
+   "abm",
+   "lzcnt"
+  ],
+  [
+   "advanced bit manipulation",
+   null
+  ]
+ ],
+ "avx512ifma": [
+  [
+   "avx512ifma",
+   null
+  ],
+  [
+   "avx512_ifma",
+   null
+  ],
+  [
+   "avx-512 ifma",
+   null
+  ]
+ ],
+ "Virtual 8086 Mode Extensions": [
+  [
+   "vme",
+   "8086"
+  ],
+  [
+   "virtual 8086 mode extensions",
+   null
+  ]
+ ],
+ "SEV-ES": [
+  [
+   "sev-es",
+   null
+  ],
+  [
+   "sev es",
+   "amd"
+  ]
+ ],
+ "ACPI": [
+  [
+   "acpi",
+   "power"
+  ],
+  [
+   "advanced configuration and power interface",
+   null
+  ]
+ ],
+ "lrti": [
+  [
+   "lrti",
+   null
+  ],
+  [
+   "longrun table interface",
+   null
+  ]
+ ],
+ "ibrs_enhanced": [
+  [
+   "ibrs_enhanced",
+   null
+  ],
+  [
+   "enhanced ibrs",
+   null
+  ]
+ ],
+ "CMOV": [
+  [
+   "cmov",
+   null
+  ]
+ ],
+ "PCOMMIT": [
+  [
+   "pcommit",
+   null
+  ]
+ ],
+ "AMD Secure Memory Encryption": [
+  [
+   "amd sme",
+   null
+  ],
+  [
+   "sme",
+   "amd"
+  ],
+  [
+   "secure memory encryption",
+   null
+  ]
+ ],
+ "Extended 3DNow!": [
+  [
+   "3dnowext",
+   null
+  ],
+  [
+   "extended 3dnow",
+   null
+  ],
+  [
+   "enhanced 3dnow",
+   null
+  ]
+ ],
+ "PTI": [
+  [
+   "pti",
+   "kernel"
+  ],
+  [
+   "page table isolation",
+   null
+  ],
+  [
+   "kpti",
+   null
+  ]
+ ],
+ "amx_int8": [
+  [
+   "amx_int8",
+   null
+  ],
+  [
+   "amx-int8",
+   null
+  ]
+ ],
+ "SM4": [
+  [
+   "sm4",
+   "cipher"
+  ],
+  [
+   "sm4",
+   "avx"
+  ]
+ ],
+ "INVPCID": [
+  [
+   "invpcid",
+   null
+  ]
+ ],
+ "bus_lock_detect": [
+  [
+   "bus lock detection",
+   null
+  ]
+ ],
+ "CQM": [
+  [
+   "cqm",
+   "cache"
+  ],
+  [
+   "cache qos monitoring",
+   null
+  ]
+ ],
+ "Time Stamp Counter": [
+  [
+   "time stamp counter",
+   null
+  ],
+  [
+   "timestamp counter",
+   null
+  ],
+  [
+   "time-stamp counter",
+   null
+  ]
+ ],
+ "avx512_fp16": [
+  [
+   "avx512_fp16",
+   null
+  ],
+  [
+   "avx512-fp16",
+   null
+  ],
+  [
+   "avx512fp16",
+   null
+  ]
+ ],
+ "EPB": [
+  [
+   "energy performance bias",
+   null
+  ],
+  [
+   "epb",
+   "intel"
+  ]
+ ],
+ "TSC_KNOWN_FREQ": [
+  [
+   "tsc_known_freq",
+   null
+  ]
+ ],
+ "Thermal Monitor 2": [
+  [
+   "tm2",
+   "thermal"
+  ],
+  [
+   "thermal monitor 2",
+   null
+  ]
+ ],
+ "avx512bw": [
+  [
+   "avx512bw",
+   null
+  ],
+  [
+   "avx512_bw",
+   null
+  ],
+  [
+   "avx-512 bw",
+   null
+  ]
+ ],
+ "PGE": [
+  [
+   "pge",
+   "cr4"
+  ],
+  [
+   "page global enable",
+   null
+  ]
+ ],
+ "flexpriority": [
+  [
+   "flexpriority",
+   null
+  ]
+ ],
+ "MOVRS": [
+  [
+   "movrs",
+   null
+  ]
+ ],
+ "ept_mode_based_exec": [
+  [
+   "ept_mode_based_exec",
+   null
+  ],
+  [
+   "mode_based_ept_exec",
+   null
+  ],
+  [
+   "mode based execute control",
+   "ept"
+  ]
+ ],
+ "LBRV": [
+  [
+   "lbrv",
+   "svm"
+  ],
+  [
+   "lbr virtualization",
+   null
+  ]
+ ],
+ "pmm": [
+  [
+   "pmm",
+   "cpuid"
+  ],
+  [
+   "pmm",
+   "padlock"
+  ]
+ ],
+ "CXMMX": [
+  [
+   "cxmmx",
+   null
+  ]
+ ],
+ "overflow_recov": [
+  [
+   "overflow_recov",
+   null
+  ]
+ ],
+ "PTS": [
+  [
+   "pts",
+   "thermal"
+  ],
+  [
+   "pts",
+   "cpuinfo"
+  ]
+ ],
+ "vmpl": [
+  [
+   "vmpl",
+   "sev"
+  ],
+  [
+   "vm permission levels",
+   null
+  ]
+ ],
+ "HFI": [
+  [
+   "hardware feedback interface",
+   null
+  ],
+  [
+   "hfi",
+   "intel"
+  ]
+ ],
+ "TSXLDTRK": [
+  [
+   "tsxldtrk",
+   null
+  ],
+  [
+   "tsx suspend load address tracking",
+   null
+  ]
+ ],
+ "VGIF": [
+  [
+   "vgif",
+   "svm"
+  ],
+  [
+   "virtual gif",
+   null
+  ]
+ ],
+ "CDP_L3": [
+  [
+   "cdp_l3",
+   null
+  ],
+  [
+   "l3 cdp",
+   "cache"
+  ]
+ ],
+ "TSX_FORCE_ABORT": [
+  [
+   "tsx_force_abort",
+   null
+  ],
+  [
+   "tsx force abort",
+   null
+  ]
+ ],
+ "prefetchi": [
+  [
+   "prefetchi",
+   null
+  ],
+  [
+   "prefetchit0",
+   null
+  ]
+ ],
+ "FlushByAsid": [
+  [
+   "flushbyasid",
+   null
+  ],
+  [
+   "flush by asid",
+   null
+  ]
+ ],
+ "vmcb_clean": [
+  [
+   "vmcb_clean",
+   null
+  ],
+  [
+   "vmcb clean bits",
+   null
+  ]
+ ],
+ "PSCHANGE_MC_NO": [
+  [
+   "pschange_mc_no",
+   null
+  ],
+  [
+   "pschange mc no",
+   null
+  ]
+ ],
+ "vm_page_flush": [
+  [
+   "vm_page_flush",
+   null
+  ]
+ ],
+ "CMPccXADD": [
+  [
+   "cmpccxadd",
+   null
+  ]
+ ],
+ "IPI_VIRT": [
+  [
+   "ipi_virt",
+   null
+  ],
+  [
+   "ipi virtualization",
+   null
+  ]
+ ],
+ "DEBUG_SWAP": [
+  [
+   "debug_swap",
+   "sev"
+  ],
+  [
+   "debug swap",
+   "sev"
+  ]
+ ],
+ "DS_CPL": [
+  [
+   "ds_cpl",
+   null
+  ],
+  [
+   "cpl qualified debug store",
+   null
+  ]
+ ],
+ "perfctr_core": [
+  [
+   "perfctr_core",
+   null
+  ],
+  [
+   "perfctrextcore",
+   null
+  ]
+ ],
+ "pfthreshold": [
+  [
+   "pfthreshold",
+   null
+  ],
+  [
+   "pause filter threshold",
+   null
+  ]
+ ],
+ "sgx_lc": [
+  [
+   "sgx_lc",
+   null
+  ],
+  [
+   "sgx launch control",
+   null
+  ]
+ ],
+ "USER_MSR": [
+  [
+   "user_msr",
+   "cpuid"
+  ],
+  [
+   "user_msr",
+   "msr"
+  ]
+ ],
+ "sme_coherent": [
+  [
+   "sme_coherent",
+   null
+  ]
+ ],
+ "LAM": [
+  [
+   "lam",
+   "linear"
+  ],
+  [
+   "linear address masking",
+   null
+  ]
+ ],
+ "RTM_ALWAYS_ABORT": [
+  [
+   "rtm_always_abort",
+   null
+  ],
+  [
+   "rtm always abort",
+   null
+  ]
+ ],
+ "VPCLMULQDQ": [
+  [
+   "vpclmulqdq",
+   null
+  ]
+ ],
+ "RAO-INT": [
+  [
+   "rao-int",
+   null
+  ],
+  [
+   "rao_int",
+   null
+  ]
+ ],
+ "pbe": [
+  [
+   "pbe",
+   "cpuinfo"
+  ],
+  [
+   "pending break enable",
+   null
+  ]
+ ],
+ "LASS": [
+  [
+   "lass",
+   "linear"
+  ],
+  [
+   "linear address space separation",
+   null
+  ]
+ ],
+ "xcrypt": [
+  [
+   "xcrypt",
+   "padlock"
+  ],
+  [
+   "xcrypt",
+   "via"
+  ],
+  [
+   "xcrypt",
+   "cpuinfo"
+  ]
+ ],
+ "ace2": [
+  [
+   "ace2",
+   "padlock"
+  ],
+  [
+   "advanced cryptography engine 2",
+   null
+  ]
+ ],
+ "HWP_EPP": [
+  [
+   "hwp_epp",
+   null
+  ],
+  [
+   "energy performance preference",
+   "hwp"
+  ]
+ ],
+ "xstore": [
+  [
+   "xstore",
+   "padlock"
+  ],
+  [
+   "xstore",
+   "via"
+  ],
+  [
+   "xstore",
+   "rng"
+  ]
+ ],
+ "FRED": [
+  [
+   "fred",
+   "intel"
+  ],
+  [
+   "flexible return and event delivery",
+   null
+  ]
  ]
 }

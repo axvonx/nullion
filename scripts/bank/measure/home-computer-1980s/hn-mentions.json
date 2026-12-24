@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Acorn Archimedes": [
@@ -26,6 +26,10 @@
    "amiga 1000",
    53
   ],
+  "Amiga 2000": [
+   "amiga 2000",
+   22
+  ],
   "Amiga 500": [
    "amiga 500",
    124
@@ -33,6 +37,14 @@
   "Amstrad CPC": [
    "amstrad cpc",
    40
+  ],
+  "Amstrad CPC 6128": [
+   "cpc6128",
+   5
+  ],
+  "Amstrad CPC 664": [
+   "cpc 664",
+   1
   ],
   "Amstrad PC1512": [
    "pc1512",
@@ -46,6 +58,10 @@
    "apple ii",
    521
   ],
+  "Apple IIc": [
+   "apple iic",
+   36
+  ],
   "Apple IIgs": [
    "iigs",
    78
@@ -54,9 +70,33 @@
    "mac 128k",
    13
   ],
+  "Apple Macintosh SE": [
+   "macintosh se",
+   22
+  ],
+  "Atari 1200XL": [
+   "1200xl",
+   16
+  ],
+  "Atari 130XE": [
+   "130xe",
+   5
+  ],
+  "Atari 260ST": [
+   "260st",
+   2
+  ],
   "Atari 400": [
    "atari 400",
    31
+  ],
+  "Atari 600XL": [
+   "600xl",
+   3
+  ],
+  "Atari 65XE": [
+   "65xe",
+   4
   ],
   "Atari 800": [
    "atari 800",
@@ -74,6 +114,14 @@
    "bbc micro",
    138
   ],
+  "BK-0010": [
+   "bk-0010",
+   2
+  ],
+  "CP-200": [
+   "prologica cp-200",
+   1
+  ],
   "Cambridge Z88": [
    "cambridge z88",
    4
@@ -81,6 +129,10 @@
   "Camputers Lynx": [
    "camputers lynx",
    1
+  ],
+  "Canon Cat": [
+   "canon cat",
+   31
   ],
   "Coleco Adam": [
    "coleco adam",
@@ -106,29 +158,125 @@
    "commodore plus/4",
    5
   ],
+  "Compucolor": [
+   "compucolor",
+   1
+  ],
+  "Compucolor II": [
+   "compucolor",
+   1
+  ],
+  "Dick Smith VZ200": [
+   "vz200",
+   1
+  ],
+  "Dick Smith VZ300": [
+   "vz300",
+   1
+  ],
   "Dragon 32": [
    "dragon 32",
    15
+  ],
+  "Dragon 64": [
+   "dragon 64",
+   1
+  ],
+  "Electronika BK-0010/BK-0011": [
+   "bk-0010",
+   2
+  ],
+  "Elektronika BK": [
+   "bk-0010",
+   2
+  ],
+  "Epson HX-20": [
+   "hx-20",
+   5
   ],
   "FM Towns": [
    "fm-towns",
    5
   ],
+  "Ferguson Big Board": [
+   "ferguson big board",
+   1
+  ],
+  "Franklin Ace 1000": [
+   "franklin ace",
+   7
+  ],
   "Fujitsu FM-7": [
    "fm-7",
    5
+  ],
+  "Galaksija": [
+   "galaksija",
+   3
+  ],
+  "Geneve 9640": [
+   "geneve 9640",
+   2
+  ],
+  "Gradiente Expert": [
+   "gradiente expert",
+   1
+  ],
+  "Grundy NewBrain": [
+   "newbrain",
+   1
+  ],
+  "Hector": [
+   "micronique hector",
+   1
+  ],
+  "IBM JX": [
+   "ibm jx",
+   1
   ],
   "IBM PCjr": [
    "pcjr",
    32
   ],
+  "IQ 151": [
+   "iq-151",
+   1
+  ],
+  "Interact Model One": [
+   "interact home computer",
+   1
+  ],
+  "KC 85": [
+   "kc85",
+   2
+  ],
+  "KC 85/4": [
+   "kc85/4",
+   1
+  ],
   "Kaypro II": [
    "kaypro ii",
    10
   ],
+  "MAX Machine": [
+   "commodore max",
+   1
+  ],
+  "MAŤO": [
+   "maťo",
+   9
+  ],
   "MSX": [
    "msx2",
    12
+  ],
+  "Macintosh 512K": [
+   "mac 512k",
+   5
+  ],
+  "Macintosh Plus": [
+   "macintosh plus",
+   23
   ],
   "Mattel Aquarius": [
    "mattel aquarius",
@@ -136,6 +284,14 @@
   ],
   "Memotech MTX": [
    "memotech",
+   2
+  ],
+  "MicroBee": [
+   "microbee",
+   4
+  ],
+  "Mindset": [
+   "mindset computer",
    2
   ],
   "NEC PC-6001": [
@@ -146,6 +302,22 @@
    "pc-8801",
    3
   ],
+  "NEC PC-9801": [
+   "pc-98",
+   27
+  ],
+  "Newbrain": [
+   "newbrain",
+   1
+  ],
+  "Olivetti Prodest PC1": [
+   "prodest pc1",
+   2
+  ],
+  "Oric Atmos": [
+   "oric atmos",
+   8
+  ],
   "Oric-1": [
    "oric-1",
    8
@@ -154,17 +326,69 @@
    "osborne 1",
    14
   ],
+  "PC-6000 series": [
+   "pc6001",
+   1
+  ],
+  "PC1512": [
+   "pc1512",
+   8
+  ],
+  "Panasonic JR-100": [
+   "jr-100",
+   1
+  ],
+  "Pecom 64": [
+   "pecom 64",
+   1
+  ],
+  "Philips P2000T": [
+   "philips p2000t",
+   2
+  ],
   "Pravetz 8": [
    "pravetz",
    6
+  ],
+  "Pravetz 82": [
+   "pravetz-82",
+   1
+  ],
+  "Pravetz 8D": [
+   "pravetz",
+   6
+  ],
+  "Radio-86RK": [
+   "radio-86rk",
+   1
+  ],
+  "SAM Coupé": [
+   "sam coupé",
+   6
+  ],
+  "Schneider Euro PC": [
+   "schneider euro pc",
+   2
+  ],
+  "Sega AI Computer": [
+   "sega ai computer",
+   2
   ],
   "Sega SC-3000": [
    "sc3000",
    2
   ],
+  "Sharp MZ series": [
+   "sharp mz",
+   6
+  ],
   "Sharp X68000": [
    "x68000",
    16
+  ],
+  "Sinclair PC200": [
+   "pc200",
+   2
   ],
   "Sinclair QL": [
    "sinclair ql",
@@ -178,9 +402,25 @@
    "zx81",
    92
   ],
+  "Sony HitBit": [
+   "hitbit",
+   1
+  ],
+  "Sony SMC-70": [
+   "smc-70",
+   7
+  ],
+  "Sord M23P": [
+   "sord m23p",
+   1
+  ],
   "Sord M5": [
    "sord m5",
    1
+  ],
+  "Spectravideo SV-328": [
+   "sv-328",
+   2
   ],
   "TI-99/4A": [
    "ti-99",
@@ -193,6 +433,14 @@
   "TRS-80 Color Computer": [
    "trs-80 color computer",
    20
+  ],
+  "TRS-80 Color Computer 3": [
+   "color computer 3",
+   5
+  ],
+  "TRS-80 MC-10": [
+   "trs-80 mc-10",
+   1
   ],
   "TRS-80 Model I": [
    "trs-80 model i",
@@ -210,9 +458,33 @@
    "tandy mc-10",
    1
   ],
+  "Tandy Model 100": [
+   "trs-80 model 100",
+   16
+  ],
   "Tatung Einstein": [
    "tatung einstein",
    8
+  ],
+  "Telmac TMC-600": [
+   "telmac",
+   3
+  ],
+  "Texas Instruments CC-40": [
+   "cc-40",
+   5
+  ],
+  "Thomson MO5": [
+   "thomson mo5",
+   2
+  ],
+  "Thomson TO7": [
+   "thomson to7",
+   1
+  ],
+  "Tiki 100": [
+   "tiki-100",
+   1
   ],
   "Timex Sinclair 1000": [
    "timex sinclair 1000",
@@ -222,9 +494,37 @@
    "timex sinclair 2068",
    7
   ],
+  "Timex Sinclair TS2068": [
+   "timex sinclair 2068",
+   7
+  ],
+  "Tomy Tutor": [
+   "tomy tutor",
+   1
+  ],
   "VIC-20": [
    "vic-20",
    133
+  ],
+  "VTech CreatiVision": [
+   "creativision",
+   2
+  ],
+  "VTech Laser 200": [
+   "vtech laser 200",
+   1
+  ],
+  "Vector-06C": [
+   "vector-06c",
+   1
+  ],
+  "Video Genie": [
+   "video genie",
+   4
+  ],
+  "VideoBrain Family Computer": [
+   "videobrain",
+   1
   ],
   "Yamaha CX5M": [
    "cx5m",

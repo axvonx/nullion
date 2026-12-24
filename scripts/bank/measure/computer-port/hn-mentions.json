@@ -1,21 +1,73 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "12V-2x6": [
+   "12v-2x6",
+   19
+  ],
   "12VHPWR": [
    "12vhpwr",
    49
+  ],
+  "13W3": [
+   "13w3",
+   8
+  ],
+  "2.5 mm TRS": [
+   "2.5mm jack",
+   2
+  ],
+  "3.5mm TRS": [
+   "3.5mm trs",
+   4
+  ],
+  "4-pin PWM fan connector": [
+   "4-pin pwm",
+   1
+  ],
+  "6.35 mm jack": [
+   "1/4 inch jack",
+   2
+  ],
+  "6P2C": [
+   "6p2c",
+   1
+  ],
+  "8-pin DIN": [
+   "din-8",
+   2
   ],
   "ADB": [
    "apple desktop bus",
    8
   ],
+  "ATX12V": [
+   "atx12v",
+   2
+  ],
+  "AUI": [
+   "aui port",
+   3
+  ],
   "Amphenol connector": [
    "amphenol",
    11
   ],
+  "Anderson Powerpole": [
+   "powerpole",
+   2
+  ],
   "Apple 30-pin dock connector": [
    "30-pin dock connector",
+   3
+  ],
+  "Apple AAUI": [
+   "aaui",
+   6
+  ],
+  "Atari SIO": [
+   "atari sio",
    3
   ],
   "Attachment Unit Interface": [
@@ -26,6 +78,10 @@
    "bnc connector",
    2
   ],
+  "Belling-Lee": [
+   "belling-lee",
+   2
+  ],
   "Belling-Lee connector": [
    "belling-lee",
    2
@@ -34,13 +90,41 @@
    "centronics",
    18
   ],
+  "Commodore 64 user port": [
+   "c64 user port",
+   1
+  ],
   "Commodore serial bus port": [
    "commodore serial bus",
    2
   ],
+  "Cortex Debug connector": [
+   "cortex debug",
+   2
+  ],
+  "D-Sub": [
+   "d-sub",
+   28
+  ],
   "D-subminiature": [
    "d-sub",
    28
+  ],
+  "DA-15": [
+   "da-15",
+   9
+  ],
+  "DB-15": [
+   "db15",
+   6
+  ],
+  "DB-19": [
+   "db-19",
+   7
+  ],
+  "DB-23": [
+   "db-23",
+   3
   ],
   "DB-25": [
    "db-25",
@@ -50,9 +134,17 @@
    "13w3",
    8
   ],
+  "DC-37": [
+   "dc37",
+   1
+  ],
   "DD-50": [
    "dd50",
    3
+  ],
+  "DIN": [
+   "din connector",
+   7
   ],
   "DIN connector": [
    "din connector",
@@ -70,9 +162,25 @@
    "dvi-d",
    15
   ],
+  "Datasette port": [
+   "datasette",
+   135
+  ],
   "DisplayPort": [
    "displayport",
    447
+  ],
+  "Dock connector": [
+   "dock connector",
+   10
+  ],
+  "EPS12V": [
+   "eps12v",
+   5
+  ],
+  "Econet port": [
+   "econet",
+   5
   ],
   "Edison plug": [
    "nema 1-15",
@@ -82,20 +190,52 @@
    "ethercon",
    3
   ],
+  "Euroblock": [
+   "euroblock",
+   2
+  ],
   "F connector": [
    "f connector",
+   2
+  ],
+  "FC connector": [
+   "fc connector",
    2
   ],
   "FireWire": [
    "firewire",
    189
   ],
+  "FireWire 800": [
+   "firewire 800",
+   9
+  ],
+  "GBIC": [
+   "gbic",
+   3
+  ],
+  "GG45": [
+   "gg45",
+   2
+  ],
   "GPIB (IEEE-488)": [
    "gpib",
    33
   ],
+  "GPMI": [
+   "general purpose media interface",
+   4
+  ],
+  "Grove connector": [
+   "grove connector",
+   2
+  ],
   "HD-68": [
    "hd68",
+   2
+  ],
+  "HDI-45": [
+   "hdi-45",
    2
   ],
   "HDI-45 connector": [
@@ -106,9 +246,17 @@
    "hdmi",
    2068
   ],
+  "HSSI": [
+   "hssi",
+   1
+  ],
   "Hirose U.FL": [
    "u.fl",
    8
+  ],
+  "IDC connector": [
+   "insulation displacement connector",
+   1
   ],
   "IEC C13": [
    "iec c13",
@@ -118,9 +266,29 @@
    "iec 60320 c14",
    2
   ],
+  "IEC C7": [
+   "iec c7",
+   3
+  ],
+  "IEEE 1284-C": [
+   "1284-c",
+   1
+  ],
+  "JST PH": [
+   "jst-ph",
+   3
+  ],
+  "JST XH": [
+   "jst-xh",
+   1
+  ],
   "JST connector": [
    "jst connector",
    4
+  ],
+  "Keystone module": [
+   "keystone jack",
+   1
   ],
   "LC connector": [
    "lc connector",
@@ -129,6 +297,10 @@
   "Lightning": [
    "lightning connector",
    65
+  ],
+  "MMCX": [
+   "mmcx",
+   3
   ],
   "MMCX connector": [
    "mmcx",
@@ -170,6 +342,10 @@
    "mini-toslink",
    5
   ],
+  "Mini-UHF": [
+   "uhf connector",
+   1
+  ],
   "Mini-USB": [
    "mini-usb",
    40
@@ -177,6 +353,10 @@
   "Mini-VGA": [
    "mini-vga",
    1
+  ],
+  "Molex Mini-Fit Jr": [
+   "molex mini-fit",
+   4
   ],
   "Molex connector": [
    "molex",
@@ -186,9 +366,29 @@
    "n connector",
    1
   ],
+  "NEMA 5-15": [
+   "nema 5-15",
+   9
+  ],
+  "NES controller port": [
+   "nes controller port",
+   1
+  ],
   "Nokia Pop-Port": [
    "pop-port",
    1
+  ],
+  "OCuLink": [
+   "oculink",
+   63
+  ],
+  "OSFP": [
+   "osfp",
+   8
+  ],
+  "PCIe 8-pin power connector": [
+   "pcie 8-pin",
+   4
   ],
   "PL-259": [
    "uhf connector",
@@ -202,9 +402,25 @@
    "parallel ata",
    7
   ],
+  "Pin header": [
+   "pin headers",
+   11
+  ],
   "Pmod Interface": [
    "pmod",
    6
+  ],
+  "PoweredUSB": [
+   "powered usb",
+   33
+  ],
+  "QSFP": [
+   "qsfp",
+   47
+  ],
+  "Qwiic": [
+   "qwiic",
+   14
   ],
   "RCA": [
    "rca jack",
@@ -234,25 +450,53 @@
    "sata express",
    1
   ],
+  "SATA power connector": [
+   "sata power",
+   16
+  ],
   "SC connector": [
    "sc connector",
+   1
+  ],
+  "SCA-80": [
+   "sca-80",
    1
   ],
   "SCSI connector": [
    "scsi connector",
    2
   ],
+  "SFF-8088": [
+   "sff-8088",
+   1
+  ],
   "SFF-8482": [
    "sff-8482",
    2
+  ],
+  "SFF-8643": [
+   "sff-8643",
+   8
   ],
   "SMA connector": [
    "sma connector",
    1
   ],
+  "STEMMA QT": [
+   "stemma qt",
+   6
+  ],
   "Schuko": [
    "schuko",
    40
+  ],
+  "SlimSAS": [
+   "slimsas",
+   3
+  ],
+  "SpaceWire": [
+   "spacewire",
+   3
   ],
   "Speakon connector": [
    "speakon",
@@ -265,6 +509,22 @@
   "TOSLINK": [
    "toslink",
    59
+  ],
+  "TRRS": [
+   "trrs",
+   32
+  ],
+  "TRRS connector": [
+   "trrs",
+   32
+  ],
+  "TRS connector": [
+   "trs jack",
+   7
+  ],
+  "TagConnect": [
+   "tag-connect",
+   12
   ],
   "Thunderbolt": [
    "thunderbolt 3",

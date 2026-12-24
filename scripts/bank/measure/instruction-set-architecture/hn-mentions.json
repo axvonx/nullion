@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "6502": [
@@ -18,6 +18,10 @@
    "motorola 6809",
    10
   ],
+  "7900 Series": [
+   "7900 series",
+   3
+  ],
   "8051": [
    "mcs-51",
    6
@@ -34,7 +38,15 @@
    "arm64",
    1071
   ],
+  "ADSP-2100": [
+   "adsp-2100",
+   1
+  ],
   "AM29000": [
+   "am29000",
+   14
+  ],
+  "AMD Am29000": [
    "am29000",
    14
   ],
@@ -62,6 +74,10 @@
    "nds32",
    2
   ],
+  "Berkeley RISC": [
+   "berkeley risc",
+   13
+  ],
   "Blackfin": [
    "bfin",
    1
@@ -70,17 +86,45 @@
    "b5000",
    6
   ],
+  "Burroughs B5000 series": [
+   "burroughs b5000",
+   3
+  ],
   "Burroughs B6x00-7x00": [
    "burroughs b6700",
    1
+  ],
+  "Burroughs Large Systems": [
+   "burroughs large systems",
+   5
   ],
   "C-SKY": [
    "csky",
    1
   ],
+  "CADR": [
+   "mit cadr",
+   3
+  ],
+  "CAP computer": [
+   "cap computer",
+   2
+  ],
+  "CDC 1604": [
+   "cdc 1604",
+   1
+  ],
+  "CDC 3000": [
+   "cdc 3600",
+   1
+  ],
   "CDC 3000 series": [
    "cdc 3600",
    1
+  ],
+  "CDC 6000": [
+   "cdc 6600",
+   25
   ],
   "CDC 6000 series": [
    "cdc 6600",
@@ -90,9 +134,37 @@
    "cdc 6600",
    25
   ],
+  "CDC Cyber 180": [
+   "cyber 180",
+   3
+  ],
+  "CDC Cyber 70/170": [
+   "cdc cyber 170",
+   1
+  ],
+  "CDC STAR-100": [
+   "star-100",
+   5
+  ],
+  "CDP1802": [
+   "cosmac",
+   14
+  ],
   "CP1600": [
    "cp1600",
    4
+  ],
+  "CP1610": [
+   "cp1610",
+   2
+  ],
+  "Cell Broadband Engine Architecture": [
+   "cell broadband engine",
+   5
+  ],
+  "Cell SPU": [
+   "cell spu",
+   1
   ],
   "ColdFire": [
    "coldfire",
@@ -106,9 +178,41 @@
    "dec alpha",
    108
   ],
+  "DG Nova": [
+   "dg nova",
+   4
+  ],
+  "DSP56300": [
+   "dsp56300",
+   9
+  ],
+  "ECLIPSE/MV": [
+   "mv/8000",
+   6
+  ],
+  "Eclipse": [
+   "eclipse mv/8000",
+   2
+  ],
   "Elbrus 2000": [
    "elbrus 2000",
    1
+  ],
+  "Elliott 803": [
+   "elliott 803",
+   2
+  ],
+  "F18A": [
+   "f18a",
+   4
+  ],
+  "FR": [
+   "fr30",
+   1
+  ],
+  "Fairchild F8": [
+   "fairchild f8",
+   2
   ],
   "Freescale HC11": [
    "68hc11",
@@ -118,25 +222,129 @@
    "fr30",
    1
   ],
+  "GE-600 series": [
+   "honeywell 6180",
+   1
+  ],
+  "HP 2100": [
+   "hp2100",
+   1
+  ],
+  "HP 3000": [
+   "hp 3000",
+   6
+  ],
+  "Hack": [
+   "hack assembly",
+   1
+  ],
   "Hitachi H8": [
    "hitachi h8",
    1
+  ],
+  "Honeywell 316": [
+   "honeywell 316",
+   5
+  ],
+  "Honeywell 6000": [
+   "honeywell 6000",
+   4
+  ],
+  "IBM 1130": [
+   "ibm 1130",
+   13
+  ],
+  "IBM 1400 series": [
+   "ibm 1401",
+   17
+  ],
+  "IBM 1620": [
+   "ibm 1620",
+   9
+  ],
+  "IBM 650": [
+   "ibm 650",
+   14
+  ],
+  "IBM 701": [
+   "ibm 701",
+   8
+  ],
+  "IBM 702": [
+   "ibm 702",
+   1
+  ],
+  "IBM 704": [
+   "ibm 704",
+   19
+  ],
+  "IBM 709": [
+   "ibm 709",
+   2
+  ],
+  "IBM 7090": [
+   "ibm 7090",
+   4
+  ],
+  "IBM 801": [
+   "ibm 801",
+   6
+  ],
+  "IBM ESA/390": [
+   "esa/390",
+   3
   ],
   "IBM Series/1": [
    "ibm series/1",
    1
   ],
+  "IBM Stretch": [
+   "ibm stretch",
+   6
+  ],
+  "IBM System/3": [
+   "ibm system/3",
+   2
+  ],
+  "IBM System/370-XA": [
+   "370-xa",
+   2
+  ],
   "IBM System/7": [
    "ibm system/7",
+   1
+  ],
+  "ICT 1900": [
+   "icl 1900",
    1
   ],
   "Infineon TriCore": [
    "tricore",
    8
   ],
+  "Intel 4004": [
+   "intel 4004",
+   28
+  ],
+  "Intel 8008": [
+   "intel 8008",
+   9
+  ],
   "Intel 8085": [
    "intel 8085",
    6
+  ],
+  "Intel MCS-48": [
+   "mcs-48",
+   2
+  ],
+  "Intel MCS-96": [
+   "mcs-96",
+   1
+  ],
+  "Intel i860": [
+   "i860",
+   30
   ],
   "Intel i960": [
    "i960",
@@ -146,6 +354,10 @@
    "iapx 432",
    22
   ],
+  "Interdata 7/32": [
+   "interdata 8/32",
+   1
+  ],
   "JVM bytecode": [
    "java bytecode",
    104
@@ -154,13 +366,41 @@
    "lc-3",
    11
   ],
+  "LC8670": [
+   "sanyo lc8670",
+   1
+  ],
+  "LINC": [
+   "linc-8",
+   3
+  ],
+  "LR35902": [
+   "sharp lr35902",
+   2
+  ],
   "LatticeMico32": [
    "lm32",
    2
   ],
+  "Little Man Computer": [
+   "little man computer",
+   3
+  ],
   "LoongArch": [
    "loongarch",
    69
+  ],
+  "M16C": [
+   "m16c",
+   3
+  ],
+  "M32C": [
+   "m32c",
+   2
+  ],
+  "MAJC": [
+   "majc",
+   3
   ],
   "MAXQ": [
    "maxq",
@@ -169,6 +409,14 @@
   "MCS-48": [
    "intel 8048",
    5
+  ],
+  "MERA-400": [
+   "mera-400",
+   3
+  ],
+  "MIL-STD-1750A": [
+   "mil-std-1750a",
+   2
   ],
   "MIPS": [
    "mips64",
@@ -186,9 +434,17 @@
    "mn10300",
    1
   ],
+  "Mico32": [
+   "lm32",
+   2
+  ],
   "MicroBlaze": [
    "microblaze",
    10
+  ],
+  "Mill architecture": [
+   "mill cpu",
+   11
   ],
   "Mitsubishi M32R": [
    "m32r",
@@ -202,6 +458,30 @@
    "motorola 88000",
    5
   ],
+  "Motorola DSP56000": [
+   "motorola 56000",
+   2
+  ],
+  "MuP21": [
+   "mup21",
+   1
+  ],
+  "Multiflow TRACE": [
+   "multiflow trace",
+   1
+  ],
+  "NCR/32": [
+   "ncr/32",
+   1
+  ],
+  "NEC SX architecture": [
+   "nec sx",
+   3
+  ],
+  "NEC V60": [
+   "nec v60",
+   1
+  ],
   "NEC V850": [
    "v850",
    8
@@ -209,6 +489,10 @@
   "NEC Vector Engine": [
    "sx-aurora",
    2
+  ],
+  "NS32000": [
+   "ns32000",
+   6
   ],
   "NS320xx": [
    "ns32000",
@@ -246,13 +530,37 @@
    "pdp-11",
    326
   ],
+  "PDP-12": [
+   "pdp-12",
+   5
+  ],
+  "PDP-15": [
+   "pdp-15",
+   4
+  ],
+  "PDP-4": [
+   "pdp-4",
+   4
+  ],
   "PDP-5": [
    "pdp-5",
    2
   ],
+  "PDP-6": [
+   "pdp-6",
+   23
+  ],
+  "PDP-7": [
+   "pdp-7",
+   33
+  ],
   "PDP-8": [
    "pdp-8",
    55
+  ],
+  "PDP-9": [
+   "pdp-9",
+   5
   ],
   "PIC": [
    "pic microcontroller",
@@ -261,6 +569,10 @@
   "PTX": [
    "nvptx",
    8
+  ],
+  "PicoBlaze": [
+   "picoblaze",
+   1
   ],
   "PowerPC": [
    "powerpc",
@@ -274,9 +586,17 @@
    "rca 1802",
    8
   ],
+  "RH850": [
+   "rh850",
+   2
+  ],
   "RISC-V": [
    "risc-v",
    1578
+  ],
+  "Rekursiv": [
+   "rekursiv",
+   8
   ],
   "Renesas RL78": [
    "rl78",
@@ -286,6 +606,10 @@
    "renesas rx",
    2
   ],
+  "SDS Sigma series": [
+   "xerox sigma",
+   2
+  ],
   "SH-5": [
    "sh-5",
    8
@@ -293,6 +617,30 @@
   "SPARC": [
    "sparc",
    390
+  ],
+  "SPC700": [
+   "spc700",
+   3
+  ],
+  "SSEM": [
+   "manchester baby",
+   20
+  ],
+  "STM8": [
+   "stm8",
+   11
+  ],
+  "ShBoom": [
+   "shboom",
+   1
+  ],
+  "Signetics 2650": [
+   "signetics 2650",
+   3
+  ],
+  "Super FX": [
+   "superfx",
+   9
   ],
   "SuperH": [
    "sh-2",
@@ -306,24 +654,72 @@
    "ibm 370",
    17
   ],
+  "TI 990": [
+   "tms9900",
+   16
+  ],
   "TI PRU": [
    "ti pru",
    5
+  ],
+  "TILE-Gx": [
+   "tilegx",
+   1
+  ],
+  "TMS1000": [
+   "tms1000",
+   1
   ],
   "TMS320": [
    "tms320",
    1
   ],
+  "TMS320C55x": [
+   "c55x",
+   1
+  ],
+  "TMS34010": [
+   "tms34010",
+   3
+  ],
   "TMS9900": [
    "tms9900",
    16
+  ],
+  "TX-0": [
+   "tx-0",
+   9
+  ],
+  "TX-2": [
+   "tx-2",
+   11
+  ],
+  "TigerSHARC": [
+   "tigersharc",
+   1
+  ],
+  "Tilera ISA": [
+   "tilera",
+   6
   ],
   "Transputer": [
    "transputer",
    75
   ],
+  "TriMedia": [
+   "trimedia",
+   1
+  ],
+  "UNIVAC 1100/2200 series": [
+   "univac 1100",
+   6
+  ],
   "Unisys 2200 Series": [
    "unisys 2200",
+   1
+  ],
+  "V60": [
+   "nec v60",
    1
   ],
   "WE 32000": [
@@ -346,13 +742,45 @@
    "zilog z80",
    17
   ],
+  "Z8000": [
+   "z8000",
+   16
+  ],
+  "Z80000": [
+   "z80000",
+   1
+  ],
+  "Zilog Z8000": [
+   "z8000",
+   16
+  ],
+  "ZipCPU": [
+   "zipcpu",
+   5
+  ],
   "eBPF": [
    "ebpf",
    722
   ],
+  "eZ80": [
+   "ez80",
+   27
+  ],
   "i860": [
    "i860",
    30
+  ],
+  "i960": [
+   "i960",
+   21
+  ],
+  "picoJava": [
+   "picojava",
+   3
+  ],
+  "u'nSP": [
+   "u'nsp",
+   1
   ],
   "x86": [
    "x86-64",
@@ -361,6 +789,14 @@
   "z/Architecture": [
    "s390x",
    57
+  ],
+  "µPD7810": [
+   "µpd7810",
+   2
+  ],
+  "μCOM-87": [
+   "μcom-87",
+   2
   ]
  },
  "since": "2024-12-01"

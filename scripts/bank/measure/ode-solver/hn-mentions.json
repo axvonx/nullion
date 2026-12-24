@@ -1,12 +1,24 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Adams method": [
+   "adams-bashforth",
+   1
+  ],
   "Adams-Bashforth": [
    "adams-bashforth",
    1
   ],
-  "Bulirsch-Stoer": [
+  "Backward Euler method": [
+   "implicit euler",
+   9
+  ],
+  "Boris pusher": [
+   "boris method",
+   1
+  ],
+  "Bulirsch–Stoer method": [
    "bulirsch-stoer",
    1
   ],
@@ -14,8 +26,16 @@
    "cvode",
    2
   ],
+  "Crank–Nicolson": [
+   "crank-nicholson",
+   2
+  ],
   "DASSL": [
    "dassl",
+   2
+  ],
+  "DPM-Solver++": [
+   "dpm++",
    2
   ],
   "DifferentialEquations.jl": [
@@ -30,12 +50,24 @@
    "euler's method",
    6
   ],
+  "IAS15": [
+   "ias15",
+   1
+  ],
+  "JiTCODE": [
+   "jitcode",
+   1
+  ],
   "LSODA": [
    "lsoda",
    1
   ],
   "NDSolve": [
    "ndsolve",
+   1
+  ],
+  "Nordsieck": [
+   "nordsieck",
    1
   ],
   "ODEPACK": [
@@ -46,25 +78,77 @@
    "ordinarydiffeq.jl",
    1
   ],
-  "RADAU": [
+  "ROCK4": [
+   "rock4",
+   2
+  ],
+  "ROS2S": [
+   "ros2s",
+   1
+  ],
+  "Radau IIA": [
    "radau5",
+   1
+  ],
+  "Reversible reference system propagation algorithm (RESPA)": [
+   "respa",
+   3
+  ],
+  "Rosenbrock": [
+   "rosenbrock method",
    1
   ],
   "Runge-Kutta 4": [
    "runge-kutta",
    26
   ],
+  "Runge–Kutta methods": [
+   "runge-kutta",
+   26
+  ],
+  "SDIRK": [
+   "sdirk",
+   1
+  ],
+  "SUNDIALS": [
+   "sundials",
+   29
+  ],
   "SUNDIALS ARKODE": [
    "arkode",
    1
   ],
-  "Störmer-Verlet": [
-   "velocity verlet",
+  "Semi-implicit Euler method": [
+   "semi-implicit euler",
    4
+  ],
+  "Symplectic integrator": [
+   "symplectic integration",
+   2
+  ],
+  "Tsit5": [
+   "tsit5",
+   1
+  ],
+  "Verlet integration": [
+   "verlet integration",
+   11
+  ],
+  "Vern9": [
+   "vern9",
+   2
   ],
   "bvp4c": [
    "bvp4c",
    1
+  ],
+  "deSolve": [
+   "desolve",
+   2
+  ],
+  "diffrax": [
+   "diffrax",
+   3
   ],
   "implicit Euler": [
    "implicit euler",
@@ -74,6 +158,10 @@
    "ode45",
    3
   ],
+  "scikits.odes": [
+   "scikits.odes",
+   1
+  ],
   "solve_ivp": [
    "solve_ivp",
    1
@@ -81,6 +169,10 @@
   "symplectic Euler": [
    "symplectic euler",
    1
+  ],
+  "trapezoidal method": [
+   "trapezoidal method",
+   2
   ]
  },
  "since": "2024-12-01"

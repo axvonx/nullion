@@ -23,6 +23,7 @@ id: state-management-library · domain: languages-tools · status: approved
 - RTK Query (auto)
 - Reflux (auto)
 - Svelte stores (auto)
+- GetX (auto)
 
 ## Memory leak
 - Relay | Relay Modern (auto)
@@ -32,7 +33,7 @@ id: state-management-library · domain: languages-tools · status: approved
 - Akita (auto)
 - Ember Data (auto)
 - NGXS (auto)
-- XState (auto)
+- XState | @xstate/fsm (auto)
 - Knockout.js | KnockoutJS | Knockout (auto)
 - Cycle.js (auto)
 - Ampersand.js | Ampersand (auto)
@@ -41,6 +42,7 @@ id: state-management-library · domain: languages-tools · status: approved
 - BLoC | Business Logic Component (auto)
 - React Easy State | https://github.com/solkimicreb/react-easy-state | Easy State (auto)
 - Riverpod (auto)
+- Om Next (auto)
 
 ## Race condition
 - Alt.js | Alt (auto)
@@ -91,6 +93,8 @@ id: state-management-library · domain: languages-tools · status: approved
 - TanStack DB (auto)
 - angular-redux | @angular-redux/store (auto)
 - re-frame (auto)
+- ReSwift (auto)
+- javascript-state-machine (auto)
 
 ## Heisenbug
 - Fulcro (auto)
@@ -198,6 +202,10 @@ id: state-management-library · domain: languages-tools · status: approved
 - states_rebuilder (auto)
 - little-state-machine | useStateMachine (auto)
 - usignal (auto)
+- Bounce (auto)
+- Yewdux (auto)
+- Exome (auto)
+- redux-bundler (auto)
 
 ## Bit Flip
 - Flummox
@@ -208,17 +216,18 @@ id: state-management-library · domain: languages-tools · status: approved
 - react-loadable-context (suggested: heisenbug)
 - react-singleton-hook (suggested: heisenbug)
 - react-storage-context (suggested: race)
-- Bounce (suggested: heisenbug)
 - Falcor (suggested: heisenbug)
 - Finity (suggested: heisenbug)
 - Fluxor (suggested: race)
-- GetX (suggested: npe)
 - Katana (suggested: heisenbug)
 - MVIKotlin (suggested: heisenbug)
 - Mavericks (suggested: race)
-- Om Next (suggested: leak)
 - Orbit MVI (suggested: race)
 - Provider (suggested: npe)
-- ReSwift (suggested: race)
 - ReactorKit (suggested: race)
-- Yewdux (suggested: heisenbug)
+- Fluxette (suggested: heisenbug)
+- Fluxy (suggested: heisenbug)
+- Machina.js (suggested: race)
+- Orbit.js (suggested: heisenbug)
+- redux-query (suggested: race)
+- signal-polyfill (suggested: heisenbug)

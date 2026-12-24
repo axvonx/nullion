@@ -1,10 +1,14 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "ALP": [
    "adaptive lossless floating-point",
    4
+  ],
+  "AZ64": [
+   "az64",
+   1
   ],
   "BitWeaving": [
    "bitweaving",
@@ -14,8 +18,16 @@
    "bitshuffle",
    1
   ],
+  "BtrBlocks": [
+   "btrblocks",
+   9
+  ],
   "Byte stream split": [
    "byte stream split",
+   2
+  ],
+  "ByteSlice": [
+   "byteslice",
    2
   ],
   "Chimp128": [
@@ -25,6 +37,10 @@
   "Delta-of-delta encoding": [
    "delta-of-delta",
    4
+  ],
+  "Elias gamma coding": [
+   "elias gamma",
+   2
   ],
   "Elias-Fano": [
    "elias-fano",
@@ -41,6 +57,14 @@
   "FastPFOR": [
    "fastpfor",
    4
+  ],
+  "Golomb coding": [
+   "golomb coding",
+   4
+  ],
+  "Huffman coding": [
+   "huffman coding",
+   51
   ],
   "PForDelta": [
    "pfordelta",
@@ -74,6 +98,14 @@
    "streamvbyte",
    2
   ],
+  "Varint encoding": [
+   "varint encoding",
+   12
+  ],
+  "Zigzag encoding": [
+   "zigzag encoding",
+   5
+  ],
   "bit packing": [
    "bit-packing",
    39
@@ -89,6 +121,10 @@
   "double delta encoding": [
    "double-delta",
    2
+  ],
+  "fpzip": [
+   "fpzip",
+   1
   ],
   "frame of reference": [
    "frame-of-reference",

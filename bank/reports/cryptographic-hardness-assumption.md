@@ -211,3 +211,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/cryptographic-hardness-assumption.md: 1.
 - Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:45 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BASIS assumption (Not sure it exists as a named, standard assumption; no source evidence; unverifiable from memory.); Dual LPN (Dual LPN is a formulation/variant of LPN (dual form), not a distinct named assumption; alias of Learning Parity with Noise.); Order assumption (This is a generic, unclear name. The group order problem is not a standard named hardness assumption, and I am unsure it exists under that name, so I reject it.))
+
+- Accepted into their suggested tiers as (auto), no source names them (22): Braid Diffie-Hellman Problem, Unbalanced Oil and Vinegar problem, Code equivalence problem, Decisional small polynomial ratio, Fractional root assumption, Gap bilinear Diffie-Hellman, Graded decisional Diffie-Hellman, Ideal coset problem, Inverse Diffie-Hellman, Learning subspace with noise, Matsumoto-Imai problem, One-more-ISIS, Power knowledge of exponent, Representation problem, Root problem, SelfTargetMSIS, Semigroup action problem, Sparse subset sum problem, Static Diffie-Hellman problem, Twin Diffie-Hellman, Twisted conjugacy problem, p-subgroup assumption.
+- Folded into an existing answer as an alias (1): Strong RSA in class groups -> strong RSA.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cryptographic-hardness-assumption.md: 1.
+- Left for you in the Inbox: 8 (8 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

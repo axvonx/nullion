@@ -1,46 +1,118 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Blinn-Phong": [
    "blinn-phong",
    5
   ],
+  "Cascaded shadow maps": [
+   "cascaded shadow mapping",
+   6
+  ],
+  "Contact shadows": [
+   "contact shadows",
+   2
+  ],
   "Cook-Torrance": [
    "cook-torrance",
    2
+  ],
+  "Cube mapping": [
+   "cube mapping",
+   2
+  ],
+  "Dipole approximation": [
+   "dipole approximation",
+   3
   ],
   "Disney BRDF": [
    "disney brdf",
    2
   ],
+  "Dynamic diffuse global illumination": [
+   "ddgi",
+   1
+  ],
   "Gouraud shading": [
    "gouraud",
    14
   ],
+  "Ground-truth ambient occlusion": [
+   "ground-truth ambient occlusion",
+   2
+  ],
   "Half-Lambert": [
    "half-lambert",
+   1
+  ],
+  "Irradiance caching": [
+   "irradiance caching",
+   1
+  ],
+  "Irradiance volumes": [
+   "irradiance volumes",
    1
   ],
   "Lambertian shading": [
    "lambertian",
    2
   ],
+  "Manifold exploration": [
+   "manifold exploration",
+   1
+  ],
   "Metropolis light transport": [
    "metropolis light transport",
    1
+  ],
+  "Microfacet model": [
+   "microfacet",
+   3
   ],
   "Oren-Nayar": [
    "oren-nayar",
    2
   ],
+  "Percentage-closer filtering": [
+   "percentage-closer filtering",
+   1
+  ],
+  "Percentage-closer soft shadows": [
+   "percentage-closer soft shadows",
+   1
+  ],
   "Phong shading": [
    "phong shading",
    6
   ],
+  "Radiance cascades": [
+   "radiance cascades",
+   7
+  ],
+  "Ray marching": [
+   "raymarching",
+   36
+  ],
+  "Ray-traced shadows": [
+   "ray-traced shadows",
+   3
+  ],
   "ReSTIR": [
    "reservoir resampling",
    1
+  ],
+  "ReSTIR GI": [
+   "restir gi",
+   1
+  ],
+  "Spectral rendering": [
+   "spectral rendering",
+   13
+  ],
+  "Sphere mapping": [
+   "sphere mapping",
+   2
   ],
   "ambient cube": [
    "ambient cube",

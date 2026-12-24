@@ -1,7 +1,15 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "3DEXPERIENCE": [
+   "3dexperience",
+   8
+  ],
+  "Abaqus/CAE": [
+   "abaqus/cae",
+   1
+  ],
   "Alias": [
    "autodesk alias",
    1
@@ -9,6 +17,10 @@
   "Alibre Design": [
    "alibre",
    6
+  ],
+  "Allegro": [
+   "cadence allegro",
+   3
   ],
   "Allplan": [
    "allplan",
@@ -34,9 +46,17 @@
    "architectural desktop",
    1
   ],
+  "AutoCAD Mechanical": [
+   "autocad mechanical",
+   1
+  ],
   "AutoSketch": [
    "autosketch",
    2
+  ],
+  "AutoTURN": [
+   "autoturn",
+   1
   ],
   "Autodesk 123D": [
    "123d design",
@@ -46,9 +66,21 @@
    "brl-cad",
    11
   ],
+  "BlenderBIM": [
+   "blenderbim",
+   3
+  ],
+  "BrickLink Studio": [
+   "bricklink studio",
+   3
+  ],
   "BricsCAD": [
    "bricscad",
    6
+  ],
+  "CAD Sketcher": [
+   "cadsketcher",
+   5
   ],
   "CADAM": [
    "cadam",
@@ -62,9 +94,41 @@
    "catia",
    58
   ],
+  "CGAL": [
+   "cgal",
+   23
+  ],
+  "CQ-editor": [
+   "cq-editor",
+   3
+  ],
+  "CadQuery": [
+   "cadquery",
+   112
+  ],
+  "Cadence Innovus": [
+   "cadence innovus",
+   1
+  ],
+  "Cadence Virtuoso": [
+   "cadence virtuoso",
+   4
+  ],
+  "Cascade Studio": [
+   "cascade studio",
+   2
+  ],
+  "Chili3D": [
+   "chili3d",
+   5
+  ],
   "CircuitMaker": [
    "circuitmaker",
    2
+  ],
+  "Civil 3D": [
+   "civil 3d",
+   3
   ],
   "Creo": [
    "pro/engineer",
@@ -86,6 +150,14 @@
    "diptrace",
    1
   ],
+  "DraftSight": [
+   "draftsight",
+   2
+  ],
+  "Dune 3D": [
+   "dune3d",
+   26
+  ],
   "Eagle": [
    "autodesk eagle",
    1
@@ -94,13 +166,29 @@
    "easyeda",
    27
   ],
+  "FeatureCAM": [
+   "featurecam",
+   1
+  ],
+  "Flux.ai": [
+   "flux.ai",
+   29
+  ],
   "Form-Z": [
    "form-z",
    4
   ],
+  "Fornjot": [
+   "fornjot",
+   14
+  ],
   "FreeCAD": [
    "freecad",
    521
+  ],
+  "FreeRouting": [
+   "freerouting",
+   13
   ],
   "Fritzing": [
    "fritzing",
@@ -110,17 +198,37 @@
    "fusion 360",
    171
   ],
+  "Horizon EDA": [
+   "horizon-eda",
+   5
+  ],
   "I-DEAS": [
    "i-deas",
    3
+  ],
+  "ImplicitCAD": [
+   "implicitcad",
+   6
   ],
   "Inventor": [
    "autodesk inventor",
    12
   ],
+  "Jw_cad": [
+   "jwcad",
+   1
+  ],
+  "KLayout": [
+   "klayout",
+   6
+  ],
   "KiCad": [
    "kicad",
    467
+  ],
+  "LEGO Digital Designer": [
+   "lego digital designer",
+   1
   ],
   "LTspice": [
    "ltspice",
@@ -134,23 +242,47 @@
    "librecad",
    15
   ],
+  "LibrePCB": [
+   "librepcb",
+   11
+  ],
   "Magic": [
    "magic vlsi",
+   1
+  ],
+  "ManifoldCAD": [
+   "manifoldcad.org",
    1
   ],
   "Mastercam": [
    "mastercam",
    8
   ],
+  "Mecabricks": [
+   "mecabricks",
+   1
+  ],
+  "Micro-Cap": [
+   "micro-cap",
+   11
+  ],
   "MicroStation": [
    "microstation",
    3
+  ],
+  "Moi3D": [
+   "moi3d",
+   4
   ],
   "NI Multisim": [
    "multisim",
    4
   ],
   "NI Ultiboard": [
+   "ultiboard",
+   1
+  ],
+  "NI Ultiboard and Multisim": [
    "ultiboard",
    1
   ],
@@ -166,6 +298,10 @@
    "opencascade",
    85
   ],
+  "OpenJSCAD": [
+   "jscad",
+   6
+  ],
   "OpenSCAD": [
    "openscad",
    517
@@ -178,9 +314,17 @@
    "p-cad",
    1
   ],
+  "PSpice": [
+   "pspice",
+   5
+  ],
   "Parasolid": [
    "parasolid",
    50
+  ],
+  "PowerMill": [
+   "powermill",
+   1
   ],
   "Pro/DESKTOP": [
    "pro/desktop",
@@ -190,6 +334,18 @@
    "qcad",
    4
   ],
+  "QUCS": [
+   "qucs",
+   4
+  ],
+  "Quartus Prime": [
+   "quartus prime",
+   5
+  ],
+  "Replicad": [
+   "replicad",
+   12
+  ],
   "Revit": [
    "revit",
    66
@@ -198,17 +354,41 @@
    "rhino3d",
    22
   ],
+  "SMLib": [
+   "smlib",
+   9
+  ],
+  "SelfCAD": [
+   "selfcad",
+   1
+  ],
   "Shapr3D": [
    "shapr3d",
    25
+  ],
+  "Silvaco": [
+   "silvaco",
+   1
   ],
   "SketchUp": [
    "sketchup",
    134
   ],
+  "Sketchpad III": [
+   "sketchpad iii",
+   1
+  ],
+  "SmartCAM": [
+   "smartcam",
+   1
+  ],
   "Solid Edge": [
    "solid edge",
    15
+  ],
+  "SolidPython": [
+   "solidpython",
+   8
   ],
   "SolidThinking": [
    "altair inspire",
@@ -238,6 +418,10 @@
    "t-flex",
    1
   ],
+  "Tanner L-Edit": [
+   "l-edit",
+   8
+  ],
   "Tekla Structures": [
    "tekla",
    5
@@ -254,13 +438,89 @@
    "vectorworks",
    7
   ],
+  "Vectorworks Architect": [
+   "vectorworks",
+   7
+  ],
+  "VersaCAD": [
+   "versacad",
+   1
+  ],
   "VisualARQ": [
    "visualarq",
+   1
+  ],
+  "Vivado": [
+   "vivado",
+   107
+  ],
+  "Xilinx ISE": [
+   "xilinx ise",
+   10
+  ],
+  "Xpedition": [
+   "mentor xpedition",
+   1
+  ],
+  "Xschem": [
+   "xschem",
+   1
+  ],
+  "ZW3D": [
+   "zw3d",
    1
   ],
   "ZWCAD": [
    "zwcad",
    2
+  ],
+  "Zoo Design Studio": [
+   "kittycad",
+   5
+  ],
+  "atopile": [
+   "atopile",
+   27
+  ],
+  "build123d": [
+   "build123d",
+   112
+  ],
+  "exocad": [
+   "exocad",
+   1
+  ],
+  "gCAD3D": [
+   "gcad3d",
+   1
+  ],
+  "gdsfactory": [
+   "gdsfactory",
+   2
+  ],
+  "libfive": [
+   "libfive",
+   16
+  ],
+  "nTop": [
+   "ntop",
+   14
+  ],
+  "nanoCAD": [
+   "nanocad",
+   4
+  ],
+  "progeCAD": [
+   "progecad",
+   1
+  ],
+  "pythonOCC": [
+   "pythonocc",
+   1
+  ],
+  "tscircuit": [
+   "tscircuit",
+   16
   ]
  },
  "since": "2024-12-01"

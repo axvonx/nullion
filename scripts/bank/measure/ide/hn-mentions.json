@@ -1,7 +1,31 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Actor-Lab": [
+   "actor-lab",
+   1
+  ],
+  "Adobe ColdFusion Builder": [
+   "coldfusion builder",
+   1
+  ],
+  "Adobe Dreamweaver": [
+   "dreamweaver",
+   237
+  ],
+  "Adobe Flash Builder": [
+   "flex builder",
+   3
+  ],
+  "AgentSheets": [
+   "agentsheets",
+   1
+  ],
+  "Allegro Common Lisp": [
+   "allegro common lisp",
+   9
+  ],
   "Android Studio": [
    "android studio",
    301
@@ -9,6 +33,22 @@
   "Anjuta": [
    "anjuta",
    1
+  ],
+  "AppCode": [
+   "appcode",
+   30
+  ],
+  "Appcelerator Studio": [
+   "appcelerator",
+   2
+  ],
+  "Apple Dylan": [
+   "apple dylan",
+   2
+  ],
+  "Aptana Studio": [
+   "aptana",
+   5
   ],
   "Arduino IDE": [
    "arduino ide",
@@ -18,21 +58,57 @@
    "microchip studio",
    3
   ],
+  "BASIC-256": [
+   "basic256",
+   1
+  ],
+  "Basic4ppc": [
+   "basic4ppc",
+   1
+  ],
+  "BlackBox Component Builder": [
+   "blackbox component builder",
+   1
+  ],
   "BlueJ": [
    "bluej",
    10
+  ],
+  "Borland C++": [
+   "borland c++",
+   68
   ],
   "Borland C++ Builder": [
    "c++ builder",
    34
   ],
+  "Bricx Command Center": [
+   "bricx command center",
+   1
+  ],
   "CLion": [
    "clion",
    155
   ],
+  "CODESYS": [
+   "codesys",
+   9
+  ],
+  "CSPro": [
+   "cspro",
+   1
+  ],
+  "Carbide.c++": [
+   "carbide.c++",
+   1
+  ],
   "Cloud9": [
    "aws cloud9",
    2
+  ],
+  "CoCalc": [
+   "cocalc",
+   3
   ],
   "Code Composer Studio": [
    "code composer studio",
@@ -46,13 +122,53 @@
    "codelite",
    3
   ],
+  "CodeLobster": [
+   "codelobster",
+   1
+  ],
+  "CodePen": [
+   "codepen",
+   217
+  ],
+  "CodeSandbox": [
+   "codesandbox",
+   56
+  ],
   "CodeWarrior": [
    "codewarrior",
    46
   ],
+  "CodeWright": [
+   "codewright",
+   4
+  ],
+  "Codeanywhere": [
+   "codeanywhere",
+   5
+  ],
+  "Codenvy": [
+   "codenvy",
+   1
+  ],
   "Cursor": [
    "cursor ai",
    157
+  ],
+  "Dashcode": [
+   "dashcode",
+   2
+  ],
+  "DataFlex": [
+   "dataflex",
+   3
+  ],
+  "DataGrip": [
+   "datagrip",
+   114
+  ],
+  "DataSpell": [
+   "dataspell",
+   10
   ],
   "Delphi": [
    "borland delphi",
@@ -62,6 +178,14 @@
    "dev-c++",
    14
   ],
+  "Dev-Pascal": [
+   "dev-pascal",
+   1
+  ],
+  "DevEco Studio": [
+   "deveco",
+   3
+  ],
   "Dolphin Smalltalk": [
    "dolphin smalltalk",
    4
@@ -70,16 +194,60 @@
    "drjava",
    1
   ],
+  "DrRacket": [
+   "drracket",
+   22
+  ],
   "Eclipse": [
    "eclipse ide",
    28
+  ],
+  "Eclipse CDT": [
+   "eclipse cdt",
+   8
+  ],
+  "Eclipse Che": [
+   "eclipse che",
+   4
+  ],
+  "Eclipse Theia": [
+   "eclipse theia",
+   22
   ],
   "EiffelStudio": [
    "eiffelstudio",
    2
   ],
+  "Etoys": [
+   "etoys",
+   19
+  ],
+  "Firebase Studio": [
+   "firebase studio",
+   56
+  ],
+  "FlashDevelop": [
+   "flashdevelop",
+   5
+  ],
+  "Flowcode": [
+   "flowcode",
+   10
+  ],
   "Forte for Java": [
    "sun one studio",
+   1
+  ],
+  "Free Pascal IDE": [
+   "free pascal ide",
+   3
+  ],
+  "FutureBASIC": [
+   "futurebasic",
+   1
+  ],
+  "GLBasic": [
+   "glbasic",
    1
   ],
   "GNAT Programming Studio": [
@@ -90,25 +258,69 @@
    "gnome builder",
    9
   ],
+  "Gambas": [
+   "gambas",
+   32
+  ],
   "Geany": [
    "geany",
    28
+  ],
+  "GeneXus": [
+   "genexus",
+   2
+  ],
+  "GitHub Codespaces": [
+   "codespaces",
+   130
   ],
   "Gitpod": [
    "gitpod",
    30
   ],
+  "Glitch": [
+   "glitch.com",
+   16
+  ],
   "GoLand": [
    "goland",
    85
+  ],
+  "Google Antigravity": [
+   "google antigravity",
+   282
+  ],
+  "Google Cloud Shell": [
+   "google cloud shell",
+   5
+  ],
+  "Greenfoot": [
+   "greenfoot",
+   1
+  ],
+  "Hackety Hack": [
+   "hackety hack",
+   1
   ],
   "IAR Embedded Workbench": [
    "iar embedded workbench",
    2
   ],
+  "IBM Rational Application Developer": [
+   "rational application developer",
+   2
+  ],
+  "IBM Rational Software Architect": [
+   "rational software architect",
+   1
+  ],
   "IDLE": [
    "python idle",
    3
+  ],
+  "Illumination Software Creator": [
+   "illumination software creator",
+   1
   ],
   "IntelliJ IDEA": [
    "intellij",
@@ -117,6 +329,18 @@
   "JBuilder": [
    "jbuilder",
    16
+  ],
+  "JCreator": [
+   "jcreator",
+   1
+  ],
+  "JDoodle": [
+   "jdoodle",
+   6
+  ],
+  "JetBrains Fleet": [
+   "jetbrains fleet",
+   12
   ],
   "JetBrains Rider": [
    "jetbrains rider",
@@ -130,29 +354,153 @@
    "keil µvision",
    1
   ],
+  "Kiro": [
+   "kiro",
+   431
+  ],
+  "Kodu Game Lab": [
+   "kodu",
+   4
+  ],
+  "Komodo IDE": [
+   "komodo ide",
+   1
+  ],
+  "LANSA": [
+   "lansa",
+   1
+  ],
+  "LINQPad": [
+   "linqpad",
+   30
+  ],
+  "LabVIEW": [
+   "labview",
+   79
+  ],
+  "LabWindows/CVI": [
+   "labwindows/cvi",
+   2
+  ],
+  "Lapce": [
+   "lapce",
+   20
+  ],
   "Lazarus": [
    "lazarus ide",
    35
+  ],
+  "Liberty BASIC": [
+   "liberty basic",
+   2
+  ],
+  "Light Table": [
+   "lighttable",
+   15
   ],
   "Lightspeed C": [
    "lightspeed c",
    4
   ],
+  "LispWorks": [
+   "lispworks",
+   45
+  ],
+  "LiveCode": [
+   "livecode",
+   29
+  ],
+  "MCUXpresso IDE": [
+   "mcuxpresso",
+   3
+  ],
+  "MIT App Inventor": [
+   "app inventor",
+   3
+  ],
   "MPLAB X": [
    "mplab",
    10
+  ],
+  "Macintosh Common Lisp": [
+   "macintosh common lisp",
+   7
+  ],
+  "Macintosh Programmer's Workshop": [
+   "macintosh programmer's workshop",
+   2
+  ],
+  "MetaCard": [
+   "metacard",
+   4
+  ],
+  "Microsoft Robotics Developer Studio": [
+   "robotics developer studio",
+   1
+  ],
+  "Microsoft Visual C++": [
+   "visual c++",
+   142
+  ],
+  "Momentics": [
+   "momentics",
+   6
   ],
   "MonoDevelop": [
    "monodevelop",
    6
   ],
+  "Mu": [
+   "mu editor",
+   1
+  ],
+  "MyEclipse": [
+   "myeclipse",
+   1
+  ],
   "NetBeans": [
    "netbeans",
    98
   ],
+  "Open Roberta": [
+   "open roberta",
+   1
+  ],
+  "Open Watcom": [
+   "openwatcom",
+   20
+  ],
+  "Oracle Forms": [
+   "oracle forms",
+   13
+  ],
   "Oracle JDeveloper": [
    "jdeveloper",
    4
+  ],
+  "Oracle SQL Developer": [
+   "oracle sql developer",
+   3
+  ],
+  "PL/SQL Developer": [
+   "pl/sql developer",
+   1
+  ],
+  "PascalABC.NET": [
+   "pascalabc.net",
+   3
+  ],
+  "PearAI": [
+   "pearai",
+   13
+  ],
+  "Pelles C IDE": [
+   "pelles c",
+   8
+  ],
+  "PeopleTools": [
+   "peopletools",
+   1
   ],
   "Pharo": [
    "pharo",
@@ -162,13 +510,37 @@
    "phpstorm",
    65
   ],
+  "Poplog": [
+   "poplog",
+   2
+  ],
+  "PowerBuilder": [
+   "powerbuilder",
+   21
+  ],
+  "PureBasic": [
+   "purebasic",
+   17
+  ],
   "PyCharm": [
    "pycharm",
    320
   ],
+  "PyScripter": [
+   "pyscripter",
+   5
+  ],
+  "PythonAnywhere": [
+   "pythonanywhere",
+   29
+  ],
   "Pyzo": [
    "pyzo",
    1
+  ],
+  "QB64": [
+   "qb64",
+   20
   ],
   "QBasic": [
    "qbasic",
@@ -178,9 +550,37 @@
    "qt creator",
    36
   ],
+  "Quartus Prime": [
+   "quartus",
+   31
+  ],
+  "QuickBASIC": [
+   "quickbasic",
+   83
+  ],
+  "QuickC": [
+   "quickc",
+   9
+  ],
+  "QuickPascal": [
+   "quickpascal",
+   2
+  ],
+  "RKWard": [
+   "rkward",
+   1
+  ],
   "RStudio": [
    "rstudio",
    107
+  ],
+  "RapidQ": [
+   "rapidq",
+   1
+  ],
+  "Rational R1000": [
+   "rational r1000",
+   3
   ],
   "Replit": [
    "replit",
@@ -190,9 +590,45 @@
    "rubymine",
    71
   ],
+  "RustRover": [
+   "rustrover",
+   69
+  ],
+  "SEGGER Embedded Studio": [
+   "segger embedded studio",
+   2
+  ],
   "STM32CubeIDE": [
    "stm32cubeide",
    6
+  ],
+  "ScratchJr": [
+   "scratch jr",
+   5
+  ],
+  "SharpDevelop": [
+   "sharpdevelop",
+   5
+  ],
+  "SlickEdit": [
+   "slickedit",
+   4
+  ],
+  "SmallBASIC": [
+   "smallbasic",
+   3
+  ],
+  "Smalltalk/V": [
+   "smalltalk/v",
+   5
+  ],
+  "SoftBench": [
+   "softbench",
+   2
+  ],
+  "SourceLair": [
+   "sourcelair",
+   1
   ],
   "Spyder": [
    "spyder ide",
@@ -202,6 +638,26 @@
    "squeak smalltalk",
    17
   ],
+  "StackBlitz": [
+   "stackblitz",
+   64
+  ],
+  "Stagecast Creator": [
+   "stagecast",
+   2
+  ],
+  "StarLogo": [
+   "starlogo",
+   2
+  ],
+  "Strongtalk": [
+   "strongtalk",
+   11
+  ],
+  "Swift Playgrounds": [
+   "swift playgrounds",
+   18
+  ],
   "Symantec C++": [
    "symantec c++",
    2
@@ -210,13 +666,49 @@
    "symbolics genera",
    8
   ],
+  "TIA Portal": [
+   "tia portal",
+   3
+  ],
+  "TeXstudio": [
+   "texstudio",
+   10
+  ],
+  "Think Pascal": [
+   "think pascal",
+   17
+  ],
   "Thonny": [
    "thonny",
    8
   ],
+  "Tizen Studio": [
+   "tizen studio",
+   2
+  ],
+  "Toad for Oracle": [
+   "toad for oracle",
+   3
+  ],
+  "ToonTalk": [
+   "toontalk",
+   1
+  ],
+  "Turbo Basic": [
+   "turbo basic",
+   15
+  ],
   "Turbo C": [
    "borland turbo c",
    23
+  ],
+  "Turbo C++": [
+   "turbo c++",
+   62
+  ],
+  "Turbo Delphi": [
+   "turbo delphi",
+   2
   ],
   "Turbo Pascal": [
    "turbo pascal",
@@ -226,6 +718,50 @@
    "turbo prolog",
    3
   ],
+  "Turtlestitch": [
+   "turtlestitch",
+   3
+  ],
+  "TwinCAT": [
+   "twincat",
+   1
+  ],
+  "Understand": [
+   "scitools understand",
+   2
+  ],
+  "VX-REXX": [
+   "vx-rexx",
+   2
+  ],
+  "Visual Basic": [
+   "visual basic",
+   586
+  ],
+  "Visual Café": [
+   "visual café",
+   3
+  ],
+  "Visual FoxPro": [
+   "visual foxpro",
+   28
+  ],
+  "Visual InterDev": [
+   "visual interdev",
+   4
+  ],
+  "Visual J# Express": [
+   "visual j#",
+   1
+  ],
+  "Visual J++": [
+   "visual j++",
+   15
+  ],
+  "Visual Smalltalk Enterprise": [
+   "visual smalltalk",
+   4
+  ],
   "Visual Studio": [
    "visual studio",
    1504
@@ -233,6 +769,22 @@
   "Visual Studio Code": [
    "vscode",
    5078
+  ],
+  "Visual Studio Community": [
+   "visual studio community",
+   10
+  ],
+  "Visual Studio Express": [
+   "visual studio express",
+   5
+  ],
+  "VisualAge": [
+   "visualage",
+   19
+  ],
+  "VisualAge Smalltalk": [
+   "visualage smalltalk",
+   2
   ],
   "VisualAge for Java": [
    "visualage",
@@ -242,16 +794,68 @@
    "visualworks",
    7
   ],
+  "Vivado": [
+   "vivado",
+   107
+  ],
+  "Void": [
+   "void editor",
+   4
+  ],
   "WebStorm": [
    "webstorm",
    118
+  ],
+  "WinDev": [
+   "windev",
+   10
+  ],
+  "Windsurf": [
+   "windsurf editor",
+   11
+  ],
+  "Wing IDE": [
+   "wing ide",
+   2
+  ],
+  "XMLSpy": [
+   "xmlspy",
+   2
   ],
   "Xcode": [
    "xcode",
    1521
   ],
+  "Xerox Development Environment": [
+   "xerox development environment",
+   4
+  ],
+  "Xilinx ISE": [
+   "xilinx ise",
+   10
+  ],
+  "Xojo": [
+   "realbasic",
+   22
+  ],
   "Xwpe": [
    "xwpe",
+   3
+  ],
+  "Zed": [
+   "zed editor",
+   108
+  ],
+  "Zend Studio": [
+   "zend studio",
+   2
+  ],
+  "ZeroBrane Studio": [
+   "zerobrane",
+   1
+  ],
+  "jGRASP": [
+   "jgrasp",
    3
   ]
  },

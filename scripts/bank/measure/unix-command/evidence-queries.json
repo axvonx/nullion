@@ -3126,5 +3126,4010 @@
    "mkswap",
    null
   ]
+ ],
+ "reboot": [
+  [
+   "reboot",
+   "shutdown"
+  ],
+  [
+   "reboot command",
+   null
+  ]
+ ],
+ "lsmod": [
+  [
+   "lsmod",
+   null
+  ]
+ ],
+ "rsh": [
+  [
+   "rsh",
+   "remote"
+  ],
+  [
+   "rsh command",
+   null
+  ]
+ ],
+ "accept": [
+  [
+   "accept",
+   "cups"
+  ]
+ ],
+ "ldconfig": [
+  [
+   "ldconfig",
+   null
+  ]
+ ],
+ "pbcopy": [
+  [
+   "pbcopy",
+   null
+  ]
+ ],
+ "localectl": [
+  [
+   "localectl",
+   null
+  ]
+ ],
+ "lsattr": [
+  [
+   "lsattr",
+   null
+  ]
+ ],
+ "e2label": [
+  [
+   "e2label",
+   null
+  ]
+ ],
+ "leaks": [
+  [
+   "leaks",
+   "macos"
+  ]
+ ],
+ "chfn": [
+  [
+   "chfn",
+   null
+  ]
+ ],
+ "apropos": [
+  [
+   "apropos",
+   "unix"
+  ]
+ ],
+ "dfshares": [
+  [
+   "dfshares",
+   null
+  ]
+ ],
+ "linux64": [
+  [
+   "linux64",
+   null
+  ]
+ ],
+ "groupdel": [
+  [
+   "groupdel",
+   null
+  ]
+ ],
+ "fdisk": [
+  [
+   "fdisk",
+   null
+  ]
+ ],
+ "pwck": [
+  [
+   "pwck",
+   null
+  ]
+ ],
+ "kadmin": [
+  [
+   "kadmin",
+   null
+  ]
+ ],
+ "iostat": [
+  [
+   "iostat",
+   null
+  ]
+ ],
+ "smbios": [
+  [
+   "smbios",
+   "solaris"
+  ],
+  [
+   "smbios",
+   "freebsd"
+  ]
+ ],
+ "usermod": [
+  [
+   "usermod",
+   null
+  ]
+ ],
+ "mkfs": [
+  [
+   "mkfs",
+   null
+  ]
+ ],
+ "e2fsck": [
+  [
+   "e2fsck",
+   null
+  ]
+ ],
+ "security": [
+  [
+   "security",
+   "keychain"
+  ]
+ ],
+ "pbpaste": [
+  [
+   "pbpaste",
+   null
+  ]
+ ],
+ "lpadmin": [
+  [
+   "lpadmin",
+   null
+  ]
+ ],
+ "savecore": [
+  [
+   "savecore",
+   null
+  ]
+ ],
+ "hotplug": [
+  [
+   "hotplug",
+   "linux"
+  ]
+ ],
+ "shutdown": [
+  [
+   "shutdown -h",
+   null
+  ],
+  [
+   "shutdown",
+   "linux"
+  ],
+  [
+   "shutdown command",
+   null
+  ]
+ ],
+ "gunzip": [
+  [
+   "gunzip",
+   null
+  ]
+ ],
+ "lastb": [
+  [
+   "lastb",
+   null
+  ]
+ ],
+ "lslogins": [
+  [
+   "lslogins",
+   null
+  ]
+ ],
+ "log": [
+  [
+   "log show",
+   "macos"
+  ],
+  [
+   "log stream",
+   "macos"
+  ]
+ ],
+ "hostconfig": [
+  [
+   "hostconfig",
+   null
+  ]
+ ],
+ "lsof": [
+  [
+   "lsof",
+   null
+  ],
+  [
+   "list open files",
+   null
+  ]
+ ],
+ "dhclient": [
+  [
+   "dhclient",
+   null
+  ]
+ ],
+ "pfctl": [
+  [
+   "pfctl",
+   null
+  ]
+ ],
+ "bunzip2": [
+  [
+   "bunzip2",
+   null
+  ]
+ ],
+ "ipconfig": [
+  [
+   "ipconfig",
+   "macos"
+  ],
+  [
+   "ipconfig getifaddr",
+   null
+  ]
+ ],
+ "diskutil": [
+  [
+   "diskutil",
+   null
+  ]
+ ],
+ "chpasswd": [
+  [
+   "chpasswd",
+   null
+  ]
+ ],
+ "insmod": [
+  [
+   "insmod",
+   null
+  ]
+ ],
+ "agetty": [
+  [
+   "agetty",
+   null
+  ]
+ ],
+ "tcpdump": [
+  [
+   "tcpdump",
+   null
+  ]
+ ],
+ "iscsiadm": [
+  [
+   "iscsiadm",
+   null
+  ]
+ ],
+ "userdel": [
+  [
+   "userdel",
+   null
+  ]
+ ],
+ "ss": [
+  [
+   "ss -tulpn",
+   null
+  ],
+  [
+   "ss -tuln",
+   null
+  ],
+  [
+   "ss command",
+   null
+  ],
+  [
+   "socket statistics",
+   null
+  ]
+ ],
+ "modload": [
+  [
+   "modload",
+   null
+  ]
+ ],
+ "bsdlabel": [
+  [
+   "bsdlabel",
+   null
+  ]
+ ],
+ "ip": [
+  [
+   "ip addr",
+   null
+  ],
+  [
+   "ip route",
+   null
+  ],
+  [
+   "ip link",
+   null
+  ],
+  [
+   "ip command",
+   null
+  ]
+ ],
+ "installer": [
+  [
+   "installer",
+   "macos"
+  ]
+ ],
+ "ping": [
+  [
+   "ping",
+   "icmp"
+  ],
+  [
+   "ping",
+   "network"
+  ],
+  [
+   "packet internet groper",
+   null
+  ]
+ ],
+ "ionice": [
+  [
+   "ionice",
+   null
+  ]
+ ],
+ "tracepath": [
+  [
+   "tracepath",
+   null
+  ]
+ ],
+ "tune2fs": [
+  [
+   "tune2fs",
+   null
+  ]
+ ],
+ "infocmp": [
+  [
+   "infocmp",
+   null
+  ]
+ ],
+ "mountall": [
+  [
+   "mountall",
+   null
+  ]
+ ],
+ "logsave": [
+  [
+   "logsave",
+   null
+  ]
+ ],
+ "timedatectl": [
+  [
+   "timedatectl",
+   null
+  ]
+ ],
+ "automount": [
+  [
+   "automount",
+   null
+  ]
+ ],
+ "systemctl": [
+  [
+   "systemctl",
+   null
+  ]
+ ],
+ "fdformat": [
+  [
+   "fdformat",
+   null
+  ]
+ ],
+ "snoop": [
+  [
+   "snoop",
+   "unix"
+  ]
+ ],
+ "watch": [
+  [
+   "watch -n",
+   null
+  ],
+  [
+   "watch command",
+   null
+  ]
+ ],
+ "caffeinate": [
+  [
+   "caffeinate",
+   null
+  ]
+ ],
+ "init": [
+  [
+   "init",
+   "runlevel"
+  ],
+  [
+   "init",
+   "systemd"
+  ]
+ ],
+ "mdfind": [
+  [
+   "mdfind",
+   null
+  ]
+ ],
+ "kldstat": [
+  [
+   "kldstat",
+   null
+  ]
+ ],
+ "hdiutil": [
+  [
+   "hdiutil",
+   null
+  ]
+ ],
+ "lsusb": [
+  [
+   "lsusb",
+   null
+  ]
+ ],
+ "restore": [
+  [
+   "restore",
+   "dump"
+  ],
+  [
+   "restore command",
+   null
+  ]
+ ],
+ "groupadd": [
+  [
+   "groupadd",
+   null
+  ]
+ ],
+ "cc": [
+  [
+   "cc command",
+   null
+  ],
+  [
+   "cc compiler",
+   null
+  ],
+  [
+   "cc -o",
+   null
+  ]
+ ],
+ "blockdev": [
+  [
+   "blockdev",
+   null
+  ]
+ ],
+ "fsck": [
+  [
+   "fsck",
+   null
+  ],
+  [
+   "file system check",
+   "fsck"
+  ]
+ ],
+ "purge": [
+  [
+   "purge",
+   "macos"
+  ]
+ ],
+ "sfdisk": [
+  [
+   "sfdisk",
+   null
+  ]
+ ],
+ "strace": [
+  [
+   "strace",
+   null
+  ]
+ ],
+ "halt": [
+  [
+   "halt",
+   "shutdown"
+  ],
+  [
+   "halt command",
+   null
+  ]
+ ],
+ "netcat": [
+  [
+   "netcat",
+   null
+  ]
+ ],
+ "newfs": [
+  [
+   "newfs",
+   null
+  ]
+ ],
+ "bootadm": [
+  [
+   "bootadm",
+   null
+  ]
+ ],
+ "mkfile": [
+  [
+   "mkfile",
+   null
+  ]
+ ],
+ "getty": [
+  [
+   "getty",
+   null
+  ]
+ ],
+ "tic": [
+  [
+   "tic",
+   "terminfo"
+  ]
+ ],
+ "modinfo": [
+  [
+   "modinfo",
+   null
+  ]
+ ],
+ "format": [
+  [
+   "format",
+   "solaris"
+  ]
+ ],
+ "filefrag": [
+  [
+   "filefrag",
+   null
+  ]
+ ],
+ "afplay": [
+  [
+   "afplay",
+   null
+  ]
+ ],
+ "sendmail": [
+  [
+   "sendmail",
+   null
+  ]
+ ],
+ "resize2fs": [
+  [
+   "resize2fs",
+   null
+  ]
+ ],
+ "chgpasswd": [
+  [
+   "chgpasswd",
+   null
+  ]
+ ],
+ "whatis": [
+  [
+   "whatis",
+   "man"
+  ],
+  [
+   "whatis command",
+   null
+  ]
+ ],
+ "loginctl": [
+  [
+   "loginctl",
+   null
+  ]
+ ],
+ "say": [
+  [
+   "say",
+   "macos"
+  ],
+  [
+   "say",
+   "speech"
+  ]
+ ],
+ "defaults": [
+  [
+   "defaults write",
+   null
+  ],
+  [
+   "defaults read",
+   null
+  ]
+ ],
+ "networkctl": [
+  [
+   "networkctl",
+   null
+  ]
+ ],
+ "pkgadd": [
+  [
+   "pkgadd",
+   null
+  ]
+ ],
+ "mke2fs": [
+  [
+   "mke2fs",
+   null
+  ]
+ ],
+ "taskset": [
+  [
+   "taskset",
+   null
+  ]
+ ],
+ "logadm": [
+  [
+   "logadm",
+   null
+  ]
+ ],
+ "share": [
+  [
+   "share",
+   "nfs"
+  ],
+  [
+   "share",
+   "solaris"
+  ]
+ ],
+ "lpstat": [
+  [
+   "lpstat",
+   null
+  ]
+ ],
+ "faillog": [
+  [
+   "faillog",
+   null
+  ]
+ ],
+ "arp": [
+  [
+   "arp -a",
+   null
+  ],
+  [
+   "arp",
+   "address"
+  ]
+ ],
+ "cfdisk": [
+  [
+   "cfdisk",
+   null
+  ]
+ ],
+ "rlogin": [
+  [
+   "rlogin",
+   null
+  ]
+ ],
+ "sntp": [
+  [
+   "sntp",
+   null
+  ]
+ ],
+ "clear": [
+  [
+   "clear command",
+   null
+  ],
+  [
+   "clear",
+   "terminal"
+  ]
+ ],
+ "mount_nfs": [
+  [
+   "mount_nfs",
+   null
+  ]
+ ],
+ "linux32": [
+  [
+   "linux32",
+   null
+  ]
+ ],
+ "diskinfo": [
+  [
+   "diskinfo",
+   "freebsd"
+  ]
+ ],
+ "route": [
+  [
+   "route add",
+   null
+  ],
+  [
+   "route",
+   "routing"
+  ]
+ ],
+ "groupmod": [
+  [
+   "groupmod",
+   null
+  ]
+ ],
+ "ifconfig": [
+  [
+   "ifconfig",
+   null
+  ]
+ ],
+ "useradd": [
+  [
+   "useradd",
+   null
+  ]
+ ],
+ "open": [
+  [
+   "open",
+   "macos"
+  ],
+  [
+   "open",
+   "terminal"
+  ]
+ ],
+ "launchctl": [
+  [
+   "launchctl",
+   null
+  ]
+ ],
+ "zip": [
+  [
+   "zip",
+   "unzip"
+  ],
+  [
+   "zip command",
+   null
+  ]
+ ],
+ "md5": [
+  [
+   "md5",
+   "checksum"
+  ],
+  [
+   "md5",
+   "hash"
+  ]
+ ],
+ "ipfw": [
+  [
+   "ipfw",
+   null
+  ]
+ ],
+ "busstat": [
+  [
+   "busstat",
+   null
+  ]
+ ],
+ "lpget": [
+  [
+   "lpget",
+   null
+  ]
+ ],
+ "partx": [
+  [
+   "partx",
+   null
+  ]
+ ],
+ "getsubids": [
+  [
+   "getsubids",
+   null
+  ]
+ ],
+ "runuser": [
+  [
+   "runuser",
+   null
+  ]
+ ],
+ "asr": [
+  [
+   "asr",
+   "macos"
+  ]
+ ],
+ "dumpfs": [
+  [
+   "dumpfs",
+   null
+  ]
+ ],
+ "cfgadm": [
+  [
+   "cfgadm",
+   null
+  ]
+ ],
+ "fdesetup": [
+  [
+   "fdesetup",
+   null
+  ]
+ ],
+ "zfs": [
+  [
+   "zfs",
+   "unix"
+  ]
+ ],
+ "fsstat": [
+  [
+   "fsstat",
+   "filesystem"
+  ]
+ ],
+ "journalctl": [
+  [
+   "journalctl",
+   null
+  ]
+ ],
+ "clear_locks": [
+  [
+   "clear_locks",
+   null
+  ]
+ ],
+ "efibootmgr": [
+  [
+   "efibootmgr",
+   null
+  ]
+ ],
+ "fdetach": [
+  [
+   "fdetach",
+   null
+  ]
+ ],
+ "svcs": [
+  [
+   "svcs",
+   "solaris"
+  ]
+ ],
+ "kdb5_util": [
+  [
+   "kdb5_util",
+   null
+  ]
+ ],
+ "fsck.minix": [
+  [
+   "fsck.minix",
+   null
+  ]
+ ],
+ "resolvectl": [
+  [
+   "resolvectl",
+   null
+  ],
+  [
+   "systemd-resolve",
+   null
+  ]
+ ],
+ "pgrep": [
+  [
+   "pgrep",
+   null
+  ]
+ ],
+ "pstree": [
+  [
+   "pstree",
+   null
+  ]
+ ],
+ "dot_clean": [],
+ "acctprc": [
+  [
+   "acctprc",
+   null
+  ]
+ ],
+ "isnsadm": [
+  [
+   "isnsadm",
+   null
+  ]
+ ],
+ "itadm": [
+  [
+   "itadm",
+   null
+  ]
+ ],
+ "ncheck": [
+  [
+   "ncheck",
+   "inode"
+  ]
+ ],
+ "rcp": [
+  [
+   "rcp",
+   "scp"
+  ]
+ ],
+ "zgrep": [
+  [
+   "zgrep",
+   null
+  ]
+ ],
+ "ipsecconf": [
+  [
+   "ipsecconf",
+   null
+  ]
+ ],
+ "utmpdump": [
+  [
+   "utmpdump",
+   null
+  ]
+ ],
+ "bhyve": [
+  [
+   "bhyve",
+   null
+  ]
+ ],
+ "isosize": [
+  [
+   "isosize",
+   null
+  ]
+ ],
+ "lpfilter": [
+  [
+   "lpfilter",
+   null
+  ]
+ ],
+ "ff": [],
+ "slabtop": [
+  [
+   "slabtop",
+   null
+  ]
+ ],
+ "bart": [
+  [
+   "bart",
+   "solaris"
+  ],
+  [
+   "basic audit reporting tool",
+   null
+  ]
+ ],
+ "e2image": [
+  [
+   "e2image",
+   null
+  ]
+ ],
+ "edquota": [
+  [
+   "edquota",
+   null
+  ]
+ ],
+ "mdls": [
+  [
+   "mdls",
+   "macos"
+  ]
+ ],
+ "makemap": [
+  [
+   "makemap",
+   null
+  ]
+ ],
+ "clri": [
+  [
+   "clri",
+   null
+  ]
+ ],
+ "prtconf": [
+  [
+   "prtconf",
+   null
+  ]
+ ],
+ "pargs": [
+  [
+   "pargs",
+   null
+  ]
+ ],
+ "xcodebuild": [
+  [
+   "xcodebuild",
+   null
+  ]
+ ],
+ "pciconf": [
+  [
+   "pciconf",
+   null
+  ]
+ ],
+ "acctcon": [
+  [
+   "acctcon",
+   null
+  ]
+ ],
+ "captoinfo": [
+  [
+   "captoinfo",
+   null
+  ]
+ ],
+ "idmap": [
+  [
+   "idmap",
+   "solaris"
+  ]
+ ],
+ "psrinfo": [
+  [
+   "psrinfo",
+   null
+  ]
+ ],
+ "lipo": [
+  [
+   "lipo",
+   "macos"
+  ]
+ ],
+ "aplay": [
+  [
+   "aplay",
+   "alsa"
+  ]
+ ],
+ "add_drv": [
+  [
+   "add_drv",
+   null
+  ]
+ ],
+ "coredumpctl": [
+  [
+   "coredumpctl",
+   null
+  ]
+ ],
+ "sysctl": [
+  [
+   "sysctl",
+   null
+  ]
+ ],
+ "dns-sd": [
+  [
+   "dns-sd",
+   null
+  ]
+ ],
+ "lpshut": [
+  [
+   "lpshut",
+   null
+  ]
+ ],
+ "dig": [
+  [
+   "dig",
+   "dns"
+  ],
+  [
+   "domain information groper",
+   null
+  ]
+ ],
+ "csrutil": [
+  [
+   "csrutil",
+   null
+  ]
+ ],
+ "acctcms": [
+  [
+   "acctcms",
+   null
+  ]
+ ],
+ "doas": [
+  [
+   "doas",
+   "sudo"
+  ]
+ ],
+ "modprobe": [
+  [
+   "modprobe",
+   null
+  ]
+ ],
+ "prstat": [
+  [
+   "prstat",
+   null
+  ]
+ ],
+ "ipseckey": [
+  [
+   "ipseckey",
+   null
+  ]
+ ],
+ "zpool": [
+  [
+   "zpool",
+   null
+  ]
+ ],
+ "pmap": [
+  [
+   "pmap",
+   "memory"
+  ]
+ ],
+ "xattr": [
+  [
+   "xattr",
+   null
+  ]
+ ],
+ "ipf": [
+  [
+   "ipf",
+   "firewall"
+  ]
+ ],
+ "ssh-keygen": [
+  [
+   "ssh-keygen",
+   null
+  ]
+ ],
+ "hostnamectl": [
+  [
+   "hostnamectl",
+   null
+  ]
+ ],
+ "lpmove": [
+  [
+   "lpmove",
+   null
+  ]
+ ],
+ "arping": [
+  [
+   "arping",
+   null
+  ]
+ ],
+ "mkfs.minix": [
+  [
+   "mkfs.minix",
+   null
+  ]
+ ],
+ "lastlog": [
+  [
+   "lastlog",
+   null
+  ]
+ ],
+ "delpart": [
+  [
+   "delpart",
+   null
+  ]
+ ],
+ "busctl": [
+  [
+   "busctl",
+   null
+  ]
+ ],
+ "geom": [
+  [
+   "geom",
+   "freebsd"
+  ]
+ ],
+ "addpart": [
+  [
+   "addpart",
+   null
+  ]
+ ],
+ "chsh": [
+  [
+   "chsh",
+   null
+  ]
+ ],
+ "fcinfo": [
+  [
+   "fcinfo",
+   null
+  ]
+ ],
+ "acctmerg": [
+  [
+   "acctmerg",
+   null
+  ]
+ ],
+ "bectl": [
+  [
+   "bectl",
+   null
+  ]
+ ],
+ "dtrace": [
+  [
+   "dtrace",
+   null
+  ]
+ ],
+ "svcadm": [
+  [
+   "svcadm",
+   null
+  ]
+ ],
+ "fstyp": [
+  [
+   "fstyp",
+   null
+  ]
+ ],
+ "auditstat": [
+  [
+   "auditstat",
+   null
+  ]
+ ],
+ "nroff": [
+  [
+   "nroff",
+   null
+  ]
+ ],
+ "hdparm": [
+  [
+   "hdparm",
+   null
+  ]
+ ],
+ "acpidump": [
+  [
+   "acpidump",
+   null
+  ]
+ ],
+ "fsck.cramfs": [
+  [
+   "fsck.cramfs",
+   null
+  ]
+ ],
+ "beadm": [
+  [
+   "beadm",
+   null
+  ]
+ ],
+ "gpasswd": [
+  [
+   "gpasswd",
+   null
+  ]
+ ],
+ "acctadm": [
+  [
+   "acctadm",
+   null
+  ]
+ ],
+ "fsck_msdosfs": [
+  [
+   "fsck_msdosfs",
+   null
+  ]
+ ],
+ "pstack": [
+  [
+   "pstack",
+   null
+  ]
+ ],
+ "pfiles": [
+  [
+   "pfiles",
+   "solaris"
+  ]
+ ],
+ "ditto": [
+  [
+   "ditto",
+   "macos"
+  ]
+ ],
+ "audit": [
+  [
+   "audit",
+   "solaris"
+  ]
+ ],
+ "hastctl": [
+  [
+   "hastctl",
+   null
+  ]
+ ],
+ "devfsadm": [
+  [
+   "devfsadm",
+   null
+  ]
+ ],
+ "fsck_ffs": [
+  [
+   "fsck_ffs",
+   null
+  ]
+ ],
+ "objdump": [
+  [
+   "objdump",
+   null
+  ]
+ ],
+ "info": [
+  [
+   "info",
+   "texinfo"
+  ],
+  [
+   "info",
+   "man"
+  ]
+ ],
+ "learn": [
+  [
+   "learn",
+   "unix"
+  ]
+ ],
+ "catman": [
+  [
+   "catman",
+   null
+  ]
+ ],
+ "mpstat": [
+  [
+   "mpstat",
+   null
+  ]
+ ],
+ "ptree": [
+  [
+   "ptree",
+   "solaris"
+  ]
+ ],
+ "java_home": [
+  [
+   "java_home",
+   null
+  ]
+ ],
+ "chage": [
+  [
+   "chage",
+   null
+  ]
+ ],
+ "sulogin": [
+  [
+   "sulogin",
+   null
+  ]
+ ],
+ "afinfo": [
+  [
+   "afinfo",
+   "macos"
+  ]
+ ],
+ "xcode-select": [
+  [
+   "xcode-select",
+   null
+  ]
+ ],
+ "autopush": [
+  [
+   "autopush",
+   null
+  ]
+ ],
+ "xcrun": [
+  [
+   "xcrun",
+   null
+  ]
+ ],
+ "setterm": [
+  [
+   "setterm",
+   null
+  ]
+ ],
+ "findsuper": [
+  [
+   "findsuper",
+   null
+  ]
+ ],
+ "bless": [
+  [
+   "bless",
+   "macos"
+  ]
+ ],
+ "kprop": [
+  [
+   "kprop",
+   "kerberos"
+  ]
+ ],
+ "e2freefrag": [
+  [
+   "e2freefrag",
+   null
+  ]
+ ],
+ "e4defrag": [
+  [
+   "e4defrag",
+   null
+  ]
+ ],
+ "systemsetup": [
+  [
+   "systemsetup",
+   null
+  ]
+ ],
+ "raw": [
+  [
+   "raw",
+   "block"
+  ],
+  [
+   "raw",
+   "dev"
+  ]
+ ],
+ "networksetup": [
+  [
+   "networksetup",
+   null
+  ]
+ ],
+ "SetFile": [
+  [
+   "setfile",
+   "xcode"
+  ],
+  [
+   "setfile",
+   "macos"
+  ]
+ ],
+ "uucheck": [
+  [
+   "uucheck",
+   null
+  ]
+ ],
+ "portsnap": [
+  [
+   "portsnap",
+   null
+  ]
+ ],
+ "mount_tmpfs": [
+  [
+   "mount_tmpfs",
+   null
+  ]
+ ],
+ "adbgen": [
+  [
+   "adbgen",
+   null
+  ]
+ ],
+ "uucleanup": [
+  [
+   "uucleanup",
+   null
+  ]
+ ],
+ "newgidmap": [
+  [
+   "newgidmap",
+   null
+  ]
+ ],
+ "nvram": [
+  [
+   "nvram",
+   "boot"
+  ],
+  [
+   "nvram",
+   "mac"
+  ]
+ ],
+ "xrdb": [
+  [
+   "xrdb",
+   null
+  ]
+ ],
+ "newaliases": [
+  [
+   "newaliases",
+   null
+  ]
+ ],
+ "quotacheck": [
+  [
+   "quotacheck",
+   null
+  ]
+ ],
+ "mkfs.bfs": [
+  [
+   "mkfs.bfs",
+   null
+  ]
+ ],
+ "spctl": [
+  [
+   "spctl",
+   null
+  ]
+ ],
+ "auditreduce": [
+  [
+   "auditreduce",
+   null
+  ]
+ ],
+ "newusers": [
+  [
+   "newusers",
+   null
+  ]
+ ],
+ "update_drv": [
+  [
+   "update_drv",
+   null
+  ]
+ ],
+ "ipadm": [
+  [
+   "ipadm",
+   null
+  ]
+ ],
+ "pkgrm": [
+  [
+   "pkgrm",
+   null
+  ]
+ ],
+ "system_profiler": [
+  [
+   "system profiler",
+   "macos"
+  ]
+ ],
+ "nettop": [
+  [
+   "nettop",
+   "macos"
+  ],
+  [
+   "nettop",
+   "network"
+  ]
+ ],
+ "camcontrol": [
+  [
+   "camcontrol",
+   null
+  ]
+ ],
+ "badblocks": [
+  [
+   "badblocks",
+   null
+  ]
+ ],
+ "tzselect": [
+  [
+   "tzselect",
+   null
+  ]
+ ],
+ "ufsdump": [
+  [
+   "ufsdump",
+   null
+  ]
+ ],
+ "plutil": [
+  [
+   "plutil",
+   null
+  ]
+ ],
+ "addbadsec": [
+  [
+   "addbadsec",
+   null
+  ]
+ ],
+ "uusched": [
+  [
+   "uusched",
+   null
+  ]
+ ],
+ "cu": [],
+ "resolvconf": [
+  [
+   "resolvconf",
+   null
+  ]
+ ],
+ "mount_smbfs": [
+  [
+   "mount_smbfs",
+   null
+  ]
+ ],
+ "bioctl": [
+  [
+   "bioctl",
+   null
+  ]
+ ],
+ "zoneadm": [
+  [
+   "zoneadm",
+   null
+  ]
+ ],
+ "gpart": [
+  [
+   "gpart",
+   "freebsd"
+  ]
+ ],
+ "xinit": [
+  [
+   "xinit",
+   null
+  ]
+ ],
+ "pkgutil": [
+  [
+   "pkgutil",
+   null
+  ]
+ ],
+ "airport": [
+  [
+   "airport",
+   "macos"
+  ],
+  [
+   "airport",
+   "wifi"
+  ]
+ ],
+ "sar": [
+  [
+   "sar",
+   "sysstat"
+  ],
+  [
+   "sar",
+   "cpu"
+  ]
+ ],
+ "powertop": [
+  [
+   "powertop",
+   null
+  ]
+ ],
+ "6to4relay": [
+  [
+   "6to4relay",
+   null
+  ]
+ ],
+ "refer": [
+  [
+   "refer",
+   "troff"
+  ],
+  [
+   "refer",
+   "bibliography"
+  ]
+ ],
+ "groff": [
+  [
+   "groff",
+   "unix"
+  ]
+ ],
+ "mount_ufs": [
+  [
+   "mount_ufs",
+   null
+  ]
+ ],
+ "pwpolicy": [
+  [
+   "pwpolicy",
+   null
+  ]
+ ],
+ "rdate": [
+  [
+   "rdate",
+   null
+  ]
+ ],
+ "psrset": [
+  [
+   "psrset",
+   null
+  ]
+ ],
+ "lspci": [
+  [
+   "lspci",
+   null
+  ]
+ ],
+ "tunefs": [
+  [
+   "tunefs",
+   null
+  ]
+ ],
+ "volcopy": [
+  [
+   "volcopy",
+   null
+  ]
+ ],
+ "uucico": [
+  [
+   "uucico",
+   null
+  ]
+ ],
+ "jexec": [
+  [
+   "jexec",
+   null
+  ]
+ ],
+ "dcheck": [
+  [
+   "dcheck",
+   "fsck"
+  ],
+  [
+   "dcheck",
+   "unix"
+  ]
+ ],
+ "xip": [
+  [
+   "xip",
+   "macos"
+  ],
+  [
+   "xip",
+   "signing"
+  ]
+ ],
+ "svccfg": [
+  [
+   "svccfg",
+   null
+  ]
+ ],
+ "ufsrestore": [
+  [
+   "ufsrestore",
+   null
+  ]
+ ],
+ "zic": [
+  [
+   "zic",
+   "timezone"
+  ],
+  [
+   "zic",
+   "tzdata"
+  ]
+ ],
+ "screencapture": [
+  [
+   "screencapture",
+   null
+  ]
+ ],
+ "eqn": [
+  [
+   "eqn",
+   "troff"
+  ],
+  [
+   "eqn",
+   "groff"
+  ]
+ ],
+ "icheck": [
+  [
+   "icheck",
+   "fsck"
+  ],
+  [
+   "icheck",
+   "unix"
+  ]
+ ],
+ "auditconfig": [
+  [
+   "auditconfig",
+   null
+  ]
+ ],
+ "Uutry": [
+  [
+   "uutry",
+   null
+  ]
+ ],
+ "mkfs.cramfs": [
+  [
+   "mkfs.cramfs",
+   null
+  ]
+ ],
+ "newuidmap": [
+  [
+   "newuidmap",
+   null
+  ]
+ ],
+ "roleadd": [
+  [
+   "roleadd",
+   null
+  ]
+ ],
+ "qlmanage": [
+  [
+   "qlmanage",
+   null
+  ]
+ ],
+ "unshare_nfs": [
+  [
+   "unshare_nfs",
+   null
+  ]
+ ],
+ "ypinit": [
+  [
+   "ypinit",
+   null
+  ]
+ ],
+ "dumpe2fs": [
+  [
+   "dumpe2fs",
+   null
+  ]
+ ],
+ "prtdiag": [
+  [
+   "prtdiag",
+   null
+  ]
+ ],
+ "modunload": [
+  [
+   "modunload",
+   null
+  ]
+ ],
+ "zonecfg": [
+  [
+   "zonecfg",
+   null
+  ]
+ ],
+ "makedepend": [
+  [
+   "makedepend",
+   null
+  ]
+ ],
+ "swaplabel": [
+  [
+   "swaplabel",
+   null
+  ]
+ ],
+ "nologin": [
+  [
+   "nologin",
+   null
+  ]
+ ],
+ "Dsw": [
+  [
+   "dsw",
+   "unix"
+  ],
+  [
+   "dsw",
+   "delete"
+  ]
+ ],
+ "bhyvectl": [
+  [
+   "bhyvectl",
+   null
+  ]
+ ],
+ "zdump": [
+  [
+   "zdump",
+   "timezone"
+  ],
+  [
+   "zdump",
+   "tz"
+  ]
+ ],
+ "zdb": [
+  [
+   "zdb",
+   "zfs"
+  ]
+ ],
+ "scutil": [
+  [
+   "scutil",
+   null
+  ]
+ ],
+ "repquota": [
+  [
+   "repquota",
+   null
+  ]
+ ],
+ "sysdef": [
+  [
+   "sysdef",
+   "solaris"
+  ],
+  [
+   "sysdef",
+   "kernel"
+  ]
+ ],
+ "jls": [
+  [
+   "jls",
+   "jail"
+  ],
+  [
+   "jls",
+   "freebsd"
+  ]
+ ],
+ "sysrc": [
+  [
+   "sysrc",
+   null
+  ]
+ ],
+ "xwd": [
+  [
+   "xwd",
+   "x11"
+  ],
+  [
+   "xwd",
+   "screenshot"
+  ],
+  [
+   "x window dump",
+   "xwd"
+  ]
+ ],
+ "atohexlabel": [
+  [
+   "atohexlabel",
+   null
+  ]
+ ],
+ "pmset": [
+  [
+   "pmset",
+   null
+  ]
+ ],
+ "osascript": [
+  [
+   "osascript",
+   null
+  ]
+ ],
+ "uuxqt": [
+  [
+   "uuxqt",
+   null
+  ]
+ ],
+ "setkey": [
+  [
+   "setkey",
+   "ipsec"
+  ],
+  [
+   "setkey",
+   "racoon"
+  ]
+ ],
+ "uclampset": [
+  [
+   "uclampset",
+   null
+  ]
+ ],
+ "whodo": [
+  [
+   "whodo",
+   "solaris"
+  ],
+  [
+   "whodo",
+   "unix"
+  ]
+ ],
+ "nvmecontrol": [
+  [
+   "nvmecontrol",
+   null
+  ]
+ ],
+ "dscl": [
+  [
+   "dscl",
+   null
+  ]
+ ],
+ "vipw": [
+  [
+   "vipw",
+   null
+  ]
+ ],
+ "add_allocatable": [],
+ "pwconv": [
+  [
+   "pwconv",
+   null
+  ]
+ ],
+ "tc": [],
+ "tccutil": [
+  [
+   "tccutil",
+   null
+  ]
+ ],
+ "Graph": [
+  [
+   "graph",
+   "plot"
+  ],
+  [
+   "graph",
+   "unix"
+  ]
+ ],
+ "adjkerntz": [
+  [
+   "adjkerntz",
+   null
+  ]
+ ],
+ "quotaon": [
+  [
+   "quotaon",
+   null
+  ]
+ ],
+ "sw_vers": [
+  [
+   "sw_vers",
+   null
+  ]
+ ],
+ "shortcuts": [
+  [
+   "shortcuts",
+   "macos"
+  ],
+  [
+   "shortcuts",
+   "cli"
+  ]
+ ],
+ "softwareupdate": [
+  [
+   "softwareupdate",
+   null
+  ]
+ ],
+ "spell": [
+  [
+   "spell",
+   "unix"
+  ],
+  [
+   "spell",
+   "dictionary"
+  ]
+ ],
+ "psradm": [
+  [
+   "psradm",
+   null
+  ]
+ ],
+ "ndp": [
+  [
+   "ndp",
+   "ipv6"
+  ],
+  [
+   "ndp",
+   "neighbor"
+  ]
+ ],
+ "dladm": [
+  [
+   "dladm",
+   null
+  ]
+ ],
+ "textutil": [
+  [
+   "textutil",
+   null
+  ]
+ ],
+ "rename.ul": [
+  [
+   "rename.ul",
+   null
+  ]
+ ],
+ "tnftp": [
+  [
+   "tnftp",
+   null
+  ]
+ ],
+ "mdutil": [
+  [
+   "mdutil",
+   null
+  ]
+ ],
+ "dump": [
+  [
+   "dump",
+   "restore"
+  ],
+  [
+   "dump",
+   "backup"
+  ]
+ ],
+ "kldload": [
+  [
+   "kldload",
+   null
+  ]
+ ],
+ "auditrecord": [
+  [
+   "auditrecord",
+   null
+  ]
+ ],
+ "auvaltool": [
+  [
+   "auvaltool",
+   null
+  ]
+ ],
+ "crypt": [
+  [
+   "crypt",
+   "unix"
+  ],
+  [
+   "crypt",
+   "passwd"
+  ]
+ ],
+ "acpixtract": [
+  [
+   "acpixtract",
+   null
+  ]
+ ],
+ "ipsecalgs": [
+  [
+   "ipsecalgs",
+   null
+  ]
+ ],
+ "fuse2fs": [
+  [
+   "fuse2fs",
+   null
+  ]
+ ],
+ "e2undo": [
+  [
+   "e2undo",
+   null
+  ]
+ ],
+ "kdcmgr": [
+  [
+   "kdcmgr",
+   null
+  ]
+ ],
+ "inetadm": [
+  [
+   "inetadm",
+   null
+  ]
+ ],
+ "installboot": [
+  [
+   "installboot",
+   null
+  ]
+ ],
+ "installf": [
+  [
+   "installf",
+   null
+  ]
+ ],
+ "etherswitchcfg": [
+  [
+   "etherswitchcfg",
+   null
+  ]
+ ],
+ "fsck_pcfs": [
+  [
+   "fsck_pcfs",
+   null
+  ]
+ ],
+ "ipmpstat": [
+  [
+   "ipmpstat",
+   null
+  ]
+ ],
+ "lpsystem": [
+  [
+   "lpsystem",
+   null
+  ]
+ ],
+ "mkdevalloc": [
+  [
+   "mkdevalloc",
+   null
+  ]
+ ],
+ "datadm": [
+  [
+   "datadm",
+   null
+  ]
+ ],
+ "fmadm": [
+  [
+   "fmadm",
+   null
+  ]
+ ],
+ "devprop": [
+  [
+   "devprop",
+   "solaris"
+  ]
+ ],
+ "check-permissions": [
+  [
+   "check-permissions",
+   "suse"
+  ]
+ ],
+ "getdev": [
+  [
+   "getdev",
+   "solaris"
+  ]
+ ],
+ "fsdb": [
+  [
+   "fsdb",
+   "solaris"
+  ]
+ ],
+ "libtool": [
+  [
+   "libtool",
+   null
+  ],
+  [
+   "glibtool",
+   null
+  ]
+ ],
+ "ccidadm": [
+  [
+   "ccidadm",
+   null
+  ]
+ ],
+ "grpunconv": [
+  [
+   "grpunconv",
+   null
+  ]
+ ],
+ "ikecert": [
+  [
+   "ikecert",
+   null
+  ]
+ ],
+ "kldconfig": [
+  [
+   "kldconfig",
+   null
+  ]
+ ],
+ "fiocompress": [
+  [
+   "fiocompress",
+   null
+  ]
+ ],
+ "mailwrapper": [
+  [
+   "mailwrapper",
+   null
+  ]
+ ],
+ "dminfo": [
+  [
+   "dminfo",
+   null
+  ]
+ ],
+ "dumpadm": [
+  [
+   "dumpadm",
+   null
+  ]
+ ],
+ "intrstat": [
+  [
+   "intrstat",
+   null
+  ]
+ ],
+ "dtruss": [
+  [
+   "dtruss",
+   null
+  ]
+ ],
+ "luxadm": [
+  [
+   "luxadm",
+   null
+  ]
+ ],
+ "drutil": [
+  [
+   "drutil",
+   null
+  ]
+ ],
+ "lsappinfo": [
+  [
+   "lsappinfo",
+   null
+  ]
+ ],
+ "conscontrol": [
+  [
+   "conscontrol",
+   null
+  ]
+ ],
+ "labelit": [
+  [
+   "labelit",
+   null
+  ]
+ ],
+ "drvconfig": [
+  [
+   "drvconfig",
+   null
+  ]
+ ],
+ "devlinks": [
+  [
+   "devlinks",
+   "solaris"
+  ]
+ ],
+ "getdevpolicy": [
+  [
+   "getdevpolicy",
+   null
+  ]
+ ],
+ "devfree": [
+  [
+   "devfree",
+   null
+  ]
+ ],
+ "gsscred": [
+  [
+   "gsscred",
+   null
+  ]
+ ],
+ "fwtmp": [
+  [
+   "fwtmp",
+   null
+  ]
+ ],
+ "embedded_su": [
+  [
+   "embedded_su",
+   null
+  ]
+ ],
+ "ippool": [
+  [
+   "ippool",
+   null
+  ]
+ ],
+ "fmstat": [
+  [
+   "fmstat",
+   null
+  ]
+ ],
+ "conv_lp": [
+  [
+   "conv_lp",
+   null
+  ]
+ ],
+ "dfmounts": [
+  [
+   "dfmounts",
+   null
+  ]
+ ],
+ "ipqosconf": [
+  [
+   "ipqosconf",
+   null
+  ]
+ ],
+ "ipaddrsel": [
+  [
+   "ipaddrsel",
+   null
+  ]
+ ],
+ "kldunload": [
+  [
+   "kldunload",
+   null
+  ]
+ ],
+ "devattr": [
+  [
+   "devattr",
+   "solaris"
+  ]
+ ],
+ "idsconfig": [
+  [
+   "idsconfig",
+   null
+  ]
+ ],
+ "fsck_udfs": [
+  [
+   "fsck_udfs",
+   null
+  ]
+ ],
+ "ccdconfig": [
+  [
+   "ccdconfig",
+   null
+  ]
+ ],
+ "lofiadm": [
+  [
+   "lofiadm",
+   null
+  ]
+ ],
+ "mdmfs": [
+  [
+   "mdmfs",
+   null
+  ]
+ ],
+ "cpustat": [
+  [
+   "cpustat",
+   "solaris"
+  ]
+ ],
+ "flowadm": [
+  [
+   "flowadm",
+   null
+  ]
+ ],
+ "grpck": [
+  [
+   "grpck",
+   null
+  ]
+ ],
+ "mkdevmaps": [
+  [
+   "mkdevmaps",
+   null
+  ]
+ ],
+ "fwflash": [
+  [
+   "fwflash",
+   null
+  ]
+ ],
+ "grpconv": [
+  [
+   "grpconv",
+   null
+  ]
+ ],
+ "kproplog": [
+  [
+   "kproplog",
+   null
+  ]
+ ],
+ "lpset": [
+  [
+   "lpset",
+   null
+  ]
+ ],
+ "mk_hugefiles": [
+  [
+   "mk_hugefiles",
+   null
+  ]
+ ],
+ "kstat": [
+  [
+   "kstat",
+   "solaris"
+  ]
+ ],
+ "ffsinfo": [
+  [
+   "ffsinfo",
+   null
+  ]
+ ],
+ "dumpon": [
+  [
+   "dumpon",
+   null
+  ]
+ ],
+ "devmatch": [
+  [
+   "devmatch",
+   "freebsd"
+  ]
+ ],
+ "makedbm": [
+  [
+   "makedbm",
+   null
+  ]
+ ],
+ "devinfo": [
+  [
+   "devinfo",
+   "solaris"
+  ]
+ ],
+ "fssnap": [
+  [
+   "fssnap",
+   null
+  ]
+ ],
+ "gpioadm": [
+  [
+   "gpioadm",
+   null
+  ]
+ ],
+ "fsmap": [
+  [
+   "fsmap",
+   "xfs"
+  ]
+ ],
+ "eeprom": [
+  [
+   "eeprom",
+   "solaris"
+  ]
+ ],
+ "ipdadm": [
+  [
+   "ipdadm",
+   null
+  ]
+ ],
+ "fmdump": [
+  [
+   "fmdump",
+   null
+  ]
+ ],
+ "connstat": [
+  [
+   "connstat",
+   null
+  ]
+ ],
+ "conv_lpd": [
+  [
+   "conv_lpd",
+   null
+  ]
+ ],
+ "getdgrp": [
+  [
+   "getdgrp",
+   null
+  ]
+ ],
+ "ldapclient": [
+  [
+   "ldapclient",
+   null
+  ]
+ ],
+ "locator": [
+  [
+   "locator",
+   "solaris"
+  ]
+ ],
+ "ipnat": [
+  [
+   "ipnat",
+   null
+  ]
+ ],
+ "coreadm": [
+  [
+   "coreadm",
+   null
+  ]
+ ],
+ "ipmon": [
+  [
+   "ipmon",
+   "ipfilter"
+  ]
+ ],
+ "lockfs": [
+  [
+   "lockfs",
+   null
+  ]
+ ],
+ "fsck_ufs": [
+  [
+   "fsck_ufs",
+   null
+  ]
+ ],
+ "ipfstat": [
+  [
+   "ipfstat",
+   null
+  ]
+ ],
+ "devreserv": [
+  [
+   "devreserv",
+   null
+  ]
+ ],
+ "kmutil": [
+  [
+   "kmutil",
+   null
+  ]
+ ],
+ "mdconfig": [
+  [
+   "mdconfig",
+   null
+  ]
+ ],
+ "comcontrol": [
+  [
+   "comcontrol",
+   null
+  ]
+ ],
+ "listdgrp": [
+  [
+   "listdgrp",
+   null
+  ]
+ ],
+ "inetconv": [
+  [
+   "inetconv",
+   null
+  ]
+ ],
+ "ikeadm": [
+  [
+   "ikeadm",
+   null
+  ]
+ ],
+ "installgrub": [
+  [
+   "installgrub",
+   null
+  ]
+ ],
+ "ifparse": [
+  [
+   "ifparse",
+   null
+  ]
+ ],
+ "hextoalabel": [
+  [
+   "hextoalabel",
+   null
+  ]
+ ],
+ "consadm": [
+  [
+   "consadm",
+   null
+  ]
+ ],
+ "growfs": [
+  [
+   "growfs",
+   "ufs"
+  ]
+ ],
+ "getvol": [
+  [
+   "getvol",
+   "solaris"
+  ]
+ ],
+ "if_mpadm": [
+  [
+   "if_mpadm",
+   null
+  ]
+ ],
+ "devnm": [
+  [
+   "devnm",
+   null
+  ]
+ ],
+ "kclient": [
+  [
+   "kclient",
+   "kerberos"
+  ]
+ ],
+ "latencytop": [
+  [
+   "latencytop",
+   null
+  ]
+ ],
+ "inityp2l": [
+  [
+   "inityp2l",
+   null
+  ]
+ ],
+ "k5srvutil": [
+  [
+   "k5srvutil",
+   null
+  ]
+ ],
+ "lpforms": [
+  [
+   "lpforms",
+   null
+  ]
+ ],
+ "lpusers": [
+  [
+   "lpusers",
+   null
+  ]
+ ],
+ "e4crypt": [
+  [
+   "e4crypt",
+   null
+  ]
+ ],
+ "i2cadm": [
+  [
+   "i2cadm",
+   null
+  ]
+ ],
+ "check-hostname": [
+  [
+   "check-hostname",
+   "sendmail"
+  ]
+ ],
+ "cryptoadm": [
+  [
+   "cryptoadm",
+   null
+  ]
+ ],
+ "ldapaddent": [
+  [
+   "ldapaddent",
+   null
+  ]
+ ],
+ "decryptcore": [
+  [
+   "decryptcore",
+   null
+  ]
+ ],
+ "fmthard": [
+  [
+   "fmthard",
+   null
+  ]
+ ],
+ "lockstat": [
+  [
+   "lockstat",
+   null
+  ]
+ ],
+ "ktest": [
+  [
+   "ktest",
+   "illumos"
+  ]
+ ],
+ "diskscan": [
+  [
+   "diskscan",
+   null
+  ]
+ ],
+ "kdb5_ldap_util": [
+  [
+   "kdb5_ldap_util",
+   null
+  ]
+ ],
+ "fsirand": [
+  [
+   "fsirand",
+   null
+  ]
+ ],
+ "dispadmin": [
+  [
+   "dispadmin",
+   null
+  ]
+ ],
+ "ncheck_ufs": [
+  [
+   "ncheck_ufs",
+   null
+  ]
+ ],
+ "passmgmt": [
+  [
+   "passmgmt",
+   null
+  ]
+ ],
+ "mvdir": [
+  [
+   "mvdir",
+   null
+  ]
+ ],
+ "pppoec": [
+  [
+   "pppoec",
+   null
+  ]
+ ],
+ "prtpicl": [
+  [
+   "prtpicl",
+   null
+  ]
+ ],
+ "rolemod": [
+  [
+   "rolemod",
+   null
+  ]
+ ],
+ "txzonemgr": [
+  [
+   "txzonemgr",
+   null
+  ]
+ ],
+ "tcpdchk": [
+  [
+   "tcpdchk",
+   null
+  ]
+ ],
+ "removef": [
+  [
+   "removef",
+   "pkg"
+  ],
+  [
+   "removef",
+   "solaris"
+  ]
+ ],
+ "mpathadm": [
+  [
+   "mpathadm",
+   null
+  ]
+ ],
+ "opensnoop": [
+  [
+   "opensnoop",
+   null
+  ]
+ ],
+ "pkgchk": [
+  [
+   "pkgchk",
+   null
+  ]
+ ],
+ "rtc": [
+  [
+   "rtc",
+   "solaris"
+  ],
+  [
+   "rtc",
+   "freebsd"
+  ]
+ ],
+ "mount_hsfs": [
+  [
+   "mount_hsfs",
+   null
+  ]
+ ],
+ "sdpadm": [
+  [
+   "sdpadm",
+   null
+  ]
+ ],
+ "sacadm": [
+  [
+   "sacadm",
+   null
+  ]
+ ],
+ "mount_msdosfs": [
+  [
+   "mount_msdosfs",
+   null
+  ]
+ ],
+ "rtsol": [
+  [
+   "rtsol",
+   null
+  ]
+ ],
+ "sips": [
+  [
+   "sips",
+   "macos"
+  ],
+  [
+   "sips",
+   "image"
+  ]
+ ],
+ "nlsadmin": [
+  [
+   "nlsadmin",
+   null
+  ]
+ ],
+ "mkfs_ufs": [
+  [
+   "mkfs_ufs",
+   null
+  ]
+ ],
+ "updatehome": [
+  [
+   "updatehome",
+   null
+  ]
+ ],
+ "tnchkdb": [
+  [
+   "tnchkdb",
+   null
+  ]
+ ],
+ "poolstat": [
+  [
+   "poolstat",
+   "solaris"
+  ],
+  [
+   "poolstat",
+   "pool"
+  ]
+ ],
+ "print-service": [
+  [
+   "print-service",
+   null
+  ]
+ ],
+ "networkquality": [
+  [
+   "networkquality",
+   "macos"
+  ],
+  [
+   "networkquality",
+   "network"
+  ]
+ ],
+ "projmod": [
+  [
+   "projmod",
+   null
+  ]
+ ],
+ "strclean": [
+  [
+   "strclean",
+   null
+  ]
+ ],
+ "mount_udfs": [
+  [
+   "mount_udfs",
+   null
+  ]
+ ],
+ "new_subid_range": [
+  [
+   "new_subid_range",
+   null
+  ]
+ ],
+ "prtvtoc": [
+  [
+   "prtvtoc",
+   null
+  ]
+ ],
+ "sbdadm": [
+  [
+   "sbdadm",
+   null
+  ]
+ ],
+ "safeejectgpu": [
+  [
+   "safeejectgpu",
+   null
+  ]
+ ],
+ "rmt": [
+  [
+   "rmt",
+   "tape"
+  ],
+  [
+   "rmt",
+   "backup"
+  ]
+ ],
+ "poolcfg": [
+  [
+   "poolcfg",
+   null
+  ]
+ ],
+ "stmsboot": [
+  [
+   "stmsboot",
+   null
+  ]
+ ],
+ "pkgask": [
+  [
+   "pkgask",
+   null
+  ]
+ ],
+ "projdel": [
+  [
+   "projdel",
+   null
+  ]
+ ],
+ "pcitool": [
+  [
+   "pcitool",
+   null
+  ]
+ ],
+ "trapstat": [
+  [
+   "trapstat",
+   null
+  ]
+ ],
+ "rcapadm": [
+  [
+   "rcapadm",
+   null
+  ]
+ ],
+ "powermetrics": [
+  [
+   "powermetrics",
+   null
+  ]
+ ],
+ "mkfs_udfs": [
+  [
+   "mkfs_udfs",
+   null
+  ]
+ ],
+ "spindump": [
+  [
+   "spindump",
+   null
+  ]
+ ],
+ "sdef": [
+  [
+   "sdef",
+   "applescript"
+  ],
+  [
+   "sdef",
+   "macos"
+  ]
+ ],
+ "putdev": [
+  [
+   "putdev",
+   null
+  ]
+ ],
+ "pflowctl": [
+  [
+   "pflowctl",
+   null
+  ]
+ ],
+ "tapes": [
+  [
+   "tapes",
+   "solaris"
+  ],
+  [
+   "tapes",
+   "devfsadm"
+  ]
+ ],
+ "pmadm": [
+  [
+   "pmadm",
+   null
+  ]
+ ],
+ "soconfig": [
+  [
+   "soconfig",
+   null
+  ]
+ ],
+ "newkey": [
+  [
+   "newkey",
+   "solaris"
+  ],
+  [
+   "newkey",
+   "nis"
+  ]
+ ],
+ "mount_pcfs": [
+  [
+   "mount_pcfs",
+   null
+  ]
+ ],
+ "pwunconv": [
+  [
+   "pwunconv",
+   null
+  ]
+ ],
+ "root_archive": [],
+ "rcorder": [
+  [
+   "rcorder",
+   null
+  ]
+ ],
+ "nvmeadm": [
+  [
+   "nvmeadm",
+   null
+  ]
+ ],
+ "tcpkey": [
+  [
+   "tcpkey",
+   null
+  ]
+ ],
+ "syncloop": [
+  [
+   "syncloop",
+   null
+  ]
+ ],
+ "stmfadm": [
+  [
+   "stmfadm",
+   null
+  ]
+ ],
+ "sharemgr": [
+  [
+   "sharemgr",
+   null
+  ]
+ ],
+ "putdgrp": [
+  [
+   "putdgrp",
+   null
+  ]
+ ],
+ "pptadm": [
+  [
+   "pptadm",
+   null
+  ]
+ ],
+ "netstrategy": [
+  [
+   "netstrategy",
+   null
+  ]
+ ],
+ "umbctl": [
+  [
+   "umbctl",
+   null
+  ]
+ ],
+ "ndd": [
+  [
+   "ndd",
+   "solaris"
+  ],
+  [
+   "ndd",
+   "tcp"
+  ]
+ ],
+ "tnctl": [
+  [
+   "tnctl",
+   null
+  ]
+ ],
+ "praudit": [
+  [
+   "praudit",
+   null
+  ]
+ ],
+ "pooladm": [
+  [
+   "pooladm",
+   null
+  ]
+ ],
+ "mkfs_pcfs": [
+  [
+   "mkfs_pcfs",
+   null
+  ]
+ ],
+ "raidctl": [
+  [
+   "raidctl",
+   null
+  ]
+ ],
+ "sttydefs": [
+  [
+   "sttydefs",
+   null
+  ]
+ ],
+ "spray": [
+  [
+   "spray",
+   "rpc"
+  ],
+  [
+   "spray",
+   "network"
+  ]
+ ],
+ "mksnap_ffs": [
+  [
+   "mksnap_ffs",
+   null
+  ]
+ ],
+ "mount_fusefs": [
+  [
+   "mount_fusefs",
+   null
+  ]
+ ],
+ "ttyadm": [
+  [
+   "ttyadm",
+   null
+  ]
+ ],
+ "smbstat": [
+  [
+   "smbstat",
+   null
+  ]
+ ],
+ "uadmin": [
+  [
+   "uadmin",
+   null
+  ]
+ ],
+ "pmconfig": [
+  [
+   "pmconfig",
+   null
+  ]
+ ],
+ "rtquery": [
+  [
+   "rtquery",
+   null
+  ]
+ ],
+ "tninfo": [
+  [
+   "tninfo",
+   null
+  ]
+ ],
+ "pkgadm": [
+  [
+   "pkgadm",
+   null
+  ]
+ ],
+ "newfs_msdos": [
+  [
+   "newfs_msdos",
+   null
+  ]
+ ],
+ "quot": [
+  [
+   "quot",
+   "filesystem"
+  ],
+  [
+   "quot",
+   "disk"
+  ]
+ ],
+ "remove_allocatable": [],
+ "tmutil": [
+  [
+   "tmutil",
+   null
+  ]
+ ],
+ "mklost+found": [
+  [
+   "mklost+found",
+   null
+  ]
+ ],
+ "plockstat": [
+  [
+   "plockstat",
+   null
+  ]
+ ],
+ "tzreload": [
+  [
+   "tzreload",
+   null
+  ]
+ ],
+ "sasinfo": [
+  [
+   "sasinfo",
+   null
+  ]
+ ],
+ "tcpdmatch": [
+  [
+   "tcpdmatch",
+   null
+  ]
+ ],
+ "pbind": [
+  [
+   "pbind",
+   "solaris"
+  ],
+  [
+   "pbind",
+   "processor"
+  ]
+ ],
+ "pppdump": [
+  [
+   "pppdump",
+   null
+  ]
+ ],
+ "mount_cd9660": [
+  [
+   "mount_cd9660",
+   null
+  ]
+ ],
+ "roledel": [
+  [
+   "roledel",
+   null
+  ]
+ ],
+ "sppptun": [
+  [
+   "sppptun",
+   null
+  ]
+ ],
+ "runacct": [
+  [
+   "runacct",
+   null
+  ]
+ ],
+ "mount_unionfs": [
+  [
+   "mount_unionfs",
+   null
+  ]
+ ],
+ "shareall": [
+  [
+   "shareall",
+   null
+  ]
+ ],
+ "poolbind": [
+  [
+   "poolbind",
+   null
+  ]
+ ],
+ "mount_nullfs": [
+  [
+   "mount_nullfs",
+   null
+  ]
+ ],
+ "projadd": [
+  [
+   "projadd",
+   null
+  ]
+ ],
+ "mount_udf": [
+  [
+   "mount_udf",
+   null
+  ]
+ ],
+ "ramdiskadm": [
+  [
+   "ramdiskadm",
+   null
+  ]
+ ],
+ "syncinit": [
+  [
+   "syncinit",
+   null
+  ]
+ ],
+ "rem_drv": [
+  [
+   "rem_drv",
+   null
+  ]
+ ],
+ "syseventadm": [
+  [
+   "syseventadm",
+   null
+  ]
+ ],
+ "smbadm": [
+  [
+   "smbadm",
+   null
+  ]
+ ],
+ "tpmadm": [
+  [
+   "tpmadm",
+   null
+  ]
+ ],
+ "ppdmgr": [
+  [
+   "ppdmgr",
+   null
+  ]
+ ],
+ "routeadm": [
+  [
+   "routeadm",
+   null
+  ]
+ ],
+ "ucodeadm": [
+  [
+   "ucodeadm",
+   null
+  ]
+ ],
+ "rctladm": [
+  [
+   "rctladm",
+   null
+  ]
+ ],
+ "syncstat": [
+  [
+   "syncstat",
+   null
+  ]
+ ],
+ "mkpwdict": [
+  [
+   "mkpwdict",
+   null
+  ]
+ ],
+ "pppstats": [
+  [
+   "pppstats",
+   null
+  ]
+ ],
+ "pfilctl": [
+  [
+   "pfilctl",
+   null
+  ]
+ ],
+ "sharectl": [
+  [
+   "sharectl",
+   null
+  ]
+ ],
+ "msgid": [
+  [
+   "msgid",
+   "unix"
+  ]
+ ],
+ "recoverdisk": [
+  [
+   "recoverdisk",
+   null
+  ]
+ ],
+ "rmvolmgr": [
+  [
+   "rmvolmgr",
+   null
+  ]
+ ],
+ "zfsbootcfg": [
+  [
+   "zfsbootcfg",
+   null
+  ],
+  [
+   "zfsbootcfg",
+   "freebsd"
+  ]
+ ],
+ "ypstart": [
+  [
+   "ypstart",
+   null
+  ],
+  [
+   "ypstart",
+   "nis"
+  ]
+ ],
+ "yppoll": [
+  [
+   "yppoll",
+   null
+  ],
+  [
+   "yppoll",
+   "nis"
+  ]
+ ],
+ "veriexec": [
+  [
+   "veriexec",
+   null
+  ],
+  [
+   "veriexec",
+   "netbsd"
+  ]
+ ],
+ "wracct": [
+  [
+   "wracct",
+   null
+  ],
+  [
+   "wracct",
+   "solaris"
+  ]
+ ],
+ "ypmap2src": [
+  [
+   "ypmap2src",
+   null
+  ],
+  [
+   "ypmap2src",
+   "nis"
+  ]
+ ],
+ "ypset": [
+  [
+   "ypset",
+   null
+  ],
+  [
+   "ypset",
+   "nis"
+  ]
+ ],
+ "wificonfig": [
+  [
+   "wificonfig",
+   null
+  ],
+  [
+   "wificonfig",
+   "solaris"
+  ]
+ ],
+ "yppush": [
+  [
+   "yppush",
+   null
+  ],
+  [
+   "yppush",
+   "nis"
+  ]
+ ],
+ "zstreamdump": [
+  [
+   "zstreamdump",
+   null
+  ],
+  [
+   "zstreamdump",
+   "zfs"
+  ]
+ ],
+ "vscanadm": [
+  [
+   "vscanadm",
+   null
+  ],
+  [
+   "vscanadm",
+   "solaris"
+  ]
+ ],
+ "yaa": [
+  [
+   "yaa",
+   "unix"
+  ]
+ ],
+ "ypxfr": [
+  [
+   "ypxfr",
+   null
+  ],
+  [
+   "ypxfr",
+   "nis"
+  ]
+ ],
+ "ztest": [
+  [
+   "ztest",
+   "zfs"
+  ]
  ]
 }

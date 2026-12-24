@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AGPL": [
@@ -18,6 +18,10 @@
    "affero general public license",
    23
   ],
+  "Anti-996 License": [
+   "996.icu",
+   4
+  ],
   "Apache License": [
    "apache-2.0",
    1072
@@ -33,6 +37,10 @@
   "Apple Public Source License 2.0": [
    "apple public source license",
    4
+  ],
+  "Apple Sample Code License": [
+   "apple sample code license",
+   2
   ],
   "Artistic License": [
    "artistic license",
@@ -58,6 +66,10 @@
    "bsd-2-clause",
    15
   ],
+  "BSD 2-Clause License": [
+   "bsd-2-clause",
+   15
+  ],
   "BSD 3-Clause": [
    "bsd-3-clause",
    37
@@ -65,6 +77,10 @@
   "BSD 3-Clause Clear License": [
    "bsd-3-clause-clear",
    1
+  ],
+  "BSD 3-Clause License": [
+   "bsd-3-clause",
+   37
   ],
   "BSD 4-Clause": [
    "original bsd license",
@@ -81,6 +97,10 @@
   "BSD Zero Clause License": [
    "0bsd",
    13
+  ],
+  "BSD-1-Clause License": [
+   "bsd-1-clause",
+   1
   ],
   "BSD-3-Clause-No-Nuclear-License": [
    "bsd-3-clause-no-nuclear-license",
@@ -154,6 +174,10 @@
    "cc0-1.0",
    8
   ],
+  "CC0 1.0 Universal": [
+   "cc0 1.0",
+   8
+  ],
   "CDDL": [
    "cddl",
    71
@@ -198,6 +222,10 @@
    "cecill-c",
    1
   ],
+  "Clear BSD License": [
+   "bsd-3-clause-clear",
+   1
+  ],
   "Common Development and Distribution License 1.0": [
    "common development and distribution license",
    1
@@ -206,8 +234,20 @@
    "cddl-1.1",
    1
   ],
+  "Common Lisp LOOP License": [
+   "common-lisp-loop",
+   5
+  ],
   "Common Public Attribution License 1.0": [
    "common public attribution license",
+   1
+  ],
+  "Common Public Attribution License Version 1.0": [
+   "common public attribution license",
+   1
+  ],
+  "Common Public License Version 1.0": [
+   "cpl-1.0",
    1
   ],
   "Commons Clause": [
@@ -222,6 +262,10 @@
    "cdla-permissive-2.0",
    1
   ],
+  "Creative Commons Attribution 3.0": [
+   "cc-by-3.0",
+   1
+  ],
   "Creative Commons Attribution 3.0 Unported": [
    "cc-by-3.0",
    1
@@ -230,9 +274,49 @@
    "cc-by-4.0",
    81
   ],
+  "Creative Commons Attribution No Derivatives 4.0": [
+   "cc-by-nd-4.0",
+   2
+  ],
+  "Creative Commons Attribution Non Commercial 4.0": [
+   "cc-by-nc-4.0",
+   13
+  ],
+  "Creative Commons Attribution Non Commercial Share Alike 2.0": [
+   "cc-by-nc-sa-2.0",
+   2
+  ],
+  "Creative Commons Attribution Non Commercial Share Alike 3.0": [
+   "cc-by-nc-sa-3.0",
+   1
+  ],
+  "Creative Commons Attribution-NonCommercial 2.0 Generic": [
+   "cc-by-nc-2.0",
+   1
+  ],
+  "Creative Commons Attribution-ShareAlike 2.5 Generic": [
+   "cc-by-sa-2.5",
+   2
+  ],
+  "Creative Commons Attribution-ShareAlike 3.0 Unported": [
+   "cc-by-sa-3.0",
+   10
+  ],
+  "Creative Commons Attribution-ShareAlike 4.0 International": [
+   "cc-by-sa-4.0",
+   37
+  ],
+  "CreativeML OpenRAIL-M": [
+   "creativeml-openrail-m",
+   1
+  ],
   "DocBook-XML": [
    "docbook-xml",
    8
+  ],
+  "Don't Be a Dick Public License": [
+   "don't be a dick",
+   67
   ],
   "EUPL": [
    "eupl",
@@ -242,9 +326,37 @@
    "eclipse public license",
    8
   ],
+  "Eclipse Public License 1.0": [
+   "eclipse public license",
+   8
+  ],
   "Elastic License": [
    "elastic license",
    41
+  ],
+  "Elastic License 2.0": [
+   "elv2",
+   25
+  ],
+  "European Union Public License": [
+   "eupl",
+   77
+  ],
+  "European Union Public License 1.2": [
+   "eupl-1.2",
+   7
+  ],
+  "Fair Core License": [
+   "fair core license",
+   2
+  ],
+  "Fraunhofer FDK AAC Codec Library": [
+   "fdk aac",
+   5
+  ],
+  "FreeBSD Documentation License": [
+   "freebsd-doc",
+   3
   ],
   "FreeBSD-DOC": [
    "freebsd-doc",
@@ -258,6 +370,22 @@
    "gfdl",
    17
   ],
+  "GNU Affero General Public License v1.0": [
+   "affero general public license",
+   23
+  ],
+  "GNU Affero General Public License v3.0": [
+   "agpl",
+   1411
+  ],
+  "GNU General Public License v1.0 only": [
+   "gplv1",
+   4
+  ],
+  "GNU General Public License v2.0": [
+   "gplv2",
+   272
+  ],
   "GPL": [
    "gplv3",
    489
@@ -265,6 +393,14 @@
   "Game-Programming-Gems": [
    "game-programming-gems",
    2
+  ],
+  "Gnuplot License": [
+   "gnuplot license",
+   1
+  ],
+  "Graphics Gems License": [
+   "graphicsgems",
+   1
   ],
   "Graphics-Gems": [
    "graphics-gems",
@@ -274,7 +410,15 @@
    "htmltidy",
    2
   ],
+  "Haskell Language Report License": [
+   "haskell-language-report",
+   1
+  ],
   "Hippocratic License": [
+   "hippocratic license",
+   6
+  ],
+  "Hippocratic License 1.1": [
    "hippocratic license",
    6
   ],
@@ -286,9 +430,17 @@
    "info-zip",
    9
   ],
+  "Info-ZIP License": [
+   "info-zip license",
+   1
+  ],
   "InnoSetup": [
    "innosetup",
    6
+  ],
+  "Intel ACPI Software License Agreement": [
+   "intel-acpi",
+   2
   ],
   "Intel-ACPI": [
    "intel-acpi",
@@ -298,7 +450,19 @@
    "json license",
    5
   ],
+  "Jabber Open Source License": [
+   "josl",
+   2
+  ],
+  "Jahia Community Source License": [
+   "jahia",
+   1
+  ],
   "Kazlib": [
+   "kazlib",
+   1
+  ],
+  "Kazlib License": [
    "kazlib",
    1
   ],
@@ -310,9 +474,29 @@
    "lppl",
    1
   ],
+  "Llama 2 Community License": [
+   "llama 2 license",
+   4
+  ],
+  "Llama 3 Community License": [
+   "llama 3 license",
+   4
+  ],
+  "Llama 4 Community License Agreement": [
+   "llama 4 community license agreement",
+   1
+  ],
+  "Llama Community License": [
+   "llama community license",
+   3
+  ],
   "MIT": [
    "mit licensed",
    1697
+  ],
+  "MIT No Attribution License": [
+   "mit-0",
+   15
   ],
   "MIT-0": [
    "mit-0",
@@ -334,12 +518,40 @@
    "ms-rl",
    1
   ],
+  "Mozilla Public License 1.0": [
+   "mpl-1.0",
+   1
+  ],
+  "Mozilla Public License 1.1": [
+   "mpl-1.1",
+   2
+  ],
+  "Mulan Permissive Software License v2": [
+   "mulan psl v2",
+   1
+  ],
+  "NASA Open Source Agreement 1.3": [
+   "nasa open source agreement",
+   3
+  ],
   "NASA-1.3": [
    "nasa open source agreement",
    3
   ],
   "NCSA": [
    "ncsa open source license",
+   1
+  ],
+  "NCSA/University of Illinois Open Source License": [
+   "uiuc license",
+   1
+  ],
+  "NTP No Attribution": [
+   "ntp-0",
+   1
+  ],
+  "NVIDIA Open Model License": [
+   "nvidia open model license",
    1
   ],
   "ODC-By-1.0": [
@@ -350,13 +562,33 @@
    "odbl",
    16
   ],
+  "Open Data Commons Attribution License": [
+   "odc-by",
+   2
+  ],
+  "Open Data Commons Attribution License v1.0": [
+   "odc-by",
+   2
+  ],
+  "Open Data Commons Open Database License v1.0": [
+   "odbl",
+   16
+  ],
   "Open Software License": [
    "open software license",
    2
   ],
+  "OpenMDW License Agreement v1.0": [
+   "openmdw",
+   4
+  ],
   "OpenMDW-1.0": [
    "openmdw",
    4
+  ],
+  "OpenRAIL-M License": [
+   "openrail-m",
+   3
   ],
   "OpenSSL License": [
    "openssl license",
@@ -365,6 +597,38 @@
   "PHP License": [
    "php license",
    15
+  ],
+  "PHP License 3.01": [
+   "php license version 3.01",
+   1
+  ],
+  "PHP License v3.0": [
+   "php-3.0",
+   2
+  ],
+  "Peer Production License": [
+   "peer production license",
+   2
+  ],
+  "PolyForm Noncommercial License 1.0.0": [
+   "polyform noncommercial",
+   9
+  ],
+  "PolyForm Perimeter License": [
+   "polyform perimeter license",
+   2
+  ],
+  "PolyForm Shield License 1.0.0": [
+   "polyform shield license",
+   1
+  ],
+  "PolyForm Small Business License 1.0.0": [
+   "polyform-small-business-1.0.0",
+   1
+  ],
+  "PolyForm Strict License": [
+   "polyform strict license",
+   1
   ],
   "PolyForm-Noncommercial-1.0.0": [
    "polyform-noncommercial",
@@ -382,12 +646,28 @@
    "python-2.0",
    4
   ],
+  "Python Software Foundation License 2.0": [
+   "psfl",
+   1
+  ],
   "Q Public License": [
    "qpl-1.0",
    1
   ],
+  "Q Public License 1.0": [
+   "q public license",
+   1
+  ],
   "Reciprocal Public License": [
    "reciprocal public license",
+   1
+  ],
+  "Responsible AI License": [
+   "openrail",
+   4
+  ],
+  "Responsible AI Source Code License (RAIL-S)": [
+   "rail-s",
    1
   ],
   "Ruby License": [
@@ -395,6 +675,10 @@
    1
   ],
   "SIL Open Font License": [
+   "sil open font license",
+   16
+  ],
+  "SIL Open Font License 1.1": [
    "sil open font license",
    16
   ],
@@ -410,6 +694,10 @@
    "sspl",
    113
   ],
+  "Shared Source CLI (SSCLI) License": [
+   "sscli",
+   1
+  ],
   "Sleepycat": [
    "sleepycat",
    2
@@ -418,8 +706,20 @@
    "solderpad",
    1
   ],
+  "Sustainable Use License": [
+   "sustainable use license",
+   9
+  ],
+  "Sustainable Use License v1.0": [
+   "sustainable use license",
+   9
+  ],
   "Sybase Open Watcom Public License": [
    "watcom-1.0",
+   1
+  ],
+  "Sybase Open Watcom Public License 1.0": [
+   "sybase open watcom public license",
    1
   ],
   "TCP-wrappers": [
@@ -430,7 +730,15 @@
    "ttyp0",
    4
   ],
+  "TTYP0 License": [
+   "ttyp0",
+   4
+  ],
   "Unicode License": [
+   "unicode-3.0",
+   1
+  ],
+  "Unicode License v3": [
    "unicode-3.0",
    1
   ],
@@ -438,13 +746,29 @@
    "universal permissive license",
    1
   ],
+  "Universal Permissive License 1.0": [
+   "universal permissive license",
+   1
+  ],
+  "Universal Permissive License v1.0": [
+   "universal permissive license",
+   1
+  ],
   "Unlicense": [
    "the unlicense",
    17
   ],
+  "Vixie Cron License": [
+   "vixie-cron",
+   12
+  ],
   "Vixie-Cron": [
    "vixie-cron",
    12
+  ],
+  "Watcom Public License": [
+   "watcom-1.0",
+   1
   ],
   "Widget-Workshop": [
    "widget-workshop",
@@ -453,6 +777,14 @@
   "X11 License": [
    "x11 license",
    3
+  ],
+  "Xerox License": [
+   "xerox license",
+   1
+  ],
+  "Zero-Clause BSD License": [
+   "0bsd",
+   13
   ],
   "any-OSI": [
    "any-osi",
@@ -477,6 +809,10 @@
   "libpng": [
    "libpng license",
    1
+  ],
+  "libpng License": [
+   "zlib/libpng",
+   4
   ],
   "wxWindows": [
    "wxwindows",

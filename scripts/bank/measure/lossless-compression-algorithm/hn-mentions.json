@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AZ64": [
@@ -18,6 +18,10 @@
    "brotli",
    264
   ],
+  "Brunsli": [
+   "brunsli",
+   2
+  ],
   "Burrows-Wheeler transform": [
    "burrows-wheeler transform",
    20
@@ -26,12 +30,24 @@
    "cabac",
    4
   ],
+  "CALIC": [
+   "calic",
+   1
+  ],
   "CCITT Group 4": [
    "ccitt group 4",
    1
   ],
   "Canonical Huffman coding": [
    "canonical huffman",
+   2
+  ],
+  "Crinkler": [
+   "crinkler",
+   5
+  ],
+  "DEFLATE64": [
+   "deflate64",
    2
   ],
   "DTS-HD Master Audio": [
@@ -50,6 +66,10 @@
    "elias omega",
    1
   ],
+  "Elias-Fano coding": [
+   "elias-fano",
+   4
+  ],
   "Exponential-Golomb coding": [
    "exponential-golomb",
    1
@@ -62,9 +82,17 @@
    "flac",
    423
   ],
+  "FSST": [
+   "fsst",
+   16
+  ],
   "Finite State Entropy": [
    "finite state entropy",
    3
+  ],
+  "GLZA": [
+   "glza",
+   1
   ],
   "Golomb coding": [
    "golomb coding",
@@ -82,9 +110,25 @@
    "jbig2",
    35
   ],
+  "JPEG XL": [
+   "jpeg xl",
+   399
+  ],
+  "JPEG XR": [
+   "jpeg xr",
+   7
+  ],
+  "JPEG XT": [
+   "jpeg xt",
+   3
+  ],
   "JPEG-LS": [
    "jpeg-ls",
    5
+  ],
+  "Kraken": [
+   "oodle kraken",
+   1
   ],
   "LZ4HC": [
    "lz4hc",
@@ -98,7 +142,15 @@
    "lz78",
    1
   ],
+  "LZAV": [
+   "lzav",
+   2
+  ],
   "LZFSE": [
+   "lzfse",
+   10
+  ],
+  "LZFSE/LZVN": [
    "lzfse",
    10
   ],
@@ -117,6 +169,14 @@
   "LZMA2": [
    "lzma2",
    12
+  ],
+  "LZO1B": [
+   "lzo1b",
+   1
+  ],
+  "LZO1X": [
+   "lzo1x",
+   1
   ],
   "LZSS": [
    "lzss",
@@ -138,8 +198,24 @@
    "lossless jpeg",
    24
   ],
+  "MagicYUV": [
+   "magicyuv",
+   3
+  ],
+  "MemLZ": [
+   "memlz",
+   3
+  ],
   "Monkey's Audio": [
    "monkeys audio",
+   1
+  ],
+  "OpenZL": [
+   "openzl",
+   36
+  ],
+  "PForDelta": [
+   "pfordelta",
    1
   ],
   "PPM": [
@@ -150,13 +226,45 @@
    "ppmd",
    7
   ],
+  "Pack200": [
+   "pack200",
+   1
+  ],
   "QOI": [
    "quite ok image format",
+   2
+  ],
+  "ROLZ": [
+   "rolz",
    2
   ],
   "Rice coding": [
    "rice coding",
    3
+  ],
+  "Simple-16": [
+   "simple-16",
+   5
+  ],
+  "Simple-8b": [
+   "simple8b",
+   1
+  ],
+  "Simple-9": [
+   "simple-9",
+   5
+  ],
+  "Sprintz": [
+   "sprintz",
+   2
+  ],
+  "Stream VByte": [
+   "streamvbyte",
+   2
+  ],
+  "WKdm": [
+   "wkdm",
+   1
   ],
   "WMA Lossless": [
    "wma lossless",
@@ -166,6 +274,10 @@
    "wavpack",
    5
   ],
+  "WebP lossless": [
+   "webp lossless",
+   12
+  ],
   "YULS": [
    "yuls",
    1
@@ -174,6 +286,10 @@
    "zpaq",
    17
   ],
+  "ZRLE": [
+   "zrle",
+   1
+  ],
   "Zopfli": [
    "zopfli",
    37
@@ -181,6 +297,10 @@
   "Zstandard": [
    "zstd",
    567
+  ],
+  "aPLib": [
+   "aplib",
+   1
   ],
   "adaptive Huffman coding": [
    "adaptive huffman",
@@ -194,6 +314,10 @@
    "asymmetric numeral systems",
    8
   ],
+  "bsc": [
+   "libbsc",
+   2
+  ],
   "byte-pair encoding": [
    "byte-pair encoding",
    25
@@ -201,6 +325,10 @@
   "bzip2": [
    "bzip2",
    126
+  ],
+  "bzip3": [
+   "bzip3",
+   57
   ],
   "cmix": [
    "cmix",
@@ -222,9 +350,25 @@
    "dynamic markov compression",
    1
   ],
+  "fpzip": [
+   "fpzip",
+   1
+  ],
+  "fqzcomp": [
+   "fqzcomp",
+   1
+  ],
   "grammar-based code": [
    "grammar-based compression",
    4
+  ],
+  "lstm-compress": [
+   "lstm-compress",
+   1
+  ],
+  "misa77": [
+   "misa77",
+   2
   ],
   "move-to-front transform": [
    "move-to-front",

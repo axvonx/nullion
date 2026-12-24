@@ -200,3 +200,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (1): Replicated tree with move -> Kleppmann's replicated tree.
 - Rejected to design/inbox-rejected/conflict-free-replicated-data-type.md: 4.
 - Left for you in the Inbox: 6 (5 unsure, 1 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:43 UTC (Sonnet; its 11 unsure to Opus, which answered 5; precision check 5/6; flagged (stayed in the Inbox): HyperLogLog CRDT (HyperLogLog is a cardinality sketch that happens to merge by max; not a distinctly named CRDT design, and the entry is a descriptive pairing, with no source evidence.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Pure operation-based CRDT, AWLWWMap, EMCounter, IVar, RGATreeSplit.
+- Folded into an existing answer as an alias (2): AWORSet -> OR-Set, RWORSet -> OR-Set.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/conflict-free-replicated-data-type.md: 3.
+- Left for you in the Inbox: 10 (9 unsure, 1 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

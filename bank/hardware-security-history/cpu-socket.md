@@ -34,14 +34,15 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - LGA 2066 | Socket 2066 | Socket R4 (auto)
 - LGA 1954 (auto)
 - Socket 0 (auto)
-- Socket FS1r2 (auto)
-- Socket S1g2 (auto)
-- Socket S1g4 (auto)
+- Socket FS1r2 | FS1r2 (auto)
+- Socket S1g2 | S1g2 (auto)
+- Socket S1g4 | S1g4 (auto)
 - G3 (auto)
+- Socket SP7 | SP7 (auto)
 
 ## Heisenbug
 - LGA 1248 | Socket 1248 (auto)
-- LGA 4189 (auto)
+- LGA 4189 | Socket P+ (auto)
 - LGA 4710 (auto)
 - LGA 7529 (auto)
 - Intel Socket G3 | Socket G3 | rPGA 946B/947 | FCPGA 946 | RPGA 947 | RPGA 946B (auto)
@@ -63,13 +64,13 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - SP6 | Socket SP6 (auto)
 - Socket 4 (auto)
 - Socket 5 (auto)
-- Socket S1 | Socket 638 (auto)
+- Socket S1 | Socket 638 | Socket S1g3 | Socket S1G1 (auto)
 - TR4 | Socket TR4 | TR4 socket | Socket TR4 / Socket SP3r2 (auto)
 - LGA 2011-3 | Socket 2011-3 | LGA 2011-v3 (auto)
 - LGA 3647 | Socket 3647 | SVLCLGA3647 (auto)
 - LGA 4677 | Socket E (auto)
 - Socket 423 | PGA423 (auto)
-- Socket 754 (auto)
+- Socket 754 | S754 (auto)
 - Socket 939 | AMD Socket 939 | S939 (auto)
 - AM1 | Socket AM1 | AM1 socket (auto)
 - AM2+ | Socket AM2+ | AM2+ socket (auto)
@@ -86,7 +87,7 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - Socket 479 | Socket M | MPGA479M | PBGA479 | H-PBGA479 | BGA479 (auto)
 - Socket 495 | μPGA2 | Intel Socket 495 | Micro PGA2 (auto)
 - Socket 603 (auto)
-- Socket 940 (auto)
+- Socket 940 | S940 (auto)
 - Socket 563 (auto)
 - FT1 | Socket FT1 | BGA413 (auto)
 - F | Socket F | Socket 1207FX | Socket L1 | LGA 1207 | Socket 1207 | Socket F (LGA 1207) | Socket F / Socket L | Socket L (auto)
@@ -104,13 +105,16 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - Socket 431 (auto)
 - Socket 499 (auto)
 - Socket 587 (auto)
+- LGA 4129 (auto)
+- LGA 5964 (auto)
+- LGA 9324 (auto)
+- Socket SP8 (auto)
 
 ## Bit Flip
 - PAC418
   note: It held the original Itanium, Merced, Intel's long-delayed 2001 IA-64 debut that sold so poorly the press nicknamed it the Itanic.
 
 ## Inbox
-- Socket S1g3 (suggested: race)
 - LGA 1567 (Socket LS) (suggested: race)
 - LGA 2011 (Socket R) (suggested: leak)
 - LGA 2066 (Socket R4) (suggested: leak)

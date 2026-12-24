@@ -1957,6 +1957,13 @@
    "redirect": false,
    "to": null
   },
+  "CPUID faulting": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "CVT16": {
    "disambiguation": true,
    "fetched": "2026-12-21",
@@ -1995,9 +2002,23 @@
    "redirect": true,
    "to": "Voltage and frequency scaling"
   },
+  "Core Performance Boost": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "AMD Turbo Core"
+  },
   "Cyrix MMX": {
    "disambiguation": false,
    "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Cyrix extended MMX": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2095,6 +2116,13 @@
    ],
    "redirect": true,
    "to": "NX bit"
+  },
+  "Extended APIC ID": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "FMA3 instruction set": {
    "disambiguation": false,
@@ -2505,6 +2533,13 @@
    "redirect": true,
    "to": "Trusted Execution Technology"
   },
+  "Lightweight Profiling": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Linear Address Masking": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -2561,6 +2596,13 @@
    "redirect": true,
    "to": "SSSE3"
   },
+  "Misaligned SSE mode": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "NX instruction": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -2603,9 +2645,23 @@
    "redirect": false,
    "to": null
   },
+  "PadLock Montgomery Multiplier": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "PadLock RNG": {
    "disambiguation": false,
    "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "PadLock XCRYPT": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -2627,6 +2683,13 @@
   "Page Global Enable": {
    "disambiguation": false,
    "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "Page Modification Logging": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -3003,6 +3066,13 @@
    ],
    "redirect": true,
    "to": "X86 virtualization"
+  },
+  "VMX preemption timer": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "VPOPCNTDQ": {
    "disambiguation": false,

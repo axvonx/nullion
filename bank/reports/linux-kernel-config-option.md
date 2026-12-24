@@ -396,3 +396,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/linux-kernel-config-option.md: 25.
 - Left for you in the Inbox: 113 (113 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:50 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (47): AMD memory encryption, CONFIG_BLK_INLINE_ENCRYPTION, CONFIG_X86_INTEL_PSTATE, CONFIG_MQ_IOSCHED_DEADLINE, CONFIG_NET_SCH_NETEM, CONFIG_CPU_FREQ_GOV_ONDEMAND, CONFIG_PSI, CONFIG_RSEQ, CONFIG_RETPOLINE, CONFIG_CPU_FREQ_GOV_SCHEDUTIL, CONFIG_X86_USER_SHADOW_STACK, CONFIG_VHOST, CONFIG_VHOST_NET, CONFIG_VIRTIO_BALLOON, CONFIG_BLK_WBT, CONFIG_X86_X32_ABI, CONFIG_DPLL, CONFIG_I3C, CONFIG_IIO, CONFIG_MMC, CONFIG_MOST, CONFIG_BPF_JIT, CONFIG_CALL_DEPTH_TRACKING, CONFIG_CFI_CLANG, CONFIG_DEBUG_PAGEALLOC, CONFIG_BLK_DEV_DRBD, CONFIG_PREEMPT_DYNAMIC, CONFIG_HIGH_RES_TIMERS, CONFIG_IKCONFIG, CONFIG_IOMMUFD, CONFIG_INTEL_TDX_GUEST, CONFIG_MACVLAN, CONFIG_ARM64_PTR_AUTH, CONFIG_CPU_SRSO, CONFIG_SYN_COOKIES, CONFIG_SHADOW_CALL_STACK, CONFIG_STACKPROTECTOR, CONFIG_RANDSTRUCT, CONFIG_X86_UMIP, CONFIG_PM_DEVFREQ, CONFIG_DETECT_HUNG_TASK, CONFIG_KALLSYMS, CONFIG_X86_INTEL_MEMORY_PROTECTION_KEYS, CONFIG_MICROCODE, CONFIG_PARAVIRT, CONFIG_VETH, CONFIG_BLK_DEV_ZONED.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-kernel-config-option.md: 4.
+- Left for you in the Inbox: 88 (88 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

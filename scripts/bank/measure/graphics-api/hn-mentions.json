@@ -1,10 +1,66 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "ANARI": [
+   "anari",
+   5
+  ],
+  "ANGLE": [
+   "almost native graphics layer engine",
+   1
+  ],
+  "BRender": [
+   "brender",
+   2
+  ],
+  "Borland Graphics Interface": [
+   "borland graphics interface",
+   1
+  ],
+  "BrookGPU": [
+   "brookgpu",
+   5
+  ],
+  "C++ AMP": [
+   "c++ amp",
+   1
+  ],
   "CUDA": [
    "cuda",
    2953
+  ],
+  "Cairo": [
+   "pycairo",
+   6
+  ],
+  "Canvas 2D API": [
+   "html5 canvas",
+   78
+  ],
+  "Close to Metal": [
+   "close to metal",
+   19
+  ],
+  "Core Animation": [
+   "core animation",
+   20
+  ],
+  "Core Image": [
+   "coreimage",
+   1
+  ],
+  "D3DX": [
+   "d3dx",
+   1
+  ],
+  "Diligent Engine": [
+   "diligent engine",
+   2
+  ],
+  "Direct Rendering Infrastructure": [
+   "dri3",
+   1
   ],
   "Direct2D": [
    "direct2d",
@@ -22,6 +78,10 @@
    "directdraw",
    20
   ],
+  "DirectFB": [
+   "directfb",
+   6
+  ],
   "DirectX Raytracing": [
    "directx raytracing",
    4
@@ -34,13 +94,77 @@
    "gdi+",
    18
   ],
+  "GDI+": [
+   "gdi+",
+   18
+  ],
   "GNM": [
    "libgnm",
    1
   ],
+  "GNMX": [
+   "gnmx",
+   4
+  ],
+  "HIP RT": [
+   "hiprt",
+   1
+  ],
+  "IRIS GL": [
+   "irisgl",
+   4
+  ],
+  "JOGL": [
+   "jogl",
+   2
+  ],
+  "Java 2D": [
+   "java2d",
+   2
+  ],
+  "Java 3D": [
+   "java3d",
+   1
+  ],
+  "JavaFX": [
+   "javafx",
+   115
+  ],
+  "LLGL": [
+   "low level graphics library",
+   3
+  ],
+  "LWJGL": [
+   "lwjgl",
+   23
+  ],
+  "Managed DirectX": [
+   "managed directx",
+   2
+  ],
   "Metal": [
    "apple metal",
    39
+  ],
+  "MiniGL": [
+   "minigl",
+   7
+  ],
+  "MoltenVK": [
+   "moltenvk",
+   62
+  ],
+  "NVRHI": [
+   "nvrhi",
+   8
+  ],
+  "NanoVG": [
+   "nanovg",
+   5
+  ],
+  "Open Inventor": [
+   "open inventor",
+   1
   ],
   "OpenCL": [
    "opencl",
@@ -62,9 +186,57 @@
    "optix",
    16
   ],
+  "PHIGS": [
+   "phigs",
+   2
+  ],
+  "PSGL": [
+   "psgl",
+   1
+  ],
+  "Quartz": [
+   "quartz compositor",
+   6
+  ],
+  "Quartz 2D": [
+   "coregraphics",
+   28
+  ],
+  "QuickDraw": [
+   "quickdraw",
+   73
+  ],
+  "QuickDraw 3D": [
+   "quickdraw 3d",
+   2
+  ],
+  "QuickDraw GX": [
+   "quickdraw gx",
+   5
+  ],
+  "ROCm": [
+   "rocm",
+   651
+  ],
+  "RenderMan": [
+   "renderman",
+   32
+  ],
   "RenderScript": [
    "renderscript",
    1
+  ],
+  "RenderWare": [
+   "renderware",
+   15
+  ],
+  "Rendition Verite": [
+   "rendition verite",
+   13
+  ],
+  "SDL": [
+   "libsdl",
+   59
   ],
   "SDL_Renderer": [
    "sdl_renderer",
@@ -74,17 +246,57 @@
    "sdl_gpu",
    12
   ],
+  "SFML": [
+   "sfml",
+   36
+  ],
   "SYCL": [
    "sycl",
    66
+  ],
+  "SceneKit": [
+   "scenekit",
+   16
+  ],
+  "Skia": [
+   "skia",
+   242
+  ],
+  "Sokol": [
+   "sokol_gfx",
+   2
   ],
   "Stage3D": [
    "stage3d",
    2
   ],
+  "ThorVG": [
+   "thorvg",
+   15
+  ],
+  "Three.js": [
+   "three.js",
+   692
+  ],
+  "VTK": [
+   "visualization toolkit",
+   5
+  ],
   "Vulkan": [
    "vulkan",
    1269
+  ],
+  "Vulkan SC": [
+   "vulkan sc",
+   1
+  ],
+  "WPF": [
+   "windows presentation foundation",
+   6
+  ],
+  "WebCL": [
+   "webcl",
+   1
   ],
   "WebGL": [
    "webgl",
@@ -93,6 +305,26 @@
   "WebGPU": [
    "webgpu",
    1152
+  ],
+  "Win2D": [
+   "win2d",
+   2
+  ],
+  "XNA Framework": [
+   "xna framework",
+   1
+  ],
+  "bgfx": [
+   "bgfx",
+   23
+  ],
+  "libultra": [
+   "libultra",
+   1
+  ],
+  "raylib": [
+   "raylib",
+   242
   ]
  },
  "since": "2024-12-01"

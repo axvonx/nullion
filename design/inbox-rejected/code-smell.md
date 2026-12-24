@@ -9,3 +9,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-22
 
 - Class Data Should Be Private (suggested: race) — A principle/guideline phrased as a sentence, not a smell name.
+
+## 2026-12-24
+
+- 31 Flavors (suggested: race) — Baskin-Robbins slogan, not a code smell.
+- Memory Not Freed (suggested: leak) — A memory leak bug, not a smell.
+- Multiple-Language Smell (suggested: race) — Category label for smells, not a named smell.
+- Yoda Conditions (suggested: npe) — Coding style, not called a smell.

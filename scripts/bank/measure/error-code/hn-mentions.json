@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Adler-32": [
@@ -10,12 +10,20 @@
    "bch code",
    2
   ],
+  "Binary Goppa code": [
+   "goppa code",
+   2
+  ],
   "CRC-16": [
    "crc16",
    6
   ],
   "CRC-16-CCITT": [
    "crc16-ccitt",
+   1
+  ],
+  "CRC-16/XMODEM": [
+   "xmodem crc",
    1
   ],
   "CRC-32": [
@@ -38,12 +46,24 @@
    "crc8",
    3
   ],
+  "Cauchy Reed-Solomon code": [
+   "cauchy reed-solomon",
+   2
+  ],
+  "Chipkill": [
+   "chipkill",
+   1
+  ],
   "Fletcher's checksum": [
    "fletcher-16",
    1
   ],
   "Goppa code": [
    "goppa code",
+   2
+  ],
+  "Gottesman–Kitaev–Preskill code": [
+   "gottesman-kitaev-preskill",
    2
   ],
   "Hadamard code": [
@@ -53,6 +73,10 @@
   "Hamming code": [
    "hamming code",
    7
+  ],
+  "ISO/IEC 7064": [
+   "iso 7064",
+   1
   ],
   "Internet checksum": [
    "ip checksum",
@@ -82,6 +106,10 @@
    "secded",
    7
   ],
+  "VIN check digit": [
+   "vin check digit",
+   1
+  ],
   "Verhoeff algorithm": [
    "verhoeff",
    2
@@ -89,6 +117,10 @@
   "binary Golay code": [
    "golay code",
    3
+  ],
+  "bivariate bicycle code": [
+   "bivariate bicycle codes",
+   1
   ],
   "cksum": [
    "cksum",
@@ -133,6 +165,18 @@
   "polar code": [
    "polar codes",
    2
+  ],
+  "random linear network coding": [
+   "rlnc",
+   3
+  ],
+  "regenerating code": [
+   "regenerating code",
+   3
+  ],
+  "toric code": [
+   "toric code",
+   3
   ],
   "trellis-coded modulation": [
    "trellis-coded modulation",

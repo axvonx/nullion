@@ -717,5 +717,827 @@
    "ones' complement checksum",
    "ip"
   ]
+ ],
+ "multiply-shift": [
+  [
+   "multiply-shift",
+   null
+  ],
+  [
+   "multiply-shift hash",
+   null
+  ],
+  [
+   "multiply shift",
+   "hash"
+  ]
+ ],
+ "xxHash64": [
+  [
+   "xxhash64",
+   null
+  ],
+  [
+   "xxh64",
+   null
+  ]
+ ],
+ "XXH128": [
+  [
+   "xxh128",
+   null
+  ],
+  [
+   "xxhash128",
+   null
+  ],
+  [
+   "xxh3_128bits",
+   null
+  ]
+ ],
+ "foldhash": [
+  [
+   "foldhash",
+   "rust"
+  ]
+ ],
+ "CRC-16/XMODEM": [
+  [
+   "crc-16/xmodem",
+   null
+  ],
+  [
+   "crc16 xmodem",
+   null
+  ],
+  [
+   "xmodem crc",
+   null
+  ]
+ ],
+ "pair multiply-shift": [
+  [
+   "pair multiply-shift",
+   null
+  ],
+  [
+   "pair-multiply-shift",
+   null
+  ]
+ ],
+ "CRC-16/KERMIT": [
+  [
+   "crc-16/kermit",
+   null
+  ],
+  [
+   "crc16 kermit",
+   null
+  ],
+  [
+   "kermit crc",
+   null
+  ]
+ ],
+ "r5 hash": [
+  [
+   "r5 hash",
+   "reiserfs"
+  ],
+  [
+   "r5 hash",
+   null
+  ]
+ ],
+ "GNU hash": [
+  [
+   "gnu hash",
+   "elf"
+  ],
+  [
+   "dt_gnu_hash",
+   null
+  ]
+ ],
+ "CRC-16-CCITT": [
+  [
+   "crc-16-ccitt",
+   null
+  ],
+  [
+   "crc-ccitt",
+   null
+  ],
+  [
+   "ccitt crc",
+   null
+  ]
+ ],
+ "dx_hack_hash": [
+  [
+   "dx_hack_hash",
+   null
+  ],
+  [
+   "dx hack hash",
+   null
+  ]
+ ],
+ "Jenkins One-at-a-Time": [
+  [
+   "one-at-a-time hash",
+   null
+  ],
+  [
+   "jenkins one-at-a-time",
+   null
+  ],
+  [
+   "jenkinsoaat",
+   null
+  ]
+ ],
+ "aeshash": [
+  [
+   "aeshash",
+   null
+  ]
+ ],
+ "MUM/mir": [
+  [
+   "mum-hash",
+   null
+  ],
+  [
+   "mum hash",
+   null
+  ],
+  [
+   "mir hash",
+   null
+  ]
+ ],
+ "CRC-16/ARC": [
+  [
+   "crc-16/arc",
+   null
+  ],
+  [
+   "crc16 arc",
+   null
+  ],
+  [
+   "crc-16-arc",
+   null
+  ]
+ ],
+ "CRC-32/MPEG-2": [
+  [
+   "crc-32/mpeg-2",
+   null
+  ],
+  [
+   "crc32 mpeg-2",
+   null
+  ],
+  [
+   "crc-32 mpeg-2",
+   null
+  ]
+ ],
+ "FNV1A_Totenschiff": [
+  [
+   "fnv1a_totenschiff",
+   null
+  ],
+  [
+   "totenschiff",
+   "hash"
+  ]
+ ],
+ "MetroHash64": [
+  [
+   "metrohash64",
+   null
+  ],
+  [
+   "cmetrohash64",
+   null
+  ]
+ ],
+ "Rupasov hash": [
+  [
+   "rupasov hash",
+   null
+  ],
+  [
+   "rupasov",
+   "reiserfs"
+  ]
+ ],
+ "MuseAir": [
+  [
+   "museair",
+   null
+  ]
+ ],
+ "rsync rolling checksum": [
+  [
+   "rsync rolling checksum",
+   null
+  ],
+  [
+   "rolling checksum",
+   "rsync"
+  ]
+ ],
+ "RS hash": [
+  [
+   "rshash",
+   null
+  ],
+  [
+   "rs hash",
+   "string"
+  ],
+  [
+   "robert sedgewick hash",
+   null
+  ]
+ ],
+ "xxHash32": [
+  [
+   "xxhash32",
+   null
+  ],
+  [
+   "xxh32",
+   null
+  ]
+ ],
+ "CRC-32K": [
+  [
+   "crc-32k",
+   null
+  ],
+  [
+   "crc32k",
+   null
+  ]
+ ],
+ "FNV1A_Pippip_Yurii": [
+  [
+   "fnv1a_pippip_yurii",
+   null
+  ],
+  [
+   "pippip",
+   "fnv1a"
+  ]
+ ],
+ "mirhashstrict32low": [
+  [
+   "mirhashstrict32low",
+   null
+  ],
+  [
+   "mirhashstrict",
+   null
+  ]
+ ],
+ "FarmHash32": [
+  [
+   "farmhash32",
+   null
+  ],
+  [
+   "farmhash hash32",
+   null
+  ]
+ ],
+ "MetroHash128": [
+  [
+   "metrohash128",
+   null
+  ],
+  [
+   "cmetrohash128",
+   null
+  ]
+ ],
+ "Rollsum": [
+  [
+   "rollsum",
+   null
+  ]
+ ],
+ "Fletcher-64": [
+  [
+   "fletcher-64",
+   null
+  ],
+  [
+   "fletcher64",
+   null
+  ]
+ ],
+ "CityHash64": [
+  [
+   "cityhash64",
+   null
+  ],
+  [
+   "city64",
+   "hash"
+  ]
+ ],
+ "DEK hash": [
+  [
+   "dek hash",
+   null
+  ],
+  [
+   "dekhash",
+   null
+  ]
+ ],
+ "FarmHash64": [
+  [
+   "farmhash64",
+   null
+  ],
+  [
+   "farmhash hash64",
+   null
+  ]
+ ],
+ "MurmurOAAT": [
+  [
+   "murmuroaat",
+   null
+  ],
+  [
+   "murmur one-at-a-time",
+   null
+  ]
+ ],
+ "jhash": [
+  [
+   "jhash",
+   "linux"
+  ],
+  [
+   "jhash",
+   "kernel"
+  ]
+ ],
+ "LowLevelHash": [
+  [
+   "lowlevelhash",
+   null
+  ],
+  [
+   "low level hash",
+   "abseil"
+  ]
+ ],
+ "MetroHash64_2": [
+  [
+   "metrohash64_2",
+   null
+  ],
+  [
+   "cmetrohash64_2",
+   null
+  ]
+ ],
+ "ChibiHash": [
+  [
+   "chibihash",
+   null
+  ]
+ ],
+ "Nilsimsa": [
+  [
+   "nilsimsa",
+   null
+  ]
+ ],
+ "CRC-64-ECMA": [
+  [
+   "crc-64-ecma",
+   null
+  ],
+  [
+   "crc64 ecma",
+   null
+  ],
+  [
+   "crc-64/ecma-182",
+   null
+  ]
+ ],
+ "CityHash32": [
+  [
+   "cityhash32",
+   null
+  ],
+  [
+   "city32",
+   "hash"
+  ]
+ ],
+ "QuickXorHash": [
+  [
+   "quickxorhash",
+   null
+  ],
+  [
+   "quickxor",
+   null
+  ]
+ ],
+ "CRC-15/CAN": [
+  [
+   "crc-15/can",
+   null
+  ],
+  [
+   "crc-15 can",
+   null
+  ],
+  [
+   "crc15 can",
+   null
+  ]
+ ],
+ "CRC-32/BZIP2": [
+  [
+   "crc-32/bzip2",
+   null
+  ],
+  [
+   "crc32 bzip2",
+   null
+  ],
+  [
+   "bzip2 crc",
+   null
+  ]
+ ],
+ "half-MD4": [
+  [
+   "half-md4",
+   null
+  ],
+  [
+   "half md4",
+   null
+  ],
+  [
+   "halfmd4",
+   null
+  ]
+ ],
+ "CRC-16/MODBUS": [
+  [
+   "crc-16/modbus",
+   null
+  ],
+  [
+   "crc16 modbus",
+   null
+  ],
+  [
+   "crc-16-modbus",
+   null
+  ]
+ ],
+ "MurmurHash2A": [
+  [
+   "murmurhash2a",
+   null
+  ],
+  [
+   "murmur2a",
+   null
+  ]
+ ],
+ "AP hash": [
+  [
+   "aphash",
+   null
+  ],
+  [
+   "arash partow hash",
+   null
+  ],
+  [
+   "ap hash",
+   "partow"
+  ]
+ ],
+ "MetroHash128_2": [
+  [
+   "metrohash128_2",
+   null
+  ],
+  [
+   "cmetrohash128_2",
+   null
+  ]
+ ],
+ "Fletcher-2": [
+  [
+   "fletcher-2",
+   null
+  ],
+  [
+   "fletcher2",
+   "checksum"
+  ]
+ ],
+ "CRC-64/XZ": [
+  [
+   "crc-64/xz",
+   null
+  ],
+  [
+   "crc64 xz",
+   null
+  ],
+  [
+   "crc-64 xz",
+   null
+  ]
+ ],
+ "Gear hash": [
+  [
+   "gear hash",
+   null
+  ],
+  [
+   "gearhash",
+   null
+  ]
+ ],
+ "CRC-8/MAXIM-DOW": [
+  [
+   "crc-8/maxim-dow",
+   null
+  ],
+  [
+   "crc-8 maxim",
+   null
+  ],
+  [
+   "dallas crc-8",
+   null
+  ]
+ ],
+ "Marvin32": [
+  [
+   "marvin32",
+   null
+  ],
+  [
+   "marvin hash",
+   null
+  ]
+ ],
+ "MurmurHash3_x86_128": [
+  [
+   "murmurhash3_x86_128",
+   null
+  ],
+  [
+   "murmur3c",
+   "hash"
+  ]
+ ],
+ "X17": [
+  [
+   "x17",
+   "hash"
+  ]
+ ],
+ "BKDR hash": [
+  [
+   "bkdr hash",
+   null
+  ],
+  [
+   "bkdrhash",
+   null
+  ]
+ ],
+ "CRC-64/ISO": [
+  [
+   "crc-64/iso",
+   null
+  ],
+  [
+   "crc-64-iso",
+   null
+  ],
+  [
+   "crc64 iso",
+   null
+  ]
+ ],
+ "UUHash": [
+  [
+   "uuhash",
+   null
+  ],
+  [
+   "uuhash",
+   "edonkey"
+  ]
+ ],
+ "MurmurHash3_x64_128": [
+  [
+   "murmurhash3_x64_128",
+   null
+  ],
+  [
+   "murmur3f",
+   "hash"
+  ]
+ ],
+ "PMPML_32": [
+  [
+   "pmpml_32",
+   null
+  ]
+ ],
+ "FarmHash128": [
+  [
+   "farmhash128",
+   null
+  ],
+  [
+   "farmhash fingerprint128",
+   null
+  ]
+ ],
+ "Crap8": [
+  [
+   "crap8",
+   "hash"
+  ]
+ ],
+ "TEA hash": [
+  [
+   "tea hash",
+   "ext4"
+  ],
+  [
+   "tea hash",
+   "linux"
+  ]
+ ],
+ "FastestHash": [
+  [
+   "fastesthash",
+   null
+  ]
+ ],
+ "HighwayHash64": [
+  [
+   "highwayhash64",
+   null
+  ],
+  [
+   "highwayhash",
+   "64"
+  ]
+ ],
+ "Lookup2": [
+  [
+   "lookup2",
+   "hash"
+  ],
+  [
+   "lookup2_x86",
+   null
+  ]
+ ],
+ "OSDB hash": [
+  [
+   "osdb hash",
+   null
+  ],
+  [
+   "opensubtitles hash",
+   null
+  ]
+ ],
+ "CRC-T10DIF": [
+  [
+   "crc-t10dif",
+   null
+  ],
+  [
+   "crc t10dif",
+   null
+  ],
+  [
+   "t10-dif crc",
+   null
+  ]
+ ],
+ "loselose": [
+  [
+   "loselose",
+   "hash"
+  ],
+  [
+   "lose lose",
+   "hash"
+  ]
+ ],
+ "MetroHash64_1": [
+  [
+   "metrohash64_1",
+   null
+  ],
+  [
+   "cmetrohash64_1",
+   null
+  ]
+ ],
+ "ntHash": [
+  [
+   "nthash",
+   null
+  ]
+ ],
+ "JSHash": [
+  [
+   "jshash",
+   null
+  ],
+  [
+   "justin sobel hash",
+   null
+  ],
+  [
+   "js hash",
+   "sobel"
+  ]
+ ],
+ "GoodOAAT": [
+  [
+   "goodoaat",
+   null
+  ]
+ ],
+ "MurmurHash3_x86_32": [
+  [
+   "murmurhash3_x86_32",
+   null
+  ],
+  [
+   "murmur3a",
+   "hash"
+  ]
+ ],
+ "PMPML_64": [
+  [
+   "pmpml_64",
+   null
+  ]
+ ],
+ "CityHashCrc128": [
+  [
+   "cityhashcrc128",
+   null
+  ],
+  [
+   "citycrc128",
+   null
+  ]
+ ],
+ "CityHash128": [
+  [
+   "cityhash128",
+   null
+  ],
+  [
+   "city128",
+   "hash"
+  ]
+ ],
+ "MetroHash128_1": [
+  [
+   "metrohash128_1",
+   null
+  ],
+  [
+   "cmetrohash128_1",
+   null
+  ]
  ]
 }

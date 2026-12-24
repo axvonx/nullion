@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "2017 AWS S3 outage": [
@@ -22,6 +22,10 @@
    "rogers outage",
    6
   ],
+  "AS 7007 incident": [
+   "as7007",
+   1
+  ],
   "AT&T long-distance crash": [
    "at&t 1990 outage",
    1
@@ -42,13 +46,29 @@
    "akamai outage",
    1
   ],
+  "Amazon Prime Day 2018": [
+   "prime day 2018",
+   1
+  ],
   "Azure Front Door outage 2025": [
    "azure front door outage",
+   1
+  ],
+  "BlackBerry outage (2007)": [
+   "blackberry outage",
    1
   ],
   "BlackBerry outage 2011": [
    "blackberry outage",
    1
+  ],
+  "ChatGPT outage (June 2025)": [
+   "chatgpt outage",
+   12
+  ],
+  "Chromecast outage (2025)": [
+   "chromecast outage",
+   5
   ],
   "CrowdStrike outage": [
    "crowdstrike outage",
@@ -74,6 +94,10 @@
    "gitlab database deletion",
    1
   ],
+  "Gmail outage (2009)": [
+   "gmail outage",
+   4
+  ],
   "Healthcare.gov launch": [
    "healthcare.gov",
    77
@@ -86,6 +110,14 @@
    "lizard squad",
    1
   ],
+  "London Ambulance Service dispatch failure (1992)": [
+   "lascad",
+   1
+  ],
+  "Microsoft 365 outage 2023": [
+   "microsoft 365 outage",
+   28
+  ],
   "MobileMe launch 2008": [
    "mobileme launch",
    1
@@ -94,6 +126,10 @@
    "ovh fire",
    7
   ],
+  "OpenAI outage (2024)": [
+   "openai outage",
+   3
+  ],
   "PlayStation Network outage": [
    "psn outage",
    4
@@ -101,6 +137,14 @@
   "Pokémon Go launch": [
    "pokemon go launch",
    1
+  ],
+  "South Korea data center fire (2025)": [
+   "south korea data center fire",
+   4
+  ],
+  "Starlink outage (2025)": [
+   "starlink outage",
+   4
   ],
   "United Airlines outage 2015": [
    "united airlines outage",

@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Apache Bloodhound": [
+   "apache bloodhound",
+   1
+  ],
   "Assembla": [
    "assembla",
    1
@@ -9,6 +13,14 @@
   "Azure Boards": [
    "azure devops",
    270
+  ],
+  "Azure DevOps Server": [
+   "azure devops server",
+   3
+  ],
+  "Azure DevOps Services": [
+   "vsts",
+   167
   ],
   "Bitbucket Issues": [
    "bitbucket issues",
@@ -26,6 +38,10 @@
    "bugzilla",
    499
   ],
+  "CMVC": [
+   "cmvc",
+   1
+  ],
   "CodePlex": [
    "codeplex",
    11
@@ -38,13 +54,33 @@
    "fogbugz",
    24
   ],
+  "Forgejo": [
+   "forgejo",
+   1047
+  ],
   "Forgejo issues": [
    "forgejo issues",
    12
   ],
+  "Fossil": [
+   "fossil scm",
+   97
+  ],
   "Fossil ticket system": [
    "fossil ticket",
    1
+  ],
+  "FusionForge": [
+   "fusionforge",
+   1
+  ],
+  "GForge": [
+   "gforge",
+   2
+  ],
+  "GLPI": [
+   "glpi",
+   6
   ],
   "GitHub Issues": [
    "github issues",
@@ -58,9 +94,17 @@
    "gitea issues",
    7
   ],
+  "Gitee": [
+   "gitee",
+   24
+  ],
   "Google Issue Tracker": [
    "issuetracker.google.com",
    70
+  ],
+  "Huly": [
+   "huly.io",
+   2
   ],
   "Jira": [
    "jira",
@@ -78,9 +122,29 @@
    "mantisbt",
    2
   ],
+  "OTRS": [
+   "otrs",
+   8
+  ],
+  "OneDev": [
+   "onedev",
+   20
+  ],
+  "OpenProject": [
+   "openproject",
+   24
+  ],
   "Pagure": [
    "pagure",
    16
+  ],
+  "Pagure Issues": [
+   "pagure",
+   16
+  ],
+  "Phabricator": [
+   "phabricator",
+   111
   ],
   "Phabricator Maniphest": [
    "maniphest",
@@ -93,6 +157,10 @@
   "Pivotal Tracker": [
    "pivotal tracker",
    34
+  ],
+  "Plane": [
+   "plane.so",
+   13
   ],
   "Polarion": [
    "polarion",
@@ -118,13 +186,33 @@
    "request tracker",
    8
   ],
+  "SD": [
+   "simple defects",
+   1
+  ],
   "Savannah": [
    "gnu savannah",
    12
   ],
+  "SourceForge": [
+   "sourceforge",
+   700
+  ],
+  "StarTeam": [
+   "starteam",
+   3
+  ],
+  "Taiga": [
+   "taiga.io",
+   3
+  ],
   "Team Foundation Server": [
    "team foundation server",
    11
+  ],
+  "TeamForge": [
+   "teamforge",
+   1
   ],
   "Unfuddle": [
    "unfuddle",
@@ -137,6 +225,22 @@
   "git-bug": [
    "git-bug",
    68
+  ],
+  "git-case": [
+   "git-case",
+   3
+  ],
+  "git-dit": [
+   "git-dit",
+   1
+  ],
+  "git-issue": [
+   "git-issue",
+   29
+  ],
+  "phpBugTracker": [
+   "php bug tracker",
+   2
   ],
   "todo.sr.ht": [
    "todo.sr.ht",

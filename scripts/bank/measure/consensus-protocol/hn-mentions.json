@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Algorand": [
@@ -46,6 +46,14 @@
    "hotstuff",
    2
   ],
+  "Mahi-Mahi": [
+   "mahi-mahi",
+   2
+  ],
+  "MonadBFT": [
+   "monadbft",
+   1
+  ],
   "Multi-Paxos": [
    "multi-paxos",
    13
@@ -66,6 +74,10 @@
    "tendermint",
    4
   ],
+  "TowerBFT": [
+   "tower bft",
+   1
+  ],
   "Vertical Paxos": [
    "vertical paxos",
    1
@@ -73,6 +85,10 @@
   "Viewstamped Replication": [
    "viewstamped replication",
    5
+  ],
+  "WPaxos": [
+   "wpaxos",
+   1
   ],
   "XFT": [
    "xpaxos",

@@ -1,10 +1,82 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Borsh": [
+   "borsh",
+   4
+  ],
+  "Dynoxide": [
+   "dynoxide",
+   1
+  ],
+  "Fyrox": [
+   "fyrox",
+   28
+  ],
+  "Glommio": [
+   "glommio",
+   11
+  ],
+  "Leptos": [
+   "leptos",
+   87
+  ],
+  "Monoio": [
+   "monoio",
+   13
+  ],
+  "Ohkami": [
+   "ohkami",
+   2
+  ],
+  "Polars": [
+   "polars",
+   551
+  ],
+  "PyO3": [
+   "pyo3",
+   118
+  ],
+  "SeaORM": [
+   "seaorm",
+   21
+  ],
+  "Slint": [
+   "sixtyfps",
+   1
+  ],
+  "SurrealDB": [
+   "surrealdb",
+   67
+  ],
+  "Tauri": [
+   "tauri",
+   1163
+  ],
+  "UIBeam": [
+   "uibeam",
+   1
+  ],
+  "Vizia": [
+   "vizia",
+   3
+  ],
+  "abi_stable": [
+   "abi-stable",
+   24
+  ],
   "actix-web": [
    "actix-web",
    47
+  ],
+  "ad": [
+   "crate ad",
+   1
+  ],
+  "aes-ctr": [
+   "aes-ctr",
+   22
   ],
   "ahash": [
    "ahash",
@@ -14,17 +86,65 @@
    "aho-corasick",
    20
   ],
+  "alloy": [
+   "alloy-rs",
+   1
+  ],
+  "anstream": [
+   "anstream",
+   2
+  ],
+  "ant-releases": [
+   "ant-releases",
+   2
+  ],
   "anyhow": [
    "anyhow crate",
    10
+  ],
+  "anymap": [
+   "anymap",
+   1
+  ],
+  "append-only-vec": [
+   "append-only-vec",
+   3
   ],
   "arc-swap": [
    "arcswap",
    11
   ],
+  "array-queue": [
+   "array-queue",
+   1
+  ],
+  "array-tools": [
+   "array-tools",
+   1
+  ],
+  "arrayfire": [
+   "arrayfire",
+   6
+  ],
+  "arrayref": [
+   "arrayref",
+   22
+  ],
   "arrayvec": [
    "arrayvec",
    3
+  ],
+  "arrow": [
+   "arrow-rs",
+   8
+  ],
+  "arrow-data": [
+   "arrow-data",
+   12
+  ],
+  "arrow2": [
+   "arrow2",
+   2
   ],
   "ashpd": [
    "ashpd",
@@ -46,6 +166,10 @@
    "async-executor",
    19
   ],
+  "async-graphql": [
+   "async-graphql",
+   5
+  ],
   "async-io": [
    "async-io",
    143
@@ -58,6 +182,10 @@
    "async-std",
    10
   ],
+  "async-stripe": [
+   "async-stripe",
+   4
+  ],
   "async-task": [
    "async-task",
    63
@@ -66,17 +194,57 @@
    "async-trait",
    14
   ],
+  "atty": [
+   "atty",
+   14
+  ],
+  "av-data": [
+   "av-data",
+   3
+  ],
+  "aws-config": [
+   "aws-config",
+   23
+  ],
   "aws-lc-rs": [
    "aws-lc-rs",
    13
+  ],
+  "aws-sdk-s3": [
+   "aws-sdk-s3",
+   4
+  ],
+  "aws-sigv4": [
+   "aws-sigv4",
+   12
   ],
   "axum": [
    "axum",
    279
   ],
+  "azure_storage_blobs": [
+   "azure-storage-blobs",
+   1
+  ],
+  "bare-metal": [
+   "bare-metal",
+   1916
+  ],
+  "better-macro": [
+   "better-macro",
+   3
+  ],
   "bevy": [
    "bevy engine",
    14
+  ],
+  "bevy_ecs": [
+   "bevy ecs",
+   10
+  ],
+  "bevy_render": [
+   "bevy render",
+   1
   ],
   "bincode": [
    "bincode",
@@ -85,6 +253,10 @@
   "bindgen": [
    "bindgen",
    108
+  ],
+  "bitcoin": [
+   "rust-bitcoin",
+   4
   ],
   "bitflags": [
    "bitflags",
@@ -98,6 +270,14 @@
    "blake3",
    94
   ],
+  "blurhash": [
+   "blurhash",
+   20
+  ],
+  "boxlite": [
+   "boxlite",
+   8
+  ],
   "bpaf": [
    "bpaf",
    1
@@ -106,17 +286,41 @@
    "bstr",
    18
   ],
+  "buffered-reader": [
+   "buffered-reader",
+   4
+  ],
   "bumpalo": [
    "bumpalo",
    28
+  ],
+  "bun_collections": [
+   "bun_collections",
+   4
+  ],
+  "buttplug": [
+   "buttplug",
+   34
+  ],
+  "by": [
+   "by crate",
+   12
   ],
   "bytemuck": [
    "bytemuck",
    15
   ],
+  "cap-primitives": [
+   "cap-primitives",
+   1
+  ],
   "cbindgen": [
    "cbindgen",
    11
+  ],
+  "cbox": [
+   "cbox",
+   2
   ],
   "cfg-if": [
    "cfg-if",
@@ -142,6 +346,10 @@
    "clap_lex",
    1
   ],
+  "claxon": [
+   "claxon",
+   2
+  ],
   "color-eyre": [
    "color-eyre",
    2
@@ -154,9 +362,33 @@
    "concurrent-queue",
    10
   ],
+  "connectrpc": [
+   "connectrpc",
+   44
+  ],
+  "conquer-once": [
+   "conquer-once",
+   1
+  ],
+  "cortex-m": [
+   "cortex-m",
+   87
+  ],
+  "cortex-m-rt": [
+   "cortex-m-rt",
+   3
+  ],
+  "cosmwasm": [
+   "cosmwasm",
+   2
+  ],
   "cpal": [
    "cpal",
    10
+  ],
+  "cranelift-codegen": [
+   "cranelift-codegen",
+   2
   ],
   "crossbeam-channel": [
    "crossbeam-channel",
@@ -178,6 +410,14 @@
    "crossterm",
    15
   ],
+  "crypto-hash": [
+   "crypto-hash",
+   10
+  ],
+  "cryptoki": [
+   "cryptoki",
+   1
+  ],
   "cssparser": [
    "cssparser",
    4
@@ -194,6 +434,10 @@
    "custom-error",
    56
   ],
+  "cve-rs": [
+   "cve-rs",
+   29
+  ],
   "dashmap": [
    "dashmap",
    10
@@ -201,6 +445,22 @@
   "data-encoding": [
    "data-encoding",
    43
+  ],
+  "datadog-opentelemetry": [
+   "datadog-opentelemetry",
+   3
+  ],
+  "datafusion": [
+   "datafusion",
+   151
+  ],
+  "db-dump": [
+   "db-dump",
+   17
+  ],
+  "defmt": [
+   "defmt",
+   7
   ],
   "derive-more": [
    "derive-more",
@@ -210,17 +470,57 @@
    "diesel orm",
    4
   ],
+  "diesel-async": [
+   "diesel-async",
+   1
+  ],
+  "dioxus": [
+   "dioxus",
+   181
+  ],
   "displaydoc": [
    "displaydoc",
    1
+  ],
+  "dryoc": [
+   "dryoc",
+   1
+  ],
+  "dyn-future": [
+   "dyn-future",
+   4
+  ],
+  "eazip": [
+   "eazip",
+   2
   ],
   "ed25519-dalek": [
    "ed25519-dalek",
    1
   ],
+  "eframe": [
+   "eframe",
+   8
+  ],
+  "egui": [
+   "egui",
+   261
+  ],
+  "electrumd": [
+   "electrumd",
+   1
+  ],
   "elliptic-curve": [
    "elliptic-curve",
    234
+  ],
+  "embassy-executor": [
+   "embassy-executor",
+   4
+  ],
+  "embedded-hal": [
+   "embedded-hal",
+   17
   ],
   "enum-dispatch": [
    "enum-dispatch",
@@ -242,17 +542,37 @@
    "error-chain",
    6
   ],
+  "error-stack": [
+   "error-stack",
+   23
+  ],
+  "esp-hal": [
+   "esp-hal",
+   10
+  ],
   "event-listener": [
    "event-listener",
    45
+  ],
+  "evm-units": [
+   "evm-units",
+   1
   ],
   "expect-test": [
    "expect-test",
    5
   ],
+  "fake-static": [
+   "fake-static",
+   2
+  ],
   "fancy-regex": [
    "fancy-regex",
    15
+  ],
+  "fast-able": [
+   "fast-able",
+   2
   ],
   "fastrand": [
    "fastrand",
@@ -262,9 +582,29 @@
    "fd-lock",
    1
   ],
+  "ferris-says": [
+   "ferris-says",
+   1
+  ],
+  "finch-rust": [
+   "finch-rust",
+   1
+  ],
+  "fips204": [
+   "fips204",
+   1
+  ],
   "flate2": [
    "flate2",
    6
+  ],
+  "fltk": [
+   "fltk",
+   57
+  ],
+  "frame-support": [
+   "frame-support",
+   5
   ],
   "futures": [
    "futures crate",
@@ -278,6 +618,18 @@
    "fuzzy-matcher",
    5
   ],
+  "fxhash": [
+   "fxhash",
+   3
+  ],
+  "gcc": [
+   "gcc-rs",
+   9
+  ],
+  "generational-arena": [
+   "generational-arena",
+   7
+  ],
   "generic-array": [
    "generic-array",
    9
@@ -286,9 +638,21 @@
    "geo-types",
    3
   ],
+  "get-size": [
+   "get-size",
+   5
+  ],
   "getrandom": [
    "getrandom",
    39
+  ],
+  "ggez": [
+   "ggez",
+   2
+  ],
+  "git-delta": [
+   "git-delta",
+   8
   ],
   "git2": [
    "git2-rs",
@@ -298,9 +662,45 @@
    "gitoxide",
    37
   ],
+  "gix-fs": [
+   "gix-fs",
+   1
+  ],
+  "gix-index": [
+   "gix-index",
+   1
+  ],
+  "gix-path": [
+   "gix-path",
+   1
+  ],
+  "gix-ref": [
+   "gix-ref",
+   1
+  ],
+  "gix-worktree": [
+   "gix-worktree",
+   1
+  ],
   "globset": [
    "globset",
    3
+  ],
+  "google-cloud-storage": [
+   "google-cloud-storage",
+   65
+  ],
+  "gotatun": [
+   "gotatun",
+   12
+  ],
+  "grep-cli": [
+   "grep-cli",
+   3
+  ],
+  "gtk": [
+   "gtk-rs",
+   16
   ],
   "gtk4": [
    "gtk4-rs",
@@ -318,6 +718,10 @@
    "hickory-resolver",
    1
   ],
+  "horrorshow": [
+   "horrorshow",
+   22
+  ],
   "html2text": [
    "html2text",
    5
@@ -329,6 +733,10 @@
   "http-body": [
    "http-body",
    14
+  ],
+  "http-types": [
+   "http-types",
+   1
   ],
   "httparse": [
    "httparse",
@@ -346,9 +754,33 @@
    "hyper-util",
    1
   ],
+  "iana-time-zone": [
+   "iana-time-zone",
+   16
+  ],
+  "iced-x86": [
+   "iced-x86",
+   1
+  ],
   "icu": [
    "icu4x",
    9
+  ],
+  "if-cfg": [
+   "if-cfg",
+   4
+  ],
+  "im": [
+   "im::hashmap",
+   1
+  ],
+  "im-rc": [
+   "im-rc",
+   1
+  ],
+  "imageproc": [
+   "imageproc",
+   2
   ],
   "indexmap": [
    "indexmap",
@@ -364,6 +796,10 @@
   ],
   "insta": [
    "cargo-insta",
+   1
+  ],
+  "interledger-packet": [
+   "interledger-packet",
    1
   ],
   "intrusive-collections": [
@@ -382,6 +818,14 @@
    "isahc",
    1
   ],
+  "js-sandbox": [
+   "js-sandbox",
+   18
+  ],
+  "kube": [
+   "kube-rs",
+   5
+  ],
   "kurbo": [
    "kurbo",
    5
@@ -390,13 +834,33 @@
    "lalrpop",
    7
   ],
+  "lambda_runtime": [
+   "lambda-runtime",
+   16
+  ],
+  "lazy-init": [
+   "lazy-init",
+   4
+  ],
   "lazy-static": [
    "lazy-static",
    2
   ],
+  "lettre": [
+   "lettre",
+   16
+  ],
   "lexopt": [
    "lexopt",
    4
+  ],
+  "libafl": [
+   "libafl",
+   4
+  ],
+  "libflate": [
+   "libflate",
+   1
   ],
   "libgit2-sys": [
    "libgit2-sys",
@@ -410,6 +874,26 @@
    "libloading",
    3
   ],
+  "libp2p": [
+   "libp2p",
+   91
+  ],
+  "libp2p-quic": [
+   "libp2p-quic",
+   1
+  ],
+  "librsvg": [
+   "librsvg",
+   9
+  ],
+  "libsecp256k1": [
+   "libsecp256k1",
+   4
+  ],
+  "libsqlite3-sys": [
+   "libsqlite3-sys",
+   4
+  ],
   "libz-sys": [
    "libz-sys",
    1
@@ -418,17 +902,37 @@
    "lock_api",
    3
   ],
+  "loco-rs": [
+   "loco-rs",
+   5
+  ],
   "log4rs": [
    "log4rs",
    1
+  ],
+  "logtrace": [
+   "logtrace",
+   3
   ],
   "lol-html": [
    "lol_html",
    1
   ],
+  "lopdf": [
+   "lopdf",
+   8
+  ],
+  "lz4-compress": [
+   "lz4-compress",
+   1
+  ],
   "lz4-flex": [
    "lz4_flex",
    1
+  ],
+  "macroquad": [
+   "macroquad",
+   14
   ],
   "markup5ever": [
    "markup5ever",
@@ -437,6 +941,10 @@
   "matchit": [
    "matchit",
    2
+  ],
+  "matrix-sdk": [
+   "matrix rust sdk",
+   5
   ],
   "matrixmultiply": [
    "matrixmultiply",
@@ -466,9 +974,25 @@
    "mmap-io",
    2
   ],
+  "mozjpeg": [
+   "mozjpeg",
+   22
+  ],
+  "mp3-metadata": [
+   "mp3-metadata",
+   4
+  ],
   "mp4parse": [
    "mp4parse",
    1
+  ],
+  "multi_mut": [
+   "multi_mut",
+   1
+  ],
+  "multihash": [
+   "multihash",
+   6
   ],
   "nalgebra": [
    "nalgebra",
@@ -481,6 +1005,18 @@
   "native-tls": [
    "native-tls",
    15
+  ],
+  "ncurses": [
+   "ncurses-rs",
+   3
+  ],
+  "net2": [
+   "net2",
+   2
+  ],
+  "nix-nar": [
+   "nix-nar",
+   1
   ],
   "nom": [
    "nom parser",
@@ -498,9 +1034,21 @@
    "num_traits",
    5
   ],
+  "numkeys": [
+   "numkeys",
+   1
+  ],
   "nutype": [
    "nutype",
    2
+  ],
+  "objc2": [
+   "objc2",
+   9
+  ],
+  "odoh-rs": [
+   "odoh-rs",
+   1
   ],
   "once_cell": [
    "oncecell",
@@ -514,13 +1062,29 @@
    "openssl-probe",
    2
   ],
+  "openssl-src": [
+   "openssl-src",
+   1
+  ],
   "openssl-sys": [
    "openssl-sys",
    2
   ],
+  "opentelemetry-jaeger": [
+   "opentelemetry-jaeger",
+   3
+  ],
   "ordered-float": [
    "ordered-float",
    4
+  ],
+  "out-reference": [
+   "out-reference",
+   12
+  ],
+  "owning_ref": [
+   "owning_ref",
+   2
   ],
   "oxigraph": [
    "oxigraph",
@@ -530,6 +1094,10 @@
    "oxipng",
    15
   ],
+  "personnummer": [
+   "personnummer",
+   8
+  ],
   "pest": [
    "pest.rs",
    2
@@ -537,6 +1105,14 @@
   "petgraph": [
    "petgraph",
    10
+  ],
+  "pgp": [
+   "rpgp",
+   1
+  ],
+  "pico-args": [
+   "pico-args",
+   5
   ],
   "pin-project": [
    "pin-project",
@@ -546,13 +1122,37 @@
    "pin-project-lite",
    1
   ],
+  "pnet": [
+   "pnet",
+   4
+  ],
   "portable-pty": [
    "portable-pty",
    3
   ],
+  "postgres-protocol": [
+   "postgres-protocol",
+   14
+  ],
+  "pprof": [
+   "pprof-rs",
+   2
+  ],
+  "pqcrypto": [
+   "pqcrypto",
+   8
+  ],
   "prefix-trie": [
    "prefix-trie",
    6
+  ],
+  "probe-rs": [
+   "probe-rs",
+   16
+  ],
+  "proc-macro-en": [
+   "proc-macro-en",
+   1
   ],
   "proc-macro2": [
    "proc-macro2",
@@ -566,9 +1166,37 @@
    "prost",
    26
   ],
+  "protobuf": [
+   "rust-protobuf",
+   3
+  ],
+  "pulldown-cmark": [
+   "pulldown_cmark",
+   3
+  ],
+  "qcell": [
+   "qcell",
+   1
+  ],
+  "quic-p2p": [
+   "quic-p2p",
+   1
+  ],
+  "quick-error": [
+   "quick-error",
+   3
+  ],
   "quick-xml": [
    "quick-xml",
    2
+  ],
+  "quinn-proto": [
+   "quinn-proto",
+   1
+  ],
+  "quinn-udp": [
+   "quinn-udp",
+   3
   ],
   "rand_chacha": [
    "rand_chacha",
@@ -578,6 +1206,10 @@
    "rand_distr",
    4
   ],
+  "rapier3d": [
+   "rapier3d",
+   1
+  ],
   "ratatui": [
    "ratatui",
    221
@@ -586,9 +1218,21 @@
    "ratatui-widgets",
    3
   ],
+  "rdkafka": [
+   "rdkafka",
+   4
+  ],
+  "reffers": [
+   "reffers",
+   1
+  ],
   "regex-automata": [
    "regex-automata",
    9
+  ],
+  "remove_dir_all": [
+   "remove_dir_all",
+   2
   ],
   "reqwest": [
    "reqwest",
@@ -598,9 +1242,45 @@
    "resvg",
    17
   ],
+  "revm": [
+   "revm",
+   3
+  ],
+  "rio-vt": [
+   "rio-vt",
+   1
+  ],
+  "rkyv": [
+   "rkyv",
+   32
+  ],
+  "rmcp": [
+   "rmcp",
+   14
+  ],
+  "rmpv": [
+   "rmpv",
+   1
+  ],
   "rocket": [
    "rocket.rs",
    4
+  ],
+  "rosenpass": [
+   "rosenpass",
+   4
+  ],
+  "rp2040-hal": [
+   "rp2040-hal",
+   1
+  ],
+  "ruint": [
+   "ruint",
+   1
+  ],
+  "rusb": [
+   "rusb",
+   1
   ],
   "rusqlite": [
    "rust sqlite",
@@ -610,8 +1290,20 @@
    "russh",
    8
   ],
+  "rust-crypto": [
+   "rust-crypto",
+   11
+  ],
+  "rust-embed": [
+   "rust-embed",
+   4
+  ],
   "rust-i18n": [
    "rust-i18n",
+   1
+  ],
+  "rustdecimal": [
+   "rustdecimal",
    1
   ],
   "rustfix": [
@@ -625,6 +1317,10 @@
   "rustls": [
    "rustls",
    84
+  ],
+  "rustls-ffi": [
+   "rustls-ffi",
+   1
   ],
   "rustls-native-certs": [
    "rustls-native-certs",
@@ -642,13 +1338,37 @@
    "rustls-webpki",
    5
   ],
+  "rustsec": [
+   "rustsec",
+   35
+  ],
+  "rustybuzz": [
+   "rustybuzz",
+   1
+  ],
+  "rutie": [
+   "rutie",
+   1
+  ],
+  "s2n-quic": [
+   "s2n-quic",
+   4
+  ],
   "safe-transmute": [
    "safe-transmute",
    4
   ],
+  "safetensors": [
+   "safetensors",
+   115
+  ],
   "same-file": [
    "same-file",
    596
+  ],
+  "sappers": [
+   "sappers",
+   2
   ],
   "schemars": [
    "schemars",
@@ -657,6 +1377,14 @@
   "scopeguard": [
    "scopeguard",
    11
+  ],
+  "sec-gemini": [
+   "sec-gemini",
+   6
+  ],
+  "security-framework": [
+   "security-framework",
+   76
   ],
   "sequoia-openpgp": [
    "sequoia-openpgp",
@@ -706,6 +1434,10 @@
    "serde_spanned",
    1
   ],
+  "sha-rust": [
+   "sha-rust",
+   1
+  ],
   "sha1_smol": [
    "sha1-smol",
    2
@@ -722,9 +1454,21 @@
    "signal-hook-registry",
    1
   ],
+  "signal-simple": [
+   "signal-simple",
+   4
+  ],
   "simd-json": [
    "simd-json",
    5
+  ],
+  "simple-slab": [
+   "simple-slab",
+   3
+  ],
+  "simple_asn1": [
+   "simple-asn1",
+   1
   ],
   "simplelog": [
    "simplelog",
@@ -738,9 +1482,17 @@
    "sized-chunks",
    79
   ],
+  "slice-deque": [
+   "slice-deque",
+   1
+  ],
   "slotmap": [
    "slotmap",
    9
+  ],
+  "smallstr": [
+   "smallstr",
+   1
   ],
   "smallvec": [
    "smallvec",
@@ -758,6 +1510,14 @@
    "socket2",
    8
   ],
+  "solana-program": [
+   "solana-program",
+   3
+  ],
+  "sp-core": [
+   "sp-core",
+   1
+  ],
   "sqlparser": [
    "sqlparser",
    9
@@ -766,9 +1526,41 @@
    "sqlx",
    155
   ],
+  "stack-graphs": [
+   "stack-graphs",
+   6
+  ],
+  "stack_dst": [
+   "stack_dst",
+   2
+  ],
+  "static-alloc": [
+   "static-alloc",
+   1
+  ],
   "static_assertions": [
    "static-assertions",
    6
+  ],
+  "static_cell": [
+   "static-cell",
+   1
+  ],
+  "stb_image": [
+   "stb_image",
+   14
+  ],
+  "stb_truetype": [
+   "stb_truetype",
+   5
+  ],
+  "stream-cipher": [
+   "stream-cipher",
+   30
+  ],
+  "streebog": [
+   "streebog",
+   1
   ],
   "string-interner": [
    "string-interner",
@@ -786,6 +1578,10 @@
    "structopt",
    4
   ],
+  "sudo-rs": [
+   "sudo-rs",
+   133
+  ],
   "supports-hyperlinks": [
    "supports-hyperlinks",
    4
@@ -793,6 +1589,14 @@
   "supports-unicode": [
    "supports-unicode",
    19
+  ],
+  "surrealkv": [
+   "surrealkv",
+   3
+  ],
+  "svix": [
+   "svix",
+   15
   ],
   "syn": [
    "syn crate",
@@ -812,6 +1616,10 @@
   ],
   "target-lexicon": [
    "target-lexicon",
+   2
+  ],
+  "teloxide": [
+   "teloxide",
    2
   ],
   "temp-env": [
@@ -850,9 +1658,17 @@
    "thread-priority",
    6
   ],
+  "time-sync": [
+   "time-sync",
+   198
+  ],
   "tiny-http": [
    "tiny-http",
    14
+  ],
+  "tiny-server": [
+   "tiny-server",
+   22
   ],
   "tinyjson": [
    "tinyjson",
@@ -866,9 +1682,37 @@
    "tinyvec",
    2
   ],
+  "tk-http": [
+   "tk-http",
+   3
+  ],
+  "tls-listener": [
+   "tls-listener",
+   3
+  ],
   "tokio": [
    "tokio",
    577
+  ],
+  "tokio-core": [
+   "tokio-core",
+   1
+  ],
+  "tokio-current-thread": [
+   "tokio-current-thread",
+   1
+  ],
+  "tokio-executor": [
+   "tokio-executor",
+   1
+  ],
+  "tokio-fs": [
+   "tokio-fs",
+   1
+  ],
+  "tokio-io": [
+   "tokio-io",
+   8
   ],
   "tokio-macros": [
    "tokio-macros",
@@ -886,8 +1730,24 @@
    "tokio-stream",
    1
   ],
+  "tokio-sync": [
+   "tokio-sync",
+   16
+  ],
+  "tokio-tar": [
+   "tokio-tar",
+   4
+  ],
+  "tokio-tcp": [
+   "tokio-tcp",
+   1
+  ],
   "tokio-test": [
    "tokio-test",
+   1
+  ],
+  "tokio-tls": [
+   "tokio-tls",
    1
   ],
   "tokio-tungstenite": [
@@ -914,6 +1774,10 @@
    "tonic grpc",
    1
   ],
+  "totally-safe-transmute": [
+   "totally-safe-transmute",
+   1
+  ],
   "tower-http": [
    "tower_http",
    1
@@ -926,9 +1790,17 @@
    "tower-test",
    1
   ],
+  "toxid": [
+   "toxid",
+   1
+  ],
   "tracing": [
    "tracing crate",
    5
+  ],
+  "tracing-check": [
+   "tracing-check",
+   1
   ],
   "tracing-error": [
    "tracing-error",
@@ -986,8 +1858,16 @@
    "triomphe",
    12
   ],
+  "try-mutex": [
+   "try-mutex",
+   1
+  ],
   "ttf-parser": [
    "ttf-parser",
+   3
+  ],
+  "tui": [
+   "tui-rs",
    3
   ],
   "tui-react": [
@@ -996,6 +1876,10 @@
   ],
   "typed-arena": [
    "typed_arena",
+   1
+  ],
+  "typed-html": [
+   "typed-html",
    1
   ],
   "typenum": [
@@ -1061,6 +1945,10 @@
   "unscanny": [
    "unscanny",
    1
+  ],
+  "ureq": [
+   "ureq",
+   7
   ],
   "urlencoding": [
    "urlencoding",
@@ -1197,6 +2085,18 @@
   "winapi": [
    "winapi",
    98
+  ],
+  "windows": [
+   "windows-rs",
+   22
+  ],
+  "windows-core": [
+   "windows-core",
+   32
+  ],
+  "windows-service": [
+   "windows-service",
+   37
   ],
   "winit": [
    "winit",

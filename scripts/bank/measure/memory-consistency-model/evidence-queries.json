@@ -520,5 +520,389 @@
    "vulkan memory model",
    null
   ]
+ ],
+ "view-based consistency": [
+  [
+   "view-based consistency",
+   null
+  ],
+  [
+   "view based consistency",
+   null
+  ],
+  [
+   "view-based consistency",
+   "memory"
+  ]
+ ],
+ "DRFx": [
+  [
+   "drfx",
+   null
+  ]
+ ],
+ "OpenMP memory model": [
+  [
+   "openmp memory model",
+   null
+  ],
+  [
+   "openmp",
+   "flush"
+  ]
+ ],
+ "z/Architecture storage model": [
+  [
+   "z/architecture storage model",
+   null
+  ],
+  [
+   "z/architecture memory model",
+   null
+  ],
+  [
+   "ibm z memory model",
+   null
+  ]
+ ],
+ "Chapel memory consistency model": [
+  [
+   "chapel memory consistency model",
+   null
+  ],
+  [
+   "chapel memory model",
+   null
+  ],
+  [
+   "chapel",
+   "consistency"
+  ]
+ ],
+ "Delayed consistency": [
+  [
+   "delayed consistency",
+   null
+  ],
+  [
+   "delayed consistency",
+   "coherence"
+  ]
+ ],
+ "SYCL memory model": [
+  [
+   "sycl memory model",
+   null
+  ],
+  [
+   "sycl",
+   "atomics"
+  ]
+ ],
+ "Promising 2.0": [
+  [
+   "promising 2.0",
+   null
+  ],
+  [
+   "promising semantics",
+   "memory"
+  ],
+  [
+   "promising 2.0",
+   "memory"
+  ]
+ ],
+ "Dag consistency": [
+  [
+   "dag consistency",
+   null
+  ],
+  [
+   "dag-consistent",
+   "cilk"
+  ]
+ ],
+ "Flowing model": [
+  [
+   "flowing model",
+   null
+  ],
+  [
+   "flowing",
+   "memory"
+  ]
+ ],
+ "Metal memory model": [
+  [
+   "metal memory model",
+   null
+  ],
+  [
+   "metal",
+   "atomics"
+  ]
+ ],
+ "MIPS memory model": [
+  [
+   "mips memory model",
+   null
+  ],
+  [
+   "mips",
+   "consistency"
+  ]
+ ],
+ "OpenSHMEM memory model": [
+  [
+   "openshmem memory model",
+   null
+  ],
+  [
+   "openshmem",
+   "memory"
+  ]
+ ],
+ "Pomsets with preconditions": [
+  [
+   "pomsets with preconditions",
+   null
+  ],
+  [
+   "pomsets",
+   "memory"
+  ]
+ ],
+ "UPC memory consistency model": [
+  [
+   "upc memory consistency model",
+   null
+  ],
+  [
+   "upc memory model",
+   null
+  ],
+  [
+   "upc",
+   "consistency"
+  ]
+ ],
+ "PLpc": [
+  [
+   "plpc",
+   null
+  ],
+  [
+   "plpc",
+   "consistency"
+  ]
+ ],
+ "DRFrlx": [
+  [
+   "drfrlx",
+   null
+  ]
+ ],
+ "MPI RMA memory model": [
+  [
+   "mpi rma memory model",
+   null
+  ],
+  [
+   "mpi",
+   "rma"
+  ],
+  [
+   "rma memory model",
+   null
+  ]
+ ],
+ "RISC-V Ztso": [
+  [
+   "ztso",
+   null
+  ],
+  [
+   "risc-v tso",
+   null
+  ],
+  [
+   "riscv tso",
+   null
+  ]
+ ],
+ "Strong release-acquire": [
+  [
+   "strong release-acquire",
+   null
+  ],
+  [
+   "strong release acquire",
+   null
+  ],
+  [
+   "strong release-acquire",
+   "memory"
+  ]
+ ],
+ "WebGPU memory model": [
+  [
+   "webgpu memory model",
+   null
+  ],
+  [
+   "webgpu",
+   "atomics"
+  ]
+ ],
+ "WeakestMO": [
+  [
+   "weakestmo",
+   null
+  ]
+ ],
+ "POP model": [
+  [
+   "pop model",
+   "power"
+  ],
+  [
+   "pop",
+   "armv8"
+  ],
+  [
+   "pop",
+   "memory"
+  ]
+ ],
+ "Titanium memory model": [
+  [
+   "titanium memory model",
+   null
+  ],
+  [
+   "titanium",
+   "memory"
+  ]
+ ],
+ "Promising-ARM": [
+  [
+   "promising-arm",
+   null
+  ],
+  [
+   "promising arm",
+   null
+  ]
+ ],
+ "PA-RISC memory model": [
+  [
+   "pa-risc memory model",
+   null
+  ],
+  [
+   "hp-pa memory model",
+   null
+  ],
+  [
+   "pa-risc",
+   "consistency"
+  ]
+ ],
+ "GAM": [
+  [
+   "gam",
+   "memory"
+  ],
+  [
+   "general atomic memory model",
+   null
+  ],
+  [
+   "gam",
+   "riscv"
+  ]
+ ],
+ "Local DRF": [
+  [
+   "local drf",
+   null
+  ],
+  [
+   "local-drf",
+   null
+  ],
+  [
+   "local drf",
+   "memory"
+  ]
+ ],
+ "ARMv7": [
+  [
+   "armv7 memory model",
+   null
+  ],
+  [
+   "armv7",
+   "memory"
+  ],
+  [
+   "arm memory model",
+   "armv7"
+  ]
+ ],
+ "IBM 370 memory model": [
+  [
+   "ibm 370 memory model",
+   null
+  ],
+  [
+   "ibm 370",
+   "consistency"
+  ],
+  [
+   "370 memory model",
+   null
+  ]
+ ],
+ "z/Architecture memory model": [
+  [
+   "z/architecture memory model",
+   null
+  ],
+  [
+   "s390x memory model",
+   null
+  ],
+  [
+   "z/architecture",
+   "memory"
+  ]
+ ],
+ "Modular relaxed dependencies": [
+  [
+   "modular relaxed dependencies",
+   null
+  ],
+  [
+   "modular relaxed dependencies",
+   "memory"
+  ]
+ ],
+ "Kotlin memory model": [
+  [
+   "kotlin memory model",
+   null
+  ],
+  [
+   "kotlin",
+   "atomics"
+  ]
+ ],
+ "ORC11": [
+  [
+   "orc11",
+   null
+  ]
  ]
 }

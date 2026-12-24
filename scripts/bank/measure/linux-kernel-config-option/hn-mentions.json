@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "5-level paging": [
+   "5-level paging",
+   6
+  ],
   "6LoWPAN": [
    "6lowpan",
    5
@@ -18,6 +22,14 @@
    "andrew file system",
    6
   ],
+  "AMD SEV": [
+   "amd sev",
+   59
+  ],
+  "AMD Secure Memory Encryption": [
+   "secure memory encryption",
+   2
+  ],
   "ATM": [
    "asynchronous transfer mode",
    5
@@ -30,9 +42,17 @@
    "ebpf",
    722
   ],
+  "Block layer": [
+   "blk-mq",
+   1
+  ],
   "Btrfs": [
    "btrfs",
    771
+  ],
+  "CAKE": [
+   "sch_cake",
+   2
   ],
   "CIFS": [
    "cifs",
@@ -46,17 +66,33 @@
    "kasan",
    12
   ],
+  "CONFIG_KEXEC_HANDOVER": [
+   "kexec handover",
+   3
+  ],
   "CONFIG_LOCKDEP": [
    "lockdep",
    2
+  ],
+  "CONFIG_MEMCG": [
+   "memory cgroup",
+   3
   ],
   "CONFIG_MODULES": [
    "config_modules",
    2
   ],
+  "CONFIG_NO_HZ": [
+   "nohz",
+   8
+  ],
   "CONFIG_PRINTK": [
    "printk",
    9
+  ],
+  "CONFIG_SCHED_CLASS_EXT": [
+   "sched_ext",
+   25
   ],
   "CONFIG_SMP": [
    "symmetric multiprocessing",
@@ -66,13 +102,33 @@
    "config_transparent_hugepage",
    1
   ],
+  "CONFIG_UPROBES": [
+   "uprobes",
+   17
+  ],
+  "CUBIC": [
+   "tcp cubic",
+   1
+  ],
   "Ceph": [
    "cephfs",
    38
   ],
+  "Comedi": [
+   "comedi",
+   1
+  ],
+  "DECnet": [
+   "decnet",
+   20
+  ],
   "Direct Rendering Manager": [
    "direct rendering manager",
    31
+  ],
+  "EFI stub": [
+   "efi stub",
+   12
   ],
   "EROFS": [
    "erofs",
@@ -86,13 +142,37 @@
    "vfat",
    19
   ],
+  "FQ-CoDel": [
+   "fq_codel",
+   11
+  ],
   "FUSE": [
    "filesystem in userspace",
    5
   ],
+  "Fortify source": [
+   "fortify source",
+   1
+  ],
+  "Framebuffer console": [
+   "fbcon",
+   8
+  ],
+  "Full dynticks": [
+   "nohz_full",
+   6
+  ],
   "GFS2": [
    "gfs2",
    1
+  ],
+  "GPIB": [
+   "gpib",
+   33
+  ],
+  "GPIO": [
+   "gpio",
+   510
   ],
   "HFS+": [
    "hfsplus",
@@ -106,6 +186,14 @@
    "integrity measurement architecture",
    3
   ],
+  "IOMMU": [
+   "iommu",
+   160
+  ],
+  "IPX": [
+   "internetwork packet exchange",
+   2
+  ],
   "IPv4": [
    "ipv4",
    1858
@@ -117,6 +205,26 @@
   "ISO 9660": [
    "iso9660",
    11
+  ],
+  "IndustryPack": [
+   "ipack",
+   1
+  ],
+  "InfiniBand": [
+   "infiniband",
+   162
+  ],
+  "Intel SGX": [
+   "intel sgx",
+   59
+  ],
+  "Intel TDX": [
+   "intel tdx",
+   24
+  ],
+  "IrDA": [
+   "irda",
+   28
   ],
   "JFFS2": [
    "jffs2",
@@ -149,6 +257,10 @@
   "KSMBD": [
    "ksmbd",
    18
+  ],
+  "KUnit": [
+   "kunit",
+   1
   ],
   "KVM": [
    "kernel-based virtual machine",
@@ -186,8 +298,16 @@
    "mptcp",
    87
   ],
+  "Memory Tagging Extension": [
+   "memory tagging extension",
+   27
+  ],
   "Memory Technology Device": [
    "memory technology device",
+   1
+  ],
+  "MemoryStick": [
+   "memstick",
    1
   ],
   "NFC": [
@@ -218,6 +338,14 @@
    "numa balancing",
    3
   ],
+  "NVDIMM": [
+   "nvdimm",
+   6
+  ],
+  "NVMe": [
+   "nvme",
+   1709
+  ],
   "NetLabel": [
    "netlabel",
    3
@@ -246,9 +374,29 @@
    "overlayfs",
    91
   ],
+  "PCI": [
+   "peripheral component interconnect",
+   2
+  ],
+  "PCMCIA": [
+   "pcmcia",
+   78
+  ],
   "PID namespaces": [
    "pid namespaces",
    16
+  ],
+  "PINCTRL": [
+   "pinctrl",
+   1
+  ],
+  "POSIX message queues": [
+   "posix message queues",
+   2
+  ],
+  "PREEMPT": [
+   "config_preempt",
+   1
   ],
   "PREEMPT RT": [
    "preempt_rt",
@@ -266,13 +414,29 @@
    "ram disk",
    166
   ],
+  "REMOTEPROC": [
+   "remoteproc",
+   3
+  ],
+  "RPMSG": [
+   "rpmsg",
+   1
+  ],
   "ReiserFS": [
    "reiserfs",
    59
   ],
+  "Rust support": [
+   "rust for linux",
+   163
+  ],
   "RxRPC": [
    "rxrpc",
    15
+  ],
+  "SCSI": [
+   "scsi",
+   329
   ],
   "SCTP": [
    "sctp",
@@ -282,6 +446,10 @@
    "selinux",
    401
   ],
+  "SPI": [
+   "spi bus",
+   24
+  ],
   "SafeSetID": [
    "safesetid",
    2
@@ -290,6 +458,14 @@
    "socketcan",
    3
   ],
+  "Soft lockup detector": [
+   "soft lockup",
+   1
+  ],
+  "SoundWire": [
+   "soundwire",
+   4
+  ],
   "SquashFS": [
    "squashfs",
    50
@@ -297,6 +473,10 @@
   "SunRPC": [
    "sunrpc",
    7
+  ],
+  "System V IPC": [
+   "system v ipc",
+   2
   ],
   "TCP BBR": [
    "bbr congestion control",
@@ -330,6 +510,10 @@
    "universal disk format",
    1
   ],
+  "UIO": [
+   "userspace i/o",
+   3
+  ],
   "USB": [
    "universal serial bus",
    7
@@ -337,6 +521,14 @@
   "User-mode Linux": [
    "user-mode linux",
    36
+  ],
+  "VFIO": [
+   "vfio",
+   64
+  ],
+  "VXLAN": [
+   "vxlan",
+   58
   ],
   "Video4Linux": [
    "v4l2",
@@ -357,6 +549,10 @@
   "XFRM": [
    "xfrm",
    5
+  ],
+  "Zorro": [
+   "zorro bus",
+   1
   ],
   "audit": [
    "linux audit",
@@ -414,6 +610,10 @@
    "cpufreq",
    14
   ],
+  "cpuidle": [
+   "cpuidle",
+   5
+  ],
   "cpuset": [
    "cpuset",
    6
@@ -441,6 +641,10 @@
   "dm-crypt": [
    "dm-crypt",
    34
+  ],
+  "dm-verity": [
+   "dm-verity",
+   28
   ],
   "eCryptfs": [
    "ecryptfs",
@@ -510,6 +714,10 @@
    "hugetlbfs",
    3
   ],
+  "hwmon": [
+   "hwmon",
+   7
+  ],
   "initial ramdisk": [
    "initramfs",
    157
@@ -570,6 +778,10 @@
    "mac80211",
    2
   ],
+  "md": [
+   "md raid",
+   11
+  ],
   "memory compaction": [
    "memory compaction",
    14
@@ -589,6 +801,10 @@
   "nftables": [
    "nftables",
    190
+  ],
+  "nubus": [
+   "nubus",
+   22
   ],
   "perf events": [
    "perf_event",

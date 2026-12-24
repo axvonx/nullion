@@ -1,7 +1,43 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "APT-RPM": [
+   "apt-rpm",
+   19
+  ],
+  "Ansible Galaxy": [
+   "ansible galaxy",
+   10
+  ],
+  "Aqua": [
+   "aquaproj",
+   4
+  ],
+  "Automatix": [
+   "automatix",
+   2
+  ],
+  "Autopackage": [
+   "autopackage",
+   1
+  ],
+  "Bun": [
+   "bun.js",
+   21
+  ],
+  "CPM": [
+   "cpm.cmake",
+   1
+  ],
+  "Cask": [
+   "homebrew cask",
+   23
+  ],
+  "Chromebrew": [
+   "chromebrew",
+   2
+  ],
   "CocoaPods": [
    "cocoapods",
    48
@@ -10,9 +46,33 @@
    "php composer",
    16
   ],
+  "Conary": [
+   "conary",
+   1
+  ],
   "Conda": [
    "conda",
    445
+  ],
+  "Cydia": [
+   "cydia",
+   49
+  ],
+  "EasyBuild": [
+   "easybuild",
+   6
+  ],
+  "EasyInstall": [
+   "easyinstall",
+   2
+  ],
+  "Entware": [
+   "entware",
+   2
+  ],
+  "F-Droid": [
+   "f-droid",
+   1245
   ],
   "Flatpak": [
    "flatpak",
@@ -26,9 +86,25 @@
    "pkgng",
    1
   ],
+  "Go modules": [
+   "go modules",
+   82
+  ],
   "Guix": [
    "guix",
    401
+  ],
+  "HaikuDepot": [
+   "haikudepot",
+   2
+  ],
+  "Haxelib": [
+   "haxelib",
+   1
+  ],
+  "Helm": [
+   "helm chart",
+   197
   ],
   "Homebrew": [
    "linuxbrew",
@@ -38,9 +114,33 @@
    "julia pkg",
    1
   ],
+  "LuaRocks": [
+   "luarocks",
+   53
+  ],
+  "MSYS2": [
+   "msys2",
+   91
+  ],
   "MacPorts": [
    "macports",
    185
+  ],
+  "Meta Package Manager": [
+   "meta package manager",
+   4
+  ],
+  "Mix": [
+   "mix deps",
+   7
+  ],
+  "MoonBit": [
+   "moonbit",
+   43
+  ],
+  "Ninite": [
+   "ninite",
+   10
   ],
   "NuGet": [
    "nuget",
@@ -54,9 +154,21 @@
    "packagekit",
    5
   ],
+  "Paludis": [
+   "paludis",
+   3
+  ],
+  "Pamac": [
+   "pamac",
+   4
+  ],
   "Pipenv": [
    "pipenv",
    117
+  ],
+  "PlatformIO": [
+   "platformio",
+   79
   ],
   "Poetry": [
    "python poetry",
@@ -74,17 +186,53 @@
    "quicklisp",
    38
   ],
+  "Racket Packages": [
+   "raco pkg",
+   2
+  ],
+  "Rpmdrake": [
+   "rpmdrake",
+   1
+  ],
   "RubyGems": [
    "rubygems",
    385
+  ],
+  "SMP/E": [
+   "smp/e",
+   1
+  ],
+  "Smart": [
+   "smart package manager",
+   1
   ],
   "Snap": [
    "snapd",
    40
   ],
+  "Stable": [
+   "pony-stable",
+   1
+  ],
   "SwiftPM": [
    "swiftpm",
    38
+  ],
+  "Tigerbrew": [
+   "tigerbrew",
+   1
+  ],
+  "Unity Package Manager": [
+   "unity package manager",
+   1
+  ],
+  "WAPT": [
+   "wapt",
+   2
+  ],
+  "Web Platform Installer": [
+   "webpi",
+   1
   ],
   "Windows Installer": [
    "windows installer",
@@ -93,6 +241,14 @@
   "XBPS": [
    "xbps",
    12
+  ],
+  "ZYpp": [
+   "zypp",
+   1
+  ],
+  "Zero Install": [
+   "0install",
+   5
   ],
   "Zypper": [
    "zypper",
@@ -106,6 +262,14 @@
    "advanced package tool",
    1
   ],
+  "apt-build": [
+   "apt-build",
+   3
+  ],
+  "dep": [
+   "golang/dep",
+   1
+  ],
   "dnf": [
    "dnf5",
    8
@@ -113,6 +277,14 @@
   "dpkg": [
    "dpkg",
    153
+  ],
+  "dselect": [
+   "dselect",
+   6
+  ],
+  "jspm": [
+   "jspm",
+   4
   ],
   "nix": [
    "nix package manager",
@@ -126,9 +298,25 @@
    "opam",
    42
   ],
+  "opkg": [
+   "opkg",
+   14
+  ],
+  "pacaur": [
+   "pacaur",
+   1
+  ],
+  "pikaur": [
+   "pikaur",
+   3
+  ],
   "pip": [
    "pip3",
    26
+  ],
+  "pipx": [
+   "pipx",
+   171
   ],
   "pkg_add": [
    "pkg_add",
@@ -138,25 +326,65 @@
    "pkgin",
    10
   ],
+  "pkgman": [
+   "pkgman",
+   1
+  ],
   "pkgsrc": [
    "pkgsrc",
    67
+  ],
+  "pkgx": [
+   "pkgx",
+   4
   ],
   "pnpm": [
    "pnpm",
    555
   ],
+  "portupgrade": [
+   "portupgrade",
+   1
+  ],
+  "rebar3": [
+   "rebar3",
+   10
+  ],
+  "rosdep": [
+   "rosdep",
+   2
+  ],
   "rpm": [
    "red hat package manager",
    3
+  ],
+  "sbopkg": [
+   "sbopkg",
+   1
   ],
   "slackpkg": [
    "slackpkg",
    1
   ],
+  "slapt-get": [
+   "slapt-get",
+   1
+  ],
   "swupd": [
    "swupd",
    1
+  ],
+  "tdnf": [
+   "tdnf",
+   1
+  ],
+  "tlmgr": [
+   "tlmgr",
+   4
+  ],
+  "up2date": [
+   "up2date",
+   12
   ],
   "urpmi": [
    "urpmi",
@@ -169,6 +397,10 @@
   "winget": [
    "winget",
    221
+  ],
+  "yaourt": [
+   "yaourt",
+   5
   ],
   "yum": [
    "yellowdog updater modified",

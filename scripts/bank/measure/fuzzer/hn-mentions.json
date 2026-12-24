@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AFL": [
@@ -18,12 +18,20 @@
    "defensics",
    2
   ],
+  "Fuddly": [
+   "fuddly",
+   1
+  ],
   "Fuzzilli": [
    "fuzzilli",
    10
   ],
   "Fuzzware": [
    "fuzzware",
+   1
+  ],
+  "Kelinci": [
+   "kelinci",
    1
   ],
   "LangFuzz": [
@@ -34,9 +42,17 @@
    "libafl",
    4
   ],
+  "RVISmith": [
+   "rvismith",
+   1
+  ],
   "Ruzzy": [
    "ruzzy",
    2
+  ],
+  "SQLancer": [
+   "sqlancer",
+   3
   ],
   "SQLsmith": [
    "sqlsmith",
@@ -48,6 +64,10 @@
   ],
   "YARPGen": [
    "yarpgen",
+   1
+  ],
+  "autofz": [
+   "autofz",
    1
   ],
   "cargo-fuzz": [
@@ -73,6 +93,14 @@
   "libFuzzer": [
    "libfuzzer",
    13
+  ],
+  "python-afl": [
+   "python-afl",
+   1
+  ],
+  "sandsifter": [
+   "sandsifter",
+   5
   ],
   "syzkaller": [
    "syzkaller",

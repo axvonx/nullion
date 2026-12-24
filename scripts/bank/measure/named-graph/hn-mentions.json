@@ -1,10 +1,14 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AVL tree": [
    "avl tree",
    20
+  ],
+  "Abstract semantic graph": [
+   "abstract semantic graph",
+   1
   ],
   "B+ tree": [
    "b+ tree",
@@ -14,9 +18,41 @@
    "b-tree",
    264
   ],
+  "BK-tree": [
+   "bk-tree",
+   1
+  ],
+  "Bayesian network": [
+   "bayesian network",
+   11
+  ],
   "Bethe lattice": [
    "bethe lattice",
    1
+  ],
+  "Binary heap": [
+   "binary heap",
+   13
+  ],
+  "Bridgeless Graph": [
+   "bridgeless graphs",
+   1
+  ],
+  "C. elegans connectome": [
+   "elegans connectome",
+   3
+  ],
+  "Calkin–Wilf tree": [
+   "calkin-wilf tree",
+   1
+  ],
+  "Cartesian tree": [
+   "cartesian trees",
+   1
+  ],
+  "Causal map": [
+   "causal map",
+   3
   ],
   "Cayley graph": [
    "cayley graph",
@@ -26,13 +62,77 @@
    "clos networks",
    4
   ],
+  "Conceptual graph": [
+   "conceptual graph",
+   3
+  ],
+  "Cover tree": [
+   "cover tree",
+   1
+  ],
+  "Data-flow graph": [
+   "dataflow graph",
+   12
+  ],
+  "Decision tree": [
+   "decision tree",
+   328
+  ],
+  "Delaunay triangulation": [
+   "delaunay triangulation",
+   19
+  ],
+  "Dendrogram": [
+   "dendrogram",
+   4
+  ],
+  "Deterministic acyclic finite state automaton": [
+   "dafsa",
+   3
+  ],
+  "Disconnected Graph": [
+   "disconnected graph",
+   2
+  ],
   "Erdős–Rényi graph": [
    "random graph",
    20
   ],
+  "Fenwick tree": [
+   "fenwick tree",
+   6
+  ],
+  "GADDAG": [
+   "gaddag",
+   2
+  ],
+  "Generalized suffix tree": [
+   "generalized suffix tree",
+   2
+  ],
+  "Geometric Graphs": [
+   "geometric graphs",
+   1
+  ],
+  "Graph-structured stack": [
+   "graph-structured stack",
+   1
+  ],
+  "Graphical model": [
+   "graphical model",
+   10
+  ],
   "Hamiltonian graph": [
    "hamiltonian graph",
    1
+  ],
+  "Hamiltonian graphs": [
+   "hamiltonian graph",
+   1
+  ],
+  "Hash trie": [
+   "hash trie",
+   2
   ],
   "Hasse diagram": [
    "hasse diagrams",
@@ -42,17 +142,89 @@
    "heawood",
    1
   ],
+  "Hierarchical navigable small world": [
+   "hnsw",
+   195
+  ],
+  "Imperfect Graphs": [
+   "imperfect graph",
+   1
+  ],
+  "Interference graph": [
+   "interference graph",
+   4
+  ],
+  "Intrinsically Linked Graphs": [
+   "intrinsically linked",
+   88
+  ],
+  "Knight's graphs": [
+   "knights graph",
+   1
+  ],
   "Königsberg bridge graph": [
    "seven bridges of königsberg",
+   2
+  ],
+  "Leaf-spine": [
+   "spine-leaf",
+   4
+  ],
+  "Left-child right-sibling binary tree": [
+   "left-child right-sibling",
+   1
+  ],
+  "Lollipop graphs": [
+   "lollipop graph",
+   1
+  ],
+  "Markov random field": [
+   "markov random field",
    2
   ],
   "Merkle tree": [
    "merkle tree",
    160
   ],
+  "Min-max heap": [
+   "min-max heap",
+   6
+  ],
+  "Octree": [
+   "octree",
+   40
+  ],
+  "Palindrome tree": [
+   "eertree",
+   1
+  ],
+  "Parse tree": [
+   "parse tree",
+   71
+  ],
+  "Phylogenetic tree": [
+   "phylogenetic tree",
+   16
+  ],
+  "Precedence graph": [
+   "precedence graph",
+   1
+  ],
   "Ptolemaic graph": [
    "ptolemaic",
    63
+  ],
+  "Quadtree": [
+   "quadtree",
+   45
+  ],
+  "R*-tree": [
+   "r*-trees",
+   14
+  ],
+  "R-tree": [
+   "r-tree",
+   23
   ],
   "Rado graph": [
    "rado graph",
@@ -62,17 +234,129 @@
    "ramanujan graph",
    1
   ],
+  "Rose tree": [
+   "rose tree",
+   1
+  ],
+  "Scene graph": [
+   "scene graph",
+   62
+  ],
+  "Sea of nodes": [
+   "sea of nodes",
+   34
+  ],
+  "Segment tree": [
+   "segment tree",
+   2
+  ],
+  "Self-Complementary Graphs": [
+   "self-complementary graphs",
+   1
+  ],
+  "Self-balancing binary search tree": [
+   "balanced binary search tree",
+   2
+  ],
+  "Semantic network": [
+   "semantic network",
+   13
+  ],
+  "Spatial network": [
+   "spatial network",
+   1
+  ],
+  "Splay tree": [
+   "splay tree",
+   8
+  ],
+  "Square lattice": [
+   "grid graph",
+   2
+  ],
   "Steiner tree": [
    "steiner tree",
+   2
+  ],
+  "Stern–Brocot tree": [
+   "stern–brocot tree",
    2
   ],
   "Sudoku graph": [
    "sudoku graph",
    1
   ],
+  "Suffix tree": [
+   "suffix tree",
+   12
+  ],
+  "Temporal network": [
+   "temporal graph",
+   9
+  ],
+  "Term graph": [
+   "term graph",
+   9
+  ],
+  "Ternary tree": [
+   "ternary tree",
+   2
+  ],
+  "Threaded binary tree": [
+   "threaded binary tree",
+   1
+  ],
+  "Treap": [
+   "treaps",
+   8
+  ],
+  "Triangle mesh": [
+   "triangle mesh",
+   21
+  ],
+  "Triangular Lattice": [
+   "triangular tiling",
+   1
+  ],
+  "Triangulated irregular network": [
+   "triangulated irregular network",
+   1
+  ],
+  "UB-tree": [
+   "ub-tree",
+   1
+  ],
+  "Unit distance graph": [
+   "unit distance graph",
+   2
+  ],
+  "Unit-Distance Graphs": [
+   "unit-distance graph",
+   2
+  ],
+  "Van Emde Boas tree": [
+   "van emde boas tree",
+   1
+  ],
+  "Visibility graph": [
+   "visibility graph",
+   3
+  ],
   "Watts–Strogatz graph": [
    "small-world network",
    3
+  ],
+  "Wavelet tree": [
+   "wavelet trees",
+   7
+  ],
+  "Weight-balanced tree": [
+   "weight-balanced tree",
+   1
+  ],
+  "Y-fast trie": [
+   "y-fast trie",
+   1
   ],
   "abstract syntax tree": [
    "syntax tree",
@@ -118,6 +402,10 @@
    "call graph",
    136
   ],
+  "causal graph": [
+   "causal graph",
+   20
+  ],
   "chordal graph": [
    "chordal graphs",
    2
@@ -146,6 +434,10 @@
    "graph complement",
    1
   ],
+  "complete binary tree": [
+   "complete binary tree",
+   3
+  ],
   "complete graph": [
    "complete graph",
    12
@@ -154,9 +446,17 @@
    "connected graph",
    31
   ],
+  "contact graph": [
+   "contact graph",
+   5
+  ],
   "control-flow graph": [
    "control-flow graph",
    38
+  ],
+  "crossbar network": [
+   "crossbar switch",
+   2
   ],
   "cubic graph": [
    "cubic graphs",
@@ -189,6 +489,10 @@
   "dominator tree": [
    "dominator tree",
    4
+  ],
+  "dragonfly topology": [
+   "dragonfly topology",
+   1
   ],
   "dual graph": [
    "dual graph",
@@ -245,6 +549,10 @@
   "interval tree": [
    "interval trees",
    8
+  ],
+  "k-d tree": [
+   "kd-tree",
+   10
   ],
   "knight's graph": [
    "knights graph",

@@ -9,6 +9,16 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "Listed in IANA dns-parameters; only the RR TYPE table holds such mnemonics."
+  },
+  {
+   "first_why": "Not a known RR type; may come from another table on the page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-24 17:48 UTC",
+   "why": "Listed in IANA dns-parameters; only the RR TYPE table holds such mnemonics."
   }
  ],
  "AIINDEX": [
@@ -21,6 +31,16 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "Listed in IANA dns-parameters; only the RR TYPE table holds such mnemonics."
+  },
+  {
+   "first_why": "Not a known RR type; may come from another table on the page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-24 17:48 UTC",
+   "why": "Listed in IANA dns-parameters; only the RR TYPE table holds such mnemonics."
   }
  ],
  "CLA": [
@@ -30,6 +50,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "CLA is a registered RR type (263, DTN node names)."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-24 17:48 UTC",
+   "why": "Listed in IANA DNS parameters registry as RR type CLA."
   }
  ],
  "CLA/cla-completed-template": [
@@ -72,6 +99,13 @@
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
    "why": "IPN is a registered RR type (264, DTN node names)."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-24 17:48 UTC",
+   "why": "Listed in IANA DNS parameters registry as RR type IPN."
   }
  ],
  "ISO": [
@@ -102,6 +136,16 @@
    "run": "precision check 0/5; flagged (stayed in the Inbox): AIDISCA (IANA lists AIDISCA, but it's not a registered RR type; it's likely a registry entry in a different table (e.g. DNS-SD/service or EDNS-related). Unsure it is an RR type, so reject.); AIINDEX (Appears on the IANA DNS parameters page, but I can't confirm it has a registered TYPE number; likely a newer registry entry other than an RR type. Reject when unsure.); IPN (IPN appears in the IANA page, but not as a registered RR type I know; likely part of another table (e.g. URI/NAPTR or DTN-related). Reject when unsure.); NXNAME (NXNAME is a pseudo-type (RFC 9824 compact denial of existence) used in NSEC type bitmaps, with no zone data; it is out of scope as a query/meta type. The listed form 'NXNAME/nxname-completed-template' is also a registry line, not a clean name.); CLA (CLA on the IANA DNS parameters page is not a known RR type with a TYPE number (probably a Class/other registry item or an abbreviation). Reject when unsure.)",
    "verdict": "accept",
    "when": "2026-12-23 04:33 UTC",
+   "why": "Registered TYPE 128 meta-type; not a query-only pseudo-type, so scope admits it."
+  },
+  {
+   "first_why": "NXNAME is registered (128) but is a pseudo-type with no zone data.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-24 17:48 UTC",
    "why": "Registered TYPE 128 meta-type; not a query-only pseudo-type, so scope admits it."
   }
  ],

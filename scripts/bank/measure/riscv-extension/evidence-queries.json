@@ -580,5 +580,505 @@
    "rv32i base integer",
    null
   ]
+ ],
+ "Zclsd": [
+  [
+   "zclsd",
+   null
+  ]
+ ],
+ "Zvfbfa": [
+  [
+   "zvfbfa",
+   null
+  ]
+ ],
+ "Sstvala": [
+  [
+   "sstvala",
+   null
+  ]
+ ],
+ "J": [
+  [
+   "risc-v j extension",
+   null
+  ],
+  [
+   "j extension",
+   null
+  ]
+ ],
+ "Zic64b": [
+  [
+   "zic64b",
+   null
+  ]
+ ],
+ "Ssnpm": [
+  [
+   "ssnpm",
+   null
+  ]
+ ],
+ "T": [
+  [
+   "risc-v t extension",
+   null
+  ],
+  [
+   "t extension",
+   null
+  ]
+ ],
+ "Shgatpa": [
+  [
+   "shgatpa",
+   null
+  ]
+ ],
+ "Zam": [
+  [
+   "zam",
+   "risc-v"
+  ],
+  [
+   "zam",
+   "atomic"
+  ]
+ ],
+ "Sm1p12": [
+  [
+   "sm1p12",
+   null
+  ]
+ ],
+ "Zvl65536b": [
+  [
+   "zvl65536b",
+   null
+  ]
+ ],
+ "Za64rs": [
+  [
+   "za64rs",
+   null
+  ]
+ ],
+ "Sspm": [
+  [
+   "sspm",
+   null
+  ]
+ ],
+ "Smnpm": [
+  [
+   "smnpm",
+   null
+  ]
+ ],
+ "Sv39": [
+  [
+   "sv39",
+   null
+  ]
+ ],
+ "N": [
+  [
+   "risc-v n extension",
+   null
+  ],
+  [
+   "n extension",
+   null
+  ]
+ ],
+ "Ssstrict": [
+  [
+   "ssstrict",
+   null
+  ]
+ ],
+ "Embedded Base Integer (RV32E)": [
+  [
+   "rv32e",
+   null
+  ],
+  [
+   "rv64e",
+   null
+  ],
+  [
+   "risc-v e extension",
+   null
+  ]
+ ],
+ "Svade": [
+  [
+   "svade",
+   null
+  ]
+ ],
+ "Ziccamoa": [
+  [
+   "ziccamoa",
+   null
+  ]
+ ],
+ "Zvl8192b": [
+  [
+   "zvl8192b",
+   null
+  ]
+ ],
+ "Smrnmi": [
+  [
+   "smrnmi",
+   null
+  ]
+ ],
+ "Smaia": [
+  [
+   "smaia",
+   null
+  ]
+ ],
+ "Ss1p12": [
+  [
+   "ss1p12",
+   null
+  ]
+ ],
+ "L": [
+  [
+   "risc-v l extension",
+   null
+  ],
+  [
+   "l extension",
+   null
+  ]
+ ],
+ "Sstvecd": [
+  [
+   "sstvecd",
+   null
+  ]
+ ],
+ "Zvl2048b": [
+  [
+   "zvl2048b",
+   null
+  ]
+ ],
+ "Svbare": [
+  [
+   "svbare",
+   null
+  ]
+ ],
+ "Sscounterenw": [
+  [
+   "sscounterenw",
+   null
+  ]
+ ],
+ "Zve64d": [
+  [
+   "zve64d",
+   null
+  ]
+ ],
+ "Zilsd": [
+  [
+   "zilsd",
+   null
+  ]
+ ],
+ "Ss1p13": [
+  [
+   "ss1p13",
+   null
+  ]
+ ],
+ "Ssccfg": [
+  [
+   "ssccfg",
+   null
+  ]
+ ],
+ "Zama16b": [
+  [
+   "zama16b",
+   null
+  ]
+ ],
+ "Ssdbltrp": [
+  [
+   "ssdbltrp",
+   null
+  ]
+ ],
+ "Svvptc": [
+  [
+   "svvptc",
+   null
+  ]
+ ],
+ "Ssu64xl": [
+  [
+   "ssu64xl",
+   null
+  ]
+ ],
+ "Zvfbfmin": [
+  [
+   "zvfbfmin",
+   null
+  ]
+ ],
+ "Zibi": [
+  [
+   "zibi",
+   null
+  ]
+ ],
+ "Ssccptr": [
+  [
+   "ssccptr",
+   null
+  ]
+ ],
+ "Zvl4096b": [
+  [
+   "zvl4096b",
+   null
+  ]
+ ],
+ "Sdext": [
+  [
+   "sdext",
+   null
+  ]
+ ],
+ "Zvl16384b": [
+  [
+   "zvl16384b",
+   null
+  ]
+ ],
+ "Ssctr": [
+  [
+   "ssctr",
+   null
+  ]
+ ],
+ "Zvl32768b": [
+  [
+   "zvl32768b",
+   null
+  ]
+ ],
+ "Zvfbfwma": [
+  [
+   "zvfbfwma",
+   null
+  ]
+ ],
+ "Za128rs": [
+  [
+   "za128rs",
+   null
+  ]
+ ],
+ "Smdbltrp": [
+  [
+   "smdbltrp",
+   null
+  ]
+ ],
+ "Supm": [
+  [
+   "supm",
+   null
+  ]
+ ],
+ "Ssqosid": [
+  [
+   "ssqosid",
+   null
+  ]
+ ],
+ "Ziccrse": [
+  [
+   "ziccrse",
+   null
+  ]
+ ],
+ "Zalasr": [
+  [
+   "zalasr",
+   null
+  ]
+ ],
+ "Smmpm": [
+  [
+   "smmpm",
+   null
+  ]
+ ],
+ "Shvstvecd": [
+  [
+   "shvstvecd",
+   null
+  ]
+ ],
+ "Ziccif": [
+  [
+   "ziccif",
+   null
+  ]
+ ],
+ "Sm1p11": [
+  [
+   "sm1p11",
+   null
+  ]
+ ],
+ "Smcntrpmf": [
+  [
+   "smcntrpmf",
+   null
+  ]
+ ],
+ "Zvqdotq": [
+  [
+   "zvqdotq",
+   null
+  ]
+ ],
+ "Shtvala": [
+  [
+   "shtvala",
+   null
+  ]
+ ],
+ "Svadu": [
+  [
+   "svadu",
+   null
+  ]
+ ],
+ "Smctr": [
+  [
+   "smctr",
+   null
+  ]
+ ],
+ "Svukte": [
+  [
+   "svukte",
+   null
+  ]
+ ],
+ "Zfbfmin": [
+  [
+   "zfbfmin",
+   null
+  ]
+ ],
+ "Zicclsm": [
+  [
+   "zicclsm",
+   null
+  ]
+ ],
+ "Smcsrind": [
+  [
+   "smcsrind",
+   null
+  ]
+ ],
+ "Sm1p13": [
+  [
+   "sm1p13",
+   null
+  ]
+ ],
+ "Shcounterenw": [
+  [
+   "shcounterenw",
+   null
+  ]
+ ],
+ "Zcmop": [
+  [
+   "zcmop",
+   null
+  ]
+ ],
+ "Shvstvala": [
+  [
+   "shvstvala",
+   null
+  ]
+ ],
+ "Sscsrind": [
+  [
+   "sscsrind",
+   null
+  ]
+ ],
+ "Ziccamoc": [
+  [
+   "ziccamoc",
+   null
+  ]
+ ],
+ "Smcdeleg": [
+  [
+   "smcdeleg",
+   null
+  ]
+ ],
+ "Svrsw60t59b": [
+  [
+   "svrsw60t59b",
+   null
+  ]
+ ],
+ "Sv32": [
+  [
+   "sv32",
+   null
+  ]
+ ],
+ "Sha": [
+  [
+   "sha",
+   "hypervisor"
+  ],
+  [
+   "sha",
+   "risc-v"
+  ]
+ ],
+ "Zvfofp8min": [
+  [
+   "zvfofp8min",
+   null
+  ]
+ ],
+ "Zalrsc": [
+  [
+   "zalrsc",
+   null
+  ]
+ ],
+ "Ss1p11": [
+  [
+   "ss1p11",
+   null
+  ]
  ]
 }

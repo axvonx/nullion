@@ -12,23 +12,26 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 ## Null pointer exception
 - Karatsuba | Karatsuba algorithm | Karatsuba multiplication | Karatsuba method | Polynomial Karatsuba | Karatsuba-Ofman algorithm | Karatsuba–Ofman multiplication over GF(2) (auto)
 - Shift-and-add multiplication | shift-add multiplication (auto)
-- Booth's algorithm | Booth's multiplication algorithm | Booth algorithm | Booth multiplication | Booth's multiplication | Booth recoding (auto)
+- Booth's algorithm | Booth's multiplication algorithm | Booth algorithm | Booth multiplication | Booth's multiplication | Booth recoding | Radix-8 Booth multiplication | Radix-8 Booth (auto)
 - Russian peasant multiplication | Russian peasant | peasant multiplication | Russian multiplication | doubling and halving (auto)
 
 ## Memory leak
 - Trachtenberg system | Trachtenberg | Trachtenberg speed system (auto)
 - Shift-and-add algorithm | Shift-and-add algorithms (auto)
-- Schönhage–Strassen | Schönhage (auto)
+- Schönhage–Strassen | Schönhage | Schönhage's triadic algorithm (auto)
 - grid method | Box method | matrix method | Box multiplication | Grid multiplication (auto)
 - Kochanski multiplication | Kochanski (auto)
 - Japanese stick multiplication (auto)
 - Logarithm multiplication (auto)
 - Nikhilam method | Nikhilam Navatashcaramam Dashatah (auto)
 - Vedic multiplier (auto)
+- Line multiplication (auto)
+- Nikhilam sutra (auto)
+- Operand scanning (auto)
 
 ## Race condition
 - FOIL method | First Outer Inner Last (auto)
-- Montgomery multiplication | Montgomery modular multiplication (auto)
+- Montgomery multiplication | Montgomery modular multiplication | Signed Montgomery multiplication (auto)
 - Schönhage–Strassen algorithm | Schönhage-Strassen algorithm | Schönhage-Strassen multiplication | Schoenhage-Strassen algorithm (auto)
 - Napier's bones | Napier's rods | Napier bones | Napier rods | Rabdologia | Napiers stick | Rhabdology (auto)
 - Preparata–Sarwate algorithm (auto)
@@ -42,6 +45,9 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Finger multiplication (auto)
 - Separated Operand Scanning | SOS (auto)
 - Three-prime NTT multiplication | Three-prime number-theoretic transform multiplication | 3-prime NTT multiplication (auto)
+- Log-antilog table multiplication (auto)
+- Brickell's method (auto)
+- Three-prime FFT multiplication | Three-primes FFT multiplication (auto)
 
 ## Heisenbug
 - Comba multiplication | Comba method | product scanning (auto)
@@ -109,6 +115,15 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Finely Integrated Operand Scanning | FIOS (auto)
 - Finely Integrated Product Scanning | FIPS (auto)
 - Overturned-stairs tree (auto)
+- López-Dahab multiplication (auto)
+- Cantor-Kaltofen multiplication | Cantor multiplication (auto)
+- Fermat number transform multiplication (auto)
+- Hybrid scanning multiplication (auto)
+- Odd-even Karatsuba (auto)
+- Reduced-area multiplier (auto)
+- Shoup's multiplication (auto)
+- operand caching (auto)
+- Truncated multiplication (auto)
 
 ## Bit Flip
 - Genaille–Lucas rulers
@@ -117,8 +132,6 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 ## Inbox
 - Harvey–Hoeven algorithm (suggested: heisenbug)
 - Bernstein's algorithm (suggested: race)
-- Line multiplication (suggested: leak)
-- Log-antilog table multiplication (suggested: race)
-- López-Dahab multiplication (suggested: heisenbug)
-- Nikhilam sutra (suggested: leak)
-- Schönhage's triadic algorithm (suggested: heisenbug)
+- consecutive operand caching (suggested: heisenbug)
+- hybrid multiplication (suggested: heisenbug)
+- Logarithm table multiplication | log table multiplication (suggested: leak)

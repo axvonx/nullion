@@ -8,6 +8,27 @@
    "why": "ARINC 661 is an XML-based cockpit display UI definition standard, listed as UI markup."
   }
  ],
+ "Blueprint": [
+  {
+   "first_why": "GTK Blueprint is a UI markup language, but it compiles to GtkBuilder XML; ambiguous name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "GTK Blueprint, a named UI markup language"
+  }
+ ],
+ "COLLADA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "XML-based 3D asset interchange vocabulary; in scope per owner ruling"
+  }
+ ],
  "CSS": [
   {
    "first_why": "Stylesheet language, not markup strictly; scope silent on CSS.",
@@ -18,6 +39,15 @@
    "verdict": "reject",
    "when": "2026-12-23 03:46 UTC",
    "why": "Stylesheet language, not markup"
+  }
+ ],
+ "Cooklang": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "Markup language for recipes with published spec"
   }
  ],
  "Curl": [
@@ -72,6 +102,16 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "Erlang doc-comment markup with documented tags; in-source documentation markup"
+  },
+  {
+   "first_why": "Erlang doc comment syntax using XML/wiki-like markup; in-source doc markup but not clearly a named language",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "Erlang EDoc markup; in-source documentation markup with documented tags"
   }
  ],
  "EMMA": [
@@ -104,12 +144,31 @@
    "why": "Epytext is a named lightweight markup language for Python docstrings"
   }
  ],
+ "Foswiki TML": [
+  {
+   "first_why": "Foswiki wiki markup, real but likely a variant of wiki markup family",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "Foswiki Topic Markup Language, a named wiki markup"
+  }
+ ],
  "GtkBuilder (Glade XML)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
    "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (27 more, 6 more flagged); flagged (stayed in the Inbox): Unity rich text (This is a set of tags in Unity's UI, not a named language. It reads as a generic description of a feature, and the entry is not an established markup language name.); OpenLaszlo (OpenLaszlo is a platform and framework, and its language is LZX, so this is a tool rather than a markup language. It is listed in Wikipedia's Category:Markup languages, but the entry is a framework name. Ruling it out is borderline.); WebVTT (WebVTT is a subtitle/caption text track format with cue timing and tags, closer to a data format than a markup language, and it is listed under subtitle file formats. Its inline cue tags are minor, so it falls outside the markup scope.); MiniMessage (Adventure's MiniMessage is a text-formatting tag syntax for Minecraft chat components within a library, with no independent specification. It is more of a library feature than a named markup language, and no real source lists it.); EDoc (EDoc is an Erlang documentation generator tool using tags in comments; a tool, not a named markup language. No source evidence.); KDoc (KDoc is Kotlin's documentation comment format and tool, closer to in-source doc comments (like Javadoc); not clearly a named markup language, and no source evidence. Unsure, so false.); Rich console markup (A BBCode-like syntax inside one Python library (Rich), not an independently named language. It is a library-specific binding, and it is also a descriptive phrase.); Spectre.Console markup (Library-specific console styling syntax inside one .NET library, not an independently named language. A tool-bound syntax like Rich markup.); XML documentation comments (A feature of C# (doc comments in source using XML tags), not a named markup language. It is a syntax extension inside a programming language.); XAL (No evidence it exists as a markup language: the only Wikipedia match is a namesake (Oirat language). I'm unsure it is real, and it could be an extensible-address-language or other variant, so I'm rejecting it.)",
    "verdict": "not asked",
    "when": "2026-12-23 03:46 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:51 UTC",
    "why": ""
   }
  ],
@@ -123,6 +182,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "Apple's documentation comment markup; in-source documentation markup"
+  }
+ ],
+ "IBM GML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "IBM Generalized Markup Language, historical ancestor of SGML"
   }
  ],
  "JSDoc": [
@@ -165,6 +233,16 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "Kotlin docs call KDoc the language for documenting code"
+  },
+  {
+   "first_why": "Kotlin doc comment format using Markdown; in-source doc markup, arguably Markdown-based, not its own language",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "KDoc, Kotlin's named documentation language; in-source doc markup"
   }
  ],
  "LZX": [
@@ -219,6 +297,16 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "MiniMessage is a tag-based text formatting markup with documentation"
+  },
+  {
+   "first_why": "Tag-based text formatting for Minecraft Adventure; real, named, but niche and tool-bound",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "Adventure MiniMessage: named, documented tag-based text markup"
   }
  ],
  "MoinMoin markup": [
@@ -257,6 +345,18 @@
    "why": "Norg is Neorg's markup file format with specification"
   }
  ],
+ "Oddmuse markup": [
+  {
+   "first_why": "Wiki markup of Oddmuse engine; real but obscure and tool-bound",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "Oddmuse wiki markup, a real wiki markup"
+  }
+ ],
  "OpenLaszlo": [
   {
    "first_why": "XML-based LZX language plus a platform; borderline between markup and programming.",
@@ -266,6 +366,16 @@
    "run": "precision check 8/10, second sample 8/10; below 90%: every accepted line reviewed (27 more, 6 more flagged); flagged (stayed in the Inbox): Unity rich text (This is a set of tags in Unity's UI, not a named language. It reads as a generic description of a feature, and the entry is not an established markup language name.); OpenLaszlo (OpenLaszlo is a platform and framework, and its language is LZX, so this is a tool rather than a markup language. It is listed in Wikipedia's Category:Markup languages, but the entry is a framework name. Ruling it out is borderline.); WebVTT (WebVTT is a subtitle/caption text track format with cue timing and tags, closer to a data format than a markup language, and it is listed under subtitle file formats. Its inline cue tags are minor, so it falls outside the markup scope.); MiniMessage (Adventure's MiniMessage is a text-formatting tag syntax for Minecraft chat components within a library, with no independent specification. It is more of a library feature than a named markup language, and no real source lists it.); EDoc (EDoc is an Erlang documentation generator tool using tags in comments; a tool, not a named markup language. No source evidence.); KDoc (KDoc is Kotlin's documentation comment format and tool, closer to in-source doc comments (like Javadoc); not clearly a named markup language, and no source evidence. Unsure, so false.); Rich console markup (A BBCode-like syntax inside one Python library (Rich), not an independently named language. It is a library-specific binding, and it is also a descriptive phrase.); Spectre.Console markup (Library-specific console styling syntax inside one .NET library, not an independently named language. A tool-bound syntax like Rich markup.); XML documentation comments (A feature of C# (doc comments in source using XML tags), not a named markup language. It is a syntax extension inside a programming language.); XAL (No evidence it exists as a markup language: the only Wikipedia match is a namesake (Oirat language). I'm unsure it is real, and it could be an extensible-address-language or other variant, so I'm rejecting it.)",
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
+   "why": "Its LZX XML language; Wikipedia lists it under UI markup languages"
+  },
+  {
+   "first_why": "XML-based LZX language plus a platform; borderline between markup and programming.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
    "why": "Its LZX XML language; Wikipedia lists it under UI markup languages"
   }
  ],
@@ -312,6 +422,27 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "Pango markup is a documented XML-like text markup language"
+  }
+ ],
+ "PhpWiki markup": [
+  {
+   "first_why": "PhpWiki wiki markup; real but tied to a wiki engine",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "PhpWiki markup, a real wiki markup"
+  }
+ ],
+ "Pillar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "Pillar is a documentation markup language in Pharo"
   }
  ],
  "PmWiki markup": [
@@ -404,6 +535,26 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "IBM DCA Revisable-Form Text, a document markup used by DisplayWrite."
+  },
+  {
+   "first_why": "RFT ambiguous; likely Rich Format Text, unclear documentation.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "IBM DCA Revisable-Form Text, a document markup used by DisplayWrite."
+  }
+ ],
+ "RakuDoc": [
+  {
+   "of": "POD",
+   "outcome": "aliased to POD",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "RakuDoc is the Raku successor of Pod; renamed Pod6"
   }
  ],
  "RealText": [
@@ -425,6 +576,16 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "Rich's documented bracket console markup syntax"
+  },
+  {
+   "first_why": "BBCode-like markup in Python Rich library; documented but tied to a tool",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "Rich console markup: documented BBCode-like markup with its own name"
   }
  ],
  "SHOE": [
@@ -515,6 +676,37 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "Spectre.Console's documented bracket markup syntax"
+  },
+  {
+   "first_why": "Console markup of a .NET library; BBCode-like, tool-bound",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "Spectre.Console markup: documented BBCode-like markup language"
+  }
+ ],
+ "SubStation Alpha": [
+  {
+   "first_why": "Subtitle script format with override tags; markup-like but more a data format",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "reject",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "Subtitle file format, INI-like data; override tags are incidental"
+  }
+ ],
+ "TMX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "XML-based translation memory exchange standard; XML vocabulary"
   }
  ],
  "TSDoc": [
@@ -547,6 +739,24 @@
    "why": "TwiML is Twilio's XML vocabulary"
   }
  ],
+ "USFM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "Marker-based markup for Bible texts with published spec"
+  }
+ ],
+ "UXML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "XML-based UI markup of Unity UI Toolkit"
+  }
+ ],
  "Unity rich text": [
   {
    "first_why": "Tag-based rich text in a game engine; borderline",
@@ -557,6 +767,16 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "Unity's documented tag-based rich text markup"
+  },
+  {
+   "first_why": "Tag-based rich text in Unity; documented but engine feature, not a named language",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "Unity/TextMeshPro rich text: documented tag markup"
   }
  ],
  "Universal Document Output": [
@@ -569,6 +789,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:15 UTC",
    "why": "UDO, a lightweight source markup language converted to many output formats."
+  }
+ ],
+ "Universal Subtitle Format": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "XML-based subtitle format with its own spec"
   }
  ],
  "UseModWiki markup": [
@@ -623,6 +852,24 @@
    "why": "WXML is WeChat Mini Program's XML-based markup language"
   }
  ],
+ "WaterML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "XML vocabulary for hydrological time series, OGC standard"
+  }
+ ],
+ "Waterloo SCRIPT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "Historical markup/formatting system derived from SCRIPT with GML support"
+  }
+ ],
  "WebVTT": [
   {
    "outcome": "left: the precision guard flagged it (WebVTT is a subtitle/caption text track format with cue timing and tags, closer to a data format than a markup language, and it is listed under subtitle file formats. Its inline cue tags are minor, so it falls outside the markup scope.)",
@@ -630,6 +877,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "WebVTT is a W3C text-track markup format with specification"
+  },
+  {
+   "outcome": "left: the precision guard flagged it (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "W3C text track format with cue markup tags; published spec"
   }
  ],
  "Wikidot syntax": [
@@ -651,6 +905,25 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "OASIS eXtensible Address Language, a named XML vocabulary"
+  },
+  {
+   "first_why": "Possibly Extensible Address Language (OASIS xAL), an XML vocabulary; unverified",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "OASIS xAL, the Extensible Address Language, an XML vocabulary"
+  }
+ ],
+ "XLIFF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "XML-based localization interchange standard; XML vocabulary"
   }
  ],
  "XML documentation comments": [
@@ -663,6 +936,16 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "C# XML doc-comment vocabulary, Microsoft's named term"
+  },
+  {
+   "first_why": "C# doc comment XML vocabulary; in-source documentation markup, not clearly a named language",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.)",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "C# XML doc comments: named XML vocabulary for in-source docs"
   }
  ],
  "XPS": [
@@ -693,6 +976,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:15 UTC",
    "why": "XSL is a stylesheet/transform language family, excluded like XSLT."
+  }
+ ],
+ "XWiki syntax": [
+  {
+   "first_why": "XWiki wiki markup syntax; real but wiki-engine specific",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "XWiki syntax, a named and documented wiki markup"
   }
  ],
  "Xml:tm": [
@@ -768,6 +1063,30 @@
    "verdict": "accept",
    "when": "2026-12-23 03:46 UTC",
    "why": "mzML is an XML vocabulary for mass spectrometry data, in scope per ruling."
+  }
+ ],
+ "scdoc": [
+  {
+   "first_why": "Man page markup language with its own spec; niche but plausible member",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "scdoc, a man page markup language with its own spec"
+  }
+ ],
+ "tbl": [
+  {
+   "first_why": "Troff preprocessor for tables with own syntax; a tool and a language",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 7/10; below 90%: every accepted line reviewed (7 more, 1 more flagged); flagged (stayed in the Inbox): Oddmuse markup (Oddmuse is a wiki engine; its markup is not clearly a separately named language, and unsure it is called that. Tool name rather than markup language.); Rich console markup (BBCode-like styling syntax of a Python library (Rich); a library feature/binding, not a named standalone markup language; also a descriptive phrase.); WebVTT (Subtitle/caption file format with cue text tags; a data/timed-text format, not a named markup language in scope. Wikipedia only lists it under subtitle formats.); XAL (The only article found is about the Oirat language, a namesake. XAL as an XML vocabulary (eXtensible Address Language, OASIS xAL) exists, but nothing here confirms it, so I cannot be sure it is the subject.); Spectre.Console markup (It is a console styling syntax inside a .NET library (a binding of a library feature), not an independently specified markup language. No source evidence; I'm unsure it counts.); XML documentation comments (This is a C# feature, a generic description of XML-formatted doc comments, not a named language. The tags are individual elements, and the mechanism is an XML vocabulary within a programming language.); Unity rich text (A feature of Unity/TMP text rendering with tags, not a distinct named language; it is a tool-specific binding of generic markup and was kept from memory only. Not clearly a named markup language.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:51 UTC",
+   "why": "tbl, a roff-family table description language"
   }
  ]
 }

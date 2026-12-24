@@ -723,5 +723,691 @@
    "ctp",
    "wireless"
   ]
+ ],
+ "GEDIR": [
+  [
+   "gedir",
+   "routing"
+  ],
+  [
+   "gedir",
+   "geographic"
+  ]
+ ],
+ "AMRIS": [
+  [
+   "amris",
+   "multicast"
+  ]
+ ],
+ "ES-IS": [
+  [
+   "es-is",
+   "osi"
+  ],
+  [
+   "es-is",
+   "routing"
+  ],
+  [
+   "end system to intermediate system",
+   null
+  ]
+ ],
+ "CTP": [
+  [
+   "ctp",
+   "routing"
+  ],
+  [
+   "collection tree protocol",
+   null
+  ]
+ ],
+ "APTEEN": [
+  [
+   "apteen",
+   null
+  ],
+  [
+   "apteen",
+   "sensor"
+  ]
+ ],
+ "VINES RTP": [
+  [
+   "vines rtp",
+   null
+  ],
+  [
+   "banyan vines rtp",
+   null
+  ],
+  [
+   "vines routing table protocol",
+   null
+  ]
+ ],
+ "Firepath": [
+  [
+   "firepath",
+   null
+  ],
+  [
+   "firepath",
+   "google"
+  ]
+ ],
+ "GGP": [
+  [
+   "gateway-to-gateway protocol",
+   null
+  ],
+  [
+   "ggp",
+   "gateway"
+  ],
+  [
+   "ggp",
+   "routing"
+  ]
+ ],
+ "PAROLI": [
+  [
+   "paroli",
+   "optical"
+  ],
+  [
+   "paroli",
+   "parallel"
+  ]
+ ],
+ "PIM-SSM": [
+  [
+   "pim-ssm",
+   null
+  ],
+  [
+   "pim source-specific multicast",
+   null
+  ],
+  [
+   "pim ssm",
+   "multicast"
+  ]
+ ],
+ "GeoTORA": [
+  [
+   "geotora",
+   null
+  ]
+ ],
+ "HELLO": [
+  [
+   "hello",
+   "routing"
+  ],
+  [
+   "hello protocol",
+   "routing"
+  ]
+ ],
+ "PEGASIS": [
+  [
+   "pegasis",
+   null
+  ],
+  [
+   "power-efficient gathering in sensor information systems",
+   null
+  ]
+ ],
+ "CAMP": [
+  [
+   "camp",
+   "multicast"
+  ],
+  [
+   "core-assisted mesh protocol",
+   null
+  ]
+ ],
+ "SPIN": [
+  [
+   "spin",
+   "sensor"
+  ],
+  [
+   "sensor protocols for information via negotiation",
+   null
+  ]
+ ],
+ "APPN": [
+  [
+   "appn",
+   null
+  ],
+  [
+   "advanced peer-to-peer networking",
+   null
+  ]
+ ],
+ "Hierarchical State Routing": [
+  [
+   "hierarchical state routing",
+   null
+  ],
+  [
+   "hsr",
+   "routing"
+  ]
+ ],
+ "Spray and Focus": [
+  [
+   "spray and focus",
+   null
+  ]
+ ],
+ "SCION": [
+  [
+   "scion",
+   "routing"
+  ],
+  [
+   "scion",
+   "internet"
+  ]
+ ],
+ "MintRoute": [
+  [
+   "mintroute",
+   null
+  ],
+  [
+   "mintroute",
+   "routing"
+  ]
+ ],
+ "ADMR": [
+  [
+   "admr",
+   "multicast"
+  ]
+ ],
+ "GeoGRID": [
+  [
+   "geogrid",
+   "routing"
+  ]
+ ],
+ "VINES SRTP": [
+  [
+   "vines srtp",
+   null
+  ],
+  [
+   "banyan vines srtp",
+   null
+  ],
+  [
+   "vines",
+   "srtp"
+  ]
+ ],
+ "Epidemic routing": [
+  [
+   "epidemic routing",
+   null
+  ]
+ ],
+ "HEED": [
+  [
+   "heed",
+   "clustering"
+  ],
+  [
+   "hybrid energy-efficient distributed clustering",
+   null
+  ]
+ ],
+ "Rumor Routing": [
+  [
+   "rumor routing",
+   null
+  ]
+ ],
+ "A-STAR": [
+  [
+   "a-star",
+   "routing"
+  ],
+  [
+   "a-star",
+   "vehicular"
+  ],
+  [
+   "astar",
+   "vanet"
+  ]
+ ],
+ "PRoPHET": [
+  [
+   "prophet",
+   "routing"
+  ],
+  [
+   "probabilistic routing protocol using history of encounters and transitivity",
+   null
+  ]
+ ],
+ "SPEED": [
+  [
+   "speed",
+   "routing"
+  ],
+  [
+   "speed",
+   "sensor"
+  ]
+ ],
+ "Spray and Wait": [
+  [
+   "spray and wait",
+   null
+  ]
+ ],
+ "LANMAR": [
+  [
+   "lanmar",
+   "routing"
+  ],
+  [
+   "landmark ad hoc routing",
+   null
+  ]
+ ],
+ "FSPF": [
+  [
+   "fspf",
+   "fibre"
+  ],
+  [
+   "fspf",
+   "fabric"
+  ],
+  [
+   "fabric shortest path first",
+   null
+  ]
+ ],
+ "DGP": [
+  [
+   "dgp",
+   "routing"
+  ],
+  [
+   "dgp",
+   "dynamic"
+  ],
+  [
+   "dgp",
+   "geographic"
+  ]
+ ],
+ "RIFT": [
+  [
+   "rift",
+   "routing"
+  ],
+  [
+   "routing in fat trees",
+   null
+  ]
+ ],
+ "MaxProp": [
+  [
+   "maxprop",
+   "dtn"
+  ],
+  [
+   "maxprop",
+   "routing"
+  ]
+ ],
+ "MCEDAR": [
+  [
+   "mcedar",
+   null
+  ],
+  [
+   "mcedar",
+   "multicast"
+  ]
+ ],
+ "TEEN": [
+  [
+   "teen",
+   "sensor"
+  ],
+  [
+   "teen",
+   "energy"
+  ],
+  [
+   "threshold sensitive energy efficient sensor network protocol",
+   null
+  ]
+ ],
+ "RAPID": [
+  [
+   "rapid",
+   "dtn"
+  ],
+  [
+   "rapid",
+   "routing"
+  ],
+  [
+   "rapid",
+   "delay-tolerant"
+  ]
+ ],
+ "CEDAR": [
+  [
+   "cedar",
+   "routing"
+  ],
+  [
+   "core extraction distributed ad hoc routing",
+   null
+  ]
+ ],
+ "Open/R": [
+  [
+   "open/r",
+   "routing"
+  ],
+  [
+   "openr",
+   "routing"
+  ]
+ ],
+ "TTDD": [
+  [
+   "ttdd",
+   "sensor"
+  ],
+  [
+   "two-tier data dissemination",
+   null
+  ]
+ ],
+ "Yggdrasil": [
+  [
+   "yggdrasil",
+   "routing"
+  ],
+  [
+   "yggdrasil",
+   "mesh"
+  ],
+  [
+   "yggdrasil",
+   "ipv6"
+  ]
+ ],
+ "BUBBLE Rap": [
+  [
+   "bubble rap",
+   null
+  ],
+  [
+   "bubble rap",
+   "dtn"
+  ]
+ ],
+ "BMX6": [
+  [
+   "bmx6",
+   null
+  ],
+  [
+   "bmx6",
+   "mesh"
+  ]
+ ],
+ "MeshCore": [
+  [
+   "meshcore",
+   "mesh"
+  ],
+  [
+   "meshcore",
+   "lora"
+  ],
+  [
+   "meshcore",
+   "routing"
+  ]
+ ],
+ "Netsukuku": [
+  [
+   "netsukuku",
+   null
+  ]
+ ],
+ "BGP-SPF": [
+  [
+   "bgp-spf",
+   null
+  ],
+  [
+   "bgp spf",
+   "ietf"
+  ]
+ ],
+ "IARP": [
+  [
+   "iarp",
+   "zrp"
+  ],
+  [
+   "iarp",
+   "routing"
+  ],
+  [
+   "intrazone routing protocol",
+   null
+  ]
+ ],
+ "ARA": [
+  [
+   "ara",
+   "routing"
+  ],
+  [
+   "ant-based routing algorithm",
+   null
+  ]
+ ],
+ "SDRP": [
+  [
+   "sdrp",
+   "routing"
+  ],
+  [
+   "source demand routing protocol",
+   null
+  ]
+ ],
+ "PARO": [
+  [
+   "paro",
+   "routing"
+  ],
+  [
+   "power-aware routing optimization",
+   null
+  ]
+ ],
+ "OSPF-MDR": [
+  [
+   "ospf-mdr",
+   null
+  ],
+  [
+   "ospf manet designated routers",
+   null
+  ]
+ ],
+ "RDMAR": [
+  [
+   "rdmar",
+   "routing"
+  ],
+  [
+   "relative distance micro-discovery ad hoc routing",
+   null
+  ]
+ ],
+ "IERP": [
+  [
+   "ierp",
+   "zrp"
+  ],
+  [
+   "ierp",
+   "routing"
+  ],
+  [
+   "interzone routing protocol",
+   null
+  ]
+ ],
+ "GyTAR": [
+  [
+   "gytar",
+   null
+  ],
+  [
+   "gytar",
+   "routing"
+  ],
+  [
+   "improved greedy traffic-aware routing",
+   null
+  ]
+ ],
+ "LISP": [
+  [
+   "lisp",
+   "locator"
+  ],
+  [
+   "locator/id separation protocol",
+   null
+  ],
+  [
+   "locator/identifier separation protocol",
+   null
+  ]
+ ],
+ "Contact Graph Routing": [
+  [
+   "contact graph routing",
+   null
+  ],
+  [
+   "cgr",
+   "dtn"
+  ]
+ ],
+ "GPCR": [
+  [
+   "gpcr",
+   "routing"
+  ],
+  [
+   "greedy perimeter coordinator routing",
+   null
+  ]
+ ],
+ "Terminode Routing": [
+  [
+   "terminode routing",
+   null
+  ],
+  [
+   "terminode",
+   "routing"
+  ]
+ ],
+ "OpenFabric": [
+  [
+   "openfabric",
+   "routing"
+  ],
+  [
+   "openfabric",
+   "isis"
+  ]
+ ],
+ "VBF": [
+  [
+   "vector-based forwarding",
+   null
+  ],
+  [
+   "vbf",
+   "underwater"
+  ],
+  [
+   "vbf",
+   "routing"
+  ]
+ ],
+ "BMX7": [
+  [
+   "bmx7",
+   null
+  ],
+  [
+   "bmx7",
+   "mesh"
+  ]
+ ],
+ "AMRoute": [
+  [
+   "amroute",
+   null
+  ],
+  [
+   "amroute",
+   "multicast"
+  ]
+ ],
+ "cjdns": [
+  [
+   "cjdns",
+   null
+  ],
+  [
+   "cjdns",
+   "mesh"
+  ]
+ ],
+ "LOADng": [
+  [
+   "loadng",
+   null
+  ],
+  [
+   "loadng",
+   "routing"
+  ],
+  [
+   "lightweight on-demand ad hoc distance-vector routing next generation",
+   null
+  ]
  ]
 }

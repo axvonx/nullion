@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "ACCESS EXCLUSIVE lock": [
@@ -10,25 +10,53 @@
    "auto-inc lock",
    1
   ],
+  "Batch oplock": [
+   "batch oplock",
+   1
+  ],
   "CLH lock": [
    "clh lock",
    1
+  ],
+  "Code locking": [
+   "code locking",
+   4
   ],
   "Dekker's algorithm": [
    "dekkers algorithm",
    3
   ],
+  "File lease": [
+   "file leases",
+   1
+  ],
   "Giant": [
    "giant lock",
    8
+  ],
+  "Kernel mutex": [
+   "kernel mutex",
+   1
   ],
   "LWLock": [
    "lwlock",
    1
   ],
+  "Open file description lock": [
+   "ofd locks",
+   2
+  ],
+  "Opportunistic lock": [
+   "oplock",
+   5
+  ],
   "Peterson lock": [
    "peterson's algorithm",
    1
+  ],
+  "RLock": [
+   "rlock",
+   2
   ],
   "ROW SHARE lock": [
    "rowsharelock",
@@ -45,6 +73,14 @@
   "SRW lock": [
    "srwlock",
    13
+  ],
+  "ShedLock": [
+   "shedlock",
+   2
+  ],
+  "Wound-Wait": [
+   "wound/wait",
+   2
   ],
   "adaptive mutex": [
    "adaptive mutex",
@@ -110,6 +146,10 @@
    "mandatory locking",
    8
   ],
+  "mmap_lock": [
+   "mmap_sem",
+   1
+  ],
   "mutex": [
    "mutex",
    662
@@ -125,6 +165,10 @@
   "parking lot lock": [
    "wtf::lock",
    1
+  ],
+  "per-VMA lock": [
+   "per-vma lock",
+   2
   ],
   "percpu rwsem": [
    "percpu_rw_semaphore",
@@ -146,6 +190,10 @@
    "rwlock",
    65
   ],
+  "reader-writer spinlock": [
+   "reader-writer spinlock",
+   1
+  ],
   "record lock": [
    "record locking",
    2
@@ -164,6 +212,10 @@
   ],
   "rw semaphore": [
    "rw_semaphore",
+   1
+  ],
+  "schema stability lock": [
+   "sch-s",
    1
   ],
   "seqlock": [

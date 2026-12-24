@@ -1,30 +1,62 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "ACES": [
    "acescg",
    4
   ],
+  "ACEScc": [
+   "acescc",
+   1
+  ],
+  "ACEScct": [
+   "acescct",
+   1
+  ],
   "Adobe RGB (1998)": [
    "adobe rgb",
    14
+  ],
+  "Apple Log": [
+   "apple log",
+   4
   ],
   "Apple RGB": [
    "apple rgb",
    1
   ],
+  "CAM16": [
+   "cam16",
+   7
+  ],
   "CAM16-UCS": [
    "cam16-ucs",
    4
+  ],
+  "CIE 1931 color space": [
+   "cie xyz",
+   11
   ],
   "CIE XYZ": [
    "cie xyz",
    11
   ],
+  "CIECAM02": [
+   "ciecam02",
+   3
+  ],
+  "CIECAM16": [
+   "ciecam16",
+   1
+  ],
   "CIELAB": [
    "cielab",
    29
+  ],
+  "CIELCh": [
+   "cielch",
+   3
   ],
   "CIELUV": [
    "cieluv",
@@ -34,6 +66,10 @@
    "cmyk",
    134
   ],
+  "Cineon": [
+   "cineon",
+   3
+  ],
   "DCI-P3": [
    "dci-p3",
    26
@@ -42,13 +78,41 @@
    "display-p3",
    30
   ],
+  "Extended sRGB": [
+   "extended srgb",
+   1
+  ],
+  "F-Log": [
+   "f-log",
+   3
+  ],
+  "F-Log2": [
+   "f-log2",
+   1
+  ],
+  "FOGRA39": [
+   "fogra39",
+   1
+  ],
   "HSL": [
    "hue saturation lightness",
    3
   ],
+  "HSLuv": [
+   "hsluv",
+   6
+  ],
   "HSV": [
    "hue saturation value",
    2
+  ],
+  "Hexachrome": [
+   "hexachrome",
+   1
+  ],
+  "Hybrid log-gamma": [
+   "hybrid log-gamma",
+   1
   ],
   "ICtCp": [
    "ictcp",
@@ -62,13 +126,49 @@
    "jzazbz",
    2
   ],
+  "LMS color space": [
+   "lms color space",
+   4
+  ],
+  "Log3G10": [
+   "log3g10",
+   1
+  ],
+  "Log3G10 encoding": [
+   "log3g10",
+   1
+  ],
+  "Munsell color system": [
+   "munsell",
+   13
+  ],
+  "N-Log": [
+   "n-log",
+   297
+  ],
   "NTSC": [
    "national television system committee",
+   1
+  ],
+  "NTSC-J": [
+   "ntsc-j",
+   4
+  ],
+  "OKLrab": [
+   "oklrab",
    1
   ],
   "OSA-UCS": [
    "osa-ucs",
    1
+  ],
+  "Okhsl": [
+   "okhsl",
+   6
+  ],
+  "Okhsv": [
+   "okhsv",
+   3
   ],
   "Oklab": [
    "oklab",
@@ -78,13 +178,37 @@
    "p3-d65",
    1
   ],
+  "PAL": [
+   "phase alternating line",
+   2
+  ],
+  "PAL-M": [
+   "pal-m",
+   1
+  ],
   "PAL/SECAM": [
    "pal/secam",
    8
   ],
+  "PCCS": [
+   "pccs",
+   6
+  ],
+  "Pantone Matching System": [
+   "pantone",
+   91
+  ],
   "ProPhoto RGB": [
    "prophoto",
    8
+  ],
+  "RED Log3G10": [
+   "log3g10",
+   1
+  ],
+  "RED Wide Gamut RGB": [
+   "redwidegamutrgb",
+   1
   ],
   "RGB": [
    "rgb color space",
@@ -94,9 +218,17 @@
    "bt.2020",
    17
   ],
+  "Rec. 2020 (BT.2020)": [
+   "bt.2020",
+   17
+  ],
   "Rec. 2100": [
    "rec. 2100",
    6
+  ],
+  "Rec. 2100 PQ": [
+   "rec. 2100 pq",
+   1
   ],
   "Rec. 601": [
    "bt.601",
@@ -106,13 +238,53 @@
    "bt.709",
    10
   ],
+  "Rec. 709 (BT.709)": [
+   "bt.709",
+   10
+  ],
+  "Rec. ITU-R BT.2100": [
+   "rec. 2100",
+   6
+  ],
+  "S-Log": [
+   "s-log",
+   4
+  ],
+  "S-Log3": [
+   "s-log3",
+   2
+  ],
+  "SECAM": [
+   "secam",
+   22
+  ],
+  "SMPTE ST 2084": [
+   "perceptual quantizer",
+   1
+  ],
   "SMPTE-C": [
    "smpte-c",
+   2
+  ],
+  "Sharp RGB": [
+   "sharp rgb",
+   2
+  ],
+  "V-Log": [
+   "v-log",
    2
   ],
   "YCbCr": [
    "ycbcr",
    35
+  ],
+  "YCoCg": [
+   "ycocg",
+   4
+  ],
+  "YDbDr": [
+   "ydbdr",
+   1
   ],
   "YIQ": [
    "yiq color space",
@@ -126,6 +298,10 @@
    "yuv color space",
    1
   ],
+  "ZCAM": [
+   "zcam",
+   2
+  ],
   "grayscale": [
    "grayscale",
    356
@@ -138,9 +314,17 @@
    "srgb",
    241
   ],
+  "sRGB linear": [
+   "linear srgb",
+   11
+  ],
   "scRGB": [
    "scrgb",
    5
+  ],
+  "xvYCC": [
+   "xvycc",
+   1
   ]
  },
  "since": "2024-12-01"

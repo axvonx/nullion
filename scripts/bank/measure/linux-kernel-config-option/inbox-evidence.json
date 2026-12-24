@@ -239,6 +239,54 @@
    "when": "2026-12-07"
   }
  ],
+ "CONFIG_ARM64_PTR_AUTH": [
+  {
+   "source": "github:torvalds/linux arch/arm64/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called ARM64_PTR_AUTH, PAC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_BLK_DEV_DRBD": [
+  {
+   "source": "github:torvalds/linux drivers/block/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:DRBD",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Distributed Replicated Block Device",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_BLK_DEV_ZONED": [
+  {
+   "source": "github:torvalds/linux block/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called BLK_DEV_ZONED, zoned storage",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "CONFIG_BLK_INLINE_ENCRYPTION": [
   {
    "source": "github:torvalds/linux block/Kconfig",
@@ -251,6 +299,18 @@
    "under": "named by claude-opus-5-5-r1; also called blk-crypto",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux block/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called BLK_INLINE_ENCRYPTION, blk-crypto",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CONFIG_BLK_WBT": [
@@ -265,6 +325,72 @@
    "under": "named by claude-opus-5-5-r1; also called WBT, blk-wbt",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux block/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called WBT, blk-wbt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_BPF_JIT": [
+  {
+   "source": "github:torvalds/linux kernel/Kconfig.preempt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:torvalds/linux kernel/bpf/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called eBPF JIT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_CALL_DEPTH_TRACKING": [
+  {
+   "source": "github:torvalds/linux arch/x86/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called CALL_DEPTH_TRACKING",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_CFI_CLANG": [
+  {
+   "source": "github:torvalds/linux arch/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:Control-flow integrity",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called CFI, kCFI",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CONFIG_CFS_BANDWIDTH": [
@@ -295,6 +421,18 @@
    "under": "named by claude-opus-5-5-r1; also called ondemand",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux drivers/cpufreq/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called ondemand",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CONFIG_CPU_FREQ_GOV_SCHEDUTIL": [
@@ -309,6 +447,48 @@
    "under": "named by claude-opus-5-5-r1; also called schedutil governor",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux drivers/cpufreq/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called schedutil governor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_CPU_SRSO": [
+  {
+   "source": "github:torvalds/linux arch/x86/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Inception mitigation, Speculative Return Stack Overflow",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_DEBUG_PAGEALLOC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called debug page allocation",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_DETECT_HUNG_TASK": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called detect hung tasks",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CONFIG_DIO": [
@@ -759,6 +939,14 @@
    "when": "2026-12-07"
   }
  ],
+ "CONFIG_HIGH_RES_TIMERS": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called HIGH_RES_TIMERS, hrtimers",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "CONFIG_I3C": [
   {
    "source": "https://github.com/torvalds/linux/drivers",
@@ -773,6 +961,62 @@
    "text": "iio",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "CONFIG_IKCONFIG": [
+  {
+   "source": "github:torvalds/linux init/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called /proc/config.gz, kernel .config support",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_INTEL_TDX_GUEST": [
+  {
+   "source": "github:torvalds/linux arch/x86/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called TDX",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_IOMMUFD": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called IOMMU userspace API",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_KALLSYMS": [
+  {
+   "source": "github:torvalds/linux init/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:torvalds/linux kernel/bpf/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CONFIG_KALLSYMS_ALL": [
@@ -1047,12 +1291,40 @@
    "when": "2026-12-07"
   }
  ],
+ "CONFIG_MACVLAN": [
+  {
+   "source": "github:torvalds/linux drivers/net/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called MAC-VLAN",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "CONFIG_MEMCG": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "CONFIG_MICROCODE": [
+  {
+   "source": "github:torvalds/linux arch/x86/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called CPU microcode loading support",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CONFIG_MMC": [
@@ -1083,6 +1355,18 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MQ deadline, MQ deadline I/O scheduler, deadline",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux block/Kconfig.iosched",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called MQ deadline, MQ deadline I/O scheduler, deadline, deadline scheduler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CONFIG_NET_SCH_NETEM": [
@@ -1097,6 +1381,18 @@
    "under": "named by claude-opus-5-6-r1; also called network emulator",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux net/sched/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Network emulator, network emulator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CONFIG_NO_HZ": [
@@ -1107,12 +1403,34 @@
    "when": "2026-12-21"
   }
  ],
- "CONFIG_OF": [
+ "CONFIG_PARAVIRT": [
   {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "of",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called PARAVIRT, paravirt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_PM_DEVFREQ": [
+  {
+   "source": "github:torvalds/linux kernel/power/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_PREEMPT_DYNAMIC": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called PREEMPT_DYNAMIC",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CONFIG_PREEMPT_VOLUNTARY": [
@@ -1135,6 +1453,38 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called PSI, pressure stall information tracking",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux init/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called PSI, pressure stall information tracking",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_RANDSTRUCT": [
+  {
+   "source": "github:torvalds/linux lib/Kconfig.debug",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:torvalds/linux security/Kconfig.hardening",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called RANDSTRUCT, randstruct",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CONFIG_RETPOLINE": [
@@ -1149,6 +1499,18 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called MITIGATION_RETPOLINE, retpolines",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux arch/x86/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called MITIGATION_RETPOLINE, retpolines",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CONFIG_RSEQ": [
@@ -1163,6 +1525,18 @@
    "under": "named by claude-opus-5-5-r1; also called rseq",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux init/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called rseq",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CONFIG_SCHED_AUTOGROUP": [
@@ -1181,6 +1555,54 @@
    "when": "2026-12-21"
   }
  ],
+ "CONFIG_SHADOW_CALL_STACK": [
+  {
+   "source": "github:torvalds/linux arch/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called SCS, SHADOW_CALL_STACK",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_STACKPROTECTOR": [
+  {
+   "source": "github:torvalds/linux arch/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called STACKPROTECTOR, stack canaries",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_SYN_COOKIES": [
+  {
+   "source": "github:torvalds/linux net/ipv4/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:SYN cookies",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called TCP syncookies, syncookies",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "CONFIG_UCLAMP_TASK": [
   {
    "source": "model memory",
@@ -1197,6 +1619,20 @@
    "when": "2026-12-21"
   }
  ],
+ "CONFIG_VETH": [
+  {
+   "source": "github:torvalds/linux drivers/net/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called virtual ethernet pair device",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "CONFIG_VHOST": [
   {
    "source": "model memory",
@@ -1209,6 +1645,18 @@
    "text": "vhost",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux arch/x86/kvm/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh; also called vhost drivers, vhost-net",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CONFIG_VHOST_NET": [
@@ -1223,6 +1671,18 @@
    "under": "named by claude-opus-5-6-r1; also called host kernel accelerator for virtio net, vhost",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux drivers/vhost/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called host kernel accelerator for virtio net, vhost",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CONFIG_VIRTIO_BALLOON": [
@@ -1237,28 +1697,38 @@
    "under": "named by claude-opus-5-6-r1; also called memory balloon, virtio balloon driver",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
-  }
- ],
- "CONFIG_VIRTIO_BLK": [
+  },
   {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called virtio block driver",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
- "CONFIG_VIRTIO_NET": [
-  {
-   "source": "github:torvalds/linux drivers/vhost/Kconfig",
+   "source": "github:torvalds/linux drivers/virtio/Kconfig",
    "under": "a list naming it",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
+   "when": "2026-12-24"
   },
   {
    "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called virtio network driver",
+   "under": "named by claude-opus-5-6-r1; also called memory balloon, virtio balloon driver",
    "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_X86_INTEL_MEMORY_PROTECTION_KEYS": [
+  {
+   "source": "github:torvalds/linux arch/arm64/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:torvalds/linux arch/x86/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called MPK, PKU, pkeys, protection keys",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CONFIG_X86_INTEL_PSTATE": [
@@ -1273,6 +1743,32 @@
    "under": "named by claude-opus-5-5-r1; also called Intel P-state",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux drivers/cpufreq/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called Intel P-state",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "CONFIG_X86_UMIP": [
+  {
+   "source": "github:torvalds/linux arch/x86/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called user mode instruction prevention",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CONFIG_X86_USER_SHADOW_STACK": [
@@ -1307,6 +1803,24 @@
    "under": "named by claude-opus-5-6-r1; also called x32, x32 ABI for 64-bit mode",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:torvalds/linux arch/x86/Kconfig",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:X32 ABI",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-r1; also called x32, x32 ABI for 64-bit mode",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CUBIC": [
@@ -2229,14 +2743,6 @@
   {
    "source": "https://github.com/torvalds/linux/drivers",
    "text": "remoteproc",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
-  }
- ],
- "RESET": [
-  {
-   "source": "https://github.com/torvalds/linux/drivers",
-   "text": "reset",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
   }

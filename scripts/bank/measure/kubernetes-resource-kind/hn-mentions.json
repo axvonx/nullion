@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "CSIDriver": [
@@ -62,6 +62,10 @@
    "persistentvolumeclaim",
    3
   ],
+  "PodSecurityPolicy": [
+   "podsecuritypolicy",
+   1
+  ],
   "PodTemplate": [
    "podtemplate",
    2
@@ -97,6 +101,10 @@
   "StorageClass": [
    "storageclass",
    4
+  ],
+  "TokenReview": [
+   "tokenreview",
+   1
   ],
   "ValidatingAdmissionPolicy": [
    "validating admission policy",

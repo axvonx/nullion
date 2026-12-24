@@ -1,9 +1,13 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "ChakraCore": [
    "chakracore",
+   1
+  ],
+  "DMDScript": [
+   "dmdscript",
    1
   ],
   "Duktape": [
@@ -12,6 +16,10 @@
   ],
   "Engine262": [
    "engine262",
+   1
+  ],
+  "Escargot": [
+   "samsung escargot",
    1
   ],
   "Espruino": [
@@ -26,6 +34,14 @@
    "graaljs",
    19
   ],
+  "Hop.js": [
+   "hop.js",
+   2
+  ],
+  "IronJS": [
+   "ironjs",
+   2
+  ],
   "JScript": [
    "jscript",
    67
@@ -38,13 +54,29 @@
    "jerryscript",
    4
   ],
+  "Js2Py": [
+   "js2py",
+   1
+  ],
   "LibJS": [
    "libjs",
    22
   ],
+  "MicroQuickJS": [
+   "microquickjs",
+   29
+  ],
   "MuJS": [
    "mujs",
    12
+  ],
+  "Porffor": [
+   "porffor",
+   18
+  ],
+  "PrimJS": [
+   "primjs",
+   2
   ],
   "QtScript": [
    "qtscript",
@@ -62,6 +94,10 @@
    "mozilla rhino",
    5
   ],
+  "ScriptEase": [
+   "scriptease",
+   1
+  ],
   "SpiderMonkey": [
    "spidermonkey",
    127
@@ -73,6 +109,14 @@
   "XS": [
    "xs engine",
    2
+  ],
+  "YavaShark": [
+   "yavashark",
+   3
+  ],
+  "eval5": [
+   "eval5",
+   1
   ],
   "njs": [
    "nginx javascript",

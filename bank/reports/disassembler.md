@@ -194,3 +194,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/disassembler.md: 1.
 - Left for you in the Inbox: 1 (0 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:47 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 9/10; flagged (stayed in the Inbox): Godot RE Tools (GDRE Tools mainly recovers Godot projects and unpacks PCKs; GDScript decompile is a feature, but it is chiefly an unpacker, not a named disassembler.))
+
+- Accepted into their suggested tiers as (auto), no source names them (13): BIEW, Dedaub Decompiler, DiztinGUIsh, Hacker Disassembler Engine, Porosity, SkoolKit, UE Explorer, UndertaleModTool, d52, f9dasm, spirv-cross, unpyc3, wdis.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/disassembler.md: 1.
+- Left for you in the Inbox: 2 (1 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

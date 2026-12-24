@@ -5507,6 +5507,16 @@
    "redirect": true,
    "to": "Address space layout randomization"
   },
+  "AMD SME": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects to sections",
+    "Redirects with possibilities"
+   ],
+   "redirect": true,
+   "to": "Zen (first generation)"
+  },
   "AQM framework": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -6241,6 +6251,15 @@
    "rcats": [],
    "redirect": true,
    "to": "Bluetooth"
+  },
+  "EFI boot stub": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects to sections"
+   ],
+   "redirect": true,
+   "to": "UEFI"
   },
   "Eight-way server": {
    "disambiguation": false,
@@ -7608,6 +7627,13 @@
    "redirect": false,
    "to": null
   },
+  "NO_HZ_FULL": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "NQNFS": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -7896,6 +7922,13 @@
    "redirect": true,
    "to": "Network File System"
   },
+  "PREEMPT_RT_FULL": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "PVHVM": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8055,6 +8088,13 @@
    "redirect": true,
    "to": "RAM drive"
   },
+  "RDT": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "RDT"
+  },
   "RMOA": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -8079,6 +8119,13 @@
   "RT patch": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "RT patchset": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -8919,6 +8966,13 @@
    "redirect": true,
    "to": "Universal Disk Format"
   },
+  "Unix98 PTY support": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Unix98 PTYs": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -9082,6 +9136,13 @@
    "redirect": true,
    "to": "ACCT"
   },
+  "adaptive tick": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "aioring": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -9102,6 +9163,20 @@
    "rcats": [],
    "redirect": false,
    "to": "Automounter"
+  },
+  "blk integrity": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "block I/O throttling": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
   },
   "block cache": {
    "disambiguation": false,
@@ -9127,6 +9202,13 @@
   "cgroup freezer": {
    "disambiguation": false,
    "fetched": "2026-12-21",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "checkpoint restore in userspace": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -9158,6 +9240,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "controller area network": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": true,
+   "to": "CAN bus"
   },
   "core sched": {
    "disambiguation": false,
@@ -9194,6 +9283,13 @@
    "redirect": false,
    "to": "Disk quota"
   },
+  "fair queuing controlled delay": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "fast userspace mutual exclusion": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -9218,6 +9314,13 @@
   "general purpose input output": {
    "disambiguation": false,
    "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "generic PHY framework": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -9329,6 +9432,13 @@
    "redirect": false,
    "to": null
   },
+  "loadable module support": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "lofi": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -9409,6 +9519,20 @@
    "redirect": true,
    "to": "Network scheduler"
   },
+  "parallel port": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Parallel port"
+  },
+  "printk": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Printk"
+  },
   "process accounting": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -9453,6 +9577,27 @@
    "redirect": false,
    "to": "Real-time clock"
   },
+  "real-time preemption": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "remote processor messaging": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "secure memory encryption": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "shared-memory multiprocessing": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -9484,6 +9629,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "thermal management": {
+   "disambiguation": true,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Thermal management"
   },
   "traffic control": {
    "disambiguation": false,
@@ -9519,6 +9671,13 @@
    "rcats": [],
    "redirect": false,
    "to": null
+  },
+  "voltage regulator": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Voltage regulator"
   },
   "wireless bridge": {
    "disambiguation": false,

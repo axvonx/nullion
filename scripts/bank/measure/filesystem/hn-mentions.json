@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "9P": [
@@ -18,9 +18,25 @@
    "axfs",
    1
   ],
+  "Apple DOS": [
+   "apple dos",
+   6
+  ],
+  "Apple SOS": [
+   "apple sos",
+   1
+  ],
+  "Atari DOS": [
+   "atari dos",
+   6
+  ],
   "BeFS": [
    "befs",
    15
+  ],
+  "BetrFS": [
+   "betrfs",
+   2
   ],
   "Btrfs": [
    "btrfs",
@@ -42,9 +58,21 @@
    "cephfs",
    38
   ],
+  "Commodore DOS": [
+   "commodore dos",
+   1
+  ],
+  "DECtape": [
+   "dectape",
+   3
+  ],
   "EROFS": [
    "erofs",
    19
+  ],
+  "Extended file system": [
+   "extended filesystem",
+   6
   ],
   "F2FS": [
    "f2fs",
@@ -65,6 +93,14 @@
   "Files-11": [
    "files-11",
    5
+  ],
+  "Fxfs": [
+   "fxfs",
+   1
+  ],
+  "GEMDOS": [
+   "gemdos",
+   3
   ],
   "GFS2": [
    "global file system",
@@ -118,6 +154,14 @@
    "ltfs",
    15
   ],
+  "Linear Tape File System": [
+   "ltfs",
+   15
+  ],
+  "LittleFS": [
+   "littlefs",
+   7
+  ],
   "Live File System": [
    "live file system",
    1
@@ -125,6 +169,14 @@
   "MFS": [
    "macintosh file system",
    3
+  ],
+  "Microsoft Standalone Disk BASIC-80": [
+   "standalone disk basic",
+   1
+  ],
+  "Microsoft Standalone Disk BASIC-86": [
+   "standalone disk basic",
+   1
   ],
   "NFS": [
    "network file system",
@@ -154,6 +206,14 @@
    "overlayfs",
    91
   ],
+  "ProDOS": [
+   "prodos",
+   7
+  ],
+  "Professional File System": [
+   "pfs3",
+   3
+  ],
   "QNX4": [
    "qnx4",
    3
@@ -166,9 +226,21 @@
    "romfs",
    3
   ],
+  "RS-DOS": [
+   "rs-dos",
+   1
+  ],
+  "RT-11": [
+   "rt-11",
+   14
+  ],
   "ReFS": [
    "resilient file system",
    7
+  ],
+  "RedoxFS": [
+   "redoxfs",
+   4
   ],
   "Reiser4": [
    "reiser4",
@@ -178,6 +250,18 @@
    "rubberhose",
    6
   ],
+  "SPIFFS": [
+   "spiffs",
+   5
+  ],
+  "SSDFS": [
+   "ssdfs",
+   1
+  ],
+  "ScoutFS": [
+   "scoutfs",
+   1
+  ],
   "Smart File System": [
    "smartfilesystem",
    1
@@ -185,6 +269,10 @@
   "SquashFS": [
    "squashfs",
    50
+  ],
+  "SysV fs": [
+   "sysv filesystem",
+   1
   ],
   "TFAT": [
    "tfat",
@@ -197,6 +285,10 @@
   "UBIFS": [
    "ubifs",
    4
+  ],
+  "UCSD p-System filesystem": [
+   "ucsd p-system",
+   23
   ],
   "UDF": [
    "universal disk format",
@@ -226,6 +318,10 @@
    "wafl",
    6
   ],
+  "WBFS": [
+   "wbfs",
+   2
+  ],
   "WinFS": [
    "winfs",
    36
@@ -250,9 +346,21 @@
    "bcachefs",
    312
   ],
+  "binderfs": [
+   "binderfs",
+   4
+  ],
   "bindfs": [
    "bindfs",
    2
+  ],
+  "binfmt_misc": [
+   "binfmt_misc",
+   48
+  ],
+  "cgroup2": [
+   "cgroups v2",
+   24
   ],
   "configfs": [
    "configfs",
@@ -261,6 +369,10 @@
   "cramfs": [
    "cramfs",
    3
+  ],
+  "cwfs": [
+   "cwfs",
+   1
   ],
   "debugfs": [
    "debugfs",
@@ -273,6 +385,10 @@
   "devpts": [
    "devpts",
    2
+  ],
+  "devtmpfs": [
+   "devtmpfs",
+   5
   ],
   "eCryptfs": [
    "ecryptfs",
@@ -306,6 +422,10 @@
    "hugetlbfs",
    3
   ],
+  "initramfs": [
+   "initramfs",
+   157
+  ],
   "kernfs": [
    "kernfs",
    1
@@ -336,6 +456,14 @@
   ],
   "resctrl": [
    "resctrl",
+   1
+  ],
+  "securityfs": [
+   "securityfs",
+   1
+  ],
+  "specfs": [
+   "specfs",
    1
   ],
   "sysfs": [

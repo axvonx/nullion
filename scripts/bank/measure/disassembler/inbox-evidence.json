@@ -21,6 +21,14 @@
    "when": "2026-12-06"
   }
  ],
+ "BIEW": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Beye",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Bastard": [
   {
    "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
@@ -157,6 +165,22 @@
    "when": "2026-12-22"
   }
  ],
+ "Dedaub Decompiler": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Dedaub",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "DiztinGUIsh": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Diz, Diztinguish",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "EDB (Evan's Debugger)": [
   {
    "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
@@ -195,12 +219,28 @@
    "when": "2026-12-22"
   }
  ],
+ "Godot RE Tools": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called GDRE Tools, gdsdecomp",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "HT Editor": [
   {
    "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
    "text": "http://hte.sourceforge.net/",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "Hacker Disassembler Engine": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called HDE, hde64",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Heimdall": [
@@ -410,6 +450,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Porosity": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "PyLingual": [
   {
    "source": "model memory",
@@ -470,6 +518,14 @@
    "when": "2026-12-07"
   }
  ],
+ "SkoolKit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called sna2skool",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "SmartDec": [
   {
    "source": "https://github.com/nforest/awesome-decompilation",
@@ -494,12 +550,34 @@
    "when": "2026-12-22"
   }
  ],
+ "UE Explorer": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Unreal Explorer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "UQBT": [
   {
    "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
    "text": "University of Queensland Binary Translator",
    "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "UndertaleModTool": [
+  {
+   "source": "url:https://github.com/topics/decompiler",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called UTMT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "VB Decompiler": [
@@ -562,6 +640,14 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "d52": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "dcc6502": [
@@ -642,6 +728,14 @@
    "under": "named by claude-opus-5-6-r1; also called envytools",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "f9dasm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "libdisasm": [
@@ -744,6 +838,14 @@
    "when": "2026-12-07"
   }
  ],
+ "spirv-cross": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called SPIRV-Cross",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "spirv-dis": [
   {
    "source": "model memory",
@@ -766,6 +868,14 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "unpyc3": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called unpyc37",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "unrpyc": [
@@ -836,6 +946,14 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called wasm2wast",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "wdis": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Open Watcom disassembler",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "yaxpeax": [

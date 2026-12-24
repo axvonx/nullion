@@ -70,3 +70,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PlayStation 3 (suggested: heisenbug) — Product name only, not the bug
 - TOPS-10 (suggested: heisenbug) — Operating system name, not a named time bug.
 - macOS X Snow Leopard (suggested: heisenbug) — Operating system name, not a named time bug.
+
+## 2026-12-24
+
+- Buddhist calendar year bug (suggested: race) — Generic offset issue class, no single named bug.
+- Heisei 100 problem (suggested: race) — Known one is Showa 100 problem; Heisei 100 not established.
+- Hijri date parsing bug (suggested: race) — Generic calendar parsing bug with no specific named event.

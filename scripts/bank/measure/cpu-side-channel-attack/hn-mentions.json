@@ -1,14 +1,26 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Branch Privilege Injection": [
    "branch privilege injection",
    6
   ],
+  "Correlation power analysis": [
+   "correlation power analysis",
+   1
+  ],
+  "EntryBleed": [
+   "entrybleed",
+   3
+  ],
   "Flush+Reload": [
    "flush+reload",
    2
+  ],
+  "Frontal attack": [
+   "frontal attack",
+   11
   ],
   "Gather Data Sampling": [
    "gather data sampling",
@@ -22,13 +34,29 @@
    "hertzbleed",
    5
   ],
+  "KyberSlash": [
+   "kyberslash",
+   5
+  ],
   "L1 Terminal Fault": [
    "l1tf",
    7
   ],
+  "LadderLeak": [
+   "ladderleak",
+   1
+  ],
   "Lazy FP": [
    "lazy fp",
    2
+  ],
+  "Lord of the Ring(s)": [
+   "lord of the ring",
+   8
+  ],
+  "MDS attacks": [
+   "microarchitectural data sampling",
+   1
   ],
   "Microarchitectural Data Sampling": [
    "microarchitectural data sampling",
@@ -74,6 +102,10 @@
    "spectre-v4",
    1
   ],
+  "Spook.js": [
+   "spook.js",
+   1
+  ],
   "TSX Async Abort": [
    "tsx async abort",
    1
@@ -106,6 +138,10 @@
    "em side-channel",
    1
   ],
+  "iLeakage": [
+   "ileakage",
+   3
+  ],
   "power analysis": [
    "differential power analysis",
    2
@@ -113,6 +149,10 @@
   "timing attack": [
    "timing attacks",
    152
+  ],
+  "ÆPIC Leak": [
+   "æpic leak",
+   1
   ]
  },
  "since": "2024-12-01"

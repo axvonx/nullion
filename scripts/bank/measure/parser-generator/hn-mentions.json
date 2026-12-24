@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "ANTLR": [
@@ -18,12 +18,24 @@
    "coco/r",
    1
   ],
+  "CppCC": [
+   "cppcc",
+   3
+  ],
   "GOLD Parser": [
    "gold parser",
    1
   ],
   "Grammar-Kit": [
    "grammar-kit",
+   1
+  ],
+  "Instaparse": [
+   "instaparse",
+   2
+  ],
+  "JS/CC": [
+   "js/cc",
    1
   ],
   "JavaCC": [
@@ -37,6 +49,18 @@
   "LALRPOP": [
    "lalrpop",
    7
+  ],
+  "LPG": [
+   "lalr parser generator",
+   3
+  ],
+  "LPeg": [
+   "lpeg",
+   14
+  ],
+  "Langium": [
+   "langium",
+   1
   ],
   "Lrama": [
    "lrama",
@@ -58,6 +82,18 @@
    "pegjs",
    2
   ],
+  "PEGTL": [
+   "pegtl",
+   1
+  ],
+  "PackCC": [
+   "packcc",
+   1
+  ],
+  "Parboiled": [
+   "parboiled",
+   9
+  ],
   "SDF": [
    "sdf2",
    1
@@ -66,16 +102,36 @@
    "sablecc",
    1
   ],
+  "Spirit Parser Framework": [
+   "boost spirit",
+   4
+  ],
   "TREE-META": [
    "tree-meta",
    4
+  ],
+  "TinyPG": [
+   "tinypg",
+   1
   ],
   "Xtext": [
    "xtext",
    1
   ],
+  "cpp-peglib": [
+   "peglib",
+   3
+  ],
   "grmtools": [
    "grmtools",
+   3
+  ],
+  "lrparsing": [
+   "lrparsing",
+   1
+  ],
+  "peg/leg": [
+   "peg/leg",
    3
   ],
   "tree-sitter": [

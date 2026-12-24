@@ -184,6 +184,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Alpha Four": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Alpha Software",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Amazon Keyspaces": [
   {
    "source": "unknown",
@@ -957,6 +965,12 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-5-r2",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CovenantSQL": [
@@ -1020,6 +1034,26 @@
    "text": "CursusDB",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "D3": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/MultiValue_database",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Pick_operating_system",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Pick D3",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "DATAllegro": [
@@ -1153,14 +1187,6 @@
    "text": "DataScript",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "DataStax": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Vector_database",
-   "text": "DataStax",
-   "via": "gap-finds.py lists",
-   "when": "2026-12-22"
   }
  ],
  "DataStax Enterprise": [
@@ -2443,6 +2469,12 @@
    "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called Isar Database",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r2, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called Isar Database",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "JaguarDB": [
@@ -2923,6 +2955,14 @@
    "text": "Marqo [ 43 ]",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "Masterfile": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Campbell Masterfile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Materialize": [
@@ -3478,12 +3518,40 @@
    "when": "2026-12-06"
   }
  ],
+ "PC-File": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called PC File, PCFile",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "PFS:File": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r2, claude-opus-5-6-r1; also called PFS File, Professional File, pfs File",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "PGlite": [
+  {
+   "source": "github:alexanderop/awesome-local-first README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://rxdb.info/alternatives.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called PG lite",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "PNUTS": [
@@ -3863,6 +3931,24 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "wiki:Category:Time series software",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "wiki:RRDtool",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called RRD, round-robin database tool",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "RadonDB": [
@@ -4551,6 +4637,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Symfoware": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Fujitsu Symfoware",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "System 1022": [
@@ -5306,6 +5400,24 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:alexanderop/awesome-local-first README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://rxdb.info/alternatives.html",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1, claude-opus-5-5-r2, claude-opus-5-6-fresh; also called Watermelon DB",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Weaviate": [
@@ -5381,6 +5493,14 @@
    "text": "YARD-SQL",
    "via": "authority-finds.py (database.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "YashanDB": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Yellowbrick": [

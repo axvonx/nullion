@@ -7,6 +7,13 @@
    "verdict": "alias",
    "when": "2026-12-23 03:56 UTC",
    "why": "Package is acceptxmr; acceptxmr-rs is variant spelling"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "acceptxmr is a real crate; acceptxmr-rs is its listed variant."
   }
  ],
  "Borsh": [
@@ -146,6 +153,13 @@
    "verdict": "alias",
    "when": "2026-12-23 03:56 UTC",
    "why": "OrbTK is the project name for crate orbtk"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "orbtk is a real GUI crate."
   }
  ],
  "Poem": [
@@ -1174,6 +1188,15 @@
    "why": "async-nats is the official NATS async client crate."
   }
  ],
+ "async-openai": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "async-openai is a real, well-known crate."
+  }
+ ],
  "async-stripe": [
   {
    "outcome": "accepted",
@@ -1540,6 +1563,15 @@
    "why": "bevy_ecs is a real Bevy sub-crate."
   }
  ],
+ "bevy_rapier3d": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "bevy_rapier3d is a real physics crate."
+  }
+ ],
  "bevy_render": [
   {
    "outcome": "accepted",
@@ -1589,6 +1621,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:56 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
  "bi": [
@@ -1630,6 +1672,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:56 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:58 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
@@ -1748,6 +1800,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:56 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
  "bk": [
@@ -1790,6 +1852,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:56 UTC",
    "why": "Likely an index shard directory; bk-tree evidence is a different crate"
+  },
+  {
+   "first_why": "Evidence is bk-tree package, not a 'bk' crate itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "Likely an index shard directory; bk-tree evidence is a different crate"
   }
  ],
  "bl": [
@@ -1831,6 +1903,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:56 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:58 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
@@ -1901,6 +1983,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:56 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
  "bn": [
@@ -1943,6 +2035,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:56 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
  "bo": [
@@ -1984,6 +2086,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:56 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:58 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
@@ -2054,6 +2166,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:56 UTC",
    "why": "Likely an index shard directory; Wikipedia article is the oil company"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake article.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "Likely an index shard directory; Wikipedia article is the oil company"
   }
  ],
  "bq": [
@@ -2096,6 +2218,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:56 UTC",
    "why": "Likely an index shard directory; Wikipedia article is the SI unit"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake article.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "Likely an index shard directory; Wikipedia article is the SI unit"
   }
  ],
  "br": [
@@ -2137,6 +2269,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:56 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:58 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
@@ -2216,6 +2358,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:56 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
  "bsr58": [
@@ -2276,6 +2428,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:56 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
  "bu": [
@@ -2317,6 +2479,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:56 UTC",
+   "why": "Likely an index shard directory name, not proof a crate exists"
+  },
+  {
+   "first_why": "Short name; existence unverified, evidence only a namesake page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:58 UTC",
    "why": "Likely an index shard directory name, not proof a crate exists"
   }
  ],
@@ -2475,6 +2647,17 @@
    "verdict": "alias",
    "when": "2026-12-23 03:56 UTC",
    "why": "Misspelling of cargonauts, withoutboats' Rust web framework."
+  },
+  {
+   "first_why": "Listed in web framework comparison; unclear if published on crates.io.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "cargonauts",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "Misspelling of cargonauts, withoutboats' Rust web framework."
   }
  ],
  "cassandra": [
@@ -2615,6 +2798,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:56 UTC",
+   "why": "Generic word from db-dump docs; crate existence unconfirmed"
+  },
+  {
+   "first_why": "Generic word; db-dump repo mention doesn't confirm a crate.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:58 UTC",
    "why": "Generic word from db-dump docs; crate existence unconfirmed"
   }
  ],
@@ -3260,6 +3453,15 @@
    "why": "deno is published on crates.io."
   }
  ],
+ "deno_core": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "deno_core is a real crate."
+  }
+ ],
  "derive-com-impl": [
   {
    "outcome": "accepted",
@@ -3267,6 +3469,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:56 UTC",
    "why": "derive-com-impl is a real crate."
+  }
+ ],
+ "dfdx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "dfdx is a real deep-learning crate."
   }
  ],
  "diesel-async": [
@@ -3498,6 +3709,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:56 UTC",
    "why": "embassy-executor is a real crate."
+  }
+ ],
+ "embedded-graphics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "embedded-graphics is a real crate."
   }
  ],
  "embedded-hal": [
@@ -3777,6 +3997,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:56 UTC",
    "why": "flatbuffers is a real Rust crate."
+  }
+ ],
+ "floem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "floem is a real UI crate."
   }
  ],
  "fltk": [
@@ -4832,6 +5061,15 @@
    "why": "kinglet is a real Rust web framework crate."
   }
  ],
+ "kira": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "kira is a real game audio crate."
+  }
+ ],
  "kube": [
   {
    "outcome": "accepted",
@@ -4902,6 +5140,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:56 UTC",
    "why": "lazy-init is a real crate for lazy initialization."
+  }
+ ],
+ "leptos_router": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "leptos_router is a real sub-crate of Leptos."
   }
  ],
  "lettre": [
@@ -5235,6 +5482,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:56 UTC",
    "why": "Real libyaml crate"
+  }
+ ],
+ "lightningcss": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "lightningcss is a real crate, formerly parcel_css."
   }
  ],
  "linea": [
@@ -5951,6 +6207,15 @@
    "why": "nano_arena crate, listed in RustSec."
   }
  ],
+ "napi-derive": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "napi-derive is a real crate."
+  }
+ ],
  "natrix": [
   {
    "outcome": "accepted",
@@ -6409,6 +6674,13 @@
    "verdict": "alias",
    "when": "2026-12-23 03:56 UTC",
    "why": "Hyphen variant of crate name ordered_hash_map"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "Real crate, listed in advisory-db; - and _ are interchangeable on crates.io."
   }
  ],
  "ordnung": [
@@ -6526,6 +6798,24 @@
    "verdict": "accept",
    "when": "2026-12-23 03:56 UTC",
    "why": "owning_ref is a real crate"
+  }
+ ],
+ "oxc_allocator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "oxc_allocator is a real crate."
+  }
+ ],
+ "oxc_parser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "oxc_parser is a real crate."
   }
  ],
  "oxml": [
@@ -6682,6 +6972,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:56 UTC",
    "why": "Percy is a real Rust web frontend framework crate"
+  }
+ ],
+ "perseus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "perseus is a real Rust web framework crate."
   }
  ],
  "personnummer": [
@@ -7260,6 +7559,15 @@
    "why": "registry-win is a real crate listed in RustSec"
   }
  ],
+ "relm4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "relm4 is a real GUI crate."
+  }
+ ],
  "remove_dir_all": [
   {
    "outcome": "accepted",
@@ -7357,6 +7665,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:56 UTC",
    "why": "rio-vt is a real crate (Rio terminal) listed in RustSec"
+  }
+ ],
+ "riscv-rt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "riscv-rt is a real crate."
   }
  ],
  "rkyv": [
@@ -7591,6 +7908,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:56 UTC",
    "why": "russh-cryptovec is a real russh sub-crate."
+  }
+ ],
+ "rust-bert": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "rust-bert is a real NLP crate."
   }
  ],
  "rust-crypto": [
@@ -8667,6 +8993,24 @@
    "why": "streebog is a real RustCrypto hash crate."
   }
  ],
+ "stylist": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "stylist is a real CSS-in-Rust crate."
+  }
+ ],
+ "subxt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "subxt is a real Substrate client crate."
+  }
+ ],
  "sudo-rs": [
   {
    "outcome": "accepted",
@@ -8728,6 +9072,33 @@
    "verdict": "accept",
    "when": "2026-12-23 03:56 UTC",
    "why": "svix is a real crate (Svix webhooks client)"
+  }
+ ],
+ "swc_common": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "swc_common is a real crate."
+  }
+ ],
+ "swc_ecma_ast": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "swc_ecma_ast is a real crate."
+  }
+ ],
+ "swc_ecma_parser": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "swc_ecma_parser is a real crate."
   }
  ],
  "syncpool": [
@@ -9303,6 +9674,15 @@
    "why": "Real tract sub-crate tract-nnef."
   }
  ],
+ "tract-onnx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "tract-onnx is a real crate."
+  }
+ ],
  "trailer": [
   {
    "outcome": "accepted",
@@ -9828,6 +10208,15 @@
    "why": "wmi is a real crate"
   }
  ],
+ "worker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "worker is the real Cloudflare workers-rs crate."
+  }
+ ],
  "ws-rs": [
   {
    "outcome": "accepted",
@@ -9846,6 +10235,15 @@
    "why": "wtx is a real crates.io crate for web/networking tooling."
   }
  ],
+ "xilem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "xilem is a real UI crate."
+  }
+ ],
  "xitca-web": [
   {
    "outcome": "accepted",
@@ -9853,6 +10251,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:56 UTC",
    "why": "xitca-web is a real crates.io web framework crate."
+  }
+ ],
+ "yew-router": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "yew-router is a real crate."
   }
  ],
  "zino": [

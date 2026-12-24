@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "ABC-MCMC": [
+   "abc-mcmc",
+   1
+  ],
   "GHMC": [
    "ghmc",
    1
@@ -18,6 +22,10 @@
    "metropolis algorithm",
    7
   ],
+  "Metropolis light transport": [
+   "metropolis light transport",
+   1
+  ],
   "Metropolis-Hastings": [
    "metropolis-hastings",
    12
@@ -25,6 +33,10 @@
   "No-U-Turn Sampler": [
    "no-u-turn",
    5
+  ],
+  "Stochastic search variable selection": [
+   "ssvs",
+   2
   ],
   "blocked Gibbs sampling": [
    "block gibbs sampling",

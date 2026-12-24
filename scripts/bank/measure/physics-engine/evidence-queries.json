@@ -576,5 +576,449 @@
    "matterjs",
    null
   ]
+ ],
+ "JigLibFlash": [
+  [
+   "jiglibflash",
+   null
+  ]
+ ],
+ "NVIDIA Flow": [
+  [
+   "nvidia flow",
+   null
+  ],
+  [
+   "flow",
+   "physx"
+  ]
+ ],
+ "NVIDIA Blast": [
+  [
+   "nvidia blast",
+   null
+  ],
+  [
+   "blast",
+   "physx"
+  ]
+ ],
+ "Goblin Physics": [
+  [
+   "goblin physics",
+   null
+  ],
+  [
+   "goblinphysics",
+   null
+  ]
+ ],
+ "NVIDIA Warp": [
+  [
+   "nvidia warp",
+   null
+  ],
+  [
+   "warp",
+   "simulation"
+  ]
+ ],
+ "CryPhysics": [
+  [
+   "cryphysics",
+   null
+  ]
+ ],
+ "Ipion Virtual Physics": [
+  [
+   "ipion",
+   "physics"
+  ],
+  [
+   "havok",
+   "ipion"
+  ]
+ ],
+ "Aether.Physics2D": [
+  [
+   "aether.physics2d",
+   null
+  ],
+  [
+   "aether physics2d",
+   null
+  ]
+ ],
+ "MathEngine": [
+  [
+   "mathengine",
+   "physics"
+  ],
+  [
+   "mathengine",
+   "karma"
+  ]
+ ],
+ "MuJoCo Warp": [
+  [
+   "mujoco warp",
+   null
+  ],
+  [
+   "mujoco-warp",
+   null
+  ]
+ ],
+ "JaxSim": [
+  [
+   "jaxsim",
+   null
+  ]
+ ],
+ "Arcade Physics": [
+  [
+   "arcade physics",
+   "phaser"
+  ],
+  [
+   "phaser arcade physics",
+   null
+  ]
+ ],
+ "Edyn": [
+  [
+   "edyn",
+   "physics"
+  ],
+  [
+   "edyn",
+   "entt"
+  ]
+ ],
+ "WOW-Engine": [
+  [
+   "wow-engine",
+   null
+  ],
+  [
+   "wow engine",
+   "physics"
+  ]
+ ],
+ "JBox2D": [
+  [
+   "jbox2d",
+   null
+  ]
+ ],
+ "nphysics": [
+  [
+   "nphysics",
+   null
+  ],
+  [
+   "nphysics",
+   "rust"
+  ]
+ ],
+ "Box2DFlash": [
+  [
+   "box2dflash",
+   null
+  ],
+  [
+   "box2d",
+   "flash"
+  ]
+ ],
+ "qu3e": [
+  [
+   "qu3e",
+   null
+  ],
+  [
+   "qu3e",
+   "physics"
+  ]
+ ],
+ "Drake": [
+  [
+   "drake",
+   "robotics"
+  ],
+  [
+   "drake",
+   "simulation"
+  ]
+ ],
+ "OpenTissue": [
+  [
+   "opentissue",
+   null
+  ]
+ ],
+ "ARCSim": [
+  [
+   "arcsim",
+   "cloth"
+  ],
+  [
+   "arcsim",
+   null
+  ]
+ ],
+ "Physaxe": [
+  [
+   "physaxe",
+   null
+  ]
+ ],
+ "NVIDIA APEX": [
+  [
+   "nvidia apex",
+   null
+  ],
+  [
+   "apex",
+   "physx"
+  ]
+ ],
+ "SOFA": [
+  [
+   "sofa",
+   "simulation"
+  ],
+  [
+   "sofa framework",
+   "simulation"
+  ]
+ ],
+ "DiffTaichi": [
+  [
+   "difftaichi",
+   null
+  ],
+  [
+   "diff-taichi",
+   null
+  ]
+ ],
+ "JigLibJS": [
+  [
+   "jiglibjs",
+   null
+  ]
+ ],
+ "Rubikon": [
+  [
+   "rubikon",
+   "physics"
+  ]
+ ],
+ "verlet-js": [
+  [
+   "verlet-js",
+   null
+  ],
+  [
+   "verlet js",
+   null
+  ]
+ ],
+ "NvCloth": [
+  [
+   "nvcloth",
+   null
+  ]
+ ],
+ "AGX Multiphysics": [
+  [
+   "agx multiphysics",
+   null
+  ],
+  [
+   "agx dynamics",
+   null
+  ]
+ ],
+ "True Axis": [
+  [
+   "true axis",
+   "physics"
+  ],
+  [
+   "trueaxis",
+   "physics"
+  ]
+ ],
+ "bevy_xpbd": [
+  [
+   "bevy_xpbd",
+   null
+  ],
+  [
+   "bevy xpbd",
+   null
+  ]
+ ],
+ "Siconos": [
+  [
+   "siconos",
+   "simulation"
+  ],
+  [
+   "siconos",
+   "nonsmooth"
+  ]
+ ],
+ "Moby": [
+  [
+   "moby",
+   "simulation"
+  ],
+  [
+   "moby",
+   "multibody"
+  ]
+ ],
+ "Phun": [
+  [
+   "phun",
+   "physics"
+  ],
+  [
+   "phun",
+   "algodoo"
+  ]
+ ],
+ "Phys2D": [
+  [
+   "phys2d",
+   null
+  ]
+ ],
+ "VPhysics": [
+  [
+   "vphysics",
+   "source"
+  ]
+ ],
+ "Motor2": [
+  [
+   "motor2",
+   "physics"
+  ],
+  [
+   "motor2",
+   "engine"
+  ]
+ ],
+ "Vega FEM": [
+  [
+   "vega fem",
+   null
+  ],
+  [
+   "vegafem",
+   null
+  ],
+  [
+   "vega",
+   "deformable"
+  ]
+ ],
+ "Avian": [
+  [
+   "avian",
+   "bevy"
+  ],
+  [
+   "avian physics",
+   null
+  ]
+ ],
+ "Nimble Physics": [
+  [
+   "nimble physics",
+   null
+  ],
+  [
+   "nimblephysics",
+   null
+  ]
+ ],
+ "Fisix": [
+  [
+   "fisix",
+   "physics"
+  ],
+  [
+   "fisix engine",
+   null
+  ]
+ ],
+ "Cyclone Physics": [
+  [
+   "cyclone physics",
+   null
+  ],
+  [
+   "cyclone-physics",
+   null
+  ]
+ ],
+ "MSC Adams": [
+  [
+   "msc adams",
+   null
+  ],
+  [
+   "adams",
+   "multibody"
+  ],
+  [
+   "automatic dynamic analysis of mechanical systems",
+   null
+  ]
+ ],
+ "gradSim": [
+  [
+   "gradsim",
+   null
+  ],
+  [
+   "gradsim",
+   "differentiable"
+  ]
+ ],
+ "Velcro Physics": [
+  [
+   "velcro physics",
+   null
+  ],
+  [
+   "velcro",
+   "farseer"
+  ]
+ ],
+ "APE": [
+  [
+   "actionscript physics engine",
+   null
+  ],
+  [
+   "ape",
+   "physics"
+  ]
+ ],
+ "Bounce": [
+  [
+   "bounce",
+   "physics"
+  ],
+  [
+   "bounce",
+   "qu3e"
+  ]
  ]
 }

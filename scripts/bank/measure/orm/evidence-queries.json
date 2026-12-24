@@ -652,5 +652,941 @@
    "minidb",
    "python"
   ]
+ ],
+ "Apache OJB": [
+  [
+   "apache ojb",
+   null
+  ],
+  [
+   "objectrelationalbridge",
+   null
+  ],
+  [
+   "ojb",
+   "persistence"
+  ]
+ ],
+ "Beam": [
+  [
+   "beam",
+   "orm"
+  ],
+  [
+   "beam",
+   "rust"
+  ]
+ ],
+ "Qcodo": [
+  [
+   "qcodo",
+   null
+  ]
+ ],
+ "linq2db": [
+  [
+   "linq2db",
+   null
+  ],
+  [
+   "linq to db",
+   null
+  ]
+ ],
+ "Ktorm": [
+  [
+   "ktorm",
+   null
+  ]
+ ],
+ "Kodo": [
+  [
+   "kodo jdo",
+   null
+  ],
+  [
+   "kodo",
+   "persistence"
+  ]
+ ],
+ "CakePHP ORM": [
+  [
+   "cakephp orm",
+   null
+  ],
+  [
+   "cakephp",
+   "orm"
+  ]
+ ],
+ "WatermelonDB": [
+  [
+   "watermelondb",
+   null
+  ]
+ ],
+ "Cycle ORM": [
+  [
+   "cycle orm",
+   null
+  ]
+ ],
+ "SwiftData": [
+  [
+   "swiftdata",
+   null
+  ]
+ ],
+ "PetaPoco": [
+  [
+   "petapoco",
+   null
+  ]
+ ],
+ "DBvolution": [
+  [
+   "dbvolution",
+   null
+  ]
+ ],
+ "JugglingDB": [
+  [
+   "jugglingdb",
+   null
+  ]
+ ],
+ "Bookshelf": [
+  [
+   "bookshelf",
+   "knex"
+  ],
+  [
+   "bookshelf.js",
+   null
+  ],
+  [
+   "bookshelf",
+   "orm"
+  ]
+ ],
+ "Piccolo": [
+  [
+   "piccolo",
+   "orm"
+  ],
+  [
+   "piccolo",
+   "python"
+  ]
+ ],
+ "Hanami Model": [
+  [
+   "hanami model",
+   null
+  ],
+  [
+   "hanami",
+   "model"
+  ]
+ ],
+ "Norm": [
+  [
+   "norm",
+   "orm"
+  ],
+  [
+   "norm",
+   "sql"
+  ],
+  [
+   "norm",
+   "database"
+  ]
+ ],
+ "beego": [
+  [
+   "beego",
+   "orm"
+  ],
+  [
+   "beego",
+   "go"
+  ]
+ ],
+ "Bob": [
+  [
+   "bob",
+   "sql"
+  ],
+  [
+   "bob",
+   "orm"
+  ],
+  [
+   "bob",
+   "go"
+  ]
+ ],
+ "SQLBoiler": [
+  [
+   "sqlboiler",
+   null
+  ]
+ ],
+ ".NET Persistence API": [
+  [
+   "npersistence",
+   null
+  ],
+  [
+   ".net persistence api",
+   null
+  ]
+ ],
+ "upper/db": [
+  [
+   "upper/db",
+   null
+  ],
+  [
+   "upper.io",
+   null
+  ]
+ ],
+ "NPoco": [
+  [
+   "npoco",
+   null
+  ]
+ ],
+ "CLSQL": [
+  [
+   "clsql",
+   null
+  ],
+  [
+   "common lisp sql",
+   null
+  ]
+ ],
+ "ActiveAndroid": [
+  [
+   "activeandroid",
+   null
+  ]
+ ],
+ "qbs": [
+  [
+   "qbs",
+   "qt"
+  ],
+  [
+   "qbs",
+   "orm"
+  ]
+ ],
+ "Castor": [
+  [
+   "castor",
+   "xml"
+  ],
+  [
+   "castor",
+   "jdo"
+  ]
+ ],
+ "Java Persistence API (JPA)": [
+  [
+   "java persistence api",
+   null
+  ],
+  [
+   "jpa 2.0",
+   null
+  ]
+ ],
+ "go-firestorm": [
+  [
+   "go-firestorm",
+   null
+  ],
+  [
+   "firestorm",
+   "firestore"
+  ]
+ ],
+ "ROM-rb": [
+  [
+   "rom-rb",
+   null
+  ],
+  [
+   "ruby object mapper",
+   null
+  ],
+  [
+   "rom",
+   "ruby"
+  ]
+ ],
+ "Django": [
+  [
+   "django",
+   "orm"
+  ],
+  [
+   "django",
+   "models"
+  ]
+ ],
+ "mORMot": [
+  [
+   "mormot",
+   null
+  ]
+ ],
+ "Korma": [
+  [
+   "korma",
+   "clojure"
+  ],
+  [
+   "korma",
+   "sql"
+  ]
+ ],
+ "Granite": [
+  [
+   "granite",
+   "crystal"
+  ],
+  [
+   "granite",
+   "orm"
+  ]
+ ],
+ "Typegoose": [
+  [
+   "typegoose",
+   null
+  ]
+ ],
+ "RedBeanPHP": [
+  [
+   "redbeanphp",
+   null
+  ],
+  [
+   "redbean",
+   "php"
+  ]
+ ],
+ "Deepkit ORM": [
+  [
+   "deepkit orm",
+   null
+  ]
+ ],
+ "Orator": [
+  [
+   "orator",
+   "orm"
+  ],
+  [
+   "orator",
+   "python"
+  ]
+ ],
+ "Floor": [
+  [
+   "floor",
+   "flutter"
+  ],
+  [
+   "floor",
+   "sqlite"
+  ]
+ ],
+ "Batoo JPA": [
+  [
+   "batoo jpa",
+   null
+  ],
+  [
+   "batoo",
+   "jpa"
+  ]
+ ],
+ "Mito": [
+  [
+   "mito",
+   "lisp"
+  ],
+  [
+   "mito",
+   "orm"
+  ]
+ ],
+ "Telerik Data Access": [
+  [
+   "telerik data access",
+   null
+  ],
+  [
+   "telerik openaccess",
+   null
+  ],
+  [
+   "openaccess",
+   "orm"
+  ]
+ ],
+ "GLORP": [
+  [
+   "glorp",
+   null
+  ],
+  [
+   "glorp",
+   "smalltalk"
+  ]
+ ],
+ "DBIx::Class": [
+  [
+   "dbix::class",
+   null
+  ],
+  [
+   "dbic",
+   "perl"
+  ]
+ ],
+ "TopLink for Smalltalk": [
+  [
+   "toplink for smalltalk",
+   null
+  ],
+  [
+   "toplink",
+   "smalltalk"
+  ]
+ ],
+ "FreeSql": [
+  [
+   "freesql",
+   null
+  ]
+ ],
+ "Rose::DB::Object": [
+  [
+   "rose::db::object",
+   null
+  ],
+  [
+   "rose::db",
+   null
+  ]
+ ],
+ "TMS Aurelius": [
+  [
+   "tms aurelius",
+   null
+  ],
+  [
+   "aurelius",
+   "delphi"
+  ]
+ ],
+ "Sugar ORM": [
+  [
+   "sugar orm",
+   null
+  ],
+  [
+   "sugarorm",
+   null
+  ]
+ ],
+ "web2py": [
+  [
+   "web2py",
+   null
+  ]
+ ],
+ "Spot2": [
+  [
+   "spot2",
+   null
+  ],
+  [
+   "spot orm",
+   "php"
+  ]
+ ],
+ "Exposed": [
+  [
+   "exposed",
+   "kotlin"
+  ],
+  [
+   "jetbrains exposed",
+   null
+  ]
+ ],
+ "Enterprise Objects Framework": [
+  [
+   "enterprise objects framework",
+   null
+  ],
+  [
+   "enterprise objects",
+   "webobjects"
+  ],
+  [
+   "eof",
+   "webobjects"
+  ]
+ ],
+ "Pop": [
+  [
+   "pop",
+   "orm"
+  ],
+  [
+   "pop",
+   "php"
+  ]
+ ],
+ "OpenRecord": [
+  [
+   "openrecord",
+   null
+  ]
+ ],
+ "GRDB.swift": [
+  [
+   "grdb.swift",
+   null
+  ],
+  [
+   "grdb",
+   "sqlite"
+  ],
+  [
+   "grdb",
+   "swift"
+  ]
+ ],
+ "Java Persistence API": [
+  [
+   "java persistence api",
+   null
+  ]
+ ],
+ "RepoDb": [
+  [
+   "repodb",
+   null
+  ]
+ ],
+ "Apache Empire-db": [
+  [
+   "empire-db",
+   null
+  ],
+  [
+   "apache empire-db",
+   null
+  ]
+ ],
+ "Paris": [
+  [
+   "paris",
+   "idiorm"
+  ],
+  [
+   "j0k3r paris",
+   null
+  ]
+ ],
+ "MagicalRecord": [
+  [
+   "magicalrecord",
+   null
+  ]
+ ],
+ "relate": [
+  [
+   "relate",
+   "orm"
+  ],
+  [
+   "relate",
+   "database"
+  ]
+ ],
+ "Orange ORM": [
+  [
+   "orange orm",
+   null
+  ]
+ ],
+ "LiteSQL": [
+  [
+   "litesql",
+   null
+  ]
+ ],
+ "JPA": [
+  [
+   "jpa",
+   "hibernate"
+  ],
+  [
+   "jpa",
+   "entity"
+  ]
+ ],
+ "Idiorm": [
+  [
+   "idiorm",
+   null
+  ]
+ ],
+ "MongoMapper": [
+  [
+   "mongomapper",
+   null
+  ]
+ ],
+ "CocoBase": [
+  [
+   "cocobase",
+   "orm"
+  ],
+  [
+   "cocobase",
+   "persistence"
+  ]
+ ],
+ "Requery": [
+  [
+   "requery",
+   "android"
+  ],
+  [
+   "requery",
+   "orm"
+  ]
+ ],
+ "go-queryset": [
+  [
+   "go-queryset",
+   null
+  ]
+ ],
+ "ODB": [
+  [
+   "odb",
+   "c++"
+  ],
+  [
+   "odb",
+   "orm"
+  ]
+ ],
+ "WebObjects": [
+  [
+   "webobjects",
+   null
+  ]
+ ],
+ "Isar": [
+  [
+   "isar",
+   "flutter"
+  ],
+  [
+   "isar",
+   "database"
+  ]
+ ],
+ "Toucan": [
+  [
+   "toucan",
+   "orm"
+  ],
+  [
+   "toucan",
+   "database"
+  ]
+ ],
+ "SQLModel": [
+  [
+   "sqlmodel",
+   null
+  ]
+ ],
+ "SqlSugar": [
+  [
+   "sqlsugar",
+   null
+  ]
+ ],
+ "rel": [
+  [
+   "rel",
+   "ruby"
+  ],
+  [
+   "rel",
+   "orm"
+  ],
+  [
+   "rel",
+   "database"
+  ]
+ ],
+ "Analogue": [
+  [
+   "analogue",
+   "orm"
+  ],
+  [
+   "analogue",
+   "laravel"
+  ]
+ ],
+ "BeeORM": [
+  [
+   "beeorm",
+   null
+  ]
+ ],
+ "Slick": [
+  [
+   "slick",
+   "scala"
+  ],
+  [
+   "slick",
+   "database"
+  ]
+ ],
+ "Apache Torque": [
+  [
+   "apache torque",
+   null
+  ],
+  [
+   "torque",
+   "orm"
+  ]
+ ],
+ "Sutando": [
+  [
+   "sutando",
+   "orm"
+  ],
+  [
+   "sutando",
+   "node"
+  ]
+ ],
+ "Class::DBI": [
+  [
+   "class::dbi",
+   null
+  ],
+  [
+   "cdbi",
+   "perl"
+  ]
+ ],
+ "gorp": [
+  [
+   "gorp",
+   "go"
+  ],
+  [
+   "go relational persistence",
+   null
+  ],
+  [
+   "gorp",
+   "sql"
+  ]
+ ],
+ "Sql2o": [
+  [
+   "sql2o",
+   null
+  ]
+ ],
+ "InstantObjects": [
+  [
+   "instantobjects",
+   null
+  ],
+  [
+   "instantobjects",
+   "delphi"
+  ]
+ ],
+ "Joist": [
+  [
+   "joist",
+   "orm"
+  ],
+  [
+   "joist",
+   "typescript"
+  ]
+ ],
+ "Sequel": [
+  [
+   "sequel",
+   "ruby"
+  ]
+ ],
+ "xUtils3": [
+  [
+   "xutils3",
+   null
+  ],
+  [
+   "xutils",
+   "android"
+  ]
+ ],
+ "sqlite_orm": [
+  [
+   "sqlite_orm",
+   null
+  ]
+ ],
+ "QxOrm": [
+  [
+   "qxorm",
+   null
+  ]
+ ],
+ "Beanie": [
+  [
+   "beanie odm",
+   null
+  ],
+  [
+   "beanie",
+   "mongodb"
+  ]
+ ],
+ "Base One Foundation Component Library": [
+  [
+   "base one foundation component library",
+   null
+  ]
+ ],
+ "Prisma Client Go": [
+  [
+   "prisma client go",
+   null
+  ]
+ ],
+ "Atlas.Orm": [
+  [
+   "atlas.orm",
+   null
+  ],
+  [
+   "atlas orm",
+   "php"
+  ]
+ ],
+ "Speedment": [
+  [
+   "speedment",
+   "java"
+  ],
+  [
+   "speedment",
+   "orm"
+  ]
+ ],
+ "DBFlow": [
+  [
+   "dbflow",
+   null
+  ]
+ ],
+ "Drizzle ORM": [
+  [
+   "drizzle orm",
+   null
+  ],
+  [
+   "drizzle",
+   "typescript"
+  ]
+ ],
+ "Redbean": [
+  [
+   "redbean",
+   "php"
+  ],
+  [
+   "redbean",
+   "orm"
+  ]
+ ],
+ "DevExpress XPO": [
+  [
+   "devexpress xpo",
+   null
+  ],
+  [
+   "xpo",
+   "devexpress"
+  ]
+ ],
+ "Drift": [
+  [
+   "drift",
+   "flutter"
+  ],
+  [
+   "drift",
+   "sqlite"
+  ]
+ ],
+ "Squeryl": [
+  [
+   "squeryl",
+   null
+  ]
+ ],
+ "reform": [
+  [
+   "reform",
+   "orm"
+  ],
+  [
+   "reform",
+   "go"
+  ],
+  [
+   "reform",
+   "database"
+  ]
+ ],
+ "SubSonic": [
+  [
+   "subsonic",
+   "orm"
+  ],
+  [
+   "subsonic",
+   "net"
+  ]
  ]
 }

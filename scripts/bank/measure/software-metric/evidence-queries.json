@@ -800,5 +800,893 @@
    "design structure quality index",
    null
   ]
+ ],
+ "Multiple condition coverage": [
+  [
+   "multiple condition coverage",
+   null
+  ]
+ ],
+ "Tight Class Cohesion (TCC)": [
+  [
+   "tight class cohesion",
+   null
+  ],
+  [
+   "tcc",
+   "cohesion"
+  ]
+ ],
+ "Comment lines": [
+  [
+   "comment lines",
+   "code"
+  ]
+ ],
+ "Flow time": [
+  [
+   "flow time",
+   "value"
+  ]
+ ],
+ "Data Access Metric": [
+  [
+   "data access metric",
+   null
+  ]
+ ],
+ "Duplicated Lines and Blocks": [
+  [
+   "duplicated lines and blocks",
+   null
+  ],
+  [
+   "duplicated blocks",
+   null
+  ]
+ ],
+ "Speed Index": [
+  [
+   "speed index",
+   "lighthouse"
+  ]
+ ],
+ "Loop coverage": [
+  [
+   "loop coverage",
+   null
+  ]
+ ],
+ "Work item age": [
+  [
+   "work item age",
+   null
+  ],
+  [
+   "work item age",
+   "kanban"
+  ]
+ ],
+ "change failure rate": [
+  [
+   "change failure rate",
+   null
+  ],
+  [
+   "cfr",
+   "deployment"
+  ]
+ ],
+ "Defect injection rate": [
+  [
+   "defect injection rate",
+   null
+  ]
+ ],
+ "Change entropy": [
+  [
+   "change entropy",
+   null
+  ]
+ ],
+ "Flow load": [
+  [
+   "flow load",
+   "kanban"
+  ]
+ ],
+ "Flow velocity": [
+  [
+   "flow velocity",
+   "value"
+  ]
+ ],
+ "CRAP score": [
+  [
+   "crap score",
+   null
+  ],
+  [
+   "crap metric",
+   null
+  ],
+  [
+   "crap",
+   "cyclomatic"
+  ]
+ ],
+ "Object point": [
+  [
+   "object points",
+   "cocomo"
+  ]
+ ],
+ "Region coverage": [
+  [
+   "region coverage",
+   "llvm"
+  ]
+ ],
+ "Chidamber and Kemerer metrics": [
+  [
+   "chidamber and kemerer",
+   null
+  ],
+  [
+   "ck metrics",
+   null
+  ]
+ ],
+ "Abstractness": [
+  [
+   "abstractness",
+   "instability"
+  ]
+ ],
+ "Time to Interactive": [
+  [
+   "time to interactive",
+   null
+  ],
+  [
+   "tti",
+   "lighthouse"
+  ]
+ ],
+ "Relative code churn": [
+  [
+   "relative code churn",
+   null
+  ],
+  [
+   "relative churn",
+   null
+  ]
+ ],
+ "HIS Source Code Metrics": [
+  [
+   "his source code metrics",
+   null
+  ],
+  [
+   "his metrics",
+   "misra"
+  ]
+ ],
+ "First Meaningful Paint (FMP)": [
+  [
+   "first meaningful paint",
+   null
+  ],
+  [
+   "fmp",
+   "paint"
+  ]
+ ],
+ "Sum of coupling": [
+  [
+   "sum of coupling",
+   "class"
+  ]
+ ],
+ "Defect leakage": [
+  [
+   "defect leakage",
+   null
+  ]
+ ],
+ "Ideal days": [
+  [
+   "ideal days",
+   "story"
+  ]
+ ],
+ "KLOC": [
+  [
+   "kloc",
+   null
+  ],
+  [
+   "ksloc",
+   null
+  ]
+ ],
+ "Halstead length": [
+  [
+   "halstead length",
+   null
+  ]
+ ],
+ "Method Inheritance Factor (MIF)": [
+  [
+   "method inheritance factor",
+   null
+  ],
+  [
+   "mif",
+   "inheritance"
+  ]
+ ],
+ "Maintainability rating": [
+  [
+   "maintainability rating",
+   null
+  ]
+ ],
+ "NESMA function points": [
+  [
+   "nesma function points",
+   null
+  ],
+  [
+   "nesma",
+   null
+  ]
+ ],
+ "All-uses coverage": [
+  [
+   "all-uses coverage",
+   null
+  ],
+  [
+   "all-uses",
+   "dataflow"
+  ]
+ ],
+ "Software package metrics": [
+  [
+   "software package metrics",
+   null
+  ]
+ ],
+ "Cost Variance": [
+  [
+   "cost variance",
+   null
+  ]
+ ],
+ "Halstead delivered bugs": [
+  [
+   "halstead delivered bugs",
+   null
+  ],
+  [
+   "halstead bugs",
+   null
+  ]
+ ],
+ "Loose Class Cohesion (LCC)": [
+  [
+   "loose class cohesion",
+   null
+  ],
+  [
+   "lcc",
+   "cohesion"
+  ]
+ ],
+ "Technical debt": [
+  [
+   "technical debt",
+   null
+  ],
+  [
+   "tech debt",
+   null
+  ]
+ ],
+ "NPath complexity": [
+  [
+   "npath complexity",
+   null
+  ],
+  [
+   "npath",
+   null
+  ]
+ ],
+ "WEAVE score": [
+  [
+   "weave score",
+   null
+  ]
+ ],
+ "Clone coverage": [
+  [
+   "clone coverage",
+   null
+  ]
+ ],
+ "Time to first byte (TTFB)": [
+  [
+   "time to first byte",
+   null
+  ],
+  [
+   "ttfb",
+   null
+  ]
+ ],
+ "Error budget burn rate": [
+  [
+   "error budget burn rate",
+   null
+  ],
+  [
+   "burn rate",
+   "slo"
+  ]
+ ],
+ "Nesting depth": [
+  [
+   "nesting depth",
+   null
+  ],
+  [
+   "maximum nesting depth",
+   null
+  ]
+ ],
+ "Instruction path length": [
+  [
+   "instruction path length",
+   null
+  ]
+ ],
+ "Schedule Performance Index": [
+  [
+   "schedule performance index",
+   null
+  ],
+  [
+   "spi",
+   "earned"
+  ]
+ ],
+ "Corrective Commit Probability": [
+  [
+   "corrective commit probability",
+   null
+  ],
+  [
+   "ccp",
+   "commit"
+  ]
+ ],
+ "Reliability rating": [
+  [
+   "reliability rating",
+   null
+  ]
+ ],
+ "Class fan-out complexity": [
+  [
+   "class fan-out complexity",
+   null
+  ],
+  [
+   "fan-out complexity",
+   null
+  ]
+ ],
+ "Rework ratio": [
+  [
+   "rework ratio",
+   null
+  ]
+ ],
+ "Total Blocking Time": [
+  [
+   "total blocking time",
+   null
+  ],
+  [
+   "tbt",
+   "lighthouse"
+  ]
+ ],
+ "LCOM4": [
+  [
+   "lcom4",
+   null
+  ],
+  [
+   "lcom",
+   "cohesion"
+  ]
+ ],
+ "Defect rejection ratio": [
+  [
+   "defect rejection ratio",
+   null
+  ]
+ ],
+ "Comment density": [
+  [
+   "comment density",
+   null
+  ]
+ ],
+ "Cyclomatic complexity density": [
+  [
+   "cyclomatic complexity density",
+   null
+  ]
+ ],
+ "Unadjusted function points": [
+  [
+   "unadjusted function points",
+   null
+  ],
+  [
+   "ufp",
+   "function"
+  ]
+ ],
+ "Flow efficiency": [
+  [
+   "flow efficiency",
+   null
+  ]
+ ],
+ "Non-commenting source statements (NCSS)": [
+  [
+   "non-commenting source statements",
+   null
+  ],
+  [
+   "ncss",
+   null
+  ]
+ ],
+ "Weight of Class": [
+  [
+   "weight of class",
+   null
+  ],
+  [
+   "woc",
+   "class"
+  ]
+ ],
+ "Line coverage": [
+  [
+   "line coverage",
+   null
+  ]
+ ],
+ "IFPUG function points": [
+  [
+   "ifpug function points",
+   null
+  ],
+  [
+   "ifpug",
+   null
+  ]
+ ],
+ "Requirements coverage": [
+  [
+   "requirements coverage",
+   null
+  ]
+ ],
+ "Cycle time": [
+  [
+   "cycle time",
+   "software"
+  ]
+ ],
+ "Parameter value coverage": [
+  [
+   "parameter value coverage",
+   null
+  ]
+ ],
+ "Code age": [
+  [
+   "code age",
+   null
+  ]
+ ],
+ "Cohesion": [
+  [
+   "cohesion",
+   "coupling"
+  ]
+ ],
+ "Afferent coupling": [
+  [
+   "afferent coupling",
+   null
+  ]
+ ],
+ "SQALE": [
+  [
+   "sqale",
+   null
+  ],
+  [
+   "software quality assessment based on lifecycle expectations",
+   null
+  ]
+ ],
+ "MOOD metrics": [
+  [
+   "mood metrics",
+   null
+  ],
+  [
+   "metrics for object-oriented design",
+   null
+  ]
+ ],
+ "Coupling": [
+  [
+   "coupling",
+   "cohesion"
+  ]
+ ],
+ "Queries per second": [
+  [
+   "queries per second",
+   null
+  ],
+  [
+   "qps",
+   "metric"
+  ]
+ ],
+ "First Contentful Paint (FCP)": [
+  [
+   "first contentful paint",
+   null
+  ],
+  [
+   "fcp",
+   "paint"
+  ]
+ ],
+ "Bus factor": [
+  [
+   "bus factor",
+   null
+  ],
+  [
+   "truck factor",
+   null
+  ]
+ ],
+ "Defect detection percentage": [
+  [
+   "defect detection percentage",
+   null
+  ],
+  [
+   "ddp",
+   "defect"
+  ]
+ ],
+ "COCOMO": [
+  [
+   "cocomo",
+   null
+  ],
+  [
+   "constructive cost model",
+   null
+  ],
+  [
+   "cocomo ii",
+   null
+  ]
+ ],
+ "Interaction to Next Paint (INP)": [
+  [
+   "interaction to next paint",
+   null
+  ],
+  [
+   "inp",
+   "paint"
+  ]
+ ],
+ "Duplicated Lines": [
+  [
+   "duplicated lines",
+   null
+  ],
+  [
+   "duplications",
+   "sonarqube"
+  ]
+ ],
+ "Cost Performance Index": [
+  [
+   "cost performance index",
+   null
+  ],
+  [
+   "cpi",
+   "earned"
+  ]
+ ],
+ "Probability of failure on demand": [
+  [
+   "probability of failure on demand",
+   null
+  ],
+  [
+   "pfd",
+   "safety"
+  ]
+ ],
+ "Four golden signals": [
+  [
+   "four golden signals",
+   null
+  ],
+  [
+   "golden signals",
+   null
+  ]
+ ],
+ "Distance from the main sequence": [
+  [
+   "distance from the main sequence",
+   null
+  ]
+ ],
+ "Defect removal rate": [
+  [
+   "defect removal rate",
+   null
+  ]
+ ],
+ "Remediation effort": [
+  [
+   "remediation effort",
+   null
+  ]
+ ],
+ "Person-months": [
+  [
+   "person-months",
+   null
+  ],
+  [
+   "man-months",
+   null
+  ],
+  [
+   "person months",
+   null
+  ]
+ ],
+ "burnup chart": [
+  [
+   "burnup chart",
+   null
+  ]
+ ],
+ "First Input Delay (FID)": [
+  [
+   "first input delay",
+   null
+  ],
+  [
+   "fid",
+   "input"
+  ]
+ ],
+ "Karp–Flatt metric": [
+  [
+   "karp-flatt metric",
+   null
+  ],
+  [
+   "karp–flatt",
+   null
+  ]
+ ],
+ "Temporal coupling": [
+  [
+   "temporal coupling",
+   null
+  ]
+ ],
+ "Work in progress": [
+  [
+   "work in progress",
+   "kanban"
+  ],
+  [
+   "wip limit",
+   null
+  ]
+ ],
+ "Attribute inheritance factor (AIF)": [
+  [
+   "attribute inheritance factor",
+   null
+  ],
+  [
+   "aif",
+   "inheritance"
+  ]
+ ],
+ "Code ownership": [
+  [
+   "code ownership",
+   null
+  ]
+ ],
+ "Cost per line of code": [
+  [
+   "cost per line of code",
+   null
+  ]
+ ],
+ "CPU utilization": [
+  [
+   "cpu utilization",
+   null
+  ],
+  [
+   "cpu utilisation",
+   null
+  ]
+ ],
+ "Failed deployment recovery time": [
+  [
+   "failed deployment recovery time",
+   null
+  ],
+  [
+   "failed deployment recovery",
+   null
+  ]
+ ],
+ "Executable Lines of Code (ELOC)": [
+  [
+   "executable lines of code",
+   null
+  ],
+  [
+   "eloc",
+   null
+  ]
+ ],
+ "Access to Foreign Data (ATFD)": [
+  [
+   "access to foreign data",
+   null
+  ],
+  [
+   "atfd",
+   null
+  ]
+ ],
+ "Schedule variance": [
+  [
+   "schedule variance",
+   null
+  ]
+ ],
+ "Largest Contentful Paint (LCP)": [
+  [
+   "largest contentful paint",
+   null
+  ],
+  [
+   "lcp",
+   "web"
+  ]
+ ],
+ "Service level indicator": [
+  [
+   "service level indicator",
+   null
+  ],
+  [
+   "sli",
+   "slo"
+  ]
+ ],
+ "Cumulative Layout Shift (CLS)": [
+  [
+   "cumulative layout shift",
+   null
+  ],
+  [
+   "cls",
+   "layout"
+  ]
+ ],
+ "Phase containment effectiveness": [
+  [
+   "phase containment effectiveness",
+   null
+  ],
+  [
+   "pce",
+   "defect"
+  ]
+ ],
+ "Boolean expression complexity": [
+  [
+   "boolean expression complexity",
+   null
+  ]
+ ],
+ "Mean time to acknowledge (MTTA)": [
+  [
+   "mean time to acknowledge",
+   null
+  ],
+  [
+   "mtta",
+   null
+  ]
+ ],
+ "Core Web Vitals": [
+  [
+   "core web vitals",
+   null
+  ],
+  [
+   "cwv",
+   "metric"
+  ]
+ ],
+ "Logical lines of code": [
+  [
+   "logical lines of code",
+   null
+  ],
+  [
+   "lloc",
+   null
+  ]
+ ],
+ "Security rating": [
+  [
+   "security rating",
+   null
+  ]
+ ],
+ "Lines of code (LOC)": [
+  [
+   "lines of code",
+   null
+  ],
+  [
+   "sloc",
+   null
+  ],
+  [
+   "loc",
+   "metric"
+  ]
  ]
 }

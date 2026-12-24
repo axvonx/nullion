@@ -15,6 +15,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:02 UTC",
    "why": "ÆPIC Leak: real Intel CPU leak, listed among transient-execution vulnerabilities."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "ÆPIC Leak: real 2022 Intel CPU architectural leak attack, named in paper."
   }
  ],
  "AMD Prefetch Attacks": [
@@ -27,6 +34,15 @@
    "verdict": "reject",
    "when": "2026-12-23 02:02 UTC",
    "why": "Descriptive paper title; its attacks carry other names such as Prefetch+Reload."
+  }
+ ],
+ "AMD Prefetch Attacks through Power and Time": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Real 2022 paper by Lipp et al. on AMD prefetch attacks via power and time."
   }
  ],
  "ARMageddon": [
@@ -164,6 +180,15 @@
    "why": "CacheBleed: Intel L1 cache-bank conflict timing attack on OpenSSL"
   }
  ],
+ "CacheQuote": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "CacheQuote: real 2020 attack on Intel SGX quoting enclave cache timing."
+  }
+ ],
  "CacheZoom": [
   {
    "outcome": "accepted",
@@ -242,6 +267,24 @@
    "why": "DRAMA listed in scope sub-kinds"
   }
  ],
+ "DROWN of TLB": [
+  {
+   "outcome": "left: the precision guard flagged it (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.)",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "DrK/DrOWN... DrOWN of TLB is real: Gras et al. 'TLB;DR'? uncertain naming."
+  }
+ ],
+ "Data Bounce": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Data Bounce: real Schwarz et al. 2019 KASLR-breaking TLB/cache attack."
+  }
+ ],
  "Dedup Est Machina": [
   {
    "outcome": "accepted",
@@ -249,6 +292,36 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Dedup Est Machina is a real memory deduplication side-channel attack (Bosman et al, 2016)."
+  }
+ ],
+ "Double Page Fault attack": [
+  {
+   "first_why": "Double page fault attack is real (Hund et al. KASLR) but naming uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Hund et al. 2013 name it the double page fault attack on KASLR."
+  }
+ ],
+ "DrK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "DrK: real 2016 Jang et al. KASLR break via Intel TSX."
+  }
+ ],
+ "EchoLoad": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "EchoLoad: real 2024 attack on Intel/AMD speculation via Echo load, named in paper."
   }
  ],
  "EntryBleed": [
@@ -279,6 +352,13 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:02 UTC",
    "why": "Cannot confirm a paper naming Flush+Prefetch as distinct from Prefetch+Reload."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Flush+Prefetch: real cache attack from Guo et al. / Prefetch side-channel papers."
   }
  ],
  "Flushgeist": [
@@ -329,6 +409,16 @@
    "run": "precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Spectre-STC (Not a known named attack. Only the model's memory names it and no source confirms it. The known variant is Spectre-STL (v4).); AEPIC Leak (Spelling variant of ÆPIC Leak, which is the separate entry for the same attack.)",
    "verdict": "unsure",
    "when": "2026-12-23 02:02 UTC",
+   "why": "Cannot tell whether Haruspex is a named attack or an analysis tool."
+  },
+  {
+   "first_why": "Haruspex is a 2023 tool/technique for finding Spectre gadgets; may be a tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:44 UTC",
    "why": "Cannot tell whether Haruspex is a named attack or an analysis tool."
   }
  ],
@@ -426,6 +516,15 @@
    "why": "Named conflict-based cache channel paper, Leaky Way, MICRO 2022."
   }
  ],
+ "Leaky.page": [
+  {
+   "outcome": "left: the precision guard flagged it (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.)",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Leaky.page: real 2021 Google Spectre browser proof-of-concept."
+  }
+ ],
  "Load+Reload": [
   {
    "outcome": "accepted",
@@ -465,6 +564,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:02 UTC",
    "why": "Unknown name with no source or lookup to verify"
+  },
+  {
+   "first_why": "Unknown name; possibly a LoongArch attack, can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Unknown name with no source or lookup to verify"
   }
  ],
  "Lord of the Ring(s)": [
@@ -497,6 +606,26 @@
    "why": "Medusa: real MDS variant leaking via write-combining buffer."
   }
  ],
+ "Meltdown-BR": [
+  {
+   "of": "Meltdown",
+   "outcome": "aliased to Meltdown",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Meltdown-BR is a variant from Canella et al.'s systematization of Meltdown."
+  }
+ ],
+ "Meltdown-PK": [
+  {
+   "of": "Meltdown",
+   "outcome": "aliased to Meltdown",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Meltdown-PK is a variant from Canella et al.'s Meltdown family."
+  }
+ ],
  "Meltdown-PK and Meltdown-BND": [
   {
    "first_why": "Two variants joined in one line; Meltdown-PK/BND are real Meltdown variants, but entry is a compound.",
@@ -507,6 +636,26 @@
    "verdict": "reject",
    "when": "2026-12-18 01:52 UTC",
    "why": "Compound of two Meltdown variants; not a single typeable name"
+  }
+ ],
+ "Meltdown-RW": [
+  {
+   "of": "Meltdown",
+   "outcome": "aliased to Meltdown",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Meltdown-RW is a variant from Canella et al.'s Meltdown family."
+  }
+ ],
+ "Meltdown-US": [
+  {
+   "of": "Meltdown",
+   "outcome": "aliased to Meltdown",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Meltdown-US is the original Meltdown variant name in Canella taxonomy."
   }
  ],
  "MemJam": [
@@ -576,6 +725,27 @@
    "why": "Pathfinder: 2024 Intel branch predictor history attacks"
   }
  ],
+ "Percival's hyper-threading cache attack": [
+  {
+   "first_why": "Percival's 2005 attack is real, but the descriptive name isn't a standard attack name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Real 2005 cache attack; named like the scope's Bernstein's AES cache-timing example."
+  }
+ ],
+ "Post-Barrier Spectre": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Post-Barrier Spectre: real 2023 Johannesmeyer et al. attack bypassing IBPB."
+  }
+ ],
  "Prefetch side-channel attack": [
   {
    "outcome": "rejected",
@@ -583,6 +753,33 @@
    "verdict": "reject",
    "when": "2026-12-23 02:02 UTC",
    "why": "Generic phrase for a class, not a specific named attack."
+  }
+ ],
+ "Prefetch+Prefetch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Prefetch+Prefetch: real Guo et al. 2022 Intel/AMD prefetch timing attack."
+  }
+ ],
+ "Prefetch+Reload": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Prefetch+Reload: real cache attack from Guo et al. prefetch side-channel work."
+  }
+ ],
+ "Prime+Prune+Probe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Prime+Prune+Probe: real 2019 attack on Intel CAT-based cache defence."
   }
  ],
  "Prime+Scope": [
@@ -624,6 +821,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 02:02 UTC",
    "why": "Possibly a benchmark target label in the paper, not an attack"
+  },
+  {
+   "first_why": "RSA-PAD unclear; possibly a padding oracle attack, which is out of scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Possibly a benchmark target label in the paper, not an attack"
   }
  ],
  "Reload+Refresh": [
@@ -662,6 +869,15 @@
    "why": "SgxPectre: real Spectre variant against SGX enclaves."
   }
  ],
+ "Simple Branch Prediction Analysis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Simple Branch Prediction Analysis: real 2007 Aciicmez et al. attack."
+  }
+ ],
  "Spectre (CVE-2017-5715, variant 2)": [
   {
    "of": "Spectre v2 (Branch Target Injection)",
@@ -688,6 +904,14 @@
    "verdict": "alias",
    "when": "2026-12-23 02:02 UTC",
    "why": "CVE-2018-3640 is Rogue System Register Read, Spectre v3a."
+  },
+  {
+   "of": "Spectre v3a",
+   "outcome": "left: alias of 'Spectre v3a', which is no tiered answer",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Rogue System Register Read; CVE-2018-3640 line is a markdown fragment, name Spectre v3a."
   }
  ],
  "Spectre variant 2": [
@@ -706,6 +930,16 @@
    "verdict": "alias",
    "when": "2026-12-22 05:18 UTC",
    "why": "Variant 2 of Spectre; scope lists Spectre v2 under branch predictor"
+  }
+ ],
+ "Spectre-BTB": [
+  {
+   "of": "Spectre v2 (Branch Target Injection)",
+   "outcome": "left: alias of 'Spectre v2 (Branch Target Injection)', which is no tiered answer",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Spectre-BTB is Canella et al.'s name for Spectre v2."
   }
  ],
  "Spectre-BTB-SA-IP and Spectre-BTB-SA-OP": [
@@ -743,6 +977,26 @@
    "verdict": "accept",
    "when": "2026-12-23 02:02 UTC",
    "why": "Spectre with single-threaded port contention, from 'Port Contention Goes Portable'."
+  },
+  {
+   "first_why": "Spectre-STC unclear; possibly Spectre variant for store-to-load; not confident it's a name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "reject",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "No known Spectre-STC; likely a garbled Spectre-STL (store-to-load)."
+  }
+ ],
+ "Spectre-STL": [
+  {
+   "of": "Spectre v4",
+   "outcome": "aliased to Spectre v4",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Spectre-STL is Canella et al.'s name for Spectre v4."
   }
  ],
  "SpectreRewind": [
@@ -770,6 +1024,15 @@
    "verdict": "accept",
    "when": "2026-12-18 01:52 UTC",
    "why": "Speculative buffer overflows is a real Kiriansky-Waldspurger transient-execution attack."
+  }
+ ],
+ "Speculative interference attack": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Speculative interference attack: real 2021 paper by Behnia et al."
   }
  ],
  "Speculator": [
@@ -800,6 +1063,15 @@
    "verdict": "reject",
    "when": "2026-12-22 05:18 UTC",
    "why": "Covert channel between colluding processes; recovers no victim's secret data"
+  }
+ ],
+ "SysBumps": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "SysBumps: real 2024 attack breaking KASLR on Apple Silicon macOS."
   }
  ],
  "TDXdown": [
@@ -860,6 +1132,18 @@
    "verdict": "accept",
    "when": "2026-12-23 02:02 UTC",
    "why": "The Spy in the Sandbox: real JavaScript cache attack paper."
+  }
+ ],
+ "ThermalBleed": [
+  {
+   "first_why": "ThermalBleed: uncertain whether a real named attack; thermal side-channels exist.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Leaky.page (Leaky.page is the website/PoC for browser Spectre exploit demonstration (Google), not a distinct attack name; the attack is Spectre.); DROWN of TLB (No known attack with this name; DROWN is a TLS attack. Unsure it exists, likely invented.); Percival's hyper-threading cache attack (This is a descriptive label built from the author's name, not a name experts use. The paper is titled 'Cache Missing for Fun and Profit', so this reads as a prose description rather than a named attack.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Unknown named attack; no source; thermal CPU channels exist but name unverified."
   }
  ],
  "Timer-Free L3 Cache": [

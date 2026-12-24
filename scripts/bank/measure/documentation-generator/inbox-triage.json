@@ -29,6 +29,15 @@
    "why": "ApiGen is a real PHP API documentation generator."
   }
  ],
+ "AutoDuck": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:49 UTC",
+   "why": "Real Microsoft tool generating docs from source comments (AutoDuck), used for Windows docs."
+  }
+ ],
  "AutoGSDoc": [
   {
    "outcome": "accepted",
@@ -122,6 +131,15 @@
    "why": "A collection of docs-ops resources, not a single generator."
   }
  ],
+ "Docsify-This": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/9",
+   "verdict": "reject",
+   "when": "2026-12-24 17:49 UTC",
+   "why": "Docsify plugin/feature phrase, not a distinct generator; Docsify itself is the answer."
+  }
+ ],
  "Doctave": [
   {
    "outcome": "accepted",
@@ -129,6 +147,15 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Doctave is a Markdown documentation site builder."
+  }
+ ],
+ "Document! X": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:49 UTC",
+   "why": "Document! X is a real commercial .NET/VB documentation generator."
   }
  ],
  "Documenter.jl": [
@@ -147,6 +174,18 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Docz builds documentation sites from MDX."
+  }
+ ],
+ "Dr.Explain": [
+  {
+   "first_why": "Dr.Explain generates help/manuals from UI screenshots, not source code; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/9",
+   "verdict": "reject",
+   "when": "2026-12-24 17:49 UTC",
+   "why": "Help-authoring tool for manuals written by hand, not generated from source or a docs tree"
   }
  ],
  "Flexible REST API Visualizer": [
@@ -178,6 +217,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-22 19:05 UTC",
+   "why": "Unknown tool name; it could be a list description rather than a named generator."
+  },
+  {
+   "first_why": "Obscure REST API visualizer; descriptive name, unclear if a named generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:49 UTC",
    "why": "Unknown tool name; it could be a list description rather than a named generator."
   }
  ],
@@ -249,6 +298,16 @@
    "run": "precision check 10/10",
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
+   "why": "Java tool that generates Javadoc-style HTML API change documentation; Wikipedia lists it as a documentation generator."
+  },
+  {
+   "first_why": "JDiff produces Javadoc-style diff reports of API changes; not strictly a documentation generator.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:49 UTC",
    "why": "Java tool that generates Javadoc-style HTML API change documentation; Wikipedia lists it as a documentation generator."
   }
  ],
@@ -330,6 +389,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:05 UTC",
    "why": "Unverified listed tool; the Wikipedia hit is the Latin phrase."
+  },
+  {
+   "first_why": "Notabene is an API documentation tool, but unclear it generates from source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:49 UTC",
+   "why": "Unverified listed tool; the Wikipedia hit is the Latin phrase."
   }
  ],
  "OCamldoc": [
@@ -371,6 +440,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:05 UTC",
    "why": "Ambiguous acronym; no source shows which tool it names."
+  },
+  {
+   "first_why": "OST is an ambiguous name; possibly a docs tool, unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/9",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:49 UTC",
+   "why": "Ambiguous acronym; no source shows which tool it names."
   }
  ],
  "PasDoc": [
@@ -382,6 +461,15 @@
    "why": "PasDoc is a documentation generator for Object Pascal."
   }
  ],
+ "PlDoc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:49 UTC",
+   "why": "PL/SQL documentation generator from source comments, Javadoc-like."
+  }
+ ],
  "Portray": [
   {
    "outcome": "accepted",
@@ -389,6 +477,15 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Python documentation tool building sites from code and docstrings."
+  }
+ ],
+ "Puppet Strings": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:49 UTC",
+   "why": "Puppet Strings builds reference docs from Puppet code comments and YARD tags."
   }
  ],
  "QDoc": [
@@ -457,6 +554,18 @@
    "why": "Docco-style documentation generator for shell scripts."
   }
  ],
+ "SourceDocs": [
+  {
+   "first_why": "SourceDocs exists for Swift, but the source line is just None; verify.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:49 UTC",
+   "why": "Real Swift tool that generates Markdown reference docs from source comments"
+  }
+ ],
  "SourceKitten": [
   {
    "outcome": "accepted",
@@ -518,6 +627,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:23 UTC",
    "why": "Valadoc is the documentation generator for Vala."
+  }
+ ],
+ "Zensical": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:49 UTC",
+   "why": "Zensical is a docs site generator from the Material for MkDocs team."
   }
  ],
  "ansible-doctor": [
@@ -636,6 +754,24 @@
    "why": "Builds documentation websites for R packages."
   }
  ],
+ "postgresql_autodoc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:49 UTC",
+   "why": "postgresql_autodoc generates schema documentation from a PostgreSQL database; real named tool."
+  }
+ ],
+ "raml2html": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:49 UTC",
+   "why": "raml2html renders RAML API specs to HTML docs, like Redoc."
+  }
+ ],
  "roxygen2": [
   {
    "outcome": "accepted",
@@ -664,6 +800,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:12 UTC",
    "why": "Umbrella label for Swagger's open-source tools, not one named generator."
+  }
+ ],
+ "tbls": [
+  {
+   "first_why": "tbls is a real database schema documentation tool, but it reads a database, not source code.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/9",
+   "verdict": "accept",
+   "when": "2026-12-24 17:49 UTC",
+   "why": "Generates reference docs from database schema and comments, like spec renderers"
   }
  ],
  "terraform-docs": [

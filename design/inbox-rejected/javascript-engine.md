@@ -43,3 +43,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Kinoma (suggested: heisenbug) — Kinoma is a company/platform; its engine XS is already listed.
 - Node.js (suggested: off-by-one) — Node.js is a runtime, not an engine.
 - V (suggested: race) — V is a fragment, probably of V8.
+
+## 2026-12-24
+
+- ESMeta (suggested: race) — ESMeta extracts and analyzes the spec; it is a tool, not an engine.

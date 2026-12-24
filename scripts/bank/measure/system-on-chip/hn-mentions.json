@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "68HC12": [
+   "68hc12",
+   2
+  ],
   "AMD APU": [
    "amd apu",
    43
@@ -58,9 +62,37 @@
    "x-gene",
    1
   ],
+  "ASPEED AST2400": [
+   "ast2400",
+   2
+  ],
+  "ATmega88": [
+   "atmega88",
+   2
+  ],
+  "AVR32": [
+   "avr32",
+   3
+  ],
   "AWS Graviton": [
    "graviton2",
    7
+  ],
+  "AWS Graviton2": [
+   "graviton2",
+   7
+  ],
+  "AWS Graviton3": [
+   "graviton3",
+   4
+  ],
+  "AWS Graviton4": [
+   "graviton4",
+   17
+  ],
+  "AWS Graviton5": [
+   "graviton5",
+   13
   ],
   "Allwinner A133": [
    "allwinner a133",
@@ -81,6 +113,10 @@
   "Allwinner A64": [
    "allwinner a64",
    3
+  ],
+  "Allwinner A733": [
+   "allwinner a733",
+   4
   ],
   "Allwinner D1": [
    "allwinner d1",
@@ -106,6 +142,10 @@
    "h618",
    4
   ],
+  "Altera Cyclone V": [
+   "altera cyclone v",
+   2
+  ],
   "Amlogic A311D": [
    "a311d",
    2
@@ -122,9 +162,21 @@
    "s905x3",
    2
   ],
+  "Amlogic S905X3": [
+   "s905x3",
+   2
+  ],
   "Ampere Altra": [
    "ampere altra",
    27
+  ],
+  "Ampere Computing AmpereOne": [
+   "ampereone",
+   23
+  ],
+  "Ampere eMAG": [
+   "ampere emag",
+   1
   ],
   "AmpereOne": [
    "ampereone",
@@ -158,6 +210,10 @@
    "a12x",
    6
   ],
+  "Apple A12X Bionic": [
+   "a12x",
+   6
+  ],
   "Apple A12Z Bionic": [
    "a12z",
    10
@@ -186,9 +242,17 @@
    "apple a18",
    15
   ],
+  "Apple A18 Pro": [
+   "a18 pro",
+   114
+  ],
   "Apple A19": [
    "apple a19",
    12
+  ],
+  "Apple A19 Pro": [
+   "a19 pro",
+   62
   ],
   "Apple A20 Pro": [
    "apple a20 pro",
@@ -209,6 +273,10 @@
   "Apple A8": [
    "apple a8",
    1
+  ],
+  "Apple H2": [
+   "h2 chip",
+   7
   ],
   "Apple M1": [
    "apple m1",
@@ -262,9 +330,37 @@
    "apple m4",
    126
   ],
+  "Apple M4 Max": [
+   "m4 max",
+   453
+  ],
+  "Apple M4 Pro": [
+   "apple m4 pro",
+   21
+  ],
   "Apple M5": [
    "apple m5",
    96
+  ],
+  "Apple M5 Max": [
+   "m5 max",
+   372
+  ],
+  "Apple M5 Ultra": [
+   "m5 ultra",
+   216
+  ],
+  "Apple M6": [
+   "apple m6",
+   19
+  ],
+  "Apple S7": [
+   "apple s7",
+   1
+  ],
+  "Apple S8": [
+   "apple s8",
+   1
   ],
   "Apple T2": [
    "apple t2",
@@ -274,13 +370,93 @@
    "apple silicon",
    2149
   ],
+  "Ascend 310": [
+   "huawei ascend 310",
+   1
+  ],
+  "Ascend 910": [
+   "huawei ascend 910",
+   2
+  ],
+  "Ascend 910B": [
+   "ascend 910b",
+   2
+  ],
+  "Ascend 910C": [
+   "ascend 910c",
+   21
+  ],
+  "Ascend 920": [
+   "ascend 920",
+   2
+  ],
+  "Atmel ATmega328P": [
+   "atmega328p",
+   18
+  ],
+  "Atmel AVR": [
+   "atmel avr",
+   13
+  ],
+  "Atmel SAM": [
+   "atmel sam",
+   1
+  ],
+  "Atmel SAM D21": [
+   "samd21",
+   4
+  ],
+  "BCM2836": [
+   "bcm2836",
+   1
+  ],
   "Bouffalo BL602": [
    "bl602",
    1
   ],
+  "Broadcom BCM2711": [
+   "bcm2711",
+   4
+  ],
   "Broadcom BCM2835": [
    "bcm2835",
    7
+  ],
+  "Broadcom BCM2836": [
+   "bcm2836",
+   1
+  ],
+  "Broadcom BCM2837": [
+   "bcm2837",
+   2
+  ],
+  "C2000": [
+   "ti c2000",
+   2
+  ],
+  "CH32F103": [
+   "ch32f103",
+   2
+  ],
+  "CH32V203": [
+   "ch32v203",
+   1
+  ],
+  "CH32V303": [
+   "ch32v303",
+   5
+  ],
+  "CH32V305": [
+   "ch32v305",
+   3
+  ],
+  "CH56X": [
+   "ch569",
+   1
+  ],
+  "CH57X": [
+   "ch57x",
+   1
   ],
   "Caravel": [
    "efabless caravel",
@@ -290,12 +466,56 @@
    "cell processor",
    28
   ],
+  "Columbia ESP": [
+   "embedded scalable platforms",
+   1
+  ],
   "Cypress PSoC": [
    "psoc",
    8
   ],
   "Dialog DA14531": [
    "da14531",
+   2
+  ],
+  "Dimensity 7050": [
+   "mediatek dimensity 7050",
+   1
+  ],
+  "Dimensity 7100": [
+   "dimensity 7100",
+   4
+  ],
+  "Dimensity 8300": [
+   "dimensity 8300",
+   2
+  ],
+  "Dimensity 8400": [
+   "mediatek dimensity 8400",
+   1
+  ],
+  "Dimensity 9000": [
+   "dimensity 9000",
+   1
+  ],
+  "Dimensity 9200": [
+   "dimensity 9200",
+   1
+  ],
+  "Dimensity 9400": [
+   "dimensity 9400",
+   6
+  ],
+  "Dimensity 9500": [
+   "dimensity 9500",
+   5
+  ],
+  "Dimensity 9500M": [
+   "dimensity 9500m",
+   1
+  ],
+  "Dimensity 9600 Pro": [
+   "dimensity 9600",
    2
   ],
   "EFM32": [
@@ -306,17 +526,49 @@
    "esp32",
    1920
   ],
+  "ESP32-C2": [
+   "esp32-c2",
+   2
+  ],
+  "ESP32-C5": [
+   "esp32-c5",
+   29
+  ],
   "ESP32-C6": [
    "esp32-c6",
    39
+  ],
+  "ESP32-H2": [
+   "esp32-h2",
+   7
+  ],
+  "ESP32-P4": [
+   "esp32-p4",
+   51
+  ],
+  "ESP32-S2": [
+   "esp32-s2",
+   6
   ],
   "ESP8266": [
    "esp8266",
    137
   ],
+  "Emotion Engine": [
+   "emotion engine",
+   16
+  ],
+  "Esperanto ET-SoC-1": [
+   "et-soc-1",
+   1
+  ],
   "Exynos": [
    "exynos",
    71
+  ],
+  "Exynos 1380": [
+   "exynos 1380",
+   1
   ],
   "Exynos 2100": [
    "exynos 2100",
@@ -326,13 +578,37 @@
    "exynos 2200",
    1
   ],
+  "Exynos 2500": [
+   "exynos 2500",
+   1
+  ],
   "Exynos 2600": [
    "exynos 2600",
    5
   ],
+  "Freescale ColdFire": [
+   "coldfire",
+   15
+  ],
+  "Freescale Kinetis": [
+   "kinetis",
+   1
+  ],
   "Freescale QorIQ": [
    "qoriq",
    3
+  ],
+  "Freescale i.MX28": [
+   "i.mx28",
+   1
+  ],
+  "Freescale i.MX5": [
+   "imx5",
+   1
+  ],
+  "Freescale i.MX6": [
+   "imx6",
+   5
   ],
   "Fujitsu A64FX": [
    "a64fx",
@@ -354,6 +630,26 @@
    "google tensor",
    32
   ],
+  "Google Tensor G2": [
+   "tensor g2",
+   2
+  ],
+  "Google Tensor G3": [
+   "tensor g3",
+   1
+  ],
+  "Google Tensor G4": [
+   "tensor g4",
+   7
+  ],
+  "Google Tensor G5": [
+   "tensor g5",
+   19
+  ],
+  "Graviton5": [
+   "graviton5",
+   13
+  ],
   "Hailo-8": [
    "hailo-8",
    8
@@ -370,6 +666,10 @@
    "kunpeng 920",
    2
   ],
+  "Hudson Soft HuC6280": [
+   "huc6280",
+   2
+  ],
   "IPQ5332": [
    "ipq5332",
    1
@@ -378,32 +678,96 @@
    "ipq9574",
    2
   ],
+  "Infineon AURIX": [
+   "aurix",
+   3
+  ],
+  "Ingenic T31": [
+   "ingenic t31",
+   2
+  ],
+  "Intel 80186": [
+   "intel 80186",
+   5
+  ],
+  "Intel 80386EX": [
+   "386ex",
+   2
+  ],
+  "Intel 8061": [
+   "intel 8061",
+   2
+  ],
   "Intel Alder Lake-N": [
    "alder lake-n",
    7
+  ],
+  "Intel Apollo Lake": [
+   "apollo lake",
+   3
+  ],
+  "Intel Atom": [
+   "intel atom",
+   59
+  ],
+  "Intel Avoton": [
+   "avoton",
+   1
   ],
   "Intel Cyclone V SoC": [
    "cyclone v soc",
    1
   ],
+  "Intel Elkhart Lake": [
+   "elkhart lake",
+   2
+  ],
   "Intel Lunar Lake": [
    "lunar lake",
    118
+  ],
+  "Intel MCS-48": [
+   "intel 8048",
+   5
+  ],
+  "Intel MCS-96": [
+   "mcs-96",
+   1
   ],
   "Intel Meteor Lake": [
    "meteor lake",
    24
   ],
+  "Intel Mount Evans": [
+   "intel mount evans",
+   1
+  ],
   "Intel Movidius Myriad X": [
    "myriad x",
    2
+  ],
+  "Intel Panther Lake": [
+   "panther lake",
+   130
   ],
   "Intel Quark": [
    "intel quark",
    11
   ],
+  "Intel Twin Lake": [
+   "twin lake-n",
+   1
+  ],
+  "Intel Wildcat Lake": [
+   "wildcat lake",
+   19
+  ],
   "Intel XScale PXA255": [
    "xscale pxa255",
+   1
+  ],
+  "Kalray MPPA": [
+   "mppa",
    1
   ],
   "Kendryte K210": [
@@ -414,9 +778,61 @@
    "kirin",
    32
   ],
+  "Kirin 9000S1": [
+   "kirin 9000s",
+   3
+  ],
+  "Kirin 9020": [
+   "kirin 9020",
+   1
+  ],
+  "Kirin 9030": [
+   "kirin 9030",
+   4
+  ],
+  "Kirin 9030 Pro": [
+   "kirin 9030",
+   4
+  ],
+  "Kirin 9050 Pro": [
+   "kirin 9050",
+   3
+  ],
+  "Kirin 970": [
+   "kirin 970",
+   1
+  ],
+  "Kirin 980": [
+   "kirin 980",
+   1
+  ],
+  "Kompanio Ultra 910": [
+   "kompanio ultra 910",
+   3
+  ],
+  "LPC5500": [
+   "lpc55s69",
+   2
+  ],
   "LiteX": [
    "litex",
    21
+  ],
+  "M32C": [
+   "m32c",
+   2
+  ],
+  "M32R": [
+   "m32r",
+   1
+  ],
+  "MPC5554/MPC5566": [
+   "mpc5566",
+   1
+  ],
+  "MPC5xx": [
+   "mpc5xx",
+   2
   ],
   "MSM8974": [
    "snapdragon 800",
@@ -430,6 +846,22 @@
    "mt6582",
    1
   ],
+  "MT6761V": [
+   "mt6761",
+   1
+  ],
+  "MT6762": [
+   "helio p22",
+   1
+  ],
+  "MT6765": [
+   "mt6765",
+   1
+  ],
+  "MT6768": [
+   "helio p65",
+   1
+  ],
   "Marvell Armada": [
    "marvell armada",
    2
@@ -438,13 +870,37 @@
    "octeon",
    8
   ],
+  "MediaGX": [
+   "mediagx",
+   2
+  ],
   "MediaTek Dimensity": [
    "dimensity",
    28
   ],
+  "MediaTek Dimensity 7500": [
+   "dimensity 7500",
+   2
+  ],
   "MediaTek Dimensity 9000": [
    "dimensity 9000",
    1
+  ],
+  "MediaTek Dimensity 9000/9000+": [
+   "dimensity 9000",
+   1
+  ],
+  "MediaTek Dimensity 9200": [
+   "dimensity 9200",
+   1
+  ],
+  "MediaTek Dimensity 9400": [
+   "dimensity 9400",
+   6
+  ],
+  "MediaTek Dimensity 9500": [
+   "dimensity 9500",
+   5
   ],
   "MediaTek Filogic": [
    "filogic",
@@ -462,6 +918,14 @@
    "mediatek helio",
    5
   ],
+  "MediaTek Helio G50": [
+   "mediatek helio g50",
+   1
+  ],
+  "MediaTek Helio G81": [
+   "mediatek helio g81",
+   1
+  ],
   "MediaTek Helio G99": [
    "helio g99",
    2
@@ -478,6 +942,10 @@
    "mt6795",
    1
   ],
+  "MediaTek MT62xx": [
+   "mt62xx",
+   1
+  ],
   "MediaTek MT6516": [
    "mt6516",
    1
@@ -490,12 +958,28 @@
    "mt6595",
    1
   ],
+  "MediaTek MT65xx": [
+   "mt65xx",
+   2
+  ],
+  "MediaTek MT6771": [
+   "mt6771",
+   1
+  ],
+  "MediaTek MT6877": [
+   "dimensity 900",
+   2
+  ],
   "MediaTek MT7621": [
    "mt7621",
    1
   ],
   "MediaTek MT7981": [
    "mt7981",
+   1
+  ],
+  "MediaTek MT8135": [
+   "mt8135",
    1
   ],
   "MediaTek MT8183": [
@@ -514,12 +998,20 @@
    "kompanio ultra",
    6
   ],
+  "Microchip PIC32": [
+   "pic32",
+   12
+  ],
   "Microchip PolarFire SoC": [
    "polarfire soc",
    4
   ],
   "Microsoft Azure Cobalt 100": [
    "azure cobalt 100",
+   1
+  ],
+  "Microsoft Azure Cobalt 200": [
+   "azure cobalt 200",
    1
   ],
   "Microsoft Cobalt 100": [
@@ -530,6 +1022,26 @@
    "microsoft sq3",
    1
   ],
+  "Milkymist SoC": [
+   "milkymist",
+   1
+  ],
+  "Motorola 68HC11": [
+   "68hc11",
+   10
+  ],
+  "NEC V850": [
+   "v850",
+   8
+  ],
+  "NEORV32": [
+   "neorv32",
+   2
+  ],
+  "NVIDIA BlueField": [
+   "mellanox bluefield",
+   2
+  ],
   "NVIDIA Jetson Orin": [
    "jetson orin",
    96
@@ -538,29 +1050,77 @@
    "qoriq",
    3
   ],
+  "NXP LPC5500": [
+   "lpc55s69",
+   2
+  ],
   "NXP LS1046A": [
    "ls1046a",
    2
+  ],
+  "NXP i.MX 7": [
+   "imx7",
+   1
   ],
   "NXP i.MX 8M": [
    "i.mx 8m",
    10
   ],
+  "Nordic nRF51": [
+   "nrf51",
+   2
+  ],
+  "Nordic nRF52": [
+   "nrf52",
+   43
+  ],
   "Nordic nRF5340": [
    "nrf5340",
    3
+  ],
+  "Nordic nRF91": [
+   "nrf91",
+   3
+  ],
+  "Nvidia GB10 Superchip": [
+   "nvidia gb10",
+   29
   ],
   "Nvidia Grace": [
    "nvidia grace",
    35
   ],
+  "Nvidia Tegra 4": [
+   "tegra 4",
+   1
+  ],
+  "Nvidia Tegra K1": [
+   "tegra k1",
+   1
+  ],
   "Nvidia Tegra T239": [
    "tegra t239",
    1
   ],
+  "Nvidia Tegra Xavier": [
+   "nvidia xavier",
+   2
+  ],
   "OMAP": [
    "omap",
    9
+  ],
+  "OMAP3": [
+   "omap3",
+   2
+  ],
+  "ON Semiconductor RSL15": [
+   "rsl15",
+   1
+  ],
+  "OpenSPARC": [
+   "opensparc",
+   11
   ],
   "OpenSPARC T1": [
    "opensparc",
@@ -569,6 +1129,18 @@
   "OpenTitan": [
    "opentitan",
    35
+  ],
+  "PIC16F84": [
+   "pic16f84a",
+   1
+  ],
+  "PIC24": [
+   "pic24",
+   2
+  ],
+  "PIC32MZ": [
+   "pic32mz",
+   5
   ],
   "PULP": [
    "pulp platform",
@@ -582,6 +1154,14 @@
    "ft-2000",
    1
   ],
+  "PowerQUICC": [
+   "powerquicc",
+   2
+  ],
+  "Propeller": [
+   "parallax propeller",
+   9
+  ],
   "QCM6490": [
    "qcm6490",
    7
@@ -594,9 +1174,45 @@
    "qrb5165",
    2
   ],
+  "QorIQ LS1046A": [
+   "ls1046a",
+   2
+  ],
+  "QorIQ LS1088A": [
+   "ls1088",
+   1
+  ],
   "Qualcomm Centriq": [
    "qualcomm centriq",
    2
+  ],
+  "Qualcomm SM6435": [
+   "snapdragon 4s gen 2",
+   2
+  ],
+  "Qualcomm SM7250": [
+   "sm7250",
+   1
+  ],
+  "Qualcomm SM7635": [
+   "sm7635",
+   1
+  ],
+  "Qualcomm Snapdragon 215": [
+   "snapdragon 215",
+   1
+  ],
+  "Qualcomm Snapdragon 670": [
+   "snapdragon 670",
+   1
+  ],
+  "Qualcomm Snapdragon 8 Gen 2": [
+   "snapdragon 8 gen 2",
+   12
+  ],
+  "Qualcomm Snapdragon 888": [
+   "snapdragon 888",
+   4
   ],
   "Qualcomm Snapdragon Ride": [
    "snapdragon ride",
@@ -609,6 +1225,30 @@
   "RP2350": [
    "rp2350",
    270
+  ],
+  "Renesas M16C": [
+   "m16c",
+   3
+  ],
+  "Renesas RA4": [
+   "ra4m1",
+   2
+  ],
+  "Renesas RH850": [
+   "rh850",
+   2
+  ],
+  "Renesas RL78": [
+   "rl78",
+   3
+  ],
+  "Renesas RX": [
+   "renesas rx",
+   2
+  ],
+  "Rockchip RK2808A": [
+   "rk2808a",
+   1
   ],
   "Rockchip RK3288": [
    "rk3288",
@@ -642,6 +1282,14 @@
    "rk3588",
    104
   ],
+  "Rockchip RK3668": [
+   "rk3668",
+   1
+  ],
+  "Rockchip RK3688": [
+   "rk3688",
+   5
+  ],
   "Rockchip RV1108": [
    "rv1108",
    1
@@ -650,19 +1298,159 @@
    "rocket chip",
    1
   ],
+  "S3C2416": [
+   "s3c2416",
+   2
+  ],
+  "S5L8701": [
+   "s5l8701",
+   1
+  ],
+  "S5L8702": [
+   "s5l8702",
+   1
+  ],
+  "SC8280": [
+   "sc8280xp",
+   2
+  ],
+  "SC9832E": [
+   "sc9832e",
+   1
+  ],
+  "SC9863A": [
+   "sc9863a",
+   1
+  ],
+  "SM4350": [
+   "sm4350",
+   1
+  ],
+  "SM4350-AC": [
+   "sm4350",
+   1
+  ],
+  "SM6150": [
+   "sm6150",
+   1
+  ],
+  "SM6450": [
+   "snapdragon 6 gen 1",
+   1
+  ],
+  "SM8475": [
+   "snapdragon 8+ gen 1",
+   2
+  ],
+  "SM8635": [
+   "snapdragon 8s gen 3",
+   3
+  ],
+  "SM8850": [
+   "snapdragon 8 elite gen 5",
+   15
+  ],
+  "SPC5": [
+   "spc58",
+   1
+  ],
   "STM32": [
    "stm32",
    271
+  ],
+  "STM32 MP2": [
+   "stm32mp2",
+   4
+  ],
+  "STM32 U0": [
+   "stm32u0",
+   1
+  ],
+  "STM32 U5": [
+   "stm32u5",
+   2
+  ],
+  "STM32C0": [
+   "stm32c0",
+   7
+  ],
+  "STM32F0": [
+   "stm32f0",
+   3
+  ],
+  "STM32F1": [
+   "stm32f103",
+   8
+  ],
+  "STM32F4": [
+   "stm32f4",
+   8
+  ],
+  "STM32F7": [
+   "stm32f7",
+   4
+  ],
+  "STM32G0": [
+   "stm32g0",
+   4
+  ],
+  "STM32G4": [
+   "stm32g4",
+   3
+  ],
+  "STM32H7": [
+   "stm32h7",
+   18
+  ],
+  "STM32L0": [
+   "stm32l0",
+   1
+  ],
+  "STM32L1": [
+   "stm32l1",
+   1
+  ],
+  "STM32L4": [
+   "stm32l4",
+   3
+  ],
+  "STM32MP1": [
+   "stm32mp1",
+   3
+  ],
+  "STM32N6": [
+   "stm32n6",
+   7
   ],
   "STM32WB": [
    "stm32wb",
    5
   ],
+  "STM8": [
+   "stm8",
+   11
+  ],
+  "Seiko Epson S1C33": [
+   "s1c33",
+   1
+  ],
+  "Sharp LR35902": [
+   "sharp lr35902",
+   2
+  ],
   "SiFive FU740": [
    "fu740",
    1
   ],
+  "Silicon Labs EFM8 series": [
+   "efm8",
+   3
+  ],
   "Silicon Labs EFR32": [
+   "efr32",
+   2
+  ],
+  "Silicon Labs Wireless Gecko Series 2": [
    "efr32",
    2
   ],
@@ -681,6 +1469,10 @@
   "Snapdragon 430": [
    "snapdragon 430",
    1
+  ],
+  "Snapdragon 4s Gen 2": [
+   "snapdragon 4s gen 2",
+   2
   ],
   "Snapdragon 625": [
    "msm8953",
@@ -702,6 +1494,10 @@
    "snapdragon 670",
    1
   ],
+  "Snapdragon 7 Gen 1": [
+   "snapdragon 7 gen 1",
+   2
+  ],
   "Snapdragon 778G": [
    "snapdragon 778g",
    1
@@ -714,9 +1510,25 @@
    "snapdragon 7c gen 2",
    1
   ],
+  "Snapdragon 7s Gen 3": [
+   "snapdragon 7s gen 3",
+   4
+  ],
+  "Snapdragon 7s Gen 3 / 7+ Gen 3": [
+   "snapdragon 7s gen 3",
+   4
+  ],
+  "Snapdragon 7s Gen 4": [
+   "snapdragon 7s gen 4",
+   1
+  ],
   "Snapdragon 8 Elite": [
    "snapdragon 8 elite",
    39
+  ],
+  "Snapdragon 8 Elite Gen 6": [
+   "snapdragon 8 elite gen 6",
+   4
   ],
   "Snapdragon 8 Gen 1": [
    "snapdragon 8 gen 1",
@@ -729,6 +1541,10 @@
   "Snapdragon 8 Gen 3": [
    "snapdragon 8 gen 3",
    13
+  ],
+  "Snapdragon 8 Gen 5": [
+   "snapdragon 8 gen 5",
+   3
   ],
   "Snapdragon 810": [
    "snapdragon 810",
@@ -758,6 +1574,10 @@
    "snapdragon 865",
    1
   ],
+  "Snapdragon 870": [
+   "snapdragon 870",
+   4
+  ],
   "Snapdragon 888": [
    "snapdragon 888",
    4
@@ -769,6 +1589,14 @@
   "Snapdragon 8cx Gen 3": [
    "snapdragon 8cx gen 3",
    3
+  ],
+  "Snapdragon 8s Gen 3": [
+   "snapdragon 8s gen 3",
+   3
+  ],
+  "Snapdragon 8s Gen 4": [
+   "snapdragon 8s gen 4",
+   1
   ],
   "Snapdragon Wear 3100": [
    "snapdragon wear 3100",
@@ -782,9 +1610,37 @@
    "snapdragon x plus",
    8
   ],
+  "Snapdragon X1E-84-100": [
+   "x1e-84-100",
+   1
+  ],
   "Snapdragon X2 Elite": [
    "snapdragon x2 elite",
    42
+  ],
+  "Snapdragon X2 Elite Extreme": [
+   "snapdragon x2 elite extreme",
+   16
+  ],
+  "Snapdragon X2 Plus": [
+   "snapdragon x2 plus",
+   2
+  ],
+  "Snapdragon X2E-88-100": [
+   "x2e-88-100",
+   1
+  ],
+  "Snapdragon X2E-96-100": [
+   "x2e-96-100",
+   3
+  ],
+  "Snapdragon X75": [
+   "snapdragon x75",
+   1
+  ],
+  "Snapdragon XR2+ Gen 2": [
+   "xr2+ gen 2",
+   2
   ],
   "SpacemiT K1": [
    "spacemit k1",
@@ -798,9 +1654,49 @@
    "ultrasparc t2",
    2
   ],
+  "SuperH": [
+   "superh",
+   30
+  ],
+  "TI AM335x": [
+   "am335x",
+   2
+  ],
+  "TI DaVinci": [
+   "ti davinci",
+   2
+  ],
+  "TI MSP430": [
+   "msp430",
+   40
+  ],
+  "TI MSPM0": [
+   "mspm0",
+   5
+  ],
   "TI Sitara AM335x": [
    "am335x",
    2
+  ],
+  "TI Sitara AM3xxx": [
+   "am335x",
+   2
+  ],
+  "TILE-Gx": [
+   "tilegx",
+   1
+  ],
+  "TILE64": [
+   "tile64",
+   1
+  ],
+  "TMS1000": [
+   "tms1000",
+   1
+  ],
+  "TMS320": [
+   "tms320",
+   1
   ],
   "Tegra": [
    "tegra",
@@ -819,6 +1715,10 @@
    1
   ],
   "Tegra APX": [
+   "apx 2500",
+   1
+  ],
+  "Tegra APX 2500": [
    "apx 2500",
    1
   ],
@@ -850,13 +1750,41 @@
    "tegra194",
    1
   ],
+  "Tenstorrent Blackhole": [
+   "tenstorrent blackhole",
+   4
+  ],
   "Tesla FSD chip": [
    "tesla hw4",
    5
   ],
+  "Texas Instruments DaVinci": [
+   "ti davinci",
+   2
+  ],
+  "TigerSHARC": [
+   "tigersharc",
+   1
+  ],
+  "Toshiba TLCS": [
+   "toshiba tlcs",
+   2
+  ],
+  "TriCore": [
+   "tricore",
+   8
+  ],
+  "UNISOC SC9863A": [
+   "sc9863a",
+   1
+  ],
   "UltraSPARC T1": [
    "ultrasparc t1",
    5
+  ],
+  "VIA WonderMedia WM88x0": [
+   "wm8850",
+   1
   ],
   "Versal": [
    "xilinx versal",
@@ -870,9 +1798,57 @@
    "vortex86",
    11
   ],
+  "Vortex86EX": [
+   "vortex86ex",
+   1
+  ],
+  "Vybrid": [
+   "vybrid",
+   2
+  ],
+  "WCH CH32V003": [
+   "ch32v003",
+   34
+  ],
+  "X-HEEP": [
+   "x-heep",
+   1
+  ],
+  "X2E-90-100": [
+   "snapdragon x2 elite",
+   42
+  ],
+  "Xiaomi XRING O1": [
+   "xiaomi xring",
+   5
+  ],
+  "Xiaomi Xring O3": [
+   "xring o3",
+   9
+  ],
+  "Xilinx Zynq RFSoC": [
+   "zynq rfsoc",
+   1
+  ],
+  "Xilinx Zynq UltraScale+ MPSoC": [
+   "zynq ultrascale+",
+   6
+  ],
   "Xilinx Zynq UltraScale+ RFSoC": [
    "zynq ultrascale+ rfsoc",
    1
+  ],
+  "Xilinx Zynq-7000": [
+   "zynq-7000",
+   8
+  ],
+  "Zilog Z280": [
+   "zilog z280",
+   2
+  ],
+  "Zilog eZ80": [
+   "ez80",
+   27
   ],
   "Zynq UltraScale+ MPSoC": [
    "zynq ultrascale+",
@@ -886,9 +1862,17 @@
    "zynq",
    48
   ],
+  "dsPIC": [
+   "dspic",
+   4
+  ],
   "i.MX": [
    "i.mx",
    23
+  ],
+  "i.MX 6 UltraLite": [
+   "i.mx6ul",
+   1
   ],
   "i.MX 8M Mini": [
    "i.mx 8m mini",
@@ -905,6 +1889,46 @@
   "i.MX 95": [
    "imx95",
    2
+  ],
+  "i.MX RT1050": [
+   "imxrt1050",
+   1
+  ],
+  "i.MX RT1170": [
+   "rt1170",
+   3
+  ],
+  "i.MX RT700": [
+   "i.mx rt700",
+   1
+  ],
+  "i.MX37": [
+   "i.mx37",
+   1
+  ],
+  "i.MX5": [
+   "imx5",
+   1
+  ],
+  "i.MX6": [
+   "imx6",
+   5
+  ],
+  "i.MX6UL": [
+   "i.mx6ul",
+   1
+  ],
+  "i.MX7": [
+   "imx7",
+   1
+  ],
+  "i.MX8": [
+   "i.mx8",
+   11
+  ],
+  "i.MX8M": [
+   "i.mx 8m",
+   10
   ],
   "nRF52840": [
    "nrf52840",

@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AOLserver": [
@@ -9,6 +9,14 @@
   "Abyss": [
    "abyss web server",
    1
+  ],
+  "Adobe JRun": [
+   "jrun",
+   3
+  ],
+  "Apache TomEE": [
+   "tomee",
+   2
   ],
   "Apache Tomcat": [
    "apache tomcat",
@@ -21,6 +29,10 @@
   "Appweb": [
    "appweb",
    2
+  ],
+  "BusyBox httpd": [
+   "busybox httpd",
+   5
   ],
   "CERN httpd": [
    "cern httpd",
@@ -38,13 +50,29 @@
    "feersum",
    9
   ],
+  "FrankenPHP": [
+   "frankenphp",
+   75
+  ],
+  "GlassFish": [
+   "sun java application server",
+   1
+  ],
   "Google Web Server": [
    "google web server",
    2
   ],
+  "Granian": [
+   "granian",
+   18
+  ],
   "Gunicorn": [
    "gunicorn",
    74
+  ],
+  "HFS": [
+   "http file server",
+   2
   ],
   "HTTP.sys": [
    "http.sys",
@@ -54,6 +82,10 @@
    "hiawatha web server",
    1
   ],
+  "Hunchentoot": [
+   "hunchentoot",
+   12
+  ],
   "Hypercorn": [
    "hypercorn",
    4
@@ -62,12 +94,28 @@
    "ibm http server",
    1
   ],
+  "IBM WebSphere Application Server": [
+   "websphere",
+   45
+  ],
+  "IBM WebSphere Application Server Community Edition": [
+   "gluecode",
+   6
+  ],
   "IIS": [
    "internet information services",
    3
   ],
+  "Inets httpd": [
+   "inets httpd",
+   1
+  ],
   "Jetty": [
    "jetty server",
+   1
+  ],
+  "Jexus": [
+   "jexus",
    1
   ],
   "Kestrel": [
@@ -78,9 +126,17 @@
    "litespeed",
    18
   ],
+  "Lotus Domino": [
+   "lotus domino",
+   14
+  ],
   "MacHTTP": [
    "machttp",
    2
+  ],
+  "Merecat": [
+   "merecat",
+   1
   ],
   "Microsoft Personal Web Server": [
    "personal web server",
@@ -102,6 +158,18 @@
    "naviserver",
    4
   ],
+  "Navisoft": [
+   "navisoft",
+   2
+  ],
+  "NetDynamics Application Server": [
+   "netdynamics",
+   2
+  ],
+  "Netscape Application Server": [
+   "netscape application server",
+   1
+  ],
   "Netscape Enterprise Server": [
    "netscape enterprise server",
    4
@@ -110,6 +178,14 @@
    "oreilly website",
    3
   ],
+  "Open Liberty": [
+   "open liberty",
+   1
+  ],
+  "OpenBSD httpd": [
+   "openbsd httpd",
+   9
+  ],
   "OpenLiteSpeed": [
    "openlitespeed",
    1
@@ -117,6 +193,14 @@
   "OpenResty": [
    "openresty",
    49
+  ],
+  "Oracle WebLogic Server": [
+   "weblogic",
+   27
+  ],
+  "Payara Server": [
+   "payara",
+   4
   ],
   "Phusion Passenger": [
    "phusion passenger",
@@ -129,6 +213,14 @@
   "Roxen": [
    "roxen",
    6
+  ],
+  "SAP NetWeaver": [
+   "netweaver",
+   4
+  ],
+  "Static Web Server": [
+   "static-web-server",
+   21
   ],
   "TUX web server": [
    "tux web server",
@@ -150,6 +242,18 @@
    "webrick",
    4
   ],
+  "WebLogic Server": [
+   "weblogic",
+   27
+  ],
+  "WebSphere Application Server": [
+   "websphere",
+   45
+  ],
+  "WildFly": [
+   "jboss",
+   43
+  ],
   "Xitami": [
    "xitami",
    2
@@ -161,6 +265,10 @@
   "Zeus Web Server": [
    "zeus web server",
    1
+  ],
+  "Zope": [
+   "zope",
+   34
   ],
   "bozohttpd": [
    "bozohttpd",
@@ -194,6 +302,14 @@
    "nginx",
    2221
   ],
+  "pshs": [
+   "pshs",
+   3
+  ],
+  "publicfile": [
+   "publicfile",
+   3
+  ],
   "thttpd": [
    "thttpd",
    3
@@ -201,6 +317,10 @@
   "uWSGI": [
    "uwsgi",
    21
+  ],
+  "uhttpd": [
+   "uhttpd",
+   4
   ]
  },
  "since": "2024-12-01"

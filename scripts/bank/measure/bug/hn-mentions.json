@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "ABA problem": [
@@ -8,6 +8,10 @@
   ],
   "ANSI injection": [
    "ansi escape injection",
+   2
+  ],
+  "Aging-related bug": [
+   "software aging",
    2
   ],
   "Algorithm downgrade": [
@@ -42,12 +46,20 @@
    "buffer underrun",
    5
   ],
+  "Byzantine fault": [
+   "byzantine fault",
+   40
+  ],
   "CRLF injection": [
    "crlf injection",
    5
   ],
   "CSV injection": [
    "formula injection",
+   4
+  ],
+  "Cache stampede": [
+   "cache stampede",
    4
   ],
   "Character encoding bug": [
@@ -78,9 +90,17 @@
    "cross-site scripting",
    55
   ],
+  "Cupertino effect": [
+   "auto incorrect",
+   8
+  ],
   "DLL preloading": [
    "dll hijacking",
    1
+  ],
+  "Dangling else": [
+   "dangling else",
+   7
   ],
   "Dangling pointer": [
    "dangling pointer",
@@ -94,16 +114,32 @@
    "insecure deserialization",
    4
   ],
+  "Dirty read": [
+   "dirty reads",
+   5
+  ],
   "Divide by zero": [
    "division by zero",
    140
+  ],
+  "Double encoding": [
+   "double encoding",
+   7
   ],
   "Double-checked locking": [
    "double-checked locking",
    8
   ],
+  "Endianness bug": [
+   "endianness bug",
+   1
+  ],
   "Eval injection": [
    "eval injection",
+   1
+  ],
+  "Fandango on core": [
+   "fandango on core",
    1
   ],
   "File descriptor leak": [
@@ -122,6 +158,10 @@
    "gps week number rollover",
    6
   ],
+  "Goroutine leak": [
+   "goroutine leaks",
+   12
+  ],
   "HTTP request smuggling": [
    "http request smuggling",
    13
@@ -129,6 +169,10 @@
   "HTTP request splitting": [
    "http response splitting",
    2
+  ],
+  "Halloween Problem": [
+   "halloween problem",
+   1
   ],
   "Handle leak": [
    "handle leak",
@@ -146,6 +190,10 @@
    "non-null-terminated",
    5
   ],
+  "Infinite recursion": [
+   "infinite recursion",
+   51
+  ],
   "Information disclosure": [
    "information leak",
    49
@@ -153,6 +201,10 @@
   "Insecure direct object reference": [
    "idor",
    52
+  ],
+  "Integer truncation": [
+   "integer truncation",
+   2
   ],
   "Integer underflow": [
    "integer underflow",
@@ -166,6 +218,10 @@
    "ldap injection",
    2
   ],
+  "Leap second bug": [
+   "leap second bug",
+   5
+  ],
   "Leap year problem": [
    "leap year bug",
    2
@@ -173,6 +229,14 @@
   "Livelock": [
    "livelock",
    23
+  ],
+  "Lock convoy": [
+   "lock convoys",
+   2
+  ],
+  "Lock inversion": [
+   "lock inversion",
+   1
   ],
   "Log forging": [
    "log injection",
@@ -182,9 +246,21 @@
    "logic error",
    129
   ],
+  "Lost update": [
+   "lost update",
+   10
+  ],
+  "Lost wakeup": [
+   "missed wakeup",
+   1
+  ],
   "Mass assignment": [
    "mass assignment",
    7
+  ],
+  "Misaligned access": [
+   "unaligned access",
+   30
   ],
   "NoSQL injection": [
    "nosql injection",
@@ -198,6 +274,10 @@
    "open redirect",
    15
   ],
+  "Order violation": [
+   "order violation",
+   2
+  ],
   "Out-of-bounds array index": [
    "out of bounds access",
    68
@@ -210,6 +290,10 @@
    "memory corruption",
    403
   ],
+  "Paper cut bug": [
+   "paper cut bugs",
+   3
+  ],
   "Parser differential": [
    "parser differential",
    13
@@ -217,6 +301,10 @@
   "Path traversal": [
    "path traversal",
    110
+  ],
+  "Poison message": [
+   "poison messages",
+   1
   ],
   "Prompt injection": [
    "prompt injection",
@@ -229,6 +317,10 @@
   "ReDoS": [
    "redos",
    65
+  ],
+  "Reference counting bug": [
+   "reference counting bug",
+   1
   ],
   "Reflection injection": [
    "unsafe reflection",
@@ -262,17 +354,45 @@
    "ssrf",
    135
   ],
+  "Sign extension bug": [
+   "sign extension bug",
+   1
+  ],
   "Signal handler race condition": [
    "signal handler race condition",
    1
+  ],
+  "Signed integer overflow": [
+   "signed overflow",
+   77
+  ],
+  "Soft error": [
+   "soft error",
+   13
   ],
   "Sorcerer's Apprentice syndrome": [
    "sorcerers apprentice syndrome",
    1
   ],
+  "Spurious wakeup": [
+   "spurious wakeups",
+   4
+  ],
+  "Stack clash": [
+   "stack clash",
+   5
+  ],
+  "Stack underflow": [
+   "stack underflow",
+   1
+  ],
   "Stack-based buffer overflow": [
    "stack buffer overflow",
    13
+  ],
+  "Stale closure": [
+   "stale closures",
+   7
   ],
   "Stale file descriptor": [
    "stale file descriptor",
@@ -281,6 +401,14 @@
   "Stale pointer bug": [
    "stale pointer",
    7
+  ],
+  "Static initialization order fiasco": [
+   "static initialization order fiasco",
+   5
+  ],
+  "Strict aliasing violation": [
+   "strict aliasing violations",
+   3
   ],
   "Syntax error": [
    "syntax error",
@@ -310,13 +438,29 @@
    "uncaught exception",
    23
   ],
+  "Uncontrolled format string": [
+   "format string vulnerability",
+   1
+  ],
   "Unexpected sign extension": [
    "sign extension bug",
    1
   ],
+  "Unreachable code": [
+   "unreachable code",
+   36
+  ],
   "Use of uninitialized variable": [
    "uninitialized memory",
    130
+  ],
+  "Write hole": [
+   "raid write hole",
+   2
+  ],
+  "Write skew": [
+   "write skew",
+   8
   ],
   "Write-what-where condition": [
    "write-what-where",
@@ -334,6 +478,10 @@
    "xml external entity",
    6
   ],
+  "Y10K problem": [
+   "y10k",
+   16
+  ],
   "Y2038": [
    "year 2038 problem",
    13
@@ -341,6 +489,18 @@
   "Y2K": [
    "millennium bug",
    13
+  ],
+  "Year 2036 problem": [
+   "year 2036 problem",
+   1
+  ],
+  "Year 2100 problem": [
+   "y2100",
+   2
+  ],
+  "Z-fighting": [
+   "z-fighting",
+   17
   ],
   "bit flip": [
    "bit flip",
@@ -398,6 +558,10 @@
    "silent data corruption",
    44
   ],
+  "thundering herd": [
+   "thundering herd",
+   117
+  ],
   "torn write": [
    "torn write",
    9
@@ -405,6 +569,14 @@
   "use-after-free": [
    "use-after-free",
    494
+  ],
+  "use-after-return": [
+   "use-after-return",
+   8
+  ],
+  "use-after-scope": [
+   "use-after-scope",
+   3
   ],
   "wild pointer": [
    "wild pointer",

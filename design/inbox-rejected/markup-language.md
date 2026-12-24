@@ -34,3 +34,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23, taken out of play by accepted-audit.py
 
 - Curl — Curl is a programming language for web apps, not a markup language
+
+## 2026-12-24
+
+- SubStation Alpha (suggested: leak) — Subtitle file format, INI-like data; override tags are incidental

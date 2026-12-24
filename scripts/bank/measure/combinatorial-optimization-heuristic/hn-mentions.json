@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "2-opt": [
@@ -10,16 +10,72 @@
    "3-opt",
    6
   ],
+  "African Buffalo Optimization": [
+   "african buffalo optimization",
+   1
+  ],
+  "BRKGA": [
+   "brkga",
+   1
+  ],
+  "Best-fit decreasing": [
+   "best-fit decreasing",
+   2
+  ],
+  "CMA-ES": [
+   "cma-es",
+   12
+  ],
+  "Cuckoo Search": [
+   "cuckoo search",
+   1
+  ],
+  "Cultural Algorithm": [
+   "cultural algorithms",
+   3
+  ],
+  "DSatur": [
+   "dsatur",
+   1
+  ],
+  "Differential Evolution": [
+   "differential evolution",
+   5
+  ],
+  "Evolution strategies": [
+   "evolution strategies",
+   18
+  ],
+  "Evolutionary Algorithm": [
+   "evolutionary algorithms",
+   68
+  ],
+  "Extended compact genetic algorithm": [
+   "ecga",
+   1
+  ],
   "GSAT": [
    "gsat",
    2
+  ],
+  "Hunting Search": [
+   "hunting search",
+   3
   ],
   "Kernighan–Lin algorithm": [
    "kernighan–lin",
    1
   ],
+  "Leiden algorithm": [
+   "leiden algorithm",
+   2
+  ],
   "Lin-Kernighan heuristic": [
    "lin-kernighan",
+   2
+  ],
+  "Local branching": [
+   "local branching",
    2
   ],
   "MOEA/D": [
@@ -34,13 +90,33 @@
    "or-opt",
    155
   ],
+  "Parallel tempering": [
+   "replica exchange",
+   1
+  ],
   "SPEA2": [
    "spea-2",
+   1
+  ],
+  "Shifting bottleneck heuristic": [
+   "shifting bottleneck",
+   1
+  ],
+  "Survey propagation": [
+   "survey propagation",
    1
   ],
   "WalkSAT": [
    "walksat",
    3
+  ],
+  "Whale Optimization Algorithm": [
+   "whale optimization algorithm",
+   2
+  ],
+  "Worst-fit": [
+   "worst-fit",
+   4
   ],
   "ant colony optimization": [
    "ant colony optimization",
@@ -72,6 +148,10 @@
   ],
   "iterated local search": [
    "iterated local search",
+   2
+  ],
+  "k-opt": [
+   "k-opt",
    2
   ],
   "late acceptance hill climbing": [

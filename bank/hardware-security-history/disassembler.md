@@ -100,6 +100,10 @@ id: disassembler · domain: hardware-security-history · status: approved
 - wasm-objdump (auto)
 - wasm2wat (auto)
 - HT Editor | http://hte.sourceforge.net/ (auto)
+- BIEW (auto)
+- Dedaub Decompiler (auto)
+- Hacker Disassembler Engine | HDE (auto)
+- spirv-cross (auto)
 
 ## Heisenbug
 - Boomerang (auto)
@@ -158,6 +162,15 @@ id: disassembler · domain: hardware-security-history · status: approved
 - unidasm (auto)
 - unrpyc (auto)
 - yaxpeax (auto)
+- DiztinGUIsh (auto)
+- Porosity (auto)
+- SkoolKit (auto)
+- UE Explorer (auto)
+- UndertaleModTool | UMT (auto)
+- d52 (auto)
+- f9dasm (auto)
+- unpyc3 (auto)
+- wdis (auto)
 
 ## Bit Flip
 - WDasm | Windows Disassembler
@@ -165,3 +178,4 @@ id: disassembler · domain: hardware-security-history · status: approved
 
 ## Inbox
 - EDB (Evan's Debugger) | https://github.com/eteran/edb-debugger (suggested: heisenbug)
+- Godot RE Tools (suggested: heisenbug)

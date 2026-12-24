@@ -1,10 +1,14 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   ".bss": [
    ".bss",
    15
+  ],
+  ".data.rel.ro": [
+   "data.rel.ro",
+   2
   ],
   ".debug_info": [
    ".debug_info",
@@ -38,6 +42,10 @@
    ".note.gnu.property",
    1
   ],
+  ".note.openbsd.ident": [
+   ".note.openbsd.ident",
+   1
+  ],
   ".plt": [
    "procedure linkage table",
    2
@@ -53,6 +61,10 @@
   ".rodata": [
    ".rodata",
    17
+  ],
+  ".sframe": [
+   "sframe",
+   7
   ],
   ".strtab": [
    ".strtab",

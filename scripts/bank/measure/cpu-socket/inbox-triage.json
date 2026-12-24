@@ -75,6 +75,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:02 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:44 UTC",
+   "why": ""
   }
  ],
  "LGA 2011 (Socket R)": [
@@ -83,6 +90,13 @@
    "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PGA168 (A package-type name with a pin count, not a named socket; out of scope under the scope spec.); PGA68 (A package-type name with a pin count, not a named socket; out of scope under the scope spec.); Socket S1g3 (It is a generation variant of AMD Socket S1 (S1g1 to S1g4). Only a memory suggestion supports it, and the Wikipedia article is Socket S1, so it is an alias of that entry.)",
    "verdict": "not asked",
    "when": "2026-12-23 02:02 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:44 UTC",
    "why": ""
   }
  ],
@@ -103,6 +117,22 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:02 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:44 UTC",
+   "why": ""
+  }
+ ],
+ "LGA 4129": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Loongson 3C5000/3C6000 server socket, LGA 4129."
   }
  ],
  "LGA 4926": [
@@ -114,12 +144,28 @@
    "why": "Real Ampere Altra socket, LGA 4926."
   }
  ],
+ "LGA 5964": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "AmpereOne server socket, LGA 5964."
+  }
+ ],
  "LGA 771 (Socket J)": [
   {
    "outcome": "left: a title for the owner to name (not asked)",
    "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PGA168 (A package-type name with a pin count, not a named socket; out of scope under the scope spec.); PGA68 (A package-type name with a pin count, not a named socket; out of scope under the scope spec.); Socket S1g3 (It is a generation variant of AMD Socket S1 (S1g1 to S1g4). Only a memory suggestion supports it, and the Wikipedia article is Socket S1, so it is an alias of that entry.)",
    "verdict": "not asked",
    "when": "2026-12-23 02:02 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:44 UTC",
    "why": ""
   }
  ],
@@ -130,6 +176,25 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:02 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:44 UTC",
+   "why": ""
+  }
+ ],
+ "LGA 9324": [
+  {
+   "first_why": "Reported Intel Diamond Rapids socket; not confident it is documented or released.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Intel Oak Stream/Diamond Rapids Xeon socket, widely reported as LGA 9324."
   }
  ],
  "Mobile Module Connector": [
@@ -166,6 +231,16 @@
    "verdict": "accept",
    "when": "2026-12-23 02:02 UTC",
    "why": "Wikipedia lists PGA168 as the original 80486 socket, before Socket 1."
+  },
+  {
+   "first_why": "Pin-count package label for early sockets; may be out as a package name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "Wikipedia lists PGA168 as the original 80486 socket, before Socket 1."
   }
  ],
  "PGA68": [
@@ -177,6 +252,16 @@
    "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PGA168 (A package-type name with a pin count, not a named socket; out of scope under the scope spec.); PGA68 (A package-type name with a pin count, not a named socket; out of scope under the scope spec.); Socket S1g3 (It is a generation variant of AMD Socket S1 (S1g1 to S1g4). Only a memory suggestion supports it, and the Wikipedia article is Socket S1, so it is an alias of that entry.)",
    "verdict": "accept",
    "when": "2026-12-23 02:02 UTC",
+   "why": "Wikipedia lists PGA68 as the 80186/80286 socket."
+  },
+  {
+   "first_why": "Pin-count package label for early sockets; may be out as a package name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
    "why": "Wikipedia lists PGA68 as the 80186/80286 socket."
   }
  ],
@@ -253,6 +338,24 @@
    "why": "Socket F is also LGA 1207."
   }
  ],
+ "Socket FP5": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "FP5 is a soldered BGA package with no socket."
+  }
+ ],
+ "Socket FP6": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/5",
+   "verdict": "reject",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "FP6 is a soldered BGA package with no socket."
+  }
+ ],
  "Socket FS1r2": [
   {
    "outcome": "accepted",
@@ -269,6 +372,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:02 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:44 UTC",
+   "why": ""
   }
  ],
  "Socket G2 (rPGA988B)": [
@@ -278,6 +388,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 02:02 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:44 UTC",
+   "why": ""
   }
  ],
  "Socket G3 (rPGA946B/947)": [
@@ -286,6 +403,13 @@
    "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PGA168 (A package-type name with a pin count, not a named socket; out of scope under the scope spec.); PGA68 (A package-type name with a pin count, not a named socket; out of scope under the scope spec.); Socket S1g3 (It is a generation variant of AMD Socket S1 (S1g1 to S1g4). Only a memory suggestion supports it, and the Wikipedia article is Socket S1, so it is an alias of that entry.)",
    "verdict": "not asked",
    "when": "2026-12-23 02:02 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/5",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:44 UTC",
    "why": ""
   }
  ],
@@ -308,6 +432,19 @@
    "why": "Socket N is the real mobile Pentium 4 socket (mPGA478B)."
   }
  ],
+ "Socket S1G1": [
+  {
+   "first_why": "Real original Socket S1 generation; unclear if separate from Socket S1.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Socket S1",
+   "outcome": "aliased to Socket S1",
+   "run": "precision check 5/5",
+   "verdict": "alias",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "S1g1 is the first generation revision of Socket S1."
+  }
+ ],
  "Socket S1g2": [
   {
    "outcome": "accepted",
@@ -324,6 +461,17 @@
    "verdict": "accept",
    "when": "2026-12-23 02:02 UTC",
    "why": "AMD S1g3 is a real mobile socket."
+  },
+  {
+   "first_why": "Real AMD mobile socket variant, but unclear if it counts separately from Socket S1.",
+   "found_n": 3,
+   "judge": "opus",
+   "of": "Socket S1",
+   "outcome": "aliased to Socket S1",
+   "run": "precision check 5/5",
+   "verdict": "alias",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "S1g3 is a generation revision of AMD's Socket S1 mobile socket."
   }
  ],
  "Socket S1g4": [
@@ -333,6 +481,30 @@
    "verdict": "accept",
    "when": "2026-12-23 02:02 UTC",
    "why": "AMD S1g4 is a real mobile socket."
+  }
+ ],
+ "Socket SP7": [
+  {
+   "first_why": "AMD Zen 6 server socket reported; not confident of official documentation.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "AMD SP7 socket for Zen 6 EPYC Venice platform."
+  }
+ ],
+ "Socket SP8": [
+  {
+   "first_why": "Rumored AMD server socket; not confident it is official.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-24 17:44 UTC",
+   "why": "AMD SP8 socket, smaller Venice EPYC platform alongside SP7."
   }
  ],
  "Socket TR4 / Socket SP3r2": [

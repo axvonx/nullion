@@ -1,10 +1,54 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "14-segment": [
+   "14-segment",
+   12
+  ],
+  "16-segment": [
+   "16-segment",
+   2
+  ],
   "3LCD": [
    "3lcd",
    2
+  ],
+  "7-segment": [
+   "7-segment",
+   61
+  ],
+  "9-segment": [
+   "9-segment",
+   4
+  ],
+  "Active shutter 3D": [
+   "active shutter",
+   2
+  ],
+  "Additron tube": [
+   "additron",
+   3
+  ],
+  "Aperture grille": [
+   "aperture grille",
+   4
+  ],
+  "Autostereoscopic": [
+   "autostereoscopic",
+   2
+  ],
+  "Autostereoscopic display": [
+   "glasses-free 3d",
+   5
+  ],
+  "CRT projector": [
+   "crt projector",
+   1
+  ],
+  "Calligraphic projection": [
+   "calligraphic display",
+   1
   ],
   "Ch-LCD": [
    "cholesteric lcd",
@@ -14,6 +58,10 @@
    "chromatron",
    3
   ],
+  "Computer-generated holography": [
+   "computer-generated holography",
+   1
+  ],
   "D-ILA": [
    "d-ila",
    1
@@ -21,6 +69,10 @@
   "Dekatron": [
    "dekatron",
    4
+  ],
+  "Diamondtron": [
+   "diamondtron",
+   2
   ],
   "Digital light processing": [
    "digital light processing",
@@ -34,6 +86,50 @@
    "eidophor",
    6
   ],
+  "Eight-segment display": [
+   "8-segment",
+   3
+  ],
+  "Electrofluidic display": [
+   "electrofluidic",
+   1
+  ],
+  "Field-sequential color": [
+   "field-sequential color",
+   2
+  ],
+  "Fourteen-segment display": [
+   "14-segment",
+   12
+  ],
+  "Hologram": [
+   "hologram",
+   223
+  ],
+  "Holographic screen": [
+   "holographic display",
+   10
+  ],
+  "IZ3D": [
+   "iz3d",
+   1
+  ],
+  "Iconorama": [
+   "iconorama",
+   1
+  ],
+  "Indiglo": [
+   "indiglo",
+   3
+  ],
+  "LCD projection": [
+   "lcd projector",
+   2
+  ],
+  "LED": [
+   "leds",
+   1346
+  ],
   "LED display": [
    "led display",
    68
@@ -41,6 +137,50 @@
   "LED video wall": [
    "led wall",
    2
+  ],
+  "Laser TV": [
+   "laser tv",
+   2
+  ],
+  "Laser beam scanning": [
+   "laser beam scanning",
+   3
+  ],
+  "Laser projection": [
+   "laser projector",
+   33
+  ],
+  "Laser-powered phosphor display": [
+   "laser-powered phosphor display",
+   1
+  ],
+  "Lenticular display": [
+   "lenticular display",
+   3
+  ],
+  "Light field display": [
+   "light field display",
+   8
+  ],
+  "Lixie display": [
+   "lixie",
+   1
+  ],
+  "Low-temperature polycrystalline silicon": [
+   "ltps",
+   4
+  ],
+  "Mechanical television": [
+   "mechanical television",
+   6
+  ],
+  "Memory LCD": [
+   "memory lcd",
+   16
+  ],
+  "Micro-OLED": [
+   "micro-oled",
+   13
   ],
   "MicroLED": [
    "microled",
@@ -50,9 +190,29 @@
    "mini-led",
    62
   ],
+  "Multi-primary color display": [
+   "multi-primary color display",
+   2
+  ],
+  "NXTPAPER": [
+   "nxtpaper",
+   12
+  ],
+  "NanoCell": [
+   "nanocell",
+   1
+  ],
+  "Neon lamp": [
+   "neon lamps",
+   6
+  ],
   "Nimo tube": [
    "nimo tube",
    1
+  ],
+  "Nipkow disk": [
+   "nipkow",
+   11
   ],
   "Numitron": [
    "numitron",
@@ -62,6 +222,46 @@
    "oled",
    1484
   ],
+  "Organic light-emitting transistor": [
+   "olet",
+   7
+  ],
+  "PDLC": [
+   "pdlc",
+   4
+  ],
+  "Parallax barrier": [
+   "parallax barrier",
+   3
+  ],
+  "Passive-matrix LCD": [
+   "passive matrix display",
+   2
+  ],
+  "PenTile": [
+   "pentile",
+   17
+  ],
+  "Pepper's ghost": [
+   "peppers ghost",
+   8
+  ],
+  "Perovskite light-emitting diode": [
+   "peled",
+   4
+  ],
+  "Persistence of vision display": [
+   "persistence of vision",
+   39
+  ],
+  "Polarized 3D system": [
+   "passive 3d",
+   2
+  ],
+  "QD-LED": [
+   "qled",
+   28
+  ],
   "QD-OLED": [
    "qd-oled",
    42
@@ -70,21 +270,97 @@
    "qled",
    28
   ],
+  "QNED": [
+   "qned",
+   1
+  ],
+  "Quantum dot": [
+   "quantum dots",
+   37
+  ],
+  "Quattron": [
+   "quattron",
+   1
+  ],
+  "RealD 3D": [
+   "reald",
+   2
+  ],
+  "Rear-projection display": [
+   "rear-projection",
+   21
+  ],
+  "Reflective LCD": [
+   "reflective lcd",
+   21
+  ],
+  "Retinal projection": [
+   "retinal projection",
+   8
+  ],
+  "Shadow-mask CRT": [
+   "shadow-mask crt",
+   2
+  ],
+  "Sixteen-segment display": [
+   "16-segment",
+   2
+  ],
+  "Spatial light modulator": [
+   "spatial light modulator",
+   6
+  ],
+  "Stereoscopic": [
+   "stereoscopic 3d",
+   20
+  ],
+  "Super LCD": [
+   "slcd",
+   1
+  ],
   "TFT LCD": [
    "tft lcd",
    8
+  ],
+  "Tandem OLED": [
+   "tandem oled",
+   30
+  ],
+  "Transflective LCD": [
+   "transflective",
+   63
+  ],
+  "Triluminos": [
+   "triluminos",
+   1
   ],
   "Trinitron": [
    "trinitron",
    95
   ],
+  "Trivision": [
+   "trivision",
+   2
+  ],
   "VA": [
    "va panel",
    6
   ],
+  "Vane display": [
+   "vane display",
+   1
+  ],
+  "Vector display": [
+   "vector display",
+   39
+  ],
   "WOLED": [
    "woled",
    17
+  ],
+  "Waveguide display": [
+   "waveguide display",
+   1
   ],
   "beam-index tube": [
    "beam-index tube",

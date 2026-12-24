@@ -23,6 +23,20 @@
    "when": "2026-12-22"
   }
  ],
+ "AFBoot-STM32": [
+  {
+   "source": "github:buildroot/buildroot boot",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called afboot",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "APB": [
   {
    "source": "model memory",
@@ -69,6 +83,12 @@
    "under": "named by claude-opus-5-5-r1; also called atari-bootstrap",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1; also called atari-bootstrap",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "BOOTBOOT": [
@@ -139,6 +159,14 @@
    "when": "2026-12-22"
   }
  ],
+ "DELO": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called DECstation Linux loader",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "EFIDroid": [
   {
    "source": "model memory",
@@ -201,6 +229,14 @@
    "text": "Grub2Win",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Gumboot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called gumboot wii",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "HBOOT": [
@@ -289,6 +325,20 @@
    "when": "2026-12-21"
   }
  ],
+ "MXS Bootlets": [
+  {
+   "source": "github:buildroot/buildroot boot",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called imx-bootlets",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Micronucleus": [
   {
    "source": "url:https://docs.platformio.org/en/latest/platforms/atmelavr.html",
@@ -301,6 +351,14 @@
    "under": "named by claude-opus-5-6-r1; also called micronucleus bootloader",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "NetBSD boot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called NetBSD bootxx",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "OS2LDR": [
@@ -317,6 +375,14 @@
    "under": "named by claude-opus-5-6-r1; also called open blt",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "OpenBSD boot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called biosboot, boot(8)",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "OpeniBoot": [
@@ -363,12 +429,42 @@
    "when": "2026-12-22"
   }
  ],
+ "Ranish Partition Manager": [
+  {
+   "source": "wiki:Ranish Partition Manager",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Ranish Boot Manager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "S-Boot": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called SBOOT, Samsung S-Boot",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "SIBYL": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called SiByl",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "SYSBOOT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called SYSBOOT.EXE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Simpleboot": [
@@ -425,6 +521,14 @@
    "when": "2026-12-22"
   }
  ],
+ "U-Boot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "USBaspLoader": [
   {
    "source": "github:qmk/qmk_firmware docs/flashing.md",
@@ -453,6 +557,18 @@
    "text": "Ventoy",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "wiki:Ventoy",
+   "under": "its own article",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "XBL": [
@@ -485,12 +601,36 @@
    "when": "2026-12-22"
   }
  ],
+ "YAMON": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "arm9loaderhax": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called a9lh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "boot-132": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "boot9strap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called b9s",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "fusée": [
@@ -565,12 +705,36 @@
    "when": "2026-12-22"
   }
  ],
+ "osloader": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called osloader.exe",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "sash": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called IRIX standalone shell, SGI sash",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "tboot": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called Trusted Boot",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "towboot": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "winresume.exe": [

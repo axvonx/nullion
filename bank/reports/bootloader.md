@@ -228,3 +228,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/bootloader.md: 4.
 - Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:33 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (12): Ataboot, AFBoot-STM32, DELO, Gumboot, MXS Bootlets, OpenBSD boot, Ranish Partition Manager, SIBYL, YAMON, osloader, sash, towboot.
+- Folded into an existing answer as an alias (2): ARMboot -> U-Boot, PPCBoot -> U-Boot.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/bootloader.md: 3.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

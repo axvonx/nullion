@@ -1,10 +1,14 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "A": [
    "rv64a",
    1
+  ],
+  "Embedded Base Integer (RV32E)": [
+   "rv32e",
+   11
   ],
   "G": [
    "rv64gc",
@@ -14,33 +18,197 @@
    "rv32i",
    32
   ],
+  "L": [
+   "l extension",
+   1
+  ],
   "M": [
    "rv32m",
+   1
+  ],
+  "Sdext": [
+   "sdext",
    1
   ],
   "Sdtrig": [
    "sdtrig",
    1
   ],
+  "Shcounterenw": [
+   "shcounterenw",
+   1
+  ],
+  "Shgatpa": [
+   "shgatpa",
+   1
+  ],
+  "Shtvala": [
+   "shtvala",
+   1
+  ],
+  "Shvstvala": [
+   "shvstvala",
+   1
+  ],
+  "Shvstvecd": [
+   "shvstvecd",
+   1
+  ],
+  "Sm1p11": [
+   "sm1p11",
+   1
+  ],
+  "Sm1p12": [
+   "sm1p12",
+   1
+  ],
+  "Sm1p13": [
+   "sm1p13",
+   1
+  ],
+  "Smaia": [
+   "smaia",
+   1
+  ],
+  "Smcdeleg": [
+   "smcdeleg",
+   1
+  ],
+  "Smcntrpmf": [
+   "smcntrpmf",
+   2
+  ],
+  "Smcsrind": [
+   "smcsrind",
+   1
+  ],
+  "Smctr": [
+   "smctr",
+   1
+  ],
+  "Smdbltrp": [
+   "smdbltrp",
+   1
+  ],
   "Smepmp": [
    "smepmp",
+   1
+  ],
+  "Smmpm": [
+   "smmpm",
+   1
+  ],
+  "Smnpm": [
+   "smnpm",
+   1
+  ],
+  "Smrnmi": [
+   "smrnmi",
    1
   ],
   "Smstateen": [
    "smstateen",
    1
   ],
+  "Ss1p11": [
+   "ss1p11",
+   1
+  ],
+  "Ss1p12": [
+   "ss1p12",
+   1
+  ],
+  "Ss1p13": [
+   "ss1p13",
+   1
+  ],
   "Ssaia": [
    "ssaia",
    1
+  ],
+  "Ssccfg": [
+   "ssccfg",
+   1
+  ],
+  "Ssccptr": [
+   "ssccptr",
+   2
   ],
   "Sscofpmf": [
    "sscofpmf",
    4
   ],
+  "Sscounterenw": [
+   "sscounterenw",
+   2
+  ],
+  "Sscsrind": [
+   "sscsrind",
+   1
+  ],
+  "Ssctr": [
+   "ssctr",
+   1
+  ],
+  "Ssdbltrp": [
+   "ssdbltrp",
+   1
+  ],
+  "Ssnpm": [
+   "ssnpm",
+   3
+  ],
+  "Sspm": [
+   "sspm",
+   2
+  ],
+  "Ssqosid": [
+   "ssqosid",
+   1
+  ],
+  "Ssstrict": [
+   "ssstrict",
+   1
+  ],
   "Sstc": [
    "sstc",
    5
+  ],
+  "Sstvala": [
+   "sstvala",
+   2
+  ],
+  "Sstvecd": [
+   "sstvecd",
+   2
+  ],
+  "Ssu64xl": [
+   "ssu64xl",
+   2
+  ],
+  "Supm": [
+   "supm",
+   3
+  ],
+  "Sv32": [
+   "sv32",
+   7
+  ],
+  "Sv39": [
+   "sv39",
+   7
+  ],
+  "Svade": [
+   "svade",
+   2
+  ],
+  "Svadu": [
+   "svadu",
+   1
+  ],
+  "Svbare": [
+   "svbare",
+   1
   ],
   "Svinval": [
    "svinval",
@@ -54,6 +222,22 @@
    "svpbmt",
    3
   ],
+  "Svrsw60t59b": [
+   "svrsw60t59b",
+   1
+  ],
+  "Svvptc": [
+   "svvptc",
+   2
+  ],
+  "T": [
+   "t extension",
+   1
+  ],
+  "Za64rs": [
+   "za64rs",
+   2
+  ],
   "Zabha": [
    "zabha",
    3
@@ -61,6 +245,14 @@
   "Zacas": [
    "zacas",
    3
+  ],
+  "Zalasr": [
+   "zalasr",
+   1
+  ],
+  "Zalrsc": [
+   "zalrsc",
+   1
   ],
   "Zawrs": [
    "zawrs",
@@ -78,6 +270,14 @@
    "zbkx",
    3
   ],
+  "Zclsd": [
+   "zclsd",
+   2
+  ],
+  "Zcmop": [
+   "zcmop",
+   4
+  ],
   "Zcmp": [
    "zcmp",
    6
@@ -88,6 +288,10 @@
   ],
   "Zdinx": [
    "zdinx",
+   1
+  ],
+  "Zfbfmin": [
+   "zfbfmin",
    1
   ],
   "Zfhmin": [
@@ -102,6 +306,14 @@
    "zhinx",
    1
   ],
+  "Zibi": [
+   "zibi",
+   1
+  ],
+  "Zic64b": [
+   "zic64b",
+   2
+  ],
   "Zicbom": [
    "zicbom",
    3
@@ -112,6 +324,22 @@
   ],
   "Zicboz": [
    "zicboz",
+   3
+  ],
+  "Ziccamoa": [
+   "ziccamoa",
+   4
+  ],
+  "Ziccif": [
+   "ziccif",
+   2
+  ],
+  "Zicclsm": [
+   "zicclsm",
+   6
+  ],
+  "Ziccrse": [
+   "ziccrse",
    3
   ],
   "Zicfilp": [
@@ -149,6 +377,10 @@
   "Zihpm": [
    "zihpm",
    4
+  ],
+  "Zilsd": [
+   "zilsd",
+   2
   ],
   "Zknd": [
    "zknd",
@@ -188,6 +420,18 @@
   ],
   "Zve32x": [
    "zve32x",
+   1
+  ],
+  "Zve64d": [
+   "zve64d",
+   2
+  ],
+  "Zvfbfmin": [
+   "zvfbfmin",
+   1
+  ],
+  "Zvfbfwma": [
+   "zvfbfwma",
    1
   ],
   "Zvfh": [

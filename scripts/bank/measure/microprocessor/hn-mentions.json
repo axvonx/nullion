@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "1801 series": [
+   "1801vm2",
+   1
+  ],
   "4004": [
    "intel 4004",
    28
@@ -13,6 +17,10 @@
   "65816": [
    "65c816",
    14
+  ],
+  "65C02": [
+   "65c02",
+   31
   ],
   "6800": [
    "motorola 6800",
@@ -62,20 +70,284 @@
    "intel 8088",
    15
   ],
+  "AMD Am29040": [
+   "am29040",
+   1
+  ],
+  "AMD Am29050": [
+   "amd 29050",
+   1
+  ],
+  "AMD Am9080": [
+   "am9080",
+   3
+  ],
+  "AMD Bobcat": [
+   "amd bobcat",
+   1
+  ],
+  "AMD Bulldozer": [
+   "amd bulldozer",
+   10
+  ],
+  "AMD Dragon Range": [
+   "dragon range",
+   2
+  ],
+  "AMD EPYC 8004 Siena": [
+   "epyc siena",
+   1
+  ],
+  "AMD EPYC Bergamo": [
+   "epyc bergamo",
+   1
+  ],
+  "AMD Gorgon Point": [
+   "gorgon point",
+   2
+  ],
+  "AMD K5": [
+   "amd k5",
+   14
+  ],
+  "AMD K6": [
+   "amd k6",
+   24
+  ],
+  "AMD K6-2": [
+   "k6-2",
+   22
+  ],
+  "AMD K6-2+": [
+   "k6-2+",
+   2
+  ],
+  "AMD K6-III": [
+   "k6-iii",
+   7
+  ],
+  "AMD K6-III+": [
+   "k6-iii+",
+   1
+  ],
+  "AMD K7": [
+   "amd k7",
+   6
+  ],
+  "AMD K8": [
+   "amd k8",
+   2
+  ],
+  "AMD Kaveri": [
+   "kaveri",
+   2
+  ],
+  "AMD Krackan Point": [
+   "krackan point",
+   2
+  ],
+  "AMD Lucienne": [
+   "lucienne",
+   1
+  ],
+  "AMD Opteron A1100": [
+   "opteron a1100",
+   1
+  ],
+  "AMD Piledriver": [
+   "piledriver",
+   8
+  ],
+  "AMD Stoney Ridge": [
+   "stoney ridge",
+   1
+  ],
+  "AMD Strix Halo": [
+   "strix halo",
+   497
+  ],
+  "AMD Strix Point": [
+   "strix point",
+   37
+  ],
+  "AMD Zen+": [
+   "zen+",
+   9
+  ],
+  "APM X-Gene": [
+   "x-gene",
+   1
+  ],
+  "ARM Cortex-A57": [
+   "cortex-a57",
+   7
+  ],
+  "ARM Cortex-A73": [
+   "cortex-a73",
+   3
+  ],
+  "ARM Cortex-A76": [
+   "cortex-a76",
+   14
+  ],
+  "ARM Cortex-A77": [
+   "cortex-a77",
+   1
+  ],
+  "ARM Cortex-A8": [
+   "cortex-a8",
+   4
+  ],
+  "ARM Cortex-A9": [
+   "cortex-a9",
+   4
+  ],
   "ARM7": [
    "arm7",
    19
+  ],
+  "AT&T Hobbit": [
+   "at&t hobbit",
+   2
+  ],
+  "AWS Graviton": [
+   "aws graviton",
+   39
+  ],
+  "AWS Graviton2": [
+   "graviton2",
+   7
+  ],
+  "AWS Graviton3": [
+   "graviton3",
+   4
+  ],
+  "AWS Graviton4": [
+   "graviton4",
+   17
+  ],
+  "AWS Graviton5": [
+   "graviton5",
+   13
+  ],
+  "Alder Lake": [
+   "alder lake",
+   57
   ],
   "Alpha 21064": [
    "alpha 21064",
    4
   ],
+  "Alpha 21164": [
+   "alpha 21164",
+   5
+  ],
+  "Alpha 21264": [
+   "alpha 21264",
+   9
+  ],
+  "Alpha 21364": [
+   "alpha ev7z",
+   1
+  ],
+  "Alpha EV68CB": [
+   "ev68cb",
+   1
+  ],
   "Am29000": [
    "am29000",
    14
   ],
+  "Am386": [
+   "am386",
+   8
+  ],
+  "Am486": [
+   "am486",
+   3
+  ],
+  "Am5x86": [
+   "amd 5x86",
+   4
+  ],
+  "Am9080": [
+   "am9080",
+   3
+  ],
+  "Amber Lake": [
+   "amber lake",
+   1
+  ],
+  "Ampere Altra": [
+   "ampere altra",
+   27
+  ],
+  "Ampere eMAG": [
+   "ampere emag",
+   1
+  ],
+  "AmpereOne": [
+   "ampereone",
+   23
+  ],
+  "Apollo Lake": [
+   "apollo lake",
+   3
+  ],
+  "Apple A14 Bionic": [
+   "a14 bionic",
+   4
+  ],
+  "Apple M1": [
+   "apple m1",
+   169
+  ],
+  "Apple M2": [
+   "apple m2",
+   42
+  ],
+  "Apple M3": [
+   "apple m3",
+   66
+  ],
+  "Apple M4": [
+   "apple m4",
+   126
+  ],
+  "Apple M5": [
+   "apple m5",
+   96
+  ],
+  "Arm Cortex-A75": [
+   "cortex-a75",
+   2
+  ],
+  "Arrow Lake": [
+   "arrow lake",
+   61
+  ],
+  "Athlon (K7)": [
+   "athlon k7",
+   1
+  ],
+  "Athlon 64": [
+   "athlon 64",
+   38
+  ],
+  "Atom": [
+   "intel atom",
+   59
+  ],
+  "Avoton": [
+   "avoton",
+   1
+  ],
   "BOOM": [
    "boom core",
+   3
+  ],
+  "Barcelona": [
+   "amd barcelona",
    3
   ],
   "CP1600": [
@@ -86,13 +358,57 @@
    "cp1610",
    2
   ],
+  "CSG 65CE02": [
+   "65ce02",
+   1
+  ],
   "CVA6": [
    "cva6",
    3
   ],
+  "CVAX": [
+   "cvax",
+   2
+  ],
+  "CVAX 78034": [
+   "cvax",
+   2
+  ],
+  "Cascade Lake": [
+   "cascade lake",
+   9
+  ],
+  "Cell": [
+   "ibm cell",
+   7
+  ],
+  "Cell Broadband Engine": [
+   "cell broadband engine",
+   5
+  ],
+  "Clarkdale": [
+   "clarkdale",
+   1
+  ],
+  "Coffee Lake": [
+   "coffee lake",
+   23
+  ],
+  "ColdFire": [
+   "coldfire",
+   15
+  ],
+  "Comet Lake": [
+   "comet lake",
+   5
+  ],
   "Cortex-A53": [
    "cortex-a53",
    26
+  ],
+  "Cortex-A72": [
+   "cortex-a72",
+   12
   ],
   "Cortex-M3": [
    "cortex-m3",
@@ -102,57 +418,517 @@
    "transmeta crusoe",
    5
   ],
+  "Cyrix 486DLC": [
+   "486dlc",
+   2
+  ],
+  "Cyrix 486SLC": [
+   "486slc",
+   4
+  ],
+  "Cyrix 5x86": [
+   "cyrix 5x86",
+   5
+  ],
+  "Cyrix 6x86": [
+   "cyrix 6x86",
+   8
+  ],
+  "Cyrix 6x86MX": [
+   "6x86mx",
+   3
+  ],
+  "Cyrix Cx486": [
+   "cx486",
+   1
+  ],
+  "Cyrix Cx486DLC": [
+   "cx486dlc",
+   2
+  ],
+  "Cyrix Cx486SLC": [
+   "cx486slc",
+   1
+  ],
+  "DEC Alpha": [
+   "dec alpha",
+   108
+  ],
+  "DEC LSI-11": [
+   "lsi-11",
+   14
+  ],
+  "Data General microNOVA": [
+   "micronova",
+   4
+  ],
+  "Efficeon": [
+   "efficeon",
+   4
+  ],
   "Elbrus": [
    "elbrus",
    21
+  ],
+  "Elbrus-2000": [
+   "elbrus-2000",
+   1
+  ],
+  "Elkhart Lake": [
+   "elkhart lake",
+   2
+  ],
+  "Emerald Rapids": [
+   "emerald rapids",
+   11
+  ],
+  "Emotion Engine": [
+   "emotion engine",
+   16
+  ],
+  "Exynos 2100": [
+   "exynos 2100",
+   1
+  ],
+  "Fairchild 9440": [
+   "f9440",
+   1
   ],
   "Fairchild F8": [
    "fairchild f8",
    2
   ],
+  "FeiTeng": [
+   "ft-2000",
+   1
+  ],
+  "Fujitsu A64FX": [
+   "a64fx",
+   19
+  ],
+  "Fujitsu Monaka": [
+   "fujitsu monaka",
+   16
+  ],
+  "GA144": [
+   "ga144",
+   16
+  ],
+  "GR740": [
+   "gr740",
+   3
+  ],
+  "Gemini Lake": [
+   "gemini lake",
+   3
+  ],
+  "General Instrument CP1600": [
+   "cp1600",
+   4
+  ],
+  "Geode": [
+   "amd geode",
+   7
+  ],
   "Golden Cove": [
    "golden cove",
    9
+  ],
+  "Google Axion": [
+   "google axion",
+   10
+  ],
+  "Google Tensor G3": [
+   "tensor g3",
+   1
+  ],
+  "Granite Rapids": [
+   "granite rapids",
+   29
   ],
   "H6280": [
    "huc6280",
    2
   ],
+  "Harris RTX2000": [
+   "rtx2000",
+   3
+  ],
   "Haswell": [
    "haswell",
    114
+  ],
+  "HiSilicon Kirin 9000": [
+   "kirin 9000",
+   2
+  ],
+  "HiSilicon Kirin 9000S": [
+   "kirin 9000s",
+   3
+  ],
+  "HiSilicon Kirin 9020": [
+   "kirin 9020",
+   1
+  ],
+  "HiSilicon Kirin 9030": [
+   "kirin 9030",
+   4
+  ],
+  "HiSilicon Kirin 9050 Pro": [
+   "kirin 9050",
+   3
+  ],
+  "HiSilicon Kirin 980": [
+   "kirin 980",
+   1
+  ],
+  "Hitachi 6309": [
+   "hitachi 6309",
+   3
+  ],
+  "Hitachi HD64180": [
+   "hd64180",
+   2
+  ],
+  "Huawei Kunpeng 920": [
+   "kunpeng 920",
+   2
+  ],
+  "Hudson Soft HuC6280": [
+   "huc6280",
+   2
+  ],
+  "Hygon Dhyana": [
+   "hygon dhyana",
+   1
+  ],
+  "HyperSPARC": [
+   "hypersparc",
+   2
+  ],
+  "IBM 386SLC": [
+   "ibm 386slc",
+   1
+  ],
+  "IBM 486DLC": [
+   "486dlc",
+   2
+  ],
+  "IBM 486SLC": [
+   "486slc",
+   4
+  ],
+  "IBM POWER2 Super Chip (P2SC)": [
+   "power2 super chip",
+   1
+  ],
+  "IBM RS64": [
+   "ibm rs64",
+   1
+  ],
+  "IBM Telum": [
+   "telum",
+   22
+  ],
+  "IBM Telum II": [
+   "telum ii",
+   16
+  ],
+  "IBM z10": [
+   "ibm z10",
+   2
+  ],
+  "IBM z14": [
+   "ibm z14",
+   1
+  ],
+  "IBM z15": [
+   "ibm z15",
+   1
+  ],
+  "IBM z196": [
+   "z196",
+   1
+  ],
+  "Ice Lake": [
+   "ice lake",
+   32
+  ],
+  "Intel 4040": [
+   "i4040",
+   1
+  ],
+  "Intel 80186": [
+   "intel 80186",
+   5
+  ],
+  "Intel 80C186": [
+   "80c186",
+   1
+  ],
+  "Intel Broadwell": [
+   "intel broadwell",
+   2
+  ],
+  "Intel Cannon Lake": [
+   "cannon lake",
+   8
+  ],
+  "Intel Jasper Lake": [
+   "jasper lake",
+   3
+  ],
+  "Intel Kaby Lake": [
+   "kaby lake",
+   29
+  ],
+  "Intel Kittson": [
+   "kittson",
+   2
+  ],
+  "Intel Lunar Lake": [
+   "lunar lake",
+   118
+  ],
+  "Intel Meteor Lake": [
+   "meteor lake",
+   24
+  ],
+  "Intel P5": [
+   "p5 pentium",
+   1
+  ],
+  "Intel P54C": [
+   "p54c",
+   6
+  ],
+  "Intel P6": [
+   "intel p6",
+   3
+  ],
+  "Intel Quark": [
+   "intel quark",
+   11
+  ],
+  "Intel RapidCAD": [
+   "rapidcad",
+   1
+  ],
+  "Intel Sandy Bridge": [
+   "sandy bridge",
+   62
+  ],
+  "Intel Single-chip Cloud Computer": [
+   "intel scc",
+   1
+  ],
+  "Intel Westmere": [
+   "westmere",
+   14
+  ],
+  "Intel i860 XP": [
+   "i860xp",
+   1
+  ],
+  "Intel i860 XR": [
+   "i860xr",
+   1
+  ],
+  "Intel486 SL": [
+   "i486sl",
+   1
   ],
   "Intersil 6100": [
    "intersil 6100",
    1
   ],
+  "Irwindale": [
+   "irwindale",
+   2
+  ],
   "Itanium": [
    "itanium",
    346
+  ],
+  "Itanium 2": [
+   "itanium 2",
+   5
+  ],
+  "Jaguar": [
+   "amd jaguar",
+   5
+  ],
+  "K1801VM1": [
+   "1801vm1",
+   1
+  ],
+  "Kentsfield": [
+   "kentsfield",
+   1
+  ],
+  "Knights Corner": [
+   "knights corner",
+   4
   ],
   "LEON": [
    "leon3",
    1
   ],
+  "LEON3": [
+   "leon3",
+   1
+  ],
+  "Loongson": [
+   "loongson",
+   77
+  ],
   "M88000": [
    "motorola 88000",
    5
   ],
+  "MIPS R10000": [
+   "r10000",
+   4
+  ],
+  "MIPS R12000": [
+   "r12000",
+   2
+  ],
+  "MIPS R2000": [
+   "mips r2000",
+   8
+  ],
+  "MIPS R3000": [
+   "mips r3000",
+   9
+  ],
+  "MIPS R4200": [
+   "r4200",
+   5
+  ],
+  "MIPS R4300i": [
+   "vr4300",
+   6
+  ],
+  "MIPS R4400": [
+   "r4400",
+   2
+  ],
+  "MIPS R4600": [
+   "r4600",
+   1
+  ],
+  "MIPS R5000": [
+   "r5000",
+   1
+  ],
+  "MIPS R5900": [
+   "r5900",
+   3
+  ],
   "MN10300": [
    "mn10300",
+   1
+  ],
+  "MOS Technology 6509": [
+   "mos 6509",
+   1
+  ],
+  "MOS Technology 6510": [
+   "mos 6510",
+   2
+  ],
+  "MP6": [
+   "rise mp6",
+   1
+  ],
+  "MP944": [
+   "mp944",
+   4
+  ],
+  "MediaGX": [
+   "mediagx",
+   2
+  ],
+  "MediaTek Dimensity 9000": [
+   "mediatek dimensity 9000",
    1
   ],
   "MicroBlaze": [
    "microblaze",
    10
   ],
+  "Microsoft Azure Cobalt 100": [
+   "cobalt 100",
+   2
+  ],
+  "Microsoft Azure Cobalt 200": [
+   "cobalt 200",
+   5
+  ],
+  "Mitsubishi M32R": [
+   "m32r",
+   1
+  ],
+  "Mostek 5065": [
+   "mostek 5065",
+   1
+  ],
+  "Motorola 68008": [
+   "mc68008",
+   3
+  ],
+  "Motorola 68010": [
+   "motorola 68010",
+   4
+  ],
   "Motorola 68020": [
    "motorola 68020",
    3
   ],
+  "Motorola 68030": [
+   "mc68030",
+   6
+  ],
+  "Motorola 68060": [
+   "motorola 68060",
+   4
+  ],
+  "Motorola 88100": [
+   "motorola 88100",
+   1
+  ],
   "Motorola 88110": [
    "mc88110",
    2
+  ],
+  "Motorola MC14500B": [
+   "mc14500b",
+   1
+  ],
+  "NC4016": [
+   "nc4016",
+   1
+  ],
+  "NCR/32": [
+   "ncr/32",
+   1
+  ],
+  "NEC V20": [
+   "nec v20",
+   17
+  ],
+  "NEC V33": [
+   "nec v33",
+   1
+  ],
+  "NEC V40": [
+   "nec v40",
+   2
+  ],
+  "NEC V53": [
+   "nec v53",
+   1
   ],
   "NEORV32": [
    "neorv32",
@@ -162,9 +938,29 @@
    "ns32000",
    6
   ],
+  "NS32008": [
+   "ns32008",
+   1
+  ],
   "NS32032": [
    "ns32032",
    2
+  ],
+  "NS32532": [
+   "ns32532",
+   1
+  ],
+  "NS32CG16": [
+   "ns32cg16",
+   1
+  ],
+  "NS32GX32": [
+   "ns32gx32",
+   1
+  ],
+  "NVAX": [
+   "nvax",
+   6
   ],
   "National IMP-16": [
    "imp-16",
@@ -174,13 +970,137 @@
    "scmp",
    352
   ],
+  "National Semiconductor NS32000": [
+   "ns32000",
+   6
+  ],
+  "NexGen Nx586": [
+   "nx586",
+   3
+  ],
   "Nios II": [
    "nios2",
    3
   ],
+  "Nova Lake": [
+   "intel nova lake",
+   7
+  ],
+  "Nvidia Grace": [
+   "nvidia grace",
+   35
+  ],
+  "Opteron": [
+   "opteron",
+   50
+  ],
+  "Oryon": [
+   "qualcomm oryon",
+   7
+  ],
+  "P2SC": [
+   "power2 super chip",
+   1
+  ],
+  "PA-7000": [
+   "pa-7000",
+   4
+  ],
+  "PA-8000": [
+   "pa-8000",
+   1
+  ],
+  "PA-8900": [
+   "pa-8900",
+   3
+  ],
+  "POWER10": [
+   "ibm power10",
+   4
+  ],
+  "POWER11": [
+   "power11",
+   18
+  ],
+  "POWER4": [
+   "ibm power4",
+   2
+  ],
+  "POWER6": [
+   "power6",
+   6
+  ],
+  "POWER7": [
+   "power7",
+   6
+  ],
+  "POWER7+": [
+   "power7+",
+   1
+  ],
+  "POWER8": [
+   "power8",
+   11
+  ],
   "POWER9": [
    "power9",
    39
+  ],
+  "PWRficient": [
+   "pwrficient",
+   3
+  ],
+  "Panther Lake": [
+   "panther lake",
+   130
+  ],
+  "Penryn": [
+   "penryn",
+   4
+  ],
+  "Pentium 4": [
+   "pentium 4",
+   177
+  ],
+  "Pentium D": [
+   "pentium d",
+   18
+  ],
+  "Pentium II": [
+   "pentium ii",
+   115
+  ],
+  "Pentium III": [
+   "pentium iii",
+   91
+  ],
+  "Pentium M": [
+   "pentium m",
+   35
+  ],
+  "Pentium MMX": [
+   "pentium mmx",
+   44
+  ],
+  "Pentium Pro": [
+   "pentium pro",
+   105
+  ],
+  "Phenom": [
+   "amd phenom",
+   5
+  ],
+  "Phenom II": [
+   "phenom ii",
+   14
+  ],
+  "Phytium FT-2000": [
+   "ft-2000",
+   1
+  ],
+  "PicoBlaze": [
+   "picoblaze",
+   1
   ],
   "PicoRV32": [
    "picorv32",
@@ -190,9 +1110,101 @@
    "powerpc 601",
    3
   ],
+  "PowerPC 602": [
+   "powerpc 602",
+   1
+  ],
+  "PowerPC 603": [
+   "powerpc 603",
+   4
+  ],
+  "PowerPC 604": [
+   "ppc604",
+   3
+  ],
+  "PowerPC 620": [
+   "powerpc 620",
+   1
+  ],
+  "PowerPC 7400": [
+   "powerpc 7400",
+   1
+  ],
+  "PowerPC 7455": [
+   "powerpc 7455",
+   1
+  ],
+  "PowerPC 750": [
+   "powerpc 750",
+   2
+  ],
+  "PowerPC 750CL": [
+   "powerpc 750cl",
+   3
+  ],
+  "PowerPC 750CX": [
+   "powerpc 750cxe",
+   1
+  ],
+  "PowerPC 750FX": [
+   "powerpc 750fx",
+   1
+  ],
+  "PowerPC 970": [
+   "powerpc g5",
+   4
+  ],
+  "PowerPC G4": [
+   "powerpc g4",
+   5
+  ],
+  "PowerPC e200z4": [
+   "e200z4",
+   1
+  ],
+  "PowerPC e5500": [
+   "e5500",
+   2
+  ],
+  "PowerPC e6500": [
+   "e6500",
+   3
+  ],
+  "Prestonia": [
+   "prestonia",
+   1
+  ],
+  "QED RM7000": [
+   "rm7000",
+   1
+  ],
+  "QorIQ": [
+   "qoriq",
+   3
+  ],
+  "Qualcomm Centriq": [
+   "qualcomm centriq",
+   2
+  ],
   "R4000": [
    "r4000",
    10
+  ],
+  "RAD5500": [
+   "rad5500",
+   3
+  ],
+  "RAD5545": [
+   "rad5545",
+   1
+  ],
+  "RAD6000": [
+   "rad6000",
+   2
+  ],
+  "RAD750": [
+   "rad750",
+   11
   ],
   "RCA 1802": [
    "cosmac",
@@ -206,9 +1218,29 @@
    "risc-ii",
    3
   ],
+  "Rabbit 2000": [
+   "rabbit 2000",
+   1
+  ],
+  "Raptor Lake": [
+   "raptor lake",
+   44
+  ],
   "Rocket": [
    "rocket core",
    2
+  ],
+  "Rocket Lake": [
+   "rocket lake",
+   11
+  ],
+  "S/390 G4": [
+   "s/390 g4",
+   1
+  ],
+  "SBP9900": [
+   "sbp9900",
+   1
   ],
   "SH-4": [
    "sh-4",
@@ -218,9 +1250,41 @@
    "smalltalk on a risc",
    1
   ],
+  "SPARC M8": [
+   "sparc m8",
+   1
+  ],
+  "SPARC T series": [
+   "ultrasparc t1",
+   5
+  ],
+  "SPARC T3": [
+   "sparc t3",
+   2
+  ],
+  "SPARC64": [
+   "sparc64",
+   28
+  ],
+  "Saltwell": [
+   "saltwell",
+   1
+  ],
   "Sandy Bridge": [
    "sandy bridge",
    62
+  ],
+  "Sapphire Rapids": [
+   "sapphire rapids",
+   24
+  ],
+  "Sharp SM83": [
+   "sharp sm83",
+   3
+  ],
+  "Sierra Forest": [
+   "sierra forest",
+   10
   ],
   "Signetics 2650": [
    "signetics 2650",
@@ -230,9 +1294,25 @@
    "skylake",
    117
   ],
+  "Snapdragon X Elite": [
+   "snapdragon x elite",
+   90
+  ],
   "Stanford MIPS": [
    "stanford mips",
    1
+  ],
+  "StrongARM": [
+   "strongarm",
+   114
+  ],
+  "Sunway": [
+   "shenwei",
+   4
+  ],
+  "SuperH": [
+   "superh",
+   30
   ],
   "SweRV": [
    "swerv",
@@ -242,21 +1322,93 @@
    "dec t-11",
    2
   ],
+  "TILE-Gx": [
+   "tilegx",
+   1
+  ],
   "TILE64": [
    "tilera tile64",
+   1
+  ],
+  "TLCS-12": [
+   "tlcs-12",
+   3
+  ],
+  "TMS34010": [
+   "tms34010",
+   3
+  ],
+  "TMS34020": [
+   "tms34020",
    1
   ],
   "TMS9900": [
    "tms9900",
    16
   ],
+  "TMS99110": [
+   "tms99110",
+   1
+  ],
+  "TMS9995": [
+   "tms9995",
+   1
+  ],
+  "TMX 1795": [
+   "tmx1795",
+   2
+  ],
+  "Texas Instruments TMS9900": [
+   "tms9900",
+   16
+  ],
+  "Tiger Lake": [
+   "tiger lake",
+   19
+  ],
+  "Toshiba TLCS": [
+   "toshiba tlcs",
+   2
+  ],
+  "Transmeta Efficeon": [
+   "efficeon",
+   4
+  ],
+  "Tualatin": [
+   "tualatin",
+   10
+  ],
+  "Twin Lake-N": [
+   "twin lake-n",
+   1
+  ],
+  "U880": [
+   "u880",
+   1
+  ],
   "UltraSPARC": [
    "ultrasparc",
    40
   ],
+  "UltraSPARC II": [
+   "ultrasparc ii",
+   5
+  ],
+  "UltraSPARC III": [
+   "ultrasparc iii",
+   7
+  ],
   "UltraSPARC IIIi": [
    "ultrasparc iii",
    7
+  ],
+  "UltraSPARC T1": [
+   "ultrasparc t1",
+   5
+  ],
+  "UltraSPARC T2": [
+   "ultrasparc t2",
+   2
   ],
   "V30MZ": [
    "nec v30",
@@ -266,17 +1418,73 @@
    "nec v60",
    1
   ],
+  "VIA C3": [
+   "via c3",
+   12
+  ],
+  "VIA Eden": [
+   "via eden",
+   3
+  ],
+  "VIA Nano": [
+   "via nano",
+   6
+  ],
   "VexRiscv": [
    "vexriscv",
    15
+  ],
+  "Vortex86": [
+   "vortex86",
+   11
+  ],
+  "WDC 65C02": [
+   "65c02",
+   31
+  ],
+  "WDC 65C816": [
+   "65c816",
+   14
+  ],
+  "WDC 65C832": [
+   "w65c832",
+   4
   ],
   "WE32000": [
    "we32000",
    2
   ],
+  "Western Digital Pascal MicroEngine": [
+   "pascal microengine",
+   1
+  ],
+  "Whiskey Lake": [
+   "whiskey lake",
+   1
+  ],
+  "WinChip": [
+   "winchip",
+   4
+  ],
+  "Wolfdale": [
+   "wolfdale",
+   1
+  ],
+  "Woodcrest": [
+   "woodcrest",
+   1
+  ],
+  "XScale": [
+   "xscale",
+   34
+  ],
   "Xtensa": [
    "xtensa",
    72
+  ],
+  "XuanTie C910": [
+   "xuantie c910",
+   6
   ],
   "Z180": [
    "z180",
@@ -294,6 +1502,50 @@
    "amd zen",
    102
   ],
+  "Zen 2": [
+   "zen 2",
+   64
+  ],
+  "Zen 3": [
+   "zen 3",
+   65
+  ],
+  "Zen 4": [
+   "zen 4",
+   94
+  ],
+  "Zen 4c": [
+   "zen 4c",
+   4
+  ],
+  "Zen 5": [
+   "zen 5",
+   148
+  ],
+  "Zen 5c": [
+   "zen 5c",
+   15
+  ],
+  "Zen 6": [
+   "amd zen 6",
+   12
+  ],
+  "Zilog Z280": [
+   "z280",
+   8
+  ],
+  "Zilog Z380": [
+   "z380",
+   1
+  ],
+  "Zilog Z80000": [
+   "z80000",
+   1
+  ],
+  "eZ80": [
+   "ez80",
+   27
+  ],
   "i860": [
    "i860",
    30
@@ -301,6 +1553,22 @@
   "i960": [
    "i960",
    21
+  ],
+  "iAPX 432": [
+   "iapx 432",
+   22
+  ],
+  "microSPARC": [
+   "microsparc",
+   3
+  ],
+  "z14": [
+   "ibm z14",
+   1
+  ],
+  "z15": [
+   "ibm z15",
+   1
   ]
  },
  "since": "2024-12-01"

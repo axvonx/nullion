@@ -383,3 +383,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/code-formatter.md: 4.
 - Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:37 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').))
+
+- Accepted into their suggested tiers as (auto), no source names them (15): prettier-java, CockroachDB sqlfmt, DelForExp, HTML-CSS-JS Prettify, Jacobe, JsFormat, JxBeauty, PowerShell-Beautifier, SourceFormatX, SublimeAStyleFormatter, UniversalIndentGUI, VHDLFormatter, phpfmt, ruby-beautify, verilog-format.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/code-formatter.md: 1.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -22,3 +22,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Normy (suggested: heisenbug) — Normalization add-on for query libraries; a helper, not a store.
 - The Composable Architecture (suggested: race) — Swift/iOS architecture, not front-end web framework state library per scope.
 - Workflow (suggested: race) — Square Workflow is a mobile (Android/iOS) library; the name is generic and out of scope.
+
+## 2026-12-24
+
+- Zag (suggested: race) — UI component behaviour machines toolkit, not application state management

@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "_sysctl": [
@@ -122,6 +122,10 @@
    "fchmodat",
    1
   ],
+  "fchmodat2": [
+   "fchmodat2",
+   1
+  ],
   "fchown": [
    "fchown",
    1
@@ -170,9 +174,21 @@
    "ftruncate",
    8
   ],
+  "futex_requeue": [
+   "futex_requeue",
+   2
+  ],
+  "futex_wait": [
+   "futex_wait",
+   11
+  ],
   "futex_waitv": [
    "futex_waitv",
    5
+  ],
+  "futex_wake": [
+   "futex_wake",
+   6
   ],
   "futimesat": [
    "futimesat",
@@ -262,6 +278,10 @@
    "getxattr",
    2
   ],
+  "getxattrat": [
+   "getxattrat",
+   1
+  ],
   "init_module": [
    "init_module",
    3
@@ -334,6 +354,10 @@
    "memfd_secret",
    4
   ],
+  "memory_ordering": [
+   "memory_ordering",
+   1
+  ],
   "mincore": [
    "mincore",
    6
@@ -385,6 +409,10 @@
   "mremap": [
    "mremap",
    15
+  ],
+  "mseal": [
+   "mseal",
+   6
   ],
   "msgrcv": [
    "msgrcv",
@@ -525,6 +553,10 @@
   "renameat2": [
    "renameat2",
    9
+  ],
+  "riscv_hwprobe": [
+   "riscv_hwprobe",
+   1
   ],
   "rmdir": [
    "rmdir",
@@ -690,6 +722,10 @@
    "subpage_prot",
    1
   ],
+  "swapcontext": [
+   "swapcontext",
+   5
+  ],
   "swapoff": [
    "swapoff",
    13
@@ -721,6 +757,10 @@
   "timer_settime": [
    "timer_settime",
    1
+  ],
+  "timerfd": [
+   "timerfd",
+   7
   ],
   "umask": [
    "umask",
@@ -777,6 +817,10 @@
   "vmsplice": [
    "vmsplice",
    9
+  ],
+  "wait3": [
+   "wait3",
+   1
   ],
   "waitid": [
    "waitid",

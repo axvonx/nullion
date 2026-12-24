@@ -8799,5 +8799,249 @@
    "push2p",
    null
   ]
+ ],
+ "PFACC": [
+  [
+   "pfacc",
+   null
+  ]
+ ],
+ "FCMOV": [
+  [
+   "fcmov",
+   null
+  ],
+  [
+   "fcmovcc",
+   null
+  ],
+  [
+   "fcmove",
+   null
+  ],
+  [
+   "fcmovb",
+   null
+  ]
+ ],
+ "INVLPGB": [
+  [
+   "invlpgb",
+   null
+  ]
+ ],
+ "MONITORX": [
+  [
+   "monitorx",
+   null
+  ]
+ ],
+ "PFPNACC": [
+  [
+   "pfpnacc",
+   null
+  ]
+ ],
+ "PMULHRWA": [
+  [
+   "pmulhrwa",
+   null
+  ]
+ ],
+ "PF2ID": [
+  [
+   "pf2id",
+   null
+  ]
+ ],
+ "PFRCPIT1": [
+  [
+   "pfrcpit1",
+   null
+  ]
+ ],
+ "PSWAPD": [
+  [
+   "pswapd",
+   null
+  ]
+ ],
+ "MCOMMIT": [
+  [
+   "mcommit",
+   "amd"
+  ],
+  [
+   "mcommit",
+   "instruction"
+  ]
+ ],
+ "PFRCPIT2": [
+  [
+   "pfrcpit2",
+   null
+  ]
+ ],
+ "UD0": [
+  [
+   "ud0",
+   "instruction"
+  ],
+  [
+   "ud0",
+   "opcode"
+  ],
+  [
+   "ud0",
+   "x86"
+  ]
+ ],
+ "UD2": [
+  [
+   "ud2",
+   "x86"
+  ],
+  [
+   "ud2",
+   "instruction"
+  ],
+  [
+   "ud2",
+   "opcode"
+  ]
+ ],
+ "PF2IW": [
+  [
+   "pf2iw",
+   null
+  ]
+ ],
+ "PI2FD": [
+  [
+   "pi2fd",
+   null
+  ]
+ ],
+ "PFADD": [
+  [
+   "pfadd",
+   null
+  ]
+ ],
+ "PFSUB": [
+  [
+   "pfsub",
+   null
+  ]
+ ],
+ "PI2FW": [
+  [
+   "pi2fw",
+   null
+  ]
+ ],
+ "PFMUL": [
+  [
+   "pfmul",
+   null
+  ]
+ ],
+ "PFMAX": [
+  [
+   "pfmax",
+   null
+  ]
+ ],
+ "SCASQ": [
+  [
+   "scasq",
+   null
+  ]
+ ],
+ "AADD": [
+  [
+   "aadd",
+   "atomic"
+  ],
+  [
+   "aadd",
+   "instruction"
+  ]
+ ],
+ "DECSTP": [
+  [
+   "decstp",
+   null
+  ]
+ ],
+ "LKGS": [
+  [
+   "lkgs",
+   "gs"
+  ],
+  [
+   "lkgs",
+   "instruction"
+  ],
+  [
+   "lkgs",
+   "msr"
+  ]
+ ],
+ "CLZERO": [
+  [
+   "clzero",
+   null
+  ]
+ ],
+ "FEMMS": [
+  [
+   "femms",
+   null
+  ]
+ ],
+ "PFMIN": [
+  [
+   "pfmin",
+   null
+  ]
+ ],
+ "PAVGUSB": [
+  [
+   "pavgusb",
+   null
+  ]
+ ],
+ "PFRCP": [
+  [
+   "pfrcp",
+   null
+  ]
+ ],
+ "PFNACC": [
+  [
+   "pfnacc",
+   null
+  ]
+ ],
+ "PFSUBR": [
+  [
+   "pfsubr",
+   null
+  ]
+ ],
+ "UD1": [
+  [
+   "ud1",
+   "instruction"
+  ],
+  [
+   "ud1",
+   "opcode"
+  ],
+  [
+   "ud1",
+   "x86"
+  ]
  ]
 }

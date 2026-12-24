@@ -451,3 +451,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/cms.md: 9.
 - Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:33 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 9/10; flagged (stayed in the Inbox): Pika (Unsure pika.page exists as a site builder; the Wikipedia Pika is an animal, and the name is ambiguous with Pika AI video. Not confident it is real.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): Blocs, Camaleon CMS, Datenstrom Yellow, Durable, Gnuboard, Sellfy, Super, Twill, Typemill.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cms.md: 0.
+- Left for you in the Inbox: 8 (8 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

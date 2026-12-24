@@ -104,6 +104,10 @@ id: documentation-generator · domain: languages-tools · status: approved
 - Handsdown (auto)
 - lazydocs (auto)
 - Portray (auto)
+- AutoDuck (auto)
+- Document! X (auto)
+- Puppet Strings (auto)
+- tbls (auto)
 
 ## Heisenbug
 - mandown (auto)
@@ -161,6 +165,11 @@ id: documentation-generator · domain: languages-tools · status: approved
 - Shocco (auto)
 - ansible-doctor (auto)
 - shdoc (auto)
+- PlDoc (auto)
+- SourceDocs (auto)
+- Zensical (auto)
+- postgresql_autodoc (auto)
+- raml2html (auto)
 
 ## Bit Flip
 - TestDox

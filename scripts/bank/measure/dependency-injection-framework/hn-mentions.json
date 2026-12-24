@@ -1,7 +1,15 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "ActiveJ": [
+   "activej",
+   1
+  ],
+  "Apache Felix iPOJO": [
+   "ipojo",
+   1
+  ],
   "Autofac": [
    "autofac",
    7
@@ -26,6 +34,10 @@
    "dryioc",
    1
   ],
+  "Fx": [
+   "uber fx",
+   3
+  ],
   "Go-Spring": [
    "go-spring",
    2
@@ -45,6 +57,10 @@
   "Guice": [
    "guice",
    25
+  ],
+  "Hyperf": [
+   "hyperf",
+   3
   ],
   "InversifyJS": [
    "inversify",
@@ -110,9 +126,21 @@
    "uber-go fx",
    3
   ],
+  "Zenject": [
+   "zenject",
+   1
+  ],
   "dependency-injector": [
    "dependency-injector",
    4
+  ],
+  "distage": [
+   "distage",
+   3
+  ],
+  "dry-system": [
+   "dry-system",
+   1
   ],
   "kessoku": [
    "kessoku",

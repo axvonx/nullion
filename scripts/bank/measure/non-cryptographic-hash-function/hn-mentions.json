@@ -1,14 +1,10 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "Adler-32": [
    "adler-32",
    2
-  ],
-  "BLAKE2": [
-   "blake2",
-   27
   ],
   "Buzhash": [
    "buzhash",
@@ -17,6 +13,10 @@
   "CRC-16": [
    "crc16",
    6
+  ],
+  "CRC-16/XMODEM": [
+   "xmodem crc",
+   1
   ],
   "CRC-8": [
    "crc8",
@@ -30,13 +30,17 @@
    "crc64",
    1
   ],
-  "Chaskey": [
-   "chaskey",
+  "ChibiHash": [
+   "chibihash",
    1
   ],
   "CityHash": [
    "cityhash",
    3
+  ],
+  "CityHash64": [
+   "cityhash64",
+   4
   ],
   "FNV-1a": [
    "fnv-1a",
@@ -54,6 +58,14 @@
    "fxhash",
    3
   ],
+  "GNU hash": [
+   "dt_gnu_hash",
+   1
+  ],
+  "Gear hash": [
+   "gearhash",
+   4
+  ],
   "GxHash": [
    "gxhash",
    8
@@ -66,13 +78,17 @@
    "mum-hash",
    1
   ],
+  "MUM/mir": [
+   "mum-hash",
+   1
+  ],
   "MurmurHash": [
    "murmurhash",
    8
   ],
-  "RIPEMD": [
-   "ripemd",
-   8
+  "MuseAir": [
+   "museair",
+   2
   ],
   "Rabin fingerprint": [
    "rabin fingerprinting",
@@ -81,18 +97,6 @@
   "Rabin-Karp rolling hash": [
    "rolling hash",
    18
-  ],
-  "SHA-1": [
-   "sha1",
-   230
-  ],
-  "SHA-256": [
-   "sha256",
-   670
-  ],
-  "SHA-3": [
-   "sha3",
-   71
   ],
   "SimHash": [
    "simhash",
@@ -130,6 +134,14 @@
    "one-at-a-time",
    838
   ],
+  "multiply-shift": [
+   "multiply-shift",
+   1
+  ],
+  "ntHash": [
+   "nthash",
+   1
+  ],
   "polymur-hash": [
    "polymurhash",
    1
@@ -145,6 +157,14 @@
   "xxHash": [
    "xxhash",
    25
+  ],
+  "xxHash32": [
+   "xxhash32",
+   1
+  ],
+  "xxHash64": [
+   "xxhash64",
+   3
   ]
  },
  "since": "2024-12-01"

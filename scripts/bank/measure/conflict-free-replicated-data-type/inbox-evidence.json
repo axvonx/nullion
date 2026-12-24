@@ -6,6 +6,14 @@
    "when": "2026-12-06"
   }
  ],
+ "AWLWWMap": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Add-Wins Last-Writer-Wins Map",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Add-Remove Partial Order": [
   {
    "source": "model memory",
@@ -92,6 +100,14 @@
    "when": "2026-12-21"
   }
  ],
+ "EMCounter": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called EMCntr, riak_dt_emcntr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Eg-walker": [
   {
    "source": "github:alangibson/awesome-crdt README.md",
@@ -156,6 +172,12 @@
    "under": "named by claude-opus-5-5-r1; also called grow-only graph",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called grow-only graph",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "G-Map": [
@@ -179,6 +201,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Grow-only boolean": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Boolean OR CRDT, Boolean lattice CRDT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Grow-only map": [
   {
    "source": "model memory",
@@ -193,6 +223,28 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called Handoff counters",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "HyperLogLog CRDT": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called HLL, HyperLogLog, Riak HyperLogLog",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "IVar": [
+  {
+   "source": "github:lasp-lang/types src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called I-Var, Immutable variable, Single-assignment register",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "LWW-Map": [
@@ -237,6 +289,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Lexicographic pair": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called LexPair, Lexicographic product CRDT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "MV-Map": [
   {
    "source": "github:lasp-lang/types src",
@@ -249,6 +309,18 @@
    "under": "named by claude-opus-5-6-r1; also called MVMap, Multi-value map",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:lasp-lang/types src",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called MVMap, Multi-value map",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Max-register": [
@@ -264,6 +336,14 @@
    "under": "named by claude-opus-5-6-r1; also called Merkle CRDT, Merkle-DAG CRDT",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "Min-Register": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Min register, MinReg",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "OD-Flag": [
@@ -301,6 +381,24 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  },
+  {
+   "source": "github:CBaquero/delta-enabled-crdts delta-crdts.cc",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Add-Wins Observed-Remove Set",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Remove-Wins Observed-Remove Set",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Op-based counter": [
@@ -355,12 +453,28 @@
    "when": "2026-12-21"
   }
  ],
+ "RGATreeSplit": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called RGA Tree Split",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Recursive resets map": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called map_rr, remove-resets map",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "Remove-resets map": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called RR-Map, map_rr",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Remove-wins map": [
@@ -393,6 +507,12 @@
    "under": "named by claude-opus-5-5-r1; also called Kleppmann tree, move-op tree CRDT",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1; also called Kleppmann tree, move-op tree CRDT",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Resettable counter": [

@@ -89,6 +89,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/shading-technique.md: 22.
 - Left for you in the Inbox: 10 (3 unsure, 7 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-24 18:03 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): Beer shadow maps (Not sure this exists as a named technique; the name seems to be from the model's memory with no source. Beer's law is used in deep shadow maps and volume shadows, but 'Beer shadow maps' is not an established name.); Henyey-Greenstein phase function (A phase function (a scattering model component) rather than a shading technique; it is a function/model component used within volumetric rendering. Borderline, but closer to a function than a technique.); Hardware shadow mapping (Listed on the Shadow mapping article, but it is an implementation of shadow mapping on GPU hardware, not a separate technique; an alias of shadow mapping.))
+
+- Accepted into their suggested tiers as (auto), no source names them (11): Dipole diffusion, Trapezoidal shadow maps, Global Illumination Based on Surfels, Deep shadow maps, Delta tracking, High definition ambient occlusion, Irradiance environment mapping, Light probes, Parallel-split shadow maps, Ratio tracking, Split-sum approximation.
+- Folded into an existing answer as an alias (1): Whitted ray tracing -> ray tracing.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/shading-technique.md: 0.
+- Left for you in the Inbox: 12 (5 unsure, 7 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Pipeline report
 
 Generated 2026-12-22 19:25 UTC by scripts/bank/pipeline.py (stages built by pipeline none). Status stays `approved`: approval is the owner's call.

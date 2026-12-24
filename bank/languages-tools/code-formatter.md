@@ -58,7 +58,7 @@ id: code-formatter · domain: languages-tools · status: approved
 
 ## Race condition
 - pg_format | pgFormatter (auto)
-- cmake-format (auto)
+- cmake-format | cmakelang (auto)
 - verible | verible-verilog-format (auto)
 - gofumpt (auto)
 - goimports (auto)
@@ -118,6 +118,15 @@ id: code-formatter · domain: languages-tools · status: approved
 - prettier-plugin-java (auto)
 - prettier-plugin-svelte (auto)
 - spring-javaformat (auto)
+- prettier-java (auto)
+- CockroachDB sqlfmt (auto)
+- HTML-CSS-JS Prettify (auto)
+- PowerShell-Beautifier (auto)
+- SourceFormatX (auto)
+- SublimeAStyleFormatter (auto)
+- UniversalIndentGUI (auto)
+- phpfmt (auto)
+- ruby-beautify (auto)
 
 ## Heisenbug
 - cabal-fmt (auto)
@@ -280,6 +289,12 @@ id: code-formatter · domain: languages-tools · status: approved
 - prettier-plugin-sh (auto)
 - prettier-plugin-toml (auto)
 - pxp (auto)
+- DelForExp (auto)
+- Jacobe (auto)
+- JsFormat (auto)
+- JxBeauty (auto)
+- VHDLFormatter (auto)
+- verilog-format (auto)
 
 ## Bit Flip
 - fourmolu
@@ -290,5 +305,5 @@ id: code-formatter · domain: languages-tools · status: approved
 - XML Indent (suggested: heisenbug)
 - @prettier/plugin-php (suggested: leak)
 - dotnet format (suggested: leak)
-- prettier-java (suggested: race)
 - prettier-plugin-solidity (suggested: heisenbug)
+- SQL Pretty Printer (suggested: leak)

@@ -9,6 +9,13 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:05 UTC",
    "why": "No known anti-pattern by this name; lookup is only Baskin-Robbins"
+  },
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Baskin-Robbins slogan, not a code smell."
   }
  ],
  "Admin by Default": [
@@ -18,6 +25,34 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named IaC security smell from Rahman et al."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named security smell from Rahman et al. infrastructure-as-code paper."
+  }
+ ],
+ "Agent Obsession": [
+  {
+   "first_why": "Unverified; possibly agentic or ML smell.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Unknown name, no source."
+  }
+ ],
+ "Ambiguous Interface": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Garcia architectural smell."
   }
  ],
  "Baklava Code": [
@@ -54,6 +89,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Microsoft named performance anti-pattern."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named performance antipattern (Azure Architecture Center)."
   }
  ],
  "Busy Front End": [
@@ -63,6 +105,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Microsoft named performance anti-pattern."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named performance antipattern (Busy Front End)."
   }
  ],
  "Chain Indexing": [
@@ -72,6 +121,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named ML/pandas code smell from a paper."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named ML code smell (pandas chained indexing)."
   }
  ],
  "Chatty I/O": [
@@ -81,6 +137,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Microsoft named performance anti-pattern."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named performance antipattern (Chatty I/O)."
   }
  ],
  "Class Data Should Be Private": [
@@ -101,6 +164,39 @@
    "why": "Ousterhout's folk term for too many small classes."
   }
  ],
+ "Columns and DataType Not Explicitly Set": [
+  {
+   "first_why": "Possibly an ML smell; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Pandas smell in Zhang et al.'s ML smells."
+  }
+ ],
+ "Complex Extractions in Clauses": [
+  {
+   "first_why": "Possibly SQL or ML smell; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Cannot confirm a published source."
+  }
+ ],
+ "Connector Envy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Garcia architectural smell."
+  }
+ ],
  "Constructor Initialization": [
   {
    "outcome": "accepted",
@@ -108,6 +204,15 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named test smell on testsmells.org."
+  }
+ ],
+ "Correction Cascades": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Sculley et al. ML technical-debt smell, Correction Cascades."
   }
  ],
  "Cyclic Hierarchy": [
@@ -126,6 +231,25 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named Android energy smell from the literature."
+  },
+  {
+   "first_why": "Plausible performance smell, source unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Android energy smell in Reimann's catalogue."
+  }
+ ],
+ "Dead Experimental Codepaths": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Sculley et al. ML system smell."
   }
  ],
  "Default Test": [
@@ -144,6 +268,15 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Suryanarayana design smell."
+  }
+ ],
+ "Dense Structure": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named architecture smell (Suryanarayana et al.)."
   }
  ],
  "Dependent Test": [
@@ -183,6 +316,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Arnaoudova linguistic antipattern family: Does more than it says"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Arnaoudova linguistic antipattern."
   }
  ],
  "Duplicate Assert": [
@@ -194,6 +334,18 @@
    "why": "Named test smell on testsmells.org."
   }
  ],
+ "Duplicate Entity": [
+  {
+   "first_why": "Unclear source; may be a database or model smell.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Unclear source."
+  }
+ ],
  "Durable Wakelock": [
   {
    "outcome": "accepted",
@@ -203,6 +355,15 @@
    "why": "Named Android energy smell."
   }
  ],
+ "Dynamic Atom Creation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named Elixir code smell (Vegi and Valente)."
+  }
+ ],
  "Empty Password": [
   {
    "outcome": "left: the precision guard flagged it (Security smell/vulnerability (hard-coded or empty password), tool rule rather than a standard code-structure smell; not confidently a named smell.)",
@@ -210,6 +371,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named IaC security smell from Rahman et al."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named security smell, Rahman et al."
   }
  ],
  "Empty Test": [
@@ -248,6 +416,15 @@
    "why": "Named test smell, Mother Hen in Carr's list."
   }
  ],
+ "Extraneous Connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Garcia et al. architectural smell, Extraneous Adjacent Connector."
+  }
+ ],
  "Extraneous Fetching": [
   {
    "outcome": "left: the precision guard flagged it (No real source. It is an alias of Over-fetching, which is a data-access performance issue and not an established smell name.)",
@@ -255,6 +432,22 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Microsoft named performance anti-pattern."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named performance antipattern (Extraneous Fetching)."
+  }
+ ],
+ "Feature Concentration": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named architectural smell (Garcia et al.)."
   }
  ],
  "Functional Decomposition": [
@@ -264,6 +457,27 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named in the AntiPatterns book."
+  }
+ ],
+ "GenServer Envy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named Elixir code smell."
+  }
+ ],
+ "Generous Leftovers": [
+  {
+   "first_why": "Not recognized as a standard smell name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "TDD anti-pattern The Generous Leftovers (James Carr)."
   }
  ],
  "Get Method Does Not Return": [
@@ -276,6 +490,22 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Arnaoudova linguistic antipattern B.3: 'Get' method does not return"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Arnaoudova linguistic antipattern."
+  }
+ ],
+ "Glue Code": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Sculley's ML smell and a known folk smell."
   }
  ],
  "God Component": [
@@ -324,6 +554,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named IaC security smell."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named security smell, Rahman et al."
   }
  ],
  "Hardcoded Endpoints": [
@@ -333,6 +570,25 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named microservice anti-pattern from Taibi."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Taibi microservices bad smell."
+  }
+ ],
+ "HashMap Usage": [
+  {
+   "first_why": "Vague; unclear whether a named smell or a tool rule.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Android performance smell (Paprika, Reimann)."
   }
  ],
  "Heavy AsyncTask": [
@@ -372,6 +628,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:05 UTC",
    "why": "Unknown folk term; no source found"
+  },
+  {
+   "first_why": "Obscure; can't confirm as a published smell.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Unknown name, no source."
   }
  ],
  "Hyperparameter Not Explicitly Set": [
@@ -411,6 +677,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Microsoft named performance anti-pattern."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named performance antipattern (Improper Instantiation)."
   }
  ],
  "In-Place APIs Misused": [
@@ -423,6 +696,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named smell in Zhang et al. ML code smells catalogue"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named ML code smell from a paper."
   }
  ],
  "Inappropriate Service Intimacy": [
@@ -444,6 +724,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:05 UTC",
    "why": "Cannot place this name in a known smell catalogue"
+  },
+  {
+   "first_why": "Generic name, source unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Cannot place in a published smell list."
   }
  ],
  "Indirect Testing": [
@@ -482,6 +772,18 @@
    "why": "Named Android smell from Hecht et al."
   }
  ],
+ "Invalid IP Address Binding": [
+  {
+   "first_why": "Possibly an Android bug or security smell, not a design smell.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Security smell in Rahman's IaC Seven Sins."
+  }
+ ],
  "Is Returns More Than a Boolean": [
   {
    "outcome": "accepted",
@@ -489,6 +791,18 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named linguistic antipattern from Arnaoudova et al."
+  }
+ ],
+ "Jumble": [
+  {
+   "first_why": "Possible anti-pattern name, but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Architecture mini-antipattern in the AntiPatterns book."
   }
  ],
  "Keyless Entry": [
@@ -525,6 +839,16 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named design smell in Suryanarayana's catalogue."
+  },
+  {
+   "first_why": "Generic name, source unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Encapsulation smell in Suryanarayana et al.'s design smells."
   }
  ],
  "Magic Number Test": [
@@ -536,6 +860,15 @@
    "why": "Listed on testsmells.org as a named test smell."
   }
  ],
+ "Megaservice": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Microservice smell (Taibi), Mega Service."
+  }
+ ],
  "Member Ignoring Method": [
   {
    "outcome": "accepted",
@@ -543,6 +876,15 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named Android smell from Hecht et al."
+  }
+ ],
+ "Memory Not Freed": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "A memory leak bug, not a smell."
   }
  ],
  "Method Name and Return Type Are Opposite": [
@@ -564,6 +906,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:05 UTC",
    "why": "Cannot place this name in a known smell catalogue"
+  },
+  {
+   "first_why": "Possibly linguistic or arch smell; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Unverified; may echo Misplaced Class."
   }
  ],
  "Missing Abstraction": [
@@ -573,6 +925,18 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named design smell in Suryanarayana's catalogue."
+  }
+ ],
+ "Missing Default Case": [
+  {
+   "first_why": "Probably a linter rule or bug, though sometimes called a smell.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Implementation smell Missing Default (Designite)."
   }
  ],
  "Monolithic Persistence": [
@@ -585,6 +949,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Microsoft Azure performance anti-pattern: Monolithic Persistence"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named performance antipattern (Monolithic Persistence)."
   }
  ],
  "Multicolumn Attributes": [
@@ -603,6 +974,27 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named design smell in Suryanarayana's catalogue."
+  }
+ ],
+ "Multipath Hierarchy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Suryanarayana design smell (Multipath Hierarchy)."
+  }
+ ],
+ "Multiple-Language Smell": [
+  {
+   "first_why": "Multi-language smell appears in papers; name is uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Category label for smells, not a named smell."
   }
  ],
  "Mysterious Name": [
@@ -657,6 +1049,24 @@
    "why": "Named microservice anti-pattern."
   }
  ],
+ "No API Gateway": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Taibi's microservice bad smell."
+  }
+ ],
+ "No API Versioning": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Taibi's microservice bad smell."
+  }
+ ],
  "No Caching": [
   {
    "first_why": "Generic name; source and smell status unclear.",
@@ -667,6 +1077,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Microsoft Azure performance anti-pattern: No Caching"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named performance antipattern (No Caching)."
   }
  ],
  "No Low Memory Resolver": [
@@ -697,6 +1114,27 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Known named CSS smell."
+  }
+ ],
+ "Pipeline Jungles": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Sculley et al. ML system smell."
+  }
+ ],
+ "Plain-Old-Data Type Smell": [
+  {
+   "first_why": "Unclear whether a published smell name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Unverified published name."
   }
  ],
  "Pokémon Exception Handling": [
@@ -800,6 +1238,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Microsoft Azure published anti-pattern: Retry Storm, from retry logic design"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named performance antipattern (Retry Storm)."
   }
  ],
  "Says More Than It Does": [
@@ -809,6 +1254,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named linguistic antipattern from Arnaoudova et al."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Arnaoudova linguistic antipattern."
   }
  ],
  "Says One But Contains Many": [
@@ -818,6 +1270,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named linguistic antipattern from Arnaoudova et al."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Arnaoudova linguistic antipattern."
   }
  ],
  "Scattered Functionality": [
@@ -830,6 +1289,16 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Architectural smell, Garcia et al.: Scattered Parasitic Functionality"
+  },
+  {
+   "first_why": "Garcia's Scattered Parasitic Functionality; name variant uncertain.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Designite architecture smell; Garcia's Scattered Parasitic Functionality."
   }
  ],
  "Set Method Returns": [
@@ -839,6 +1308,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named linguistic antipattern from Arnaoudova et al."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Arnaoudova linguistic antipattern."
   }
  ],
  "Shared Persistence": [
@@ -897,6 +1373,16 @@
    "verdict": "unsure",
    "when": "2026-12-22 19:05 UTC",
    "why": "Not a smell I recognize from AntiPatterns books; no source given."
+  },
+  {
+   "first_why": "Solution Sprawl is an enterprise-architecture anti-pattern, not clearly a code smell.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Not a smell I recognize from AntiPatterns books; no source given."
   }
  ],
  "Specificity Wars": [
@@ -936,6 +1422,25 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Rahman et al. IaC security smell: Suspicious comment"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named security smell, Rahman et al."
+  }
+ ],
+ "Synchronous I/O": [
+  {
+   "first_why": "A performance concern, not clearly a named smell.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Unclear whether a named smell in any list."
   }
  ],
  "Tag soup": [
@@ -945,6 +1450,16 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Tag soup is a named markup anti-pattern, widely used term."
+  },
+  {
+   "first_why": "Malformed HTML concept, arguably not a code smell.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named HTML anti-pattern for poorly structured markup."
   }
  ],
  "The Liar": [
@@ -993,6 +1508,25 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named smell in Zhang et al. ML code smells catalogue"
+  },
+  {
+   "first_why": "Real ML smell but name is a paraphrase.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Exact name in Zhang et al.'s ML code smell catalogue."
+  }
+ ],
+ "Undeclared Consumers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Sculley et al. ML system smell."
   }
  ],
  "Undoing Styles": [
@@ -1007,6 +1541,27 @@
    "why": "Harry Roberts' CSS code smells: Undoing styles"
   }
  ],
+ "Unexploited Encapsulation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Suryanarayana named design smell."
+  }
+ ],
+ "Unguarded Variable": [
+  {
+   "first_why": "Possibly a concurrency smell; source unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Unverified concurrency smell."
+  }
+ ],
  "Unknown Test": [
   {
    "outcome": "accepted",
@@ -1014,6 +1569,15 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Listed on testsmells.org as a named test smell."
+  }
+ ],
+ "Unnecessary Abstraction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Suryanarayana named design smell."
   }
  ],
  "Unnecessary Iteration": [
@@ -1026,6 +1590,31 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named smell in Zhang et al. ML code smells catalogue"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named ML code smell from a paper."
+  }
+ ],
+ "Unnecessary Macros": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named Elixir code smell."
+  }
+ ],
+ "Unrelated Multi-Clause Function": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Elixir smell, Complex Multi-Clause Function, earlier name."
   }
  ],
  "Unrestricted IP address": [
@@ -1038,6 +1627,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Rahman et al. IaC security smell, also Invalid IP Address Binding"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named security smell, Rahman et al."
   }
  ],
  "Unstable dependency": [
@@ -1047,6 +1643,15 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Unstable Dependency is a named architectural smell (Arcan, Martin's principle)."
+  }
+ ],
+ "Unsupervised Process": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named Elixir code smell."
   }
  ],
  "Unutilized abstraction": [
@@ -1068,6 +1673,16 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Rahman et al. IaC security smell: Use of HTTP without TLS"
+  },
+  {
+   "first_why": "Paper's name is HTTP without SSL/TLS; variant.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Security smell in Rahman's IaC Seven Sins paper."
   }
  ],
  "Use of weak cryptography algorithms": [
@@ -1080,6 +1695,13 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Named security smell in Rahman et al.'s IaC paper 'The Seven Sins'."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Named security smell, Rahman et al."
   }
  ],
  "Verbose Test": [
@@ -1091,6 +1713,15 @@
    "why": "Listed on testsmells.org as a named test smell."
   }
  ],
+ "Walking through a Minefield": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Brown's AntiPatterns list entry."
+  }
+ ],
  "Wide Hierarchy": [
   {
    "outcome": "left: the precision guard flagged it (Not a recognized named smell from the catalogues; no source, unsure it exists as a standard name.)",
@@ -1098,6 +1729,25 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Wide Hierarchy is a named design smell (Suryanarayana's catalogue)."
+  },
+  {
+   "first_why": "Possibly an architecture smell; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Hierarchy smell in Suryanarayana et al."
+  }
+ ],
+ "Wobbly Service Interaction": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Taibi's microservice bad smell."
   }
  ],
  "Wrong cuts": [
@@ -1110,6 +1760,25 @@
    "verdict": "accept",
    "when": "2026-12-22 19:05 UTC",
    "why": "Microservice bad smell in Taibi and Lenarduzzi's catalogue: services split by technical layer."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Taibi microservices bad smell."
+  }
+ ],
+ "Yoda Conditions": [
+  {
+   "first_why": "Known coding style; whether it counts as a smell is debated.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-24 17:41 UTC",
+   "why": "Coding style, not called a smell."
   }
  ]
 }

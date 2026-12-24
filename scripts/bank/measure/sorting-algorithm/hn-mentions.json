@@ -1,14 +1,42 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "AA-sort": [
+   "aa-sort",
+   1
+  ],
+  "AKS sorting network": [
+   "aks sorting network",
+   1
+  ],
+  "Driftsort": [
+   "driftsort",
+   7
+  ],
   "Fluxsort": [
    "fluxsort",
    1
   ],
+  "Glidesort": [
+   "glidesort",
+   5
+  ],
+  "IPS4o": [
+   "ips4o",
+   1
+  ],
+  "Ipnsort": [
+   "ipnsort",
+   7
+  ],
   "Powersort": [
    "powersort",
    3
+  ],
+  "Ska sort": [
+   "skasort",
+   1
   ],
   "Sorting network": [
    "sorting network",
@@ -116,6 +144,10 @@
   ],
   "tree sort": [
    "tree sort",
+   3
+  ],
+  "vqsort": [
+   "vqsort",
    3
   ]
  },

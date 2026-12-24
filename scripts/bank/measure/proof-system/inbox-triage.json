@@ -8,6 +8,24 @@
    "why": "Heap Hop is a separation-logic verification tool, not a proof system; tools are out."
   }
  ],
+ "IR-calc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "IR-calc: real QBF resolution-based proof calculus (Beyersdorff, Chew, Janota)."
+  }
+ ],
+ "IRM-calc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-24 17:58 UTC",
+   "why": "IRM-calc: real QBF proof calculus extending IR-calc with merging; distinct system."
+  }
+ ],
  "Miden": [
   {
    "first_why": "Miden is a STARK zkVM; fits the ZK accepts line but not the logic-calculus scope.",

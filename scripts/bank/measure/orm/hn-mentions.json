@@ -1,10 +1,14 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "ActiveRecord": [
    "activerecord",
    169
+  ],
+  "DBIx::Class": [
+   "dbix::class",
+   6
   ],
   "Dapper": [
    "dapper.net",
@@ -13,6 +17,10 @@
   "Django ORM": [
    "django orm",
    95
+  ],
+  "Drizzle ORM": [
+   "drizzle orm",
+   101
   ],
   "Ebean": [
    "ebean",
@@ -30,17 +38,45 @@
    "entgo",
    2
   ],
+  "Enterprise Objects Framework": [
+   "enterprise objects framework",
+   1
+  ],
   "Entity Framework": [
    "entity framework",
    106
+  ],
+  "Exposed": [
+   "jetbrains exposed",
+   1
+  ],
+  "FreeSql": [
+   "freesql",
+   2
+  ],
+  "GLORP": [
+   "glorp",
+   7
   ],
   "GORM": [
    "gorm",
    36
   ],
+  "GRDB.swift": [
+   "grdb.swift",
+   2
+  ],
+  "Idiorm": [
+   "idiorm",
+   1
+  ],
   "LINQ to SQL": [
    "linq to sql",
    15
+  ],
+  "LiteSQL": [
+   "litesql",
+   3
   ],
   "MikroORM": [
    "mikroorm",
@@ -58,6 +94,10 @@
    "objectbox",
    3
   ],
+  "Orange ORM": [
+   "orange orm",
+   1
+  ],
   "OrmLite": [
    "ormlite",
    1
@@ -74,6 +114,14 @@
    "pynamodb",
    1
   ],
+  "ROM-rb": [
+   "rom-rb",
+   3
+  ],
+  "RedBeanPHP": [
+   "redbeanphp",
+   1
+  ],
   "Room": [
    "room persistence library",
    1
@@ -81,6 +129,10 @@
   "SQLAlchemy": [
    "sqlalchemy",
    394
+  ],
+  "SQLModel": [
+   "sqlmodel",
+   47
   ],
   "SQLObject": [
    "sqlobject",
@@ -94,6 +146,10 @@
    "sequelize",
    26
   ],
+  "SwiftData": [
+   "swiftdata",
+   66
+  ],
   "TopLink": [
    "toplink",
    4
@@ -106,6 +162,18 @@
    "typeorm",
    45
   ],
+  "Typegoose": [
+   "typegoose",
+   2
+  ],
+  "WatermelonDB": [
+   "watermelondb",
+   6
+  ],
+  "WebObjects": [
+   "webobjects",
+   42
+  ],
   "XORM": [
    "xorm",
    1
@@ -113,6 +181,18 @@
   "go-pg": [
    "go-pg",
    1
+  ],
+  "linq2db": [
+   "linq2db",
+   3
+  ],
+  "mORMot": [
+   "mormot",
+   2
+  ],
+  "web2py": [
+   "web2py",
+   3
   ]
  },
  "since": "2024-12-01"

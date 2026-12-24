@@ -1,10 +1,18 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Chebyshev distance": [
+   "chebyshev distance",
+   2
+  ],
   "Damerau-Levenshtein distance": [
    "damerau–levenshtein",
    7
+  ],
+  "Fellegi-Sunter": [
+   "fellegi-sunter",
+   1
   ],
   "Hamming distance": [
    "hamming distance",
@@ -18,6 +26,10 @@
    "jaro–winkler",
    2
   ],
+  "Jensen-Shannon divergence": [
+   "jensen-shannon divergence",
+   5
+  ],
   "LCSseq": [
    "longest common subsequence",
    9
@@ -26,9 +38,21 @@
    "levenshtein",
    104
   ],
+  "Longest common prefix": [
+   "longest common prefix",
+   1
+  ],
+  "Manhattan distance": [
+   "manhattan distance",
+   10
+  ],
   "Needleman-Wunsch": [
    "needleman-wunsch",
    8
+  ],
+  "ROUGE-L": [
+   "rouge-l",
+   1
   ],
   "Smith-Waterman": [
    "smith-waterman",
@@ -38,9 +62,17 @@
    "sorensen-dice",
    1
   ],
+  "TF-IDF": [
+   "tf-idf",
+   86
+  ],
   "Trigram similarity": [
    "trigram similarity",
    1
+  ],
+  "Word error rate (WER)": [
+   "word error rate",
+   47
   ],
   "cosine similarity": [
    "cosine similarity",

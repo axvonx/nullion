@@ -1,9 +1,37 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "compaction_proactiveness": [
+   "vm.compaction_proactiveness",
+   2
+  ],
   "debug.exception-trace": [
    "exception-trace",
+   1
+  ],
+  "dirty_background_bytes": [
+   "vm.dirty_background_bytes",
+   2
+  ],
+  "dirty_bytes": [
+   "vm.dirty_bytes",
+   2
+  ],
+  "dirty_expire_centisecs": [
+   "vm.dirty_expire_centisecs",
+   1
+  ],
+  "dirty_writeback_centisecs": [
+   "vm.dirty_writeback_centisecs",
+   2
+  ],
+  "drop_caches": [
+   "drop_caches",
+   17
+  ],
+  "extfrag_threshold": [
+   "vm.extfrag_threshold",
    1
   ],
   "fs.file-max": [
@@ -16,6 +44,14 @@
   ],
   "fs.pipe-max-size": [
    "pipe-max-size",
+   1
+  ],
+  "fs.protected_hardlinks": [
+   "protected_hardlinks",
+   1
+  ],
+  "ftrace_enabled": [
+   "ftrace_enabled",
    1
   ],
   "kernel.io_uring_disabled": [
@@ -34,6 +70,10 @@
    "/proc/sys/kernel/panic",
    2
   ],
+  "kernel.random.uuid": [
+   "proc/sys/kernel/random/uuid",
+   1
+  ],
   "kernel.randomize_va_space": [
    "randomize_va_space",
    2
@@ -42,21 +82,61 @@
    "ptrace_scope",
    8
   ],
+  "kexec_load_disabled": [
+   "kexec_load_disabled",
+   1
+  ],
   "net.core.default_qdisc": [
    "net.core.default_qdisc",
+   1
+  ],
+  "net.core.rmem_default": [
+   "rmem_default",
    1
   ],
   "net.core.rmem_max": [
    "rmem_max",
    2
   ],
+  "net.core.wmem_default": [
+   "wmem_default",
+   1
+  ],
   "net.core.wmem_max": [
    "wmem_max",
    2
   ],
+  "net.ipv4.conf.all.arp_ignore": [
+   "arp_ignore",
+   1
+  ],
+  "net.ipv4.conf.all.proxy_arp": [
+   "proxy_arp",
+   2
+  ],
+  "net.ipv4.conf.all.rp_filter": [
+   "rp_filter",
+   5
+  ],
   "net.ipv4.ip_forward": [
    "ip_forward",
    13
+  ],
+  "net.ipv4.ip_nonlocal_bind": [
+   "ip_nonlocal_bind",
+   1
+  ],
+  "net.ipv4.ip_unprivileged_port_start": [
+   "ip_unprivileged_port_start",
+   4
+  ],
+  "net.ipv4.ping_group_range": [
+   "net.ipv4.ping_group_range",
+   4
+  ],
+  "net.ipv4.tcp_congestion_control": [
+   "tcp_congestion_control",
+   4
   ],
   "net.ipv4.tcp_keepalive_time": [
    "tcp_keepalive_time",
@@ -66,16 +146,64 @@
    "tcp_mtu_probing",
    1
   ],
+  "net.ipv4.tcp_rmem": [
+   "tcp_rmem",
+   1
+  ],
+  "net.ipv4.tcp_slow_start_after_idle": [
+   "tcp_slow_start_after_idle",
+   1
+  ],
   "net.ipv4.tcp_tw_reuse": [
    "tcp_tw_reuse",
+   1
+  ],
+  "net.ipv4.tcp_wmem": [
+   "tcp_wmem",
+   2
+  ],
+  "net.ipv6.bindv6only": [
+   "net.ipv6.bindv6only",
+   1
+  ],
+  "net.ipv6.conf.all.disable_ipv6": [
+   "net.ipv6.conf.all.disable_ipv6",
+   3
+  ],
+  "net.ipv6.conf.all.forwarding": [
+   "net.ipv6.conf.all.forwarding",
+   1
+  ],
+  "net.ipv6.conf.all.use_tempaddr": [
+   "use_tempaddr",
+   1
+  ],
+  "net.mptcp.enabled": [
+   "net.mptcp.enabled",
+   4
+  ],
+  "net.netfilter.nf_conntrack_acct": [
+   "nf_conntrack_acct",
    1
   ],
   "net.netfilter.nf_conntrack_max": [
    "nf_conntrack_max",
    1
   ],
+  "pipe-user-pages-hard": [
+   "pipe-user-pages-hard",
+   1
+  ],
+  "protected_hardlinks": [
+   "protected_hardlinks",
+   1
+  ],
   "user.max_user_namespaces": [
    "user.max_user_namespaces",
+   2
+  ],
+  "vm.admin_reserve_kbytes": [
+   "vm.admin_reserve_kbytes",
    2
   ],
   "vm.dirty_background_ratio": [
@@ -85,6 +213,10 @@
   "vm.dirty_ratio": [
    "vm.dirty_ratio",
    3
+  ],
+  "vm.laptop_mode": [
+   "vm.laptop_mode",
+   1
   ],
   "vm.max_map_count": [
    "vm.max_map_count",
@@ -97,6 +229,10 @@
   "vm.mmap_min_addr": [
    "mmap_min_addr",
    2
+  ],
+  "vm.mmap_rnd_bits": [
+   "mmap_rnd_bits",
+   1
   ],
   "vm.nr_hugepages": [
    "nr_hugepages",
@@ -126,9 +262,17 @@
    "swappiness",
    43
   ],
+  "vm.user_reserve_kbytes": [
+   "user_reserve_kbytes",
+   3
+  ],
   "vm.vfs_cache_pressure": [
    "vm.vfs_cache_pressure",
    3
+  ],
+  "vm.watermark_boost_factor": [
+   "vm.watermark_boost_factor",
+   1
   ],
   "vm.watermark_scale_factor": [
    "vm.watermark_scale_factor",

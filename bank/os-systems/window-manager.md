@@ -18,7 +18,7 @@ id: window-manager · domain: os-systems · status: approved
 - xmonad | xmonad wm | xmonad window manager | Xmoand (auto)
 - awesome | Awesome (window manager) | awesome wm | jdwm (auto)
 - Openbox | openbox wm (auto)
-- KWin | kwin wm | kwin window manager (auto)
+- KWin | kwin wm | kwin window manager | Deepin KWin | ukui-kwin (auto)
 - Sway | Sway (window manager) | sway wm (auto)
 - Window Maker | wmaker (auto)
 - Enlightenment | Enlightenment (window manager) | enlightenment16 | e17 | e16 | enlightenment wm | Enlightenment (E16) | https://www.enlightenment.org/e16 (auto)
@@ -27,7 +27,7 @@ id: window-manager · domain: os-systems · status: approved
 - Metacity (auto)
 - river (auto)
 - Gala (auto)
-- dwm | dwm wm | dynamic window manager (auto)
+- dwm | dwm wm | dynamic window manager | sxmo-dwm (auto)
 - Niri (auto)
 - TinyWM (auto)
 
@@ -78,6 +78,9 @@ id: window-manager · domain: os-systems · status: approved
 - catwm (auto)
 - deepin-wm | Deepin Window Manager (auto)
 - Hildon Desktop (auto)
+- CLFSWM (auto)
+- Guile WM (auto)
+- mcwm (auto)
 
 ## Heisenbug
 - CTWM | Claude's Tab Window Manager (auto)
@@ -110,7 +113,7 @@ id: window-manager · domain: os-systems · status: approved
 - Phoc (auto)
 - Hackedbox (auto)
 - Rectangle (auto)
-- wmii (auto)
+- wmii | Window Manager Improved (auto)
 - Amethyst (auto)
 - Ion | Ion (window manager) (auto)
 - twm | Tab Window Manager | Tom's Window Manager (auto)
@@ -166,6 +169,9 @@ id: window-manager · domain: os-systems · status: approved
 - dminiwm (auto)
 - howm (auto)
 - ukwm (auto)
+- FancyWM (auto)
+- katriawm (auto)
+- windowchef (auto)
 
 ## Bit Flip
 - Scwm | Scheme Configurable Window Manager
@@ -181,5 +187,5 @@ id: window-manager · domain: os-systems · status: approved
 - UDE | https://udeproject.sourceforge.net/ (suggested: heisenbug)
 - HashTWM (suggested: heisenbug)
 - Vivarium (suggested: heisenbug)
-- Deepin KWin (suggested: leak)
 - Lipstick (suggested: heisenbug)
+- hpwm (suggested: heisenbug)

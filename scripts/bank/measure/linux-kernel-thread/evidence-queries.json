@@ -382,5 +382,407 @@
    "kpsmoused",
    "kernel"
   ]
+ ],
+ "xenbus": [
+  [
+   "xenbus",
+   null
+  ]
+ ],
+ "kipmi": [
+  [
+   "kipmi",
+   null
+  ]
+ ],
+ "rcuc": [
+  [
+   "rcuc",
+   null
+  ]
+ ],
+ "bdi-default": [
+  [
+   "bdi-default",
+   null
+  ]
+ ],
+ "nfsiod": [
+  [
+   "nfsiod",
+   null
+  ]
+ ],
+ "jffs2_gcd_mtd": [
+  [
+   "jffs2_gcd_mtd",
+   null
+  ]
+ ],
+ "kflushd": [
+  [
+   "kflushd",
+   null
+  ]
+ ],
+ "khidpd": [
+  [
+   "khidpd",
+   null
+  ]
+ ],
+ "khvcd": [
+  [
+   "khvcd",
+   null
+  ]
+ ],
+ "kvm-irqfd-cleanup": [
+  [
+   "kvm-irqfd-cleanup",
+   null
+  ]
+ ],
+ "pccardd": [
+  [
+   "pccardd",
+   null
+  ]
+ ],
+ "kpktgend": [
+  [
+   "kpktgend",
+   null
+  ]
+ ],
+ "scsi_eh": [
+  [
+   "scsi_eh",
+   null
+  ]
+ ],
+ "bcache_allocator": [
+  [
+   "bcache_allocator",
+   null
+  ]
+ ],
+ "xenwatch": [
+  [
+   "xenwatch",
+   null
+  ]
+ ],
+ "kvm-pit": [
+  [
+   "kvm-pit",
+   null
+  ]
+ ],
+ "knodemgrd": [
+  [
+   "knodemgrd",
+   null
+  ]
+ ],
+ "kacpi_notify": [
+  [
+   "kacpi_notify",
+   null
+  ]
+ ],
+ "nvme-wq": [
+  [
+   "nvme-wq",
+   null
+  ]
+ ],
+ "kvm-nx-lpage-recovery": [
+  [
+   "kvm-nx-lpage-recovery",
+   null
+  ]
+ ],
+ "f2fs_discard": [
+  [
+   "f2fs_discard",
+   null
+  ]
+ ],
+ "sugov": [
+  [
+   "sugov",
+   null
+  ]
+ ],
+ "rcub": [
+  [
+   "rcub",
+   null
+  ]
+ ],
+ "hwrng": [
+  [
+   "hwrng",
+   null
+  ]
+ ],
+ "ubi_bgt": [
+  [
+   "ubi_bgt",
+   null
+  ]
+ ],
+ "kmpath_handlerd": [
+  [
+   "kmpath_handlerd",
+   null
+  ]
+ ],
+ "kacpi_hotplug": [
+  [
+   "kacpi_hotplug",
+   null
+  ]
+ ],
+ "kbnepd": [
+  [
+   "kbnepd",
+   null
+  ]
+ ],
+ "ksnapd": [
+  [
+   "ksnapd",
+   null
+  ]
+ ],
+ "kondemand": [
+  [
+   "kondemand",
+   null
+  ]
+ ],
+ "hwlatd": [
+  [
+   "hwlatd",
+   null
+  ]
+ ],
+ "xen-balloon": [
+  [
+   "xen-balloon",
+   null
+  ]
+ ],
+ "krfcommd": [
+  [
+   "krfcommd",
+   null
+  ]
+ ],
+ "edac-poller": [
+  [
+   "edac-poller",
+   null
+  ]
+ ],
+ "kaluad": [
+  [
+   "kaluad",
+   null
+  ]
+ ],
+ "kreclaimd": [
+  [
+   "kreclaimd",
+   null
+  ]
+ ],
+ "napi": [
+  [
+   "threaded napi",
+   null
+  ],
+  [
+   "napi",
+   "kthread"
+  ]
+ ],
+ "kstopmachine": [
+  [
+   "kstopmachine",
+   null
+  ]
+ ],
+ "rpciod": [
+  [
+   "rpciod",
+   null
+  ]
+ ],
+ "dmcrypt_write": [
+  [
+   "dmcrypt_write",
+   null
+  ]
+ ],
+ "vhost": [
+  [
+   "vhost",
+   "kthread"
+  ],
+  [
+   "vhost",
+   "worker"
+  ]
+ ],
+ "bcache_gc": [
+  [
+   "bcache_gc",
+   null
+  ]
+ ],
+ "kslowd": [
+  [
+   "kslowd",
+   null
+  ]
+ ],
+ "usb-storage": [
+  [
+   "usb-storage",
+   "thread"
+  ]
+ ],
+ "ipv6_addrconf": [
+  [
+   "ipv6_addrconf",
+   null
+  ]
+ ],
+ "psimon": [
+  [
+   "psimon",
+   null
+  ]
+ ],
+ "kseriod": [
+  [
+   "kseriod",
+   null
+  ]
+ ],
+ "kmmpd": [
+  [
+   "kmmpd",
+   null
+  ]
+ ],
+ "sync_supers": [
+  [
+   "sync_supers",
+   null
+  ]
+ ],
+ "jfsSync": [
+  [
+   "jfssync",
+   null
+  ]
+ ],
+ "kdmflush": [
+  [
+   "kdmflush",
+   null
+  ]
+ ],
+ "krdsd": [
+  [
+   "krdsd",
+   null
+  ]
+ ],
+ "cifsd": [
+  [
+   "cifsd",
+   "cifs"
+  ]
+ ],
+ "kstrp": [
+  [
+   "kstrp",
+   null
+  ]
+ ],
+ "mmcqd": [
+  [
+   "mmcqd",
+   null
+  ]
+ ],
+ "kirqd": [
+  [
+   "kirqd",
+   null
+  ]
+ ],
+ "ata_sff": [
+  [
+   "ata_sff",
+   null
+  ]
+ ],
+ "swapper": [
+  [
+   "swapper",
+   "kernel"
+  ],
+  [
+   "swapper/0",
+   null
+  ],
+  [
+   "idle task",
+   "kernel"
+  ]
+ ],
+ "ktimersoftd": [
+  [
+   "ktimersoftd",
+   null
+  ]
+ ],
+ "khpsbpkt": [
+  [
+   "khpsbpkt",
+   null
+  ]
+ ],
+ "f2fs_gc": [
+  [
+   "f2fs_gc",
+   null
+  ]
+ ],
+ "kapmd": [
+  [
+   "kapmd",
+   null
+  ]
+ ],
+ "irq thread": [
+  [
+   "irq thread",
+   null
+  ],
+  [
+   "threaded irq",
+   null
+  ],
+  [
+   "irq handler thread",
+   null
+  ]
  ]
 }

@@ -66,6 +66,20 @@
    "when": "2026-12-07"
   }
  ],
+ "AMTRAN": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ARC Macro Language": [
   {
    "source": "https://en.wikipedia.org/wiki/ARC_Macro_Language",
@@ -79,6 +93,20 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Action Code Script": [
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called ACS",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Ante": [
@@ -273,6 +301,20 @@
    "when": "2026-12-07"
   }
  ],
+ "BitBitJump": [
+  {
+   "source": "url:https://esolangs.org/wiki/Language_list",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Borgo": [
   {
    "source": "local:refs/pldb.json",
@@ -355,6 +397,20 @@
    "text": "Flexus COBOL",
    "via": "authority-finds.py (programming-language.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "COLASL": [
+  {
+   "source": "local:refs/foldoc-Dictionary.txt",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "CORN": [
@@ -586,6 +642,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Hedy": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Hexagony": [
   {
    "source": "local:refs/pldb.json",
@@ -720,6 +784,26 @@
    "text": "Ket (software)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Koka": [
+  {
+   "source": "local:refs/linguist-languages.yml",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "local:refs/pldb.json",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Koto": [
@@ -1224,6 +1308,34 @@
    "when": "2026-12-07"
   }
  ],
+ "Quil": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Quantum_programming",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Quipper": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Quantum_programming",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "RAMIS": [
   {
    "source": "https://en.wikipedia.org/wiki/RAMIS",
@@ -1508,6 +1620,14 @@
    "text": "Computer code language used to create tree data structures",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  }
+ ],
+ "Trefunge": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Trefunge-98",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Underload": [

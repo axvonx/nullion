@@ -3,7 +3,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 > Any named iterative method for finding roots of scalar equations or polynomials.
 
 ## Off-by-one
-- Newton's method | Newton-Raphson method | Newton-Raphson | Newton's iteration | Newton iteration | Newton-Raphson iteration | Raphson Method | Raphson's Method | The Raphson method | Newton's method for finding a root | Newton-Raphson formula | Newton iterations (auto)
+- Newton's method | Newton-Raphson method | Newton-Raphson | Newton's iteration | Newton iteration | Newton-Raphson iteration | Raphson Method | Raphson's Method | The Raphson method | Newton's method for finding a root | Newton-Raphson formula | Newton iterations | Damped Newton method (auto)
 
 ## Works on my machine
 
@@ -15,7 +15,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 ## Memory leak
 - Quasi-Newton methods (auto)
 - Homotopy continuation (auto)
-- DF-SANE (auto)
+- DF-SANE | Derivative-free spectral algorithm for nonlinear equations (auto)
 - Chord method (auto)
 
 ## Race condition
@@ -26,6 +26,9 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Inexact Newton method (auto)
 - Quotient-difference algorithm | QD algorithm (auto)
 - Halley's irrational formula (auto)
+- Davidenko's method (auto)
+- Newton homotopy (auto)
+- Chow–Yorke algorithm (auto)
 
 ## Heisenbug
 - Householder's method (auto)
@@ -58,7 +61,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Illinois algorithm | Illinois method | modified regula falsi (auto)
 - Halley's method | Halley method | Halley's iteration (auto)
 - Aberth method | Ehrlich–Aberth method | Aberth–Ehrlich method (auto)
-- Bairstow's method (auto)
+- Bairstow's method | Lin–Bairstow method (auto)
 - quasi-Newton method | quasi-Newton | Variable metric methods | Variable metric method | Variable-metric (auto)
 - Newton's method for systems | Newton–Raphson method for systems (auto)
 - Chandrupatla's method (auto)
@@ -79,7 +82,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Durand–Kerner method | Weierstrass method | Weierstrass–Durand–Kerner method (auto)
 - Jenkins–Traub algorithm | Jenkins-Traub | Jenkins–Traub algorithm for polynomial zeros (auto)
 - Pegasus method | Pegasus algorithm (auto)
-- Dandelin–Gräffe method (auto)
+- Dandelin–Gräffe method | Lobachevsky–Graeffe method (auto)
 - Bailey's method (auto)
 - MPSolve (auto)
 - Lindsey–Fox algorithm (auto)
@@ -99,6 +102,15 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Vincent–Alesina–Galuzzi method (auto)
 - Weerakoon–Fernando method (auto)
 - Whittaker's method (auto)
+- ASPIN | Additive Schwarz preconditioned inexact Newton (auto)
+- Halley's irrational method (auto)
+- Thukral's method (auto)
+- Polyhedral homotopy (auto)
+- Fixed-point homotopy (auto)
+- Gargantini–Henrici method (auto)
+- Parameter homotopy (auto)
+- Pseudo-transient continuation | PTC (auto)
+- Total degree homotopy (auto)
 
 ## Bit Flip
 - splitting circle method
@@ -111,18 +123,11 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Noor iteration (suggested: heisenbug)
 - Agarwal S-iteration (suggested: heisenbug)
 - Brent's method (brenth) | brenth (suggested: race)
-- ASPIN (suggested: heisenbug)
 - Anderson–Björck–King method (suggested: race)
-- Davidenko's method (suggested: race)
-- Halley's irrational method (suggested: heisenbug)
 - Hutton's method (suggested: heisenbug)
 - Klement's method (suggested: heisenbug)
-- Natural parameter continuation (suggested: race)
-- Newton homotopy (suggested: race)
-- Thukral's method (suggested: heisenbug)
 - Vincent–Collins–Akritas method (suggested: race)
 - Zhang's method (suggested: heisenbug)
 - Nonlinear GMRES (suggested: heisenbug)
-- Polyhedral homotopy (suggested: heisenbug)
-- Predictor–corrector continuation (suggested: leak)
-- Pseudo-arclength continuation (suggested: race)
+- Interval Gauss–Seidel Newton method (suggested: heisenbug)
+- Irons–Tuck method (suggested: heisenbug)

@@ -211,6 +211,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/code-smell.md: 0.
 - Left for you in the Inbox: 36 (36 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-24 17:41 UTC (Sonnet; its 24 unsure to Opus, which answered 15; precision check 9/10; flagged (stayed in the Inbox): Scattered Functionality (A truncation or variant of the real smell 'Scattered Parasitic Functionality' (Garcia et al.), so an alias rather than a separate entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (59): Admin by Default, Busy Database, Busy Front End, Chain Indexing, Chatty I/O, Data Transmission Without Compression, Does More Than It Says, Empty Password, Extraneous Fetching, Get Method Does Not Return, Hard-coded Secret, Hardcoded Endpoints, Improper Instantiation, In-Place APIs Misused, Leaky Encapsulation, Monolithic Persistence, No Caching, Retry Storm, Says More Than It Does, Says One But Contains Many, Set Method Returns, Suspicious comment, Tag soup, Training / evaluation mode improper toggling, Unnecessary Iteration, Unrestricted IP address, Use of HTTP without TLS, Use of weak cryptography algorithms, Wide Hierarchy, Wrong cuts, Ambiguous Interface, Columns and DataType Not Explicitly Set, Connector Envy, Correction Cascades, Dead Experimental Codepaths, Dense Structure, Dynamic Atom Creation, Extraneous Connector, Feature Concentration, GenServer Envy, Generous Leftovers, Glue Code, HashMap Usage, Invalid IP Address Binding, Jumble, Megaservice, Missing Default Case, Multipath Hierarchy, No API Gateway, No API Versioning, Pipeline Jungles, Undeclared Consumers, Unexploited Encapsulation, Unnecessary Abstraction, Unnecessary Macros, Unrelated Multi-Clause Function, Unsupervised Process, Walking through a Minefield, Wobbly Service Interaction.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/code-smell.md: 4.
+- Left for you in the Inbox: 11 (11 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 18/20 sampled answers are members (90%); 13/20 also have an acceptable tier. Not members: Reinvent the Wheel (No source line names it. The only evidence is a Wikipedia article on the general idiom, which may be a namesake, so existence as a named smell is not confirmed.), Jaywalking (No source line names it. The only evidence is a Wikipedia article that may be a namesake, so existence as a code smell is not confirmed.).

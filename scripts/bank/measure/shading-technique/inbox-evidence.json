@@ -7,6 +7,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Beer shadow maps": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called BSM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Bidirectional texture function": [
   {
    "source": "https://en.wikipedia.org/wiki/Bidirectional_texture_function",
@@ -97,12 +105,28 @@
    "when": "2026-12-22"
   }
  ],
+ "Deep shadow maps": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called deep shadow mapping",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Deferred texturing": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1; also called deferred material shading",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "Delta tracking": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Woodcock tracking",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Dipole approximation": [
@@ -119,6 +143,14 @@
    "under": "named by claude-opus-5-6-r1; also called Jensen dipole, dipole approximation",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "Dipole diffusion approximation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Jensen dipole",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Distance field ambient occlusion": [
@@ -270,6 +302,42 @@
    "when": "2026-12-22"
   }
  ],
+ "Henyey-Greenstein": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Henyey-Greenstein phase function",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "Henyey-Greenstein phase function": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Subsurface_scattering",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Henyey-Greenstein",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "High definition ambient occlusion": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Ambient_occlusion",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called HDAO",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Inferred lighting": [
   {
    "source": "model memory",
@@ -292,6 +360,14 @@
    "when": "2026-12-21"
   }
  ],
+ "Irradiance environment mapping": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called irradiance map",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Irradiance volumes": [
   {
    "source": "url:https://en.wikipedia.org/wiki/Global_illumination",
@@ -310,6 +386,14 @@
    "text": "Irradiance volumes",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "Light probes": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called irradiance probes",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Light space perspective shadow maps": [
@@ -442,6 +526,20 @@
    "text": "Oren–Nayar model",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "Parallel-split shadow maps": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Shadow_mapping",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called PSSM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Per-vertex lighting": [
@@ -596,6 +694,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Ratio tracking": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Ray casting": [
   {
    "source": "https://en.wikipedia.org/wiki/Global_illumination",
@@ -704,6 +810,14 @@
    "when": "2026-12-22"
   }
  ],
+ "Split-sum approximation": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called split sum",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Stochastic progressive photon mapping": [
   {
    "source": "model memory",
@@ -774,6 +888,18 @@
    "under": "named by claude-opus-5-6-r1; also called TSM",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/Shadow_mapping",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called TSM",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Variance shadow maps": [
@@ -846,6 +972,14 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called X-Toon shading, extended toon shading",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "ray tracing": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Whitted-style ray tracing",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "stipple shading": [

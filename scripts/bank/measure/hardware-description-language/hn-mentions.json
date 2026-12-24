@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AHDL": [
@@ -17,6 +17,10 @@
   "CUPL": [
    "cupl",
    2
+  ],
+  "Esterel": [
+   "esterel",
+   6
   ],
   "HDL-A": [
    "hdl-a",
@@ -37,6 +41,18 @@
   "MyHDL": [
    "myhdl",
    3
+  ],
+  "PipelineC": [
+   "pipelinec",
+   1
+  ],
+  "PyXHDL": [
+   "pyxhdl",
+   1
+  ],
+  "ROHD": [
+   "rohd",
+   2
   ],
   "SpecC": [
    "specc",
@@ -85,6 +101,14 @@
   "Verilog-AMS": [
    "verilog-ams",
    1
+  ],
+  "Veriloggen": [
+   "veriloggen",
+   1
+  ],
+  "Veryl": [
+   "veryl",
+   6
   ]
  },
  "since": "2024-12-01"

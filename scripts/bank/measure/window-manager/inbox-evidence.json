@@ -43,6 +43,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CLFSWM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called Common Lisp FullScreen Window Manager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Cage": [
   {
    "source": "https://wiki.archlinux.org/title/Wayland",
@@ -67,14 +75,6 @@
    "when": "2026-12-07"
   }
  ],
- "Deepin KWin": [
-  {
-   "source": "model memory",
-   "under": "named by claude-opus-5-6-r1; also called dde-kwin",
-   "via": "gap-finds.py source-gap",
-   "when": "2026-12-22"
-  }
- ],
  "EXWM": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_X_window_managers",
@@ -95,6 +95,26 @@
    "text": "https://www.enlightenment.org/e16",
    "via": "authority-finds.py (window-manager.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "FancyWM": [
+  {
+   "source": "url:https://github.com/topics/tiling-window-manager?l=c%23",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://github.com/topics/tiling-window-manager?q=windows",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-5-r1, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called fancy wm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "FrankenWM": [
@@ -129,12 +149,26 @@
    "when": "2026-12-06"
   }
  ],
+ "Guile WM": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called guile wm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "HashTWM": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh, claude-opus-5-6-r1; also called hashtwm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "Hildon Desktop": [
@@ -159,6 +193,20 @@
    "when": "2026-12-06"
   }
  ],
+ "KWin": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called dde-kwin",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called UKUI window manager",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "LeftWM": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_X_window_managers",
@@ -179,6 +227,12 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "MIWM": [
@@ -363,6 +417,18 @@
    "under": "named by claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:rcalixte/awesome-wayland README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "WMFS": [
@@ -552,6 +618,14 @@
    "when": "2026-12-06"
   }
  ],
+ "dwm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called sxmo dwm",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "echinus": [
   {
    "source": "https://wiki.archlinux.org/title/Window_manager",
@@ -616,6 +690,14 @@
    "under": "named by claude-opus-5-6-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "hpwm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "https://github.com/codic12/worm": [
@@ -688,12 +770,40 @@
    "when": "2026-12-06"
   }
  ],
+ "katriawm": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "matwm2": [
   {
    "source": "https://packages.gentoo.org/categories/x11-wm",
    "text": "matwm2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "mcwm": [
+  {
+   "source": "github:freebsd/freebsd-ports x11-wm",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://wiki.archlinux.org/title/Window_manager",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "olvwm": [
@@ -774,6 +884,14 @@
    "text": "w9wm:",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "windowchef": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "wio": [

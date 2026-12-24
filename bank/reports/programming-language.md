@@ -221,3 +221,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/programming-language.md: 0.
 - Left for you in the Inbox: 9 (2 unsure, 1 proposed aliases, 6 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:57 UTC (Sonnet; its 0 unsure to Opus, which answered 0; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): AMTRAN, Action Code Script, BitBitJump, COLASL, Hedy, Koka, Quil, Quipper, Trefunge.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/programming-language.md: 0.
+- Left for you in the Inbox: 9 (2 unsure, 1 proposed aliases, 6 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

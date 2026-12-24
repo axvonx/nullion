@@ -66,6 +66,13 @@
    "redirect": true,
    "to": "FLTK"
   },
+  "Good Game Easy": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Hardware Locality": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -136,6 +143,13 @@
    "redirect": false,
    "to": null
   },
+  "SQLCipher": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "Sequoia PGP": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -178,6 +192,20 @@
    "redirect": false,
    "to": null
   },
+  "apache-datafusion": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "arrow-rs": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "aya-rs": {
    "disambiguation": false,
    "fetched": "2026-12-21",
@@ -199,6 +227,13 @@
    "redirect": false,
    "to": null
   },
+  "exif": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Exif"
+  },
   "freetype-rs": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -216,6 +251,22 @@
   "gtk-rs": {
    "disambiguation": false,
    "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "halo2": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [
+    "Redirects from misspellings"
+   ],
+   "redirect": true,
+   "to": "Halo 2"
+  },
+  "hickory-server": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -336,9 +387,37 @@
    "redirect": false,
    "to": null
   },
+  "onnxruntime": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "parity-codec": {
    "disambiguation": false,
    "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "perfect hash function": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": "Perfect hash function"
+  },
+  "prettytable": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "rpgp": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -362,6 +441,13 @@
   "rust-cpython": {
    "disambiguation": false,
    "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "rust-encoding": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null
@@ -401,6 +487,13 @@
    "redirect": false,
    "to": null
   },
+  "rust-rdkafka": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "rust-secp256k1": {
    "disambiguation": false,
    "fetched": "2026-12-22",
@@ -408,9 +501,23 @@
    "redirect": false,
    "to": null
   },
+  "rust-websocket": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
   "tch-rs": {
    "disambiguation": false,
    "fetched": "2026-12-22",
+   "rcats": [],
+   "redirect": false,
+   "to": null
+  },
+  "tree-sitter-c++": {
+   "disambiguation": false,
+   "fetched": "2026-12-24",
    "rcats": [],
    "redirect": false,
    "to": null

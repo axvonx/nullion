@@ -1,14 +1,34 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Anytype": [
+   "anytype",
+   78
+  ],
   "Appropedia": [
    "appropedia",
    5
   ],
+  "ArchWiki": [
+   "arch wiki",
+   170
+  ],
+  "AtWiki": [
+   "atwiki",
+   2
+  ],
   "Baidu Baike": [
    "baidu baike",
    3
+  ],
+  "Ballotpedia": [
+   "ballotpedia",
+   74
+  ],
+  "Bloodhound": [
+   "apache bloodhound",
+   1
   ],
   "CLiki": [
    "cliki",
@@ -30,8 +50,20 @@
    "conservapedia",
    42
   ],
+  "Debian Wiki": [
+   "debian wiki",
+   15
+  ],
   "Deletionpedia": [
    "deletionpedia",
+   1
+  ],
+  "Docmost": [
+   "docmost",
+   14
+  ],
+  "Document360": [
+   "document360",
    1
   ],
   "DokuWiki": [
@@ -41,6 +73,18 @@
   "Encyclopedia Dramatica": [
    "encyclopedia dramatica",
    8
+  ],
+  "Encyclopedia of Mathematics": [
+   "encyclopedia of mathematics",
+   2
+  ],
+  "Engineering and Technology History Wiki": [
+   "ethw",
+   23
+  ],
+  "Esolang Wiki": [
+   "esolang wiki",
+   5
   ],
   "Everipedia": [
    "everipedia",
@@ -54,9 +98,17 @@
    "wikia",
    57
   ],
+  "Feather Wiki": [
+   "feather wiki",
+   4
+  ],
   "Federated Wiki": [
    "federated wiki",
    3
+  ],
+  "FitNesse": [
+   "fitnesse",
+   8
   ],
   "Foswiki": [
    "foswiki",
@@ -66,6 +118,14 @@
    "gamepedia",
    1
   ],
+  "Gentoo Wiki": [
+   "gentoo wiki",
+   31
+  ],
+  "Giant Bomb": [
+   "giantbomb",
+   9
+  ],
   "GitBook": [
    "gitbook",
    117
@@ -74,13 +134,57 @@
    "github wiki",
    34
   ],
+  "Gitea Wiki": [
+   "gitea wiki",
+   1
+  ],
+  "Gramax": [
+   "gramax",
+   1
+  ],
+  "Guru": [
+   "getguru",
+   1
+  ],
+  "Hackpad": [
+   "hackpad",
+   9
+  ],
+  "HaskellWiki": [
+   "haskell wiki",
+   3
+  ],
   "Hitchwiki": [
    "hitchwiki",
    1
   ],
+  "ICANNWiki": [
+   "icannwiki",
+   24
+  ],
+  "Intellipedia": [
+   "intellepedia",
+   1
+  ],
+  "International Music Score Library Project": [
+   "imslp",
+   12
+  ],
+  "Internet Movie Firearms Database": [
+   "imfdb",
+   2
+  ],
   "JotSpot": [
    "jotspot",
    1
+  ],
+  "Kwiki": [
+   "kwiki",
+   1
+  ],
+  "LeafWiki": [
+   "leafwiki",
+   2
   ],
   "Liquipedia": [
    "liquipedia",
@@ -102,6 +206,10 @@
    "lurkmore",
    2
   ],
+  "Marefa": [
+   "marefa",
+   1
+  ],
   "MeatballWiki": [
    "meatballwiki",
    5
@@ -122,29 +230,77 @@
    "moinmoin",
    5
   ],
+  "Monoskop": [
+   "monoskop",
+   29
+  ],
   "Namuwiki": [
    "namuwiki",
    2
+  ],
+  "NixOS Wiki": [
+   "nixos wiki",
+   6
   ],
   "Notion": [
    "notion.so",
    91
   ],
+  "Nuclino": [
+   "nuclino",
+   1
+  ],
+  "OSDev Wiki": [
+   "wiki.osdev.org",
+   46
+  ],
   "Obsidian": [
    "obsidian.md",
    155
+  ],
+  "Oddmuse": [
+   "oddmuse",
+   1
+  ],
+  "OpenStreetMap Wiki": [
+   "osm wiki",
+   8
+  ],
+  "OpenWetWare": [
+   "openwetware",
+   2
   ],
   "PBworks": [
    "pbworks",
    11
   ],
+  "PCGamingWiki": [
+   "pcgamingwiki",
+   29
+  ],
   "PhpWiki": [
    "phpwiki",
    1
   ],
+  "Pixiv Encyclopedia": [
+   "dic.pixiv.net",
+   2
+  ],
   "PmWiki": [
    "pmwiki",
    100
+  ],
+  "Portland Pattern Repository": [
+   "portland pattern repository",
+   2
+  ],
+  "ProWiki": [
+   "prowiki",
+   5
+  ],
+  "Raneto": [
+   "raneto",
+   1
   ],
   "RationalWiki": [
    "rationalwiki",
@@ -154,25 +310,69 @@
    "roam research",
    22
   ],
+  "Rosetta Code": [
+   "rosettacode",
+   38
+  ],
   "Ruwiki": [
    "ruwiki",
    10
+  ],
+  "SCP Foundation": [
+   "scp wiki",
+   73
+  ],
+  "SKYbrary": [
+   "skybrary",
+   20
+  ],
+  "SNPedia": [
+   "snpedia",
+   6
   ],
   "Scholarpedia": [
    "scholarpedia",
    6
   ],
+  "Scrapbox": [
+   "scrapbox",
+   1
+  ],
   "Sensei's Library": [
    "senseis library",
    3
+  ],
+  "SiYuan": [
+   "siyuan note",
+   13
+  ],
+  "SilverBullet": [
+   "silverbullet",
+   45
+  ],
+  "Simple English Wikipedia": [
+   "simple english wikipedia",
+   15
   ],
   "Stupidedia": [
    "stupidedia",
    1
   ],
+  "TV Tropes": [
+   "tvtropes",
+   125
+  ],
   "TWiki": [
    "twiki",
    11
+  ],
+  "The Cutting Room Floor": [
+   "tcrf",
+   29
+  ],
+  "The Hidden Wiki": [
+   "hidden wiki",
+   3
   ],
   "TiddlyWiki": [
    "tiddlywiki",
@@ -181,6 +381,10 @@
   "Tiki Wiki CMS Groupware": [
    "tikiwiki",
    2
+  ],
+  "Trilium Notes": [
+   "trilium notes",
+   6
   ],
   "Uncyclopedia": [
    "uncyclopedia",
@@ -194,6 +398,22 @@
    "veropedia",
    1
   ],
+  "Vikidia": [
+   "vikidia",
+   1
+  ],
+  "WakkaWiki": [
+   "wakkawiki",
+   1
+  ],
+  "Wiki-Go": [
+   "wiki-go",
+   28
+  ],
+  "Wiki.gg": [
+   "wiki.gg",
+   29
+  ],
   "Wiki.js": [
    "wiki.js",
    8
@@ -202,6 +422,10 @@
    "wikibooks",
    52
   ],
+  "WikidPad": [
+   "wikidpad",
+   2
+  ],
   "Wikidata": [
    "wikidata",
    168
@@ -209,6 +433,14 @@
   "Wikidot": [
    "wikidot",
    70
+  ],
+  "Wikifunctions": [
+   "wikifunctions",
+   10
+  ],
+  "Wikimapia": [
+   "wikimapia",
+   2
   ],
   "Wikimedia Commons": [
    "wikimedia commons",
@@ -234,13 +466,29 @@
    "wikispaces",
    1
   ],
+  "Wikispecies": [
+   "wikispecies",
+   2
+  ],
+  "Wikitech": [
+   "wikitech",
+   14
+  ],
   "Wikitravel": [
    "wikitravel",
    7
   ],
+  "Wikiversity": [
+   "wikiversity",
+   10
+  ],
   "Wikivoyage": [
    "wikivoyage",
    20
+  ],
+  "Wikmd": [
+   "wikmd",
+   2
   ],
   "Wiktionary": [
    "wiktionary",
@@ -258,9 +506,17 @@
    "zim desktop wiki",
    3
   ],
+  "cppreference": [
+   "cppreference",
+   234
+  ],
   "ikiwiki": [
    "ikiwiki",
    2
+  ],
+  "nLab": [
+   "ncatlab",
+   35
   ],
   "translatewiki.net": [
    "translatewiki.net",

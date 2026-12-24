@@ -26,6 +26,15 @@
    "why": "Qualcomm Android Boot Loader, real bootloader stage"
   }
  ],
+ "AFBoot-STM32": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Real STM32 bootloader by Armadeus/Andrea Sartori that loads Linux kernel"
+  }
+ ],
  "APB": [
   {
    "first_why": "Alpha Primary Bootstrap; unclear whether it is a named loader",
@@ -36,6 +45,16 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "OpenVMS Alpha primary bootstrap APB.EXE loads the VMS kernel"
+  }
+ ],
+ "ARMboot": [
+  {
+   "of": "U-Boot",
+   "outcome": "aliased to U-Boot",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "ARMboot was predecessor of PPCBoot, merged into Das U-Boot"
   }
  ],
  "AT91Bootstrap": [
@@ -72,6 +91,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "Linux/m68k Atari bootstrap loader"
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Real Atari Falcon/ST Linux bootstrap loader (ataboot) that loads kernel"
   }
  ],
  "BOOTBOOT": [
@@ -152,6 +178,15 @@
    "why": "CoLo is the Cobalt MIPS boot loader"
   }
  ],
+ "DELO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "DELO is the DECstation Linux boot loader"
+  }
+ ],
  "EFIDroid": [
   {
    "outcome": "accepted",
@@ -200,6 +235,15 @@
    "why": "Xilinx Zynq First Stage Boot Loader"
   }
  ],
+ "Free McBoot": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Homebrew launcher exploit for PS2, not a loader of an OS"
+  }
+ ],
  "FreeBSD loader": [
   {
    "outcome": "accepted",
@@ -216,6 +260,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:11 UTC",
    "why": "GAG (Graphical Boot Manager) is a real multi-boot PC boot manager."
+  }
+ ],
+ "Gumboot": [
+  {
+   "first_why": "Wii Linux boot tool exists, but obscure and unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Gumboot is Team Twiizers' Wii bootloader that loads Linux kernels via MINI"
   }
  ],
  "HBOOT": [
@@ -323,6 +379,16 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "Linux-in-flash loader that kexecs the target OS, like Petitboot; listed among bootloaders"
+  },
+  {
+   "first_why": "LinuxBoot is a firmware-resident Linux kernel/runtime replacing UEFI drivers; arguably firmware, not a loader.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Linux-in-flash loader that kexecs the target OS, like Petitboot; listed among bootloaders"
   }
  ],
  "Luma3DS": [
@@ -355,6 +421,15 @@
    "why": "MLO is the TI OMAP first-stage U-Boot SPL image loaded by ROM."
   }
  ],
+ "MXS Bootlets": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Freescale i.MX23/28 bootlets are real boot stages loading U-Boot/kernel"
+  }
+ ],
  "Micronucleus": [
   {
    "outcome": "accepted",
@@ -362,6 +437,15 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "Micronucleus is an ATtiny USB bootloader"
+  }
+ ],
+ "NetBSD boot": [
+  {
+   "outcome": "left: the precision guard flagged it (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.)",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "NetBSD's boot loader (bootxx/boot) is a real named loader"
   }
  ],
  "OS2LDR": [
@@ -394,6 +478,15 @@
    "why": "OpenBLT is an open source embedded bootloader"
   }
  ],
+ "OpenBSD boot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "OpenBSD's boot loader (biosboot/boot) is a real loader"
+  }
+ ],
  "Optiboot": [
   {
    "outcome": "accepted",
@@ -401,6 +494,27 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "Optiboot is the Arduino AVR bootloader"
+  }
+ ],
+ "Ozmosis": [
+  {
+   "first_why": "Ozmosis is UEFI firmware for Hackintosh, not clearly a loader",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Ozmosis is modified UEFI firmware; firmware is out of scope"
+  }
+ ],
+ "PC EFI": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "PC EFI is EFI firmware implementation, out of scope"
   }
  ],
  "PMON": [
@@ -412,6 +526,16 @@
    "why": "PMON is a MIPS boot monitor/loader"
   }
  ],
+ "PPCBoot": [
+  {
+   "of": "U-Boot",
+   "outcome": "aliased to U-Boot",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "alias",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "PPCBoot is the earlier name of Das U-Boot"
+  }
+ ],
  "Pure64": [
   {
    "outcome": "accepted",
@@ -421,6 +545,15 @@
    "why": "Pure64 is a real x86-64 bootloader"
   }
  ],
+ "Ranish Partition Manager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Ranish Partition Manager is a real boot manager"
+  }
+ ],
  "S-Boot": [
   {
    "outcome": "accepted",
@@ -428,6 +561,27 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "Samsung S-Boot is the Galaxy bootloader"
+  }
+ ],
+ "SIBYL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "SIBYL is a real Alpha/Linux boot loader for the Sun/DEC? Wikipedia lists SIBYL as loader"
+  }
+ ],
+ "SYSBOOT": [
+  {
+   "first_why": "SYSBOOT is a VMS secondary bootstrap; ambiguity with other meanings",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "SYSBOOT.EXE is OpenVMS's secondary bootstrap that loads the VMS executive"
   }
  ],
  "Simpleboot": [
@@ -526,6 +680,13 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "Ventoy's boot menu loads and boots ISO images; listed among bootloaders"
+  },
+  {
+   "outcome": "left: the precision guard flagged it (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.)",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Ventoy is a boot-media tool but listed in Comparison of bootloaders; it contains GRUB2-based loader"
   }
  ],
  "XBL": [
@@ -558,6 +719,27 @@
    "why": "XeLL is a real Xbox 360 Linux bootloader."
   }
  ],
+ "YAMON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "YAMON is MIPS Technologies' boot monitor loading OS"
+  }
+ ],
+ "arm9loaderhax": [
+  {
+   "first_why": "3DS custom boot exploit/payload, bootloader-like but unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.)",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "3DS boot-time hack that loads the next-stage payload at power-on"
+  }
+ ],
  "boot-132": [
   {
    "outcome": "accepted",
@@ -565,6 +747,18 @@
    "verdict": "accept",
    "when": "2026-12-22 05:11 UTC",
    "why": "boot-132 is a real Darwin/Hackintosh boot loader derived from Apple's boot."
+  }
+ ],
+ "boot9strap": [
+  {
+   "first_why": "3DS custom firmware bootstrap, bootloader-like but unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.)",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "Installed as 3DS FIRM; loads boot.firm payload as the next boot stage"
   }
  ],
  "fusée": [
@@ -651,6 +845,24 @@
    "why": "nvtboot is a real Nvidia Tegra boot stage loader."
   }
  ],
+ "osloader": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "osloader.exe was the Windows NT OS loader on ARC/RISC systems"
+  }
+ ],
+ "sash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "SGI sash is the IRIX standalone shell loader"
+  }
+ ],
  "tboot": [
   {
    "first_why": "tboot is Intel TXT measured launch environment loader; arguably a loader but not a standalone bootloader.",
@@ -661,6 +873,15 @@
    "verdict": "accept",
    "when": "2026-12-23 02:00 UTC",
    "why": "Intel TXT pre-kernel module that measures and launches the kernel"
+  }
+ ],
+ "towboot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): arm9loaderhax (arm9loaderhax is a 3DS custom firmware exploit that hijacks the ARM9 boot chain. It is a hack and not a loader that boots an operating system, so it is out of scope. I cannot confirm it exists as a named loader.); Ventoy (Ventoy is a tool that creates bootable USB drives and multiboots ISO images, though it is listed on Wikipedia's Comparison of bootloaders. Under the scope it falls under installers, live images and rescue tooling, so it is not a loader itself. Its tier of Memory leak is also too common for such an entry.); boot9strap (boot9strap is a 3DS custom firmware installer/payload loaded by exploit, effectively custom firmware, not an OS bootloader; not clearly a loader by the scope.); NetBSD boot (Generic description of NetBSD's boot stage, not a distinct named loader; its real names are bootxx/boot (bootxx_ffsv1), so this is a prose-like label and a variant of other names.); SYSBOOT (Not a known bootloader by that name; the only evidence is a CONFIG.SYS namesake article. Unsure it exists as a loader, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:33 UTC",
+   "why": "towboot is a real UEFI bootloader for Multiboot kernels"
   }
  ],
  "winresume.exe": [

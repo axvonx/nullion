@@ -1,7 +1,11 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Buddy system": [
+   "buddy allocator",
+   7
+  ],
   "BumpPtrAllocator": [
    "bump allocator",
    58
@@ -9,6 +13,10 @@
   "Contiguous Memory Allocator": [
    "contiguous memory allocator",
    2
+  ],
+  "IsoHeap": [
+   "isoheap",
+   1
   ],
   "LFMalloc": [
    "lfmalloc",
@@ -18,9 +26,21 @@
    "low fragmentation heap",
    1
   ],
+  "Memory Pool System": [
+   "memory pool system",
+   2
+  ],
+  "OffsetAllocator": [
+   "offsetallocator",
+   2
+  ],
   "PartitionAlloc": [
    "partitionalloc",
    4
+  ],
+  "Region-based memory management": [
+   "region-based memory management",
+   7
   ],
   "SLOB allocator": [
    "slob allocator",
@@ -28,6 +48,10 @@
   ],
   "Scudo": [
    "scudo hardened allocator",
+   1
+  ],
+  "SlimGuard": [
+   "slimguard",
    1
   ],
   "TLSF": [
@@ -46,13 +70,25 @@
    "bitmap allocator",
    1
   ],
+  "bmalloc": [
+   "bmalloc",
+   1
+  ],
   "buddy allocator": [
    "buddy allocator",
    7
   ],
+  "bumpalo": [
+   "bumpalo",
+   28
+  ],
   "dlmalloc": [
    "dlmalloc",
    18
+  ],
+  "emmalloc": [
+   "emmalloc",
+   3
   ],
   "first-fit allocator": [
    "first-fit",
@@ -70,9 +106,17 @@
    "jemalloc",
    202
   ],
+  "kalloc_type": [
+   "kalloc_type",
+   6
+  ],
   "kmalloc": [
    "kmalloc",
    7
+  ],
+  "libpas": [
+   "libpas",
+   6
   ],
   "libumem": [
    "libumem",
@@ -89,6 +133,14 @@
   "mimalloc": [
    "mimalloc",
    99
+  ],
+  "mozjemalloc": [
+   "mozjemalloc",
+   1
+  ],
+  "obstack": [
+   "obstack",
+   3
   ],
   "omalloc": [
    "openbsd malloc",
@@ -134,9 +186,17 @@
    "tcmalloc",
    61
   ],
+  "tinyalloc": [
+   "tinyalloc",
+   1
+  ],
   "vmalloc": [
    "vmalloc",
    2
+  ],
+  "xzone malloc": [
+   "xzone malloc",
+   3
   ],
   "zsmalloc": [
    "zsmalloc",

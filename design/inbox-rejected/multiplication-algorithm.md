@@ -50,3 +50,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Middle product (suggested: race) — Middle product is a partial-product operation, not a named multiplication method.
 - Multiple constant multiplication (suggested: race) — Constant-multiplication optimisation problem, not a general multiplication algorithm; source line is None.
 - RAG-n (suggested: heisenbug) — RAG-n is a constant multiplication adder graph algorithm, not general multiplication.
+
+## 2026-12-24
+
+- Distributed arithmetic (suggested: heisenbug) — Distributed arithmetic is a general DSP technique, not a named multiplication algorithm.

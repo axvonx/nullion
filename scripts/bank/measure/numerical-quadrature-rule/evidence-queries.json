@@ -720,5 +720,413 @@
    "exp sinh",
    "quadrature"
   ]
+ ],
+ "Lebedev quadrature": [
+  [
+   "lebedev quadrature",
+   null
+  ],
+  [
+   "lebedev grid",
+   "sphere"
+  ],
+  [
+   "lebedev",
+   "quadrature"
+  ]
+ ],
+ "Sparse grids": [
+  [
+   "sparse grids",
+   "quadrature"
+  ],
+  [
+   "sparse grid",
+   "integration"
+  ]
+ ],
+ "Milne's rule": [
+  [
+   "milne's rule",
+   "integration"
+  ],
+  [
+   "milne rule",
+   "quadrature"
+  ]
+ ],
+ "Chebyshev quadrature": [
+  [
+   "chebyshev quadrature",
+   null
+  ]
+ ],
+ "Durand's rule": [
+  [
+   "durand's rule",
+   "integration"
+  ],
+  [
+   "durand rule",
+   "quadrature"
+  ]
+ ],
+ "Longman's method": [
+  [
+   "longman's method",
+   "integrals"
+  ],
+  [
+   "longman method",
+   "oscillatory"
+  ]
+ ],
+ "Riemann sum": [
+  [
+   "riemann sum",
+   null
+  ]
+ ],
+ "Rectangle rule": [
+  [
+   "left riemann sum",
+   null
+  ],
+  [
+   "right riemann sum",
+   null
+  ],
+  [
+   "rectangle rule",
+   "integral"
+  ]
+ ],
+ "Patterson quadrature": [
+  [
+   "patterson quadrature",
+   null
+  ],
+  [
+   "gauss-patterson",
+   null
+  ],
+  [
+   "gauss–kronrod–patterson",
+   null
+  ]
+ ],
+ "Corrected trapezoidal rule": [
+  [
+   "corrected trapezoidal rule",
+   null
+  ],
+  [
+   "corrected trapezoid rule",
+   null
+  ]
+ ],
+ "Shovelton's rule": [
+  [
+   "shovelton's rule",
+   "integration"
+  ],
+  [
+   "shovelton",
+   "quadrature"
+  ]
+ ],
+ "Recursive Monotone Stable Quadrature": [
+  [
+   "recursive monotone stable quadrature",
+   null
+  ],
+  [
+   "rmsq",
+   "quadrature"
+  ]
+ ],
+ "Kapur–Rokhlin quadrature": [
+  [
+   "kapur-rokhlin quadrature",
+   null
+  ],
+  [
+   "kapur–rokhlin",
+   null
+  ],
+  [
+   "kapur-rokhlin",
+   "quadrature"
+  ]
+ ],
+ "adaptive Gauss–Hermite quadrature": [
+  [
+   "adaptive gauss-hermite",
+   null
+  ],
+  [
+   "adaptive gauss–hermite quadrature",
+   null
+  ],
+  [
+   "adaptive gauss hermite quadrature",
+   null
+  ]
+ ],
+ "Adaptive Simpson's method": [
+  [
+   "adaptive simpson",
+   null
+  ],
+  [
+   "adaptive simpson's method",
+   null
+  ],
+  [
+   "adaptive simpson quadrature",
+   null
+  ]
+ ],
+ "Bažant–Oh rules": [
+  [
+   "bazant-oh",
+   "integration"
+  ],
+  [
+   "bažant-oh",
+   "integration"
+  ],
+  [
+   "bazant oh",
+   "quadrature"
+  ]
+ ],
+ "spherical-radial cubature rule": [
+  [
+   "spherical-radial cubature",
+   null
+  ],
+  [
+   "spherical radial cubature rule",
+   null
+  ],
+  [
+   "cubature kalman",
+   "spherical-radial"
+  ]
+ ],
+ "WSABI": [
+  [
+   "wsabi",
+   "quadrature"
+  ],
+  [
+   "wsabi",
+   "bayesian"
+  ]
+ ],
+ "kernel herding": [
+  [
+   "kernel herding",
+   null
+  ]
+ ],
+ "Gauss–Turán quadrature": [
+  [
+   "gauss-turán quadrature",
+   null
+  ],
+  [
+   "gauss-turan quadrature",
+   null
+  ],
+  [
+   "turán quadrature",
+   null
+  ]
+ ],
+ "Woolhouse's Formulas": [
+  [
+   "woolhouse's formulas",
+   "integration"
+  ],
+  [
+   "woolhouse formula",
+   "quadrature"
+  ]
+ ],
+ "polynomial lattice rule": [
+  [
+   "polynomial lattice rule",
+   null
+  ],
+  [
+   "polynomial lattice rules",
+   null
+  ]
+ ],
+ "Alpert quadrature": [
+  [
+   "alpert quadrature",
+   null
+  ],
+  [
+   "alpert",
+   "quadrature"
+  ]
+ ],
+ "Chebyshev–Radau quadrature": [
+  [
+   "chebyshev-radau quadrature",
+   null
+  ],
+  [
+   "radau quadrature",
+   "chebyshev"
+  ]
+ ],
+ "Hardy's rule": [
+  [
+   "hardy's rule",
+   "quadrature"
+  ],
+  [
+   "hardy's rule",
+   "integration"
+  ]
+ ],
+ "Cowper triangle rules": [
+  [
+   "cowper",
+   "triangle"
+  ],
+  [
+   "cowper quadrature",
+   "triangle"
+  ]
+ ],
+ "Ooura–Mori quadrature": [
+  [
+   "ooura-mori",
+   null
+  ],
+  [
+   "ooura mori quadrature",
+   null
+  ],
+  [
+   "double exponential",
+   "ooura"
+  ]
+ ],
+ "kernel quadrature": [
+  [
+   "kernel quadrature",
+   null
+  ]
+ ],
+ "Gregory's formula": [
+  [
+   "gregory's formula",
+   "integration"
+  ],
+  [
+   "gregory quadrature",
+   null
+  ]
+ ],
+ "Duffy transformation quadrature": [
+  [
+   "duffy transformation",
+   "quadrature"
+  ],
+  [
+   "duffy transform",
+   "integration"
+  ]
+ ],
+ "McLaren's rule": [
+  [
+   "mclaren's rule",
+   "integration"
+  ],
+  [
+   "mclaren",
+   "quadrature"
+  ]
+ ],
+ "Romberg's method": [
+  [
+   "romberg integration",
+   null
+  ],
+  [
+   "romberg's method",
+   null
+  ],
+  [
+   "romberg quadrature",
+   null
+  ]
+ ],
+ "Smolyak–Gauss–Patterson": [
+  [
+   "smolyak gauss-patterson",
+   null
+  ],
+  [
+   "smolyak",
+   "patterson"
+  ]
+ ],
+ "Bayesian quadrature": [
+  [
+   "bayesian quadrature",
+   null
+  ]
+ ],
+ "Padua points cubature": [
+  [
+   "padua points",
+   "cubature"
+  ],
+  [
+   "padua points",
+   "interpolation"
+  ]
+ ],
+ "Gander–Gautschi adaptive Lobatto": [
+  [
+   "gander-gautschi",
+   "lobatto"
+  ],
+  [
+   "adaptive lobatto",
+   "quadrature"
+  ],
+  [
+   "quadgk",
+   "lobatto"
+  ]
+ ],
+ "Telles quadrature": [
+  [
+   "telles transformation",
+   "quadrature"
+  ],
+  [
+   "telles",
+   "quadrature"
+  ]
+ ],
+ "Levin method": [
+  [
+   "levin method",
+   "oscillatory"
+  ],
+  [
+   "levin-type method",
+   "integrals"
+  ]
  ]
 }

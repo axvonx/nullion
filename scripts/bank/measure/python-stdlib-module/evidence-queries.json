@@ -2318,5 +2318,726 @@
    null
   ]
  ],
- "test.support.script_helper": []
+ "test.support.script_helper": [],
+ "formatter": [
+  [
+   "formatter",
+   "htmllib"
+  ]
+ ],
+ "StringIO": [
+  [
+   "stringio",
+   null
+  ],
+  [
+   "io.stringio",
+   null
+  ]
+ ],
+ "flp": [
+  [
+   "flp",
+   "irix"
+  ]
+ ],
+ "findertools": [
+  [
+   "findertools",
+   null
+  ]
+ ],
+ "aetools": [
+  [
+   "aetools",
+   null
+  ]
+ ],
+ "popen2": [
+  [
+   "popen2",
+   null
+  ]
+ ],
+ "htmllib": [
+  [
+   "htmllib",
+   null
+  ]
+ ],
+ "MacOS": [
+  [
+   "macos",
+   "macpython"
+  ]
+ ],
+ "distutils.command.install_lib": [
+  [
+   "distutils.command.install_lib",
+   null
+  ],
+  [
+   "install_lib",
+   null
+  ]
+ ],
+ "compiler.ast": [
+  [
+   "compiler.ast",
+   null
+  ]
+ ],
+ "distutils.unixccompiler": [
+  [
+   "distutils.unixccompiler",
+   null
+  ],
+  [
+   "unixccompiler",
+   null
+  ]
+ ],
+ "ctypes.wintypes": [
+  [
+   "ctypes.wintypes",
+   null
+  ],
+  [
+   "wintypes",
+   null
+  ]
+ ],
+ "distutils.command.clean": [
+  [
+   "distutils.command.clean",
+   null
+  ]
+ ],
+ "distutils.cygwinccompiler": [
+  [
+   "distutils.cygwinccompiler",
+   null
+  ],
+  [
+   "cygwinccompiler",
+   null
+  ]
+ ],
+ "distutils.cmd": [
+  [
+   "distutils.cmd",
+   null
+  ]
+ ],
+ "distutils.command.build": [
+  [
+   "distutils.command.build",
+   null
+  ]
+ ],
+ "distutils.dep_util": [
+  [
+   "distutils.dep_util",
+   null
+  ],
+  [
+   "dep_util",
+   null
+  ]
+ ],
+ "distutils.bcppcompiler": [
+  [
+   "distutils.bcppcompiler",
+   null
+  ],
+  [
+   "bcppcompiler",
+   null
+  ]
+ ],
+ "distutils.command.bdist_packager": [
+  [
+   "distutils.command.bdist_packager",
+   null
+  ],
+  [
+   "bdist_packager",
+   null
+  ]
+ ],
+ "posixfile": [
+  [
+   "posixfile",
+   null
+  ]
+ ],
+ "distutils.file_util": [
+  [
+   "distutils.file_util",
+   null
+  ],
+  [
+   "file_util",
+   null
+  ]
+ ],
+ "distutils.command.bdist_dumb": [
+  [
+   "distutils.command.bdist_dumb",
+   null
+  ],
+  [
+   "bdist_dumb",
+   null
+  ]
+ ],
+ "distutils.command.build_ext": [
+  [
+   "distutils.command.build_ext",
+   null
+  ],
+  [
+   "build_ext",
+   null
+  ]
+ ],
+ "distutils.command.build_scripts": [
+  [
+   "distutils.command.build_scripts",
+   null
+  ],
+  [
+   "build_scripts",
+   null
+  ]
+ ],
+ "distutils.dir_util": [
+  [
+   "distutils.dir_util",
+   null
+  ],
+  [
+   "dir_util",
+   null
+  ]
+ ],
+ "macostools": [
+  [
+   "macostools",
+   null
+  ]
+ ],
+ "cStringIO": [
+  [
+   "cstringio",
+   null
+  ]
+ ],
+ "xml.etree.ElementInclude": [
+  [
+   "xml.etree.elementinclude",
+   null
+  ],
+  [
+   "elementinclude",
+   null
+  ]
+ ],
+ "macpath": [
+  [
+   "macpath",
+   null
+  ]
+ ],
+ "user": [
+  [
+   "import user",
+   null
+  ]
+ ],
+ "distutils.msvccompiler": [
+  [
+   "distutils.msvccompiler",
+   null
+  ],
+  [
+   "msvccompiler",
+   null
+  ]
+ ],
+ "distutils.command.bdist_msi": [
+  [
+   "distutils.command.bdist_msi",
+   null
+  ],
+  [
+   "bdist_msi",
+   null
+  ]
+ ],
+ "distutils.command.bdist_rpm": [
+  [
+   "distutils.command.bdist_rpm",
+   null
+  ],
+  [
+   "bdist_rpm",
+   null
+  ]
+ ],
+ "binhex": [
+  [
+   "binhex",
+   null
+  ]
+ ],
+ "fpectl": [
+  [
+   "fpectl",
+   null
+  ]
+ ],
+ "hotshot.stats": [
+  [
+   "hotshot.stats",
+   null
+  ]
+ ],
+ "tkinter.tix": [
+  [
+   "tkinter.tix",
+   null
+  ],
+  [
+   "tix",
+   "tkinter"
+  ]
+ ],
+ "compiler.visitor": [
+  [
+   "compiler.visitor",
+   null
+  ]
+ ],
+ "autoGIL": [
+  [
+   "autogil",
+   null
+  ]
+ ],
+ "parser": [
+  [
+   "parser",
+   "python"
+  ],
+  [
+   "parser",
+   "st2list"
+  ]
+ ],
+ "CGIHTTPServer": [
+  [
+   "cgihttpserver",
+   null
+  ]
+ ],
+ "aetypes": [
+  [
+   "aetypes",
+   null
+  ]
+ ],
+ "mimify": [
+  [
+   "mimify",
+   null
+  ]
+ ],
+ "urllib.response": [
+  [
+   "urllib.response",
+   null
+  ]
+ ],
+ "multifile": [
+  [
+   "multifile",
+   null
+  ]
+ ],
+ "distutils.debug": [
+  [
+   "distutils.debug",
+   null
+  ]
+ ],
+ "MimeWriter": [
+  [
+   "mimewriter",
+   null
+  ]
+ ],
+ "sha": [
+  [
+   "sha",
+   "hashlib"
+  ],
+  [
+   "sha",
+   "python"
+  ]
+ ],
+ "sunaudiodev": [
+  [
+   "sunaudiodev",
+   null
+  ]
+ ],
+ "distutils.dist": [
+  [
+   "distutils.dist",
+   null
+  ]
+ ],
+ "distutils.command.sdist": [
+  [
+   "distutils.command.sdist",
+   null
+  ],
+  [
+   "sdist",
+   "distutils"
+  ]
+ ],
+ "timing": [
+  [
+   "import timing",
+   null
+  ],
+  [
+   "timing.milli",
+   null
+  ]
+ ],
+ "lib2to3": [
+  [
+   "lib2to3",
+   null
+  ]
+ ],
+ "fm": [
+  [
+   "import fm",
+   null
+  ],
+  [
+   "fm module",
+   null
+  ]
+ ],
+ "distutils.extension": [
+  [
+   "distutils.extension",
+   null
+  ]
+ ],
+ "PixMapWrapper": [
+  [
+   "pixmapwrapper",
+   null
+  ]
+ ],
+ "distutils.command.install_headers": [
+  [
+   "distutils.command.install_headers",
+   null
+  ],
+  [
+   "install_headers",
+   null
+  ]
+ ],
+ "distutils.text_file": [
+  [
+   "distutils.text_file",
+   null
+  ]
+ ],
+ "distutils.command.bdist_wininst": [
+  [
+   "distutils.command.bdist_wininst",
+   null
+  ],
+  [
+   "bdist_wininst",
+   null
+  ]
+ ],
+ "distutils.filelist": [
+  [
+   "distutils.filelist",
+   null
+  ]
+ ],
+ "aepack": [
+  [
+   "aepack",
+   null
+  ]
+ ],
+ "FrameWork": [
+  [
+   "framework",
+   "macpython"
+  ]
+ ],
+ "distutils.command.install": [
+  [
+   "distutils.command.install",
+   null
+  ]
+ ],
+ "fpformat": [
+  [
+   "fpformat",
+   null
+  ]
+ ],
+ "distutils.command.build_py": [
+  [
+   "distutils.command.build_py",
+   null
+  ],
+  [
+   "build_py",
+   null
+  ]
+ ],
+ "distutils.log": [
+  [
+   "distutils.log",
+   null
+  ]
+ ],
+ "distutils.fancy_getopt": [
+  [
+   "distutils.fancy_getopt",
+   null
+  ],
+  [
+   "fancy_getopt",
+   null
+  ]
+ ],
+ "distutils.version": [
+  [
+   "distutils.version",
+   null
+  ]
+ ],
+ "future_builtins": [
+  [
+   "future_builtins",
+   null
+  ]
+ ],
+ "sgmllib": [
+  [
+   "sgmllib",
+   null
+  ]
+ ],
+ "distutils.ccompiler": [
+  [
+   "distutils.ccompiler",
+   null
+  ],
+  [
+   "ccompiler",
+   null
+  ]
+ ],
+ "sets": [
+  [
+   "from sets import",
+   null
+  ],
+  [
+   "sets",
+   "deprecated"
+  ]
+ ],
+ "mhlib": [
+  [
+   "mhlib",
+   null
+  ]
+ ],
+ "distutils.command": [
+  [
+   "distutils.command",
+   null
+  ]
+ ],
+ "gl": [],
+ "distutils.command.build_clib": [
+  [
+   "distutils.command.build_clib",
+   null
+  ],
+  [
+   "build_clib",
+   null
+  ]
+ ],
+ "distutils.util": [
+  [
+   "distutils.util",
+   null
+  ]
+ ],
+ "distutils.archive_util": [
+  [
+   "distutils.archive_util",
+   null
+  ],
+  [
+   "archive_util",
+   null
+  ]
+ ],
+ "distutils.command.check": [
+  [
+   "distutils.command.check",
+   null
+  ]
+ ],
+ "encodings": [
+  [
+   "encodings",
+   "python"
+  ]
+ ],
+ "symbol": [
+  [
+   "symbol",
+   "python"
+  ],
+  [
+   "symbol",
+   "parser"
+  ]
+ ],
+ "Bastion": [
+  [
+   "bastion",
+   "rexec"
+  ]
+ ],
+ "distutils.core": [
+  [
+   "distutils.core",
+   null
+  ]
+ ],
+ "dl": [
+  [
+   "import dl",
+   null
+  ]
+ ],
+ "distutils.sysconfig": [
+  [
+   "distutils.sysconfig",
+   null
+  ]
+ ],
+ "distutils.emxccompiler": [
+  [
+   "distutils.emxccompiler",
+   null
+  ],
+  [
+   "emxccompiler",
+   null
+  ]
+ ],
+ "commands": [
+  [
+   "commands.getoutput",
+   null
+  ],
+  [
+   "commands",
+   "getstatusoutput"
+  ]
+ ],
+ "xml.sax.expatreader": [
+  [
+   "xml.sax.expatreader",
+   null
+  ]
+ ],
+ "distutils.command.register": [
+  [
+   "distutils.command.register",
+   null
+  ]
+ ],
+ "applesingle": [
+  [
+   "applesingle",
+   null
+  ]
+ ],
+ "distutils.command.config": [
+  [
+   "distutils.command.config",
+   null
+  ]
+ ],
+ "distutils.command.install_scripts": [
+  [
+   "distutils.command.install_scripts",
+   null
+  ],
+  [
+   "install_scripts",
+   null
+  ]
+ ],
+ "distutils.errors": [
+  [
+   "distutils.errors",
+   null
+  ]
+ ],
+ "distutils.command.bdist": [
+  [
+   "distutils.command.bdist",
+   null
+  ]
+ ],
+ "distutils.command.install_data": [
+  [
+   "distutils.command.install_data",
+   null
+  ]
+ ],
+ "distutils.spawn": [
+  [
+   "distutils.spawn",
+   null
+  ]
+ ],
+ "md5": [
+  [
+   "md5",
+   "hashlib"
+  ],
+  [
+   "md5",
+   "python"
+  ]
+ ]
 }

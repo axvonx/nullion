@@ -30,3 +30,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-23
 
 - wasm-tools print (suggested: heisenbug) — Subcommand of wasm-tools; Out excludes subcommands.
+
+## 2026-12-24
+
+- Radeon GPU Analyzer (suggested: leak) — Shader compiler and performance analyzer; disassembly is only of its own output.

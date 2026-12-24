@@ -1,10 +1,18 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "AG Grid": [
    "ag-grid",
    41
+  ],
+  "ASP.NET AJAX": [
+   "asp.net ajax",
+   3
+  ],
+  "Alpine AJAX": [
+   "alpine-ajax",
+   22
   ],
   "Alpine.js": [
    "alpine.js",
@@ -22,11 +30,19 @@
    "ant design",
    24
   ],
+  "Apache Royale": [
+   "apache royale",
+   8
+  ],
   "Astro": [
    "astro.build",
    79
   ],
   "Atlaskit": [
+   "atlassian design system",
+   1
+  ],
+  "Atlassian Design System": [
    "atlassian design system",
    1
   ],
@@ -38,9 +54,21 @@
    "blazor",
    285
   ],
+  "Blueprint.js": [
+   "blueprintjs",
+   5
+  ],
   "Bootstrap": [
    "twitter bootstrap",
    19
+  ],
+  "BootstrapVue": [
+   "bootstrap-vue",
+   1
+  ],
+  "Buefy": [
+   "buefy",
+   1
   ],
   "Bulma": [
    "bulma.io",
@@ -54,21 +82,89 @@
    "chakra-ui",
    22
   ],
+  "Closure Library": [
+   "closure library",
+   9
+  ],
+  "DaisyUI": [
+   "daisyui",
+   152
+  ],
+  "Element Plus": [
+   "element plus",
+   5
+  ],
+  "Element UI": [
+   "element-ui",
+   2
+  ],
   "Ember": [
    "ember.js",
    29
+  ],
+  "Enyo": [
+   "enyojs",
+   1
   ],
   "ExtJS": [
    "extjs",
    25
   ],
+  "Flowbite": [
+   "flowbite",
+   19
+  ],
+  "Fluent UI": [
+   "fluent ui",
+   7
+  ],
+  "Framework7": [
+   "framework7",
+   3
+  ],
+  "GOV.UK Design System": [
+   "gov.uk design system",
+   9
+  ],
+  "GOV.UK Frontend": [
+   "govuk-frontend",
+   1
+  ],
   "Gatsby": [
    "gatsbyjs",
    7
   ],
+  "Google Closure Library": [
+   "google closure library",
+   6
+  ],
+  "Google Web Toolkit": [
+   "google web toolkit",
+   9
+  ],
+  "Grafana UI": [
+   "grafana ui",
+   5
+  ],
+  "Headless UI": [
+   "headless ui",
+   22
+  ],
   "Inferno": [
    "infernojs",
    2
+  ],
+  "Ionic": [
+   "ionic framework",
+   4
+  ],
+  "JointJS": [
+   "jointjs",
+   4
+  ],
+  "JsRender/JsViews": [
+   "jsviews",
+   5
   ],
   "Kendo UI": [
    "kendo ui",
@@ -78,9 +174,29 @@
    "knockout.js",
    21
   ],
+  "Korea Design System": [
+   "korea design system",
+   1
+  ],
+  "Kumo": [
+   "cloudflare kumo",
+   2
+  ],
   "Lit": [
    "lit-html",
    34
+  ],
+  "Lively Kernel": [
+   "lively kernel",
+   7
+  ],
+  "MUI Base UI": [
+   "mui base",
+   3
+  ],
+  "Mantine": [
+   "mantine",
+   49
   ],
   "Marko": [
    "marko.js",
@@ -90,6 +206,10 @@
    "material-ui",
    128
   ],
+  "Meteor": [
+   "meteor.js",
+   15
+  ],
   "Mithril": [
    "mithril.js",
    25
@@ -98,21 +218,69 @@
    "mobx",
    79
   ],
+  "MochiKit": [
+   "mochikit",
+   2
+  ],
+  "Naive UI": [
+   "naive ui",
+   1
+  ],
   "Next.js": [
    "next.js",
    4083
+  ],
+  "NextUI": [
+   "heroui",
+   11
+  ],
+  "Nordhealth": [
+   "nordhealth",
+   2
   ],
   "Nuxt": [
    "nuxt",
    336
   ],
+  "OpenLaszlo": [
+   "openlaszlo",
+   3
+  ],
+  "OpenUI5": [
+   "openui5",
+   3
+  ],
+  "PatternFly": [
+   "patternfly",
+   1
+  ],
   "Pinia": [
    "pinia",
    36
   ],
+  "Polaris": [
+   "shopify polaris",
+   6
+  ],
   "Preact": [
    "preactjs",
    16
+  ],
+  "PrimeNG": [
+   "primeng",
+   9
+  ],
+  "PrimeReact": [
+   "primereact",
+   7
+  ],
+  "PrimeVue": [
+   "primevue",
+   18
+  ],
+  "Primer": [
+   "github primer",
+   3
   ],
   "Prototype.js": [
    "prototype.js",
@@ -122,6 +290,14 @@
    "purecss",
    4
   ],
+  "Quasar": [
+   "quasar framework",
+   3
+  ],
+  "Qwik": [
+   "qwik",
+   42
+  ],
   "Radix UI": [
    "radix-ui",
    37
@@ -129,6 +305,14 @@
   "React": [
    "reactjs",
    255
+  ],
+  "React Spectrum": [
+   "react spectrum",
+   6
+  ],
+  "React-Admin": [
+   "react-admin",
+   14
   ],
   "Recoil": [
    "recoiljs",
@@ -142,13 +326,33 @@
    "riot.js",
    4
   ],
+  "Salesforce Lightning Design System": [
+   "slds",
+   7
+  ],
   "Semantic UI": [
    "semantic-ui",
    8
   ],
+  "Skeleton": [
+   "skeleton ui",
+   3
+  ],
   "SolidJS": [
    "solidjs",
    215
+  ],
+  "SolidStart": [
+   "solidstart",
+   27
+  ],
+  "SproutCore": [
+   "sproutcore",
+   7
+  ],
+  "Spry Framework": [
+   "adobe spry",
+   1
   ],
   "Stencil": [
    "stenciljs",
@@ -166,17 +370,61 @@
    "sveltekit",
    447
   ],
+  "Système de design de l'État (DSFR)": [
+   "french government design system",
+   2
+  ],
   "Tailwind CSS": [
    "tailwind css",
    677
+  ],
+  "USWDS": [
+   "uswds",
+   22
+  ],
+  "Unpoly": [
+   "unpoly",
+   33
+  ],
+  "Untitled UI": [
+   "untitled ui",
+   3
+  ],
+  "Vaadin": [
+   "vaadin",
+   28
+  ],
+  "VanJS": [
+   "vanjs",
+   7
+  ],
+  "Vanilla Framework": [
+   "vanilla-framework",
+   2
   ],
   "Vue": [
    "vue.js",
    308
   ],
+  "Vuetify": [
+   "vuetify",
+   18
+  ],
   "Vuex": [
    "vuex",
    17
+  ],
+  "WebSharper": [
+   "websharper",
+   3
+  ],
+  "Webix": [
+   "webix",
+   1
+  ],
+  "WinJS": [
+   "winjs",
+   12
   ],
   "YUI": [
    "yui library",
@@ -190,17 +438,45 @@
    "zustand",
    184
   ],
+  "fixi.js": [
+   "fixi.js",
+   4
+  ],
   "htmx": [
    "htmx",
    1474
+  ],
+  "htmz": [
+   "htmz",
+   11
+  ],
+  "hyperscript": [
+   "_hyperscript",
+   40
+  ],
+  "intercooler.js": [
+   "intercooler.js",
+   11
+  ],
+  "jQWidgets": [
+   "jqwidgets",
+   1
   ],
   "jQuery": [
    "jquery",
    1058
   ],
+  "jQuery Mobile": [
+   "jquery mobile",
+   2
+  ],
   "jQuery UI": [
    "jquery ui",
    18
+  ],
+  "petite-vue": [
+   "petite-vue",
+   10
   ],
   "script.aculo.us": [
    "script.aculo.us",

@@ -89,3 +89,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - ORMultiMap — Akka Distributed Data API class name, not a published CRDT design
 - PNCounterMap — Akka Distributed Data API class name, not a published CRDT design
+
+## 2026-12-24
+
+- Blocklace (suggested: heisenbug) — Blocklace is a Byzantine-tolerant structure by Shapiro, not a named CRDT type itself.
+- Bloom filter CRDT (suggested: heisenbug) — Generic descriptive name, no named published CRDT design.
+- Matrix Event Graph (suggested: heisenbug) — Matrix event graph is a protocol structure, not a named CRDT type.

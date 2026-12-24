@@ -1151,6 +1151,14 @@
    "when": "2026-12-22"
   }
  ],
+ "async-openai": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called async openai",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "async-stripe": [
   {
    "source": "model memory",
@@ -1487,6 +1495,14 @@
    "under": "named by claude-opus-5-5-r1",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "bevy_rapier3d": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called bevy-rapier",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "bevy_render": [
@@ -2743,12 +2759,34 @@
    "when": "2026-12-22"
   }
  ],
+ "deno_core": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called deno core",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "derive-com-impl": [
   {
    "source": "https://github.com/rustsec/advisory-db/crates",
    "text": "derive-com-impl",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "dfdx": [
+  {
+   "source": "github:vaaaaanquish/Awesome-Rust-MachineLearning README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "diesel-async": [
@@ -2997,6 +3035,20 @@
    "under": "named by claude-opus-5-5-r1, claude-opus-5-6-r1; also called embassy",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "embedded-graphics": [
+  {
+   "source": "github:rust-embedded/awesome-embedded-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called embedded graphics",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "embedded-hal": [
@@ -3251,6 +3303,14 @@
    "text": "flatbuffers",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "floem": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "fltk": [
@@ -4163,6 +4223,14 @@
    "when": "2026-12-22"
   }
  ],
+ "kira": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "kube": [
   {
    "source": "model memory",
@@ -4231,6 +4299,14 @@
    "text": "lazy-init",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "leptos_router": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called leptos router",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "lettre": [
@@ -4545,6 +4621,14 @@
    "text": "libyml",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "lightningcss": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called lightning css, parcel_css",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "linea": [
@@ -5233,6 +5317,14 @@
    "when": "2026-12-22"
   }
  ],
+ "napi-derive": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called napi derive",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "natrix": [
   {
    "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
@@ -5763,6 +5855,34 @@
    "when": "2026-12-22"
   }
  ],
+ "oxc_allocator": [
+  {
+   "source": "github:oxc-project/oxc crates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called oxc allocator",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "oxc_parser": [
+  {
+   "source": "github:oxc-project/oxc crates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called oxc parser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "oxml": [
   {
    "source": "https://github.com/rustsec/advisory-db/crates",
@@ -5903,6 +6023,14 @@
    "text": "percy",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "perseus": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "personnummer": [
@@ -6427,6 +6555,20 @@
    "when": "2026-12-22"
   }
  ],
+ "relm4": [
+  {
+   "source": "url:https://areweguiyet.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Relm4",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "remove_dir_all": [
   {
    "source": "https://github.com/rustsec/advisory-db/crates",
@@ -6519,6 +6661,20 @@
    "text": "rio-vt",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "riscv-rt": [
+  {
+   "source": "github:rust-embedded/awesome-embedded-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called riscv_rt",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "rkyv": [
@@ -6739,6 +6895,26 @@
    "text": "russh-cryptovec",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "rust-bert": [
+  {
+   "source": "github:vaaaaanquish/Awesome-Rust-MachineLearning README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://crates.io/api/v1/crates?keyword=machine-learning&sort=downloads&per_page=100",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called rust bert",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "rust-crypto": [
@@ -7723,6 +7899,22 @@
    "when": "2026-12-22"
   }
  ],
+ "stylist": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "subxt": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "sudo-rs": [
   {
    "source": "https://github.com/rustsec/advisory-db/crates",
@@ -7777,6 +7969,48 @@
    "text": "svix",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "swc_common": [
+  {
+   "source": "github:swc-project/swc crates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called swc common",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "swc_ecma_ast": [
+  {
+   "source": "github:swc-project/swc crates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called swc ecma ast",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "swc_ecma_parser": [
+  {
+   "source": "github:swc-project/swc crates",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called swc ecma parser",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "syncpool": [
@@ -8299,6 +8533,14 @@
    "when": "2026-12-22"
   }
  ],
+ "tract-onnx": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called tract",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "trailer": [
   {
    "source": "https://github.com/rustsec/advisory-db/crates",
@@ -8769,6 +9011,14 @@
    "when": "2026-12-22"
   }
  ],
+ "worker": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called workers-rs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ws-rs": [
   {
    "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
@@ -8785,12 +9035,40 @@
    "when": "2026-12-22"
   }
  ],
+ "xilem": [
+  {
+   "source": "github:rust-unofficial/awesome-rust README.md",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://areweguiyet.com/",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called Xilem",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "xitca-web": [
   {
    "source": "https://github.com/flosse/rust-web-framework-comparison/README.md",
    "text": "xitca-web",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "yew-router": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called yew router",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "zino": [

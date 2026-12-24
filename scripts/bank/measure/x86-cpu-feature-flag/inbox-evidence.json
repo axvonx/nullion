@@ -35,6 +35,64 @@
    "under": "named by claude-opus-5-6-r1; also called amx_avx512",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/X86/X86.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/CPUID",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called amx_avx512",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AMX-FP8": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/X86/X86.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/CPUID",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called amx_fp8",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "AMX-MOVRS": [
+  {
+   "source": "github:llvm/llvm-project llvm/lib/Target/X86/X86.td",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/CPUID",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called amx_movrs",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "AMX-TF32": [
@@ -390,6 +448,24 @@
    "under": "named by claude-opus-5-6-r1; also called fbsdp-no",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:qemu/qemu target/i386/cpu.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/msr-index.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called ARCH_CAP_FBSDP_NO, fbsdp-no",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "FRED": [
@@ -470,6 +546,24 @@
    "under": "named by claude-opus-5-6-r1; also called gds-no",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:qemu/qemu target/i386/cpu.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/msr-index.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called ARCH_CAP_GDS_NO, gds-no",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "HFI": [
@@ -704,6 +798,20 @@
    "when": "2026-12-22"
   }
  ],
+ "MSRLIST": [
+  {
+   "source": "url:https://en.wikipedia.org/wiki/CPUID",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called msr-list",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "Machine Check Architecture": [
   {
    "source": "https://en.wikipedia.org/wiki/CPUID",
@@ -761,6 +869,24 @@
    "under": "named by claude-opus-5-6-r1; also called pbrsb-no",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:qemu/qemu target/i386/cpu.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/msr-index.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called pbrsb-no",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "PGE": [
@@ -769,6 +895,26 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "PML": [
+  {
+   "source": "github:qemu/qemu target/i386/cpu.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/vmxfeatures.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called page modification logging",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "PSCHANGE_MC_NO": [
@@ -855,6 +1001,24 @@
    "under": "named by claude-opus-5-6-r1; also called rfds-no",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:qemu/qemu target/i386/cpu.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/msr-index.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh, claude-opus-5-6-r1; also called ARCH_CAP_RFDS_NO, rfds-no",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "RNG": [
@@ -863,6 +1027,26 @@
    "text": "RNG",
    "via": "gap-finds.py lists",
    "when": "2026-12-22"
+  }
+ ],
+ "RSBA": [
+  {
+   "source": "github:qemu/qemu target/i386/cpu.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/msr-index.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called ARCH_CAP_RSBA, RSB alternate",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "RTM_ALWAYS_ABORT": [
@@ -891,6 +1075,24 @@
    "under": "named by claude-opus-5-6-r1; also called sbdr-ssdp-no",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  },
+  {
+   "source": "github:qemu/qemu target/i386/cpu.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/msr-index.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-r1; also called sbdr-ssdp-no",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "SEV": [
@@ -1166,6 +1368,36 @@
    "when": "2026-12-22"
   }
  ],
+ "ace2_en": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ace_en": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "amd_dcm": [
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/cpufeatures.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called AMD multi-node processor",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "amd_ssbd": [
   {
    "source": "model memory",
@@ -1404,6 +1636,40 @@
    "when": "2026-12-07"
   }
  ],
+ "cpb": [
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/cpufeatures.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/CPUID",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called Core Performance Boost",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "cpuid_fault": [
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/cpufeatures.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "decodeassists": [
   {
    "source": "model memory",
@@ -1440,6 +1706,20 @@
    "when": "2026-12-22"
   }
  ],
+ "extd_apicid": [
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/cpufeatures.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called extended APIC ID",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "flexpriority": [
   {
    "source": "model memory",
@@ -1462,6 +1742,14 @@
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "hwp_notify": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "ibrs_enhanced": [
@@ -1520,6 +1808,14 @@
    "when": "2026-12-22"
   }
  ],
+ "lwp": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called LWP",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "mba": [
   {
    "source": "github:torvalds/linux Documentation/filesystems/resctrl.rst",
@@ -1562,12 +1858,34 @@
    "when": "2026-12-21"
   }
  ],
+ "misalignsse": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called MisAlignSse",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "nonstop_tsc": [
   {
    "source": "model memory",
    "under": "claude-sonnet-5-5",
    "via": "probe-tail.py (claude-sonnet-5-5's recall probe)",
    "when": "2026-12-21"
+  }
+ ],
+ "nopl": [
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/cpufeatures.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called NOPL",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "nrip_save": [
@@ -1734,6 +2052,14 @@
    "when": "2026-12-22"
   }
  ],
+ "phe_en": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "ple": [
   {
    "source": "github:qemu/qemu target/i386/cpu.c",
@@ -1800,6 +2126,14 @@
    "when": "2026-12-22"
   }
  ],
+ "pmm_en": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "posted_intr": [
   {
    "source": "github:qemu/qemu target/i386/cpu.c",
@@ -1820,12 +2154,80 @@
    "when": "2026-12-22"
   }
  ],
+ "preemption_timer": [
+  {
+   "source": "github:qemu/qemu target/i386/cpu.c",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/vmxfeatures.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-6-fresh; also called VMX preemption timer",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "prefetchi": [
   {
    "source": "model memory",
    "under": "named by claude-opus-5-5-r1; also called PREFETCHI",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "rep_good": [
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/cpufeatures.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called REP_GOOD",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "ring3mwait": [
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/cpufeatures.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "rng_en": [
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/cpufeatures.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "url:https://en.wikipedia.org/wiki/CPUID",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called RNG enabled",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ],
  "sep": [
@@ -1930,6 +2332,20 @@
    "when": "2026-12-21"
   }
  ],
+ "tsc_reliable": [
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/cpufeatures.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called TSC_RELIABLE",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
  "unrestricted_guest": [
   {
    "source": "github:qemu/qemu target/i386/cpu.c",
@@ -2020,6 +2436,28 @@
    "under": "named by claude-opus-5-5-r1; also called PadLock RNG",
    "via": "gap-finds.py source-gap",
    "when": "2026-12-22"
+  }
+ ],
+ "xtopology": [
+  {
+   "source": "github:torvalds/linux arch/x86/include/asm/cpufeatures.h",
+   "under": "a list naming it",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  },
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh, claude-opus-5-6-fresh; also called XTOPOLOGY",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
+  }
+ ],
+ "xtpr": [
+  {
+   "source": "model memory",
+   "under": "named by claude-opus-5-5-fresh; also called xTPR",
+   "via": "gap-finds.py source-gap",
+   "when": "2026-12-24"
   }
  ]
 }

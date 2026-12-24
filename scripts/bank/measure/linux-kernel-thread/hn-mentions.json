@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "aio": [
@@ -14,8 +14,16 @@
    "events/0",
    23
   ],
+  "hwrng": [
+   "hwrng",
+   8
+  ],
   "jbd2": [
    "jbd2",
+   1
+  ],
+  "kaluad": [
+   "kaluad",
    1
   ],
   "khugepaged": [
@@ -32,6 +40,10 @@
   ],
   "kthreadd": [
    "kthreadd",
+   1
+  ],
+  "kvm-pit": [
+   "kvm-pit",
    1
   ],
   "kworker": [

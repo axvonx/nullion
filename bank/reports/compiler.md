@@ -289,3 +289,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
 - Rejected to design/inbox-rejected/compiler.md: 29.
 - Left for you in the Inbox: 16 (14 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-24 17:40 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (34): Aiken, Austspeed, Cairo, Civet, Clash, DICE, FLOW-MATIC, FORTRAN G, FORTRAN H, GHDL, Google Web Toolkit, HiSoft C, Imba, J2CL, LPython, LegUp, LiveScript, MATH-MATIC, Mad Pascal, Mark Williams C, Mix Power C, NELIAC, PL/C, Pacific C, Petspeed, SmartPy, Verilator, Vitis HLS, WATFOR, Whetstone Algol, bsc, c4, firtool, sv2v.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/compiler.md: 0.
+- Left for you in the Inbox: 16 (14 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

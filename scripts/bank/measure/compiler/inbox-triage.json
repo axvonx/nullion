@@ -36,6 +36,25 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:38 UTC",
    "why": "Runtime and bindings pack around GNAT-LLVM; unclear whether it counts as a compiler."
+  },
+  {
+   "first_why": "Ada to wasm toolchain; naming and kind unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Runtime and bindings pack around GNAT-LLVM; unclear whether it counts as a compiler."
+  }
+ ],
+ "Aiken": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Aiken is a real compiler for Cardano smart contracts (to UPLC)."
   }
  ],
  "Apache TVM": [
@@ -66,6 +85,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:10 UTC",
    "why": "Autodesk's threaded Forth-like system; it compiles definitions to threaded code."
+  }
+ ],
+ "Austspeed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Austspeed is a real BASIC compiler for the Commodore 64."
   }
  ],
  "BASIC-PLUS": [
@@ -108,6 +136,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:38 UTC",
    "why": "Possibly a Brainfuck interpreter written in Wa; kind unknown."
+  },
+  {
+   "first_why": "Unclear whether a compiler or an interpreter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Possibly a Brainfuck interpreter written in Wa; kind unknown."
   }
  ],
  "Brainfuck2Wasm": [
@@ -132,6 +170,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:38 UTC",
    "why": "Unknown whether it is a compiler or a wasm-built interpreter."
+  },
+  {
+   "first_why": "Obscure Brainfuck Wasm project, kind unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Unknown whether it is a compiler or a wasm-built interpreter."
   }
  ],
  "BrainfuckWebassembly": [
@@ -143,6 +191,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:38 UTC",
+   "why": "Unknown whether it is a compiler or an interpreter."
+  },
+  {
+   "first_why": "Obscure Brainfuck Wasm project, kind unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:40 UTC",
    "why": "Unknown whether it is a compiler or an interpreter."
   }
  ],
@@ -203,6 +261,18 @@
    "why": "C compiler for 6809 and Motorola 6809 systems."
   }
  ],
+ "Cairo": [
+  {
+   "first_why": "Cairo language compiler exists, but the name is ambiguous with graphics library and city.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Cairo (StarkNet) language compiler emits Sierra/CASM; language-named compiler like Haxe."
+  }
+ ],
  "Ceylon compiler": [
   {
    "first_why": "Ceylon's compiler exists (ceylonc), but this name is a descriptive phrase.",
@@ -257,6 +327,24 @@
    "why": "Compiler for zero-knowledge circuits to R1CS."
   }
  ],
+ "Civet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Civet is a real compiler translating Civet to TypeScript/JavaScript."
+  }
+ ],
+ "Clash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Clash is a real Haskell-to-VHDL/Verilog compiler."
+  }
+ ],
  "Closure Compiler": [
   {
    "outcome": "accepted",
@@ -309,6 +397,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:38 UTC",
    "why": "Unknown project; cannot confirm that it is a compiler."
+  },
+  {
+   "first_why": "Language project; compiler status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Unknown project; cannot confirm that it is a compiler."
   }
  ],
  "Cosmic C": [
@@ -339,6 +437,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:38 UTC",
    "why": "Mainly a scripting language VM; AOT compiler status uncertain."
+  },
+  {
+   "first_why": "Scripting language/VM; compiler status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Mainly a scripting language VM; AOT compiler status uncertain."
   }
  ],
  "Cyclone Scheme": [
@@ -360,6 +468,15 @@
    "verdict": "reject",
    "when": "2026-12-23 03:38 UTC",
    "why": "DCLua is a Lua VM written in Go, an interpreter rather than a compiler."
+  }
+ ],
+ "DICE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "DICE is a real Amiga C compiler by Matt Dillon."
   }
  ],
  "Digital Mars": [
@@ -408,6 +525,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:38 UTC",
    "why": "Cannot identify this Eel project; the Wikipedia article is about the fish."
+  },
+  {
+   "first_why": "Language name; compiler status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Cannot identify this Eel project; the Wikipedia article is about the fish."
   }
  ],
  "Elements": [
@@ -417,6 +544,33 @@
    "verdict": "accept",
    "when": "2026-12-18 02:10 UTC",
    "why": "RemObjects Elements is a real multi-language compiler toolchain."
+  }
+ ],
+ "FLOW-MATIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "FLOW-MATIC was an early compiler for business data processing."
+  }
+ ],
+ "FORTRAN G": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "FORTRAN G is a real IBM compiler for System/360."
+  }
+ ],
+ "FORTRAN H": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "FORTRAN H is a real IBM optimizing Fortran compiler."
   }
  ],
  "FXC": [
@@ -490,6 +644,17 @@
    "verdict": "alias",
    "when": "2026-12-23 03:38 UTC",
    "why": "Alternate project name for the Forest compiler."
+  },
+  {
+   "first_why": "Ambiguous language project.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Forest",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Alternate project name for the Forest compiler."
   }
  ],
  "FunC": [
@@ -532,6 +697,13 @@
    "verdict": "not asked",
    "when": "2026-12-23 03:38 UTC",
    "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:40 UTC",
+   "why": ""
   }
  ],
  "GHCJS": [
@@ -541,6 +713,18 @@
    "verdict": "accept",
    "when": "2026-12-23 03:38 UTC",
    "why": "Haskell to JavaScript compiler."
+  }
+ ],
+ "GHDL": [
+  {
+   "first_why": "GHDL compiles VHDL via LLVM/GCC backends; hardware-description scope unclear.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "GHDL compiles VHDL source to native code; a real compiler."
   }
  ],
  "GNU Guile": [
@@ -621,6 +805,15 @@
    "why": "PyTorch Glow neural network compiler."
   }
  ],
+ "Google Web Toolkit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "GWT compiles Java to JavaScript; real source-to-source compiler."
+  }
+ ],
  "GopherJS": [
   {
    "outcome": "accepted",
@@ -648,6 +841,16 @@
    "run": "precision check 10/10",
    "verdict": "unsure",
    "when": "2026-12-23 03:38 UTC",
+   "why": "Likely a browser runtime or playground for Grain; kind unconfirmed."
+  },
+  {
+   "first_why": "Obscure; kind unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:40 UTC",
    "why": "Likely a browser runtime or playground for Grain; kind unconfirmed."
   }
  ],
@@ -711,6 +914,15 @@
    "why": "Descriptive phrase; Hermes is a JS engine, its compiler is hermesc"
   }
  ],
+ "HiSoft C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "HiSoft C is a real Amiga/Spectrum C compiler."
+  }
+ ],
  "Huff": [
   {
    "first_why": "EVM assembly language/compiler; obscure and ambiguous.",
@@ -743,6 +955,16 @@
    "verdict": "accept",
    "when": "2026-12-23 03:38 UTC",
    "why": "IAR C/C++ Compiler, a real embedded compiler commonly called just IAR."
+  },
+  {
+   "first_why": "IAR C/C++ Compiler is real, but bare 'IAR' names the vendor; owner should decide.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "IAR C/C++ Compiler, a real embedded compiler commonly called just IAR."
   }
  ],
  "IREE": [
@@ -772,6 +994,18 @@
    "why": "Icarus Verilog compiles Verilog to simulation/netlist targets."
   }
  ],
+ "Imba": [
+  {
+   "first_why": "Imba is a language with its imbac compiler; name ambiguity, name may be language.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Imba compiler (imbac) translates Imba to JavaScript; source-to-source."
+  }
+ ],
  "Impulse C": [
   {
    "outcome": "accepted",
@@ -779,6 +1013,15 @@
    "verdict": "accept",
    "when": "2026-12-18 02:10 UTC",
    "why": "Impulse C is a C-to-hardware (FPGA) compiler."
+  }
+ ],
+ "J2CL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "J2CL is Google's Java-to-JavaScript compiler."
   }
  ],
  "JWebAssembly": [
@@ -833,6 +1076,17 @@
    "run": "precision check 10/10",
    "verdict": "alias",
    "when": "2026-12-23 03:38 UTC",
+   "why": "KCLVM was the former name of the KCL compiler implementation."
+  },
+  {
+   "first_why": "KCL toolchain/VM; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "KCL",
+   "outcome": "left: both judges saw it (alias); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-24 17:40 UTC",
    "why": "KCLVM was the former name of the KCL compiler implementation."
   }
  ],
@@ -897,6 +1151,15 @@
    "why": "Compiler for Tezos smart contract language."
   }
  ],
+ "LPython": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "LPython is a real Python compiler using LLVM and other backends."
+  }
+ ],
  "LabVIEW": [
   {
    "outcome": "rejected",
@@ -913,6 +1176,27 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "Larceny is a Scheme implementation with native compiler."
+  }
+ ],
+ "LegUp": [
+  {
+   "first_why": "LegUp is an HLS tool compiling C to hardware; scope unclear.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "LegUp high-level synthesis compiler translates C into Verilog."
+  }
+ ],
+ "LiveScript": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "LiveScript compiler (lsc) translates LiveScript to JavaScript."
   }
  ],
  "Lobster": [
@@ -957,6 +1241,15 @@
    "why": "M2-Planet is a bootstrap C subset compiler from stage0/live-bootstrap."
   }
  ],
+ "MATH-MATIC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "MATH-MATIC was an early Remington Rand compiler."
+  }
+ ],
  "MPLAB XC8": [
   {
    "outcome": "accepted",
@@ -964,6 +1257,24 @@
    "verdict": "accept",
    "when": "2026-12-23 03:38 UTC",
    "why": "Microchip XC8 C compiler."
+  }
+ ],
+ "Mad Pascal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Mad Pascal is a real Pascal cross-compiler for 6502 Atari."
+  }
+ ],
+ "Mark Williams C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Mark Williams C is a real commercial C compiler for Coherent/Atari ST."
   }
  ],
  "Melange": [
@@ -984,6 +1295,15 @@
    "why": "Millfork compiler for 8-bit microprocessors."
   }
  ],
+ "Mix Power C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Mix Power C is a real DOS C compiler."
+  }
+ ],
  "MoonBit": [
   {
    "outcome": "accepted",
@@ -1000,6 +1320,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:38 UTC",
    "why": "MoonScript compiles to Lua."
+  }
+ ],
+ "NELIAC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "NELIAC is a historical compiler for an ALGOL-derived language."
   }
  ],
  "NLVM": [
@@ -1117,6 +1446,33 @@
    "verdict": "reject",
    "when": "2026-12-23 03:38 UTC",
    "why": "PIB is the PHP interpreter compiled to Wasm, an interpreter."
+  }
+ ],
+ "PL/C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "PL/C is Cornell's PL/I compiler."
+  }
+ ],
+ "Pacific C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Pacific C is a real HI-TECH C compiler for PIC microcontrollers."
+  }
+ ],
+ "Petspeed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Petspeed is a real BASIC compiler for Commodore PET."
   }
  ],
  "Porffor": [
@@ -1258,6 +1614,16 @@
    "verdict": "accept",
    "when": "2026-12-23 03:38 UTC",
    "why": "Retro Forth compiles words to Nga VM bytecode; it is a real Forth compiler system."
+  },
+  {
+   "first_why": "Forth system; compiles words to threaded code, but compiler status debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Retro Forth compiles words to Nga VM bytecode; it is a real Forth compiler system."
   }
  ],
  "Rise JVM": [
@@ -1366,6 +1732,18 @@
    "verdict": "accept",
    "when": "2026-12-23 03:38 UTC",
    "why": "Smaller C is a real C compiler."
+  }
+ ],
+ "SmartPy": [
+  {
+   "first_why": "SmartPy is a Python-based Tezos language library with a compiler; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "SmartPy compiles Python-embedded contracts to Michelson."
   }
  ],
  "Solang": [
@@ -1545,6 +1923,18 @@
    "why": "Vale language has a real compiler."
   }
  ],
+ "Verilator": [
+  {
+   "first_why": "Verilator compiles Verilog to C++ models; plausible source-to-source translator.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Verilator translates Verilog into C++ models; source-to-source compiler."
+  }
+ ],
  "Vireo": [
   {
    "first_why": "Runtime for LabVIEW-style VIs; not clearly a compiler.",
@@ -1569,6 +1959,18 @@
    "why": "Ben Titzer's Virgil project compiles to native code, JVM bytecode and Wasm."
   }
  ],
+ "Vitis HLS": [
+  {
+   "first_why": "Vitis HLS compiles C++ to RTL; hardware synthesis scope unclear.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Vitis HLS compiles C/C++ into RTL; named translator."
+  }
+ ],
  "WAForth": [
   {
    "first_why": "Forth system on wasm; compiler status unclear.",
@@ -1591,6 +1993,25 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:38 UTC",
    "why": "Cannot confirm whether this Forth implementation compiles to Wasm."
+  },
+  {
+   "first_why": "Forth implementation on wasm; unclear whether it is a compiler.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Cannot confirm whether this Forth implementation compiles to Wasm."
+  }
+ ],
+ "WATFOR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "WATFOR is a real University of Waterloo Fortran compiler."
   }
  ],
  "Wa": [
@@ -1611,6 +2032,13 @@
    "run": "precision check 10/10",
    "verdict": "not asked",
    "when": "2026-12-23 03:38 UTC",
+   "why": ""
+  },
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-24 17:40 UTC",
    "why": ""
   }
  ],
@@ -1672,6 +2100,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:38 UTC",
    "why": "Compiles Julia code to WebAssembly."
+  }
+ ],
+ "Whetstone Algol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Whetstone Algol is a real historical ALGOL 60 compiler."
   }
  ],
  "Wisp": [
@@ -1828,6 +2265,18 @@
    "why": "bfwasm compiles Brainfuck to WebAssembly."
   }
  ],
+ "bsc": [
+  {
+   "first_why": "Bluespec compiler bsc compiles to Verilog; hardware scope unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "bsc, the Bluespec compiler, translates Bluespec SystemVerilog to Verilog."
+  }
+ ],
  "c3c": [
   {
    "outcome": "accepted",
@@ -1835,6 +2284,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:38 UTC",
    "why": "c3c is the C3 language compiler."
+  }
+ ],
+ "c4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "c4 is a real tiny self-hosting C compiler by Robert Swierczek."
   }
  ],
  "cgc": [
@@ -1913,6 +2371,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:10 UTC",
    "why": "esbuild is a bundler/minifier, not primarily a compiler."
+  }
+ ],
+ "firtool": [
+  {
+   "first_why": "firtool compiles FIRRTL to Verilog; CIRCT tool, scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "firtool, the CIRCT FIRRTL compiler, emits Verilog."
   }
  ],
  "glslang": [
@@ -2111,6 +2581,16 @@
    "verdict": "unsure",
    "when": "2026-12-23 03:38 UTC",
    "why": "Unknown Nim/wasm project; cannot confirm it is a compiler."
+  },
+  {
+   "first_why": "Unknown wasm-related project; can't confirm it's a compiler.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (unsure); not asked again until it has new evidence",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "Unknown Nim/wasm project; cannot confirm it is a compiler."
   }
  ],
  "pForth": [
@@ -2159,6 +2639,15 @@
    "verdict": "accept",
    "when": "2026-12-22 05:15 UTC",
    "why": "solc is the Solidity compiler to EVM bytecode."
+  }
+ ],
+ "sv2v": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-24 17:40 UTC",
+   "why": "sv2v is a real SystemVerilog-to-Verilog source-to-source converter."
   }
  ],
  "wasm-cross": [

@@ -6,6 +6,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:36 UTC",
    "why": "Prettier plugin formatting PHP; real named project."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.)",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "Prettier plugin for PHP; real, formats PHP code."
   }
  ],
  "@prettier/plugin-ruby": [
@@ -86,6 +93,15 @@
    "why": "BSD indent is a real C formatter, a variant of GNU indent."
   }
  ],
+ "CockroachDB sqlfmt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "CockroachDB's sqlfmt is a real SQL pretty-printer."
+  }
+ ],
  "CodeMaid": [
   {
    "first_why": "Visual Studio extension cleaning up code; broader than formatting.",
@@ -126,6 +142,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:36 UTC",
    "why": "DelForEx is a Delphi source formatter (DelFor)."
+  }
+ ],
+ "DelForExp": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "Delphi Formatter Expert (DelForExp) is a real Delphi source formatter."
   }
  ],
  "Duster": [
@@ -180,6 +205,18 @@
    "why": "GreatCode is a C beautifier/formatter from Great Software."
   }
  ],
+ "HTML-CSS-JS Prettify": [
+  {
+   "first_why": "Name vague; likely an editor extension, not a clearly established tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "Real Sublime Text formatter plugin by victorporof, built on js-beautify."
+  }
+ ],
  "Instant SQL Formatter": [
   {
    "outcome": "accepted",
@@ -198,6 +235,15 @@
    "why": "JEDI Code Format is a Delphi source formatter."
   }
  ],
+ "Jacobe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "Jacobe is a real Java source code beautifier."
+  }
+ ],
  "Joker": [
   {
    "first_why": "Joker is a Clojure interpreter and linter with a format mode.",
@@ -208,6 +254,27 @@
    "verdict": "reject",
    "when": "2026-12-18 02:09 UTC",
    "why": "Clojure interpreter and linter; formatting is only a mode"
+  }
+ ],
+ "JsFormat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "JsFormat is a real Sublime Text JavaScript formatter plugin."
+  }
+ ],
+ "JxBeauty": [
+  {
+   "first_why": "JxBeauty exists as Java beautifier but uncertain; verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "Real early Java source code beautifier."
   }
  ],
  "Lindent": [
@@ -265,6 +332,15 @@
    "verdict": "accept",
    "when": "2026-12-23 03:36 UTC",
    "why": "Polystyle is a multi-language code formatter."
+  }
+ ],
+ "PowerShell-Beautifier": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "PowerShell-Beautifier is a real PowerShell source formatter project."
   }
  ],
  "Pretty Diff": [
@@ -333,6 +409,18 @@
    "why": "plusFORT SPAG restructures and reformats Fortran into a canonical layout"
   }
  ],
+ "SQL Pretty Printer": [
+  {
+   "first_why": "Generic name; may be a description or several different tools.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "Gudu Software's SQL Pretty Printer, a real SQL formatter product."
+  }
+ ],
  "SQL Prompt": [
   {
    "outcome": "accepted",
@@ -360,6 +448,27 @@
    "why": "Smart Indenter formats and indents VBA code."
   }
  ],
+ "SourceFormatX": [
+  {
+   "first_why": "SourceFormatX name uncertain; cannot confirm it is a real tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "Real commercial multi-language source code formatter."
+  }
+ ],
+ "SublimeAStyleFormatter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "Sublime Text plugin wrapping AStyle; named formatter project."
+  }
+ ],
  "Terraform": [
   {
    "first_why": "Terraform is the whole product; only its fmt subcommand counts.",
@@ -372,6 +481,18 @@
    "why": "Infrastructure tool, not a formatter; only its fmt subcommand formats."
   }
  ],
+ "Tidy.pl": [
+  {
+   "first_why": "AutoIt's Tidy exists, but 'Tidy.pl' naming is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "reject",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "Garbled name: AutoIt's formatter is Tidy.exe, not Tidy.pl."
+  }
+ ],
  "TypeSpec": [
   {
    "first_why": "TypeSpec is a language; its formatter is a subcommand.",
@@ -382,6 +503,24 @@
    "verdict": "reject",
    "when": "2026-12-18 02:09 UTC",
    "why": "A language; its formatter is the tsp format subcommand."
+  }
+ ],
+ "UniversalIndentGUI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "UniversalIndentGUI is a real frontend for many code beautifiers."
+  }
+ ],
+ "VHDLFormatter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "VHDLFormatter is a real VHDL formatter project."
   }
  ],
  "XAML Styler": [
@@ -422,6 +561,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support, a binding of Prettier rather than a distinct formatter; evidence line is None.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a separate formatter; binding of Prettier. Alias of prettier-plugin-php variants; evidence line is None.); dotnet format (A subcommand of the dotnet CLI, which the scope spec excludes (like cargo fmt, go fmt).)",
    "verdict": "accept",
    "when": "2026-12-23 03:36 UTC",
+   "why": "xmlindent, a real XML stream reformatter written in C."
+  },
+  {
+   "first_why": "Generic XML indent listing; unclear if a named tool or just a function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
    "why": "xmlindent, a real XML stream reformatter written in C."
   }
  ],
@@ -558,6 +707,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support, a binding of Prettier rather than a distinct formatter; evidence line is None.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a separate formatter; binding of Prettier. Alias of prettier-plugin-php variants; evidence line is None.); dotnet format (A subcommand of the dotnet CLI, which the scope spec excludes (like cargo fmt, go fmt).)",
    "verdict": "accept",
    "when": "2026-12-23 03:36 UTC",
+   "why": "dotnet/format began as a standalone formatter project, now bundled in the SDK"
+  },
+  {
+   "first_why": "Subcommand rule excludes it, though it is a distinct tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
    "why": "dotnet/format began as a standalone formatter project, now bundled in the SDK"
   }
  ],
@@ -747,6 +906,15 @@
    "why": "pgindent is PostgreSQL's real C code formatting tool."
   }
  ],
+ "phpfmt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "phpfmt is a real PHP formatter."
+  }
+ ],
  "phptidy": [
   {
    "outcome": "accepted",
@@ -764,6 +932,13 @@
    "verdict": "alias",
    "when": "2026-12-23 03:36 UTC",
    "why": "Same project as prettier-plugin-java."
+  },
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "prettier-java is a real Java formatter built on Prettier."
   }
  ],
  "prettier-plugin-apex": [
@@ -800,6 +975,13 @@
    "verdict": "accept",
    "when": "2026-12-23 03:36 UTC",
    "why": "Prettier plugin for Solidity; real."
+  },
+  {
+   "outcome": "left: the precision guard flagged it (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.)",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "Real Prettier plugin formatting Solidity code."
   }
  ],
  "prettier-plugin-svelte": [
@@ -874,6 +1056,15 @@
    "why": "Roc compiler subcommand; scope excludes subcommands."
   }
  ],
+ "ruby-beautify": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "ruby-beautify is a real Ruby code beautifier gem."
+  }
+ ],
  "rumdl": [
   {
    "first_why": "rumdl is a Markdown linter with formatting.",
@@ -903,6 +1094,16 @@
    "run": "precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support, a binding of Prettier rather than a distinct formatter; evidence line is None.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a separate formatter; binding of Prettier. Alias of prettier-plugin-php variants; evidence line is None.); dotnet format (A subcommand of the dotnet CLI, which the scope spec excludes (like cargo fmt, go fmt).)",
    "verdict": "accept",
    "when": "2026-12-23 03:36 UTC",
+   "why": "Markdown linter and formatter; its project calls itself a formatter."
+  },
+  {
+   "first_why": "rumdl is a Markdown linter with formatting.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: both judges saw it (accept); not asked again until it has new evidence",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
    "why": "Markdown linter and formatter; its project calls itself a formatter."
   }
  ],
@@ -997,6 +1198,18 @@
    "verdict": "reject",
    "when": "2026-12-18 02:09 UTC",
    "why": "V subcommand; scope excludes subcommands."
+  }
+ ],
+ "verilog-format": [
+  {
+   "first_why": "verilog-format exists (Verilog formatter), but name ambiguous across projects.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): prettier-plugin-solidity (A Prettier plugin adding Solidity support; it runs inside Prettier, so it is a binding of Prettier rather than its own kind. No source evidence.); @prettier/plugin-php (A plugin for Prettier (PHP support), not a standalone formatter; an alias/binding of Prettier. Evidence is only a model's memory.); SQL Pretty Printer (Generic descriptive phrase for many tools; it is not a single named formatter. The 'sqlpp' alias is not confirmed. The source line is empty ('None').)",
+   "verdict": "accept",
+   "when": "2026-12-24 17:37 UTC",
+   "why": "Real open-source Verilog formatter (ericsonj/verilog-format)."
   }
  ],
  "veryl fmt": [

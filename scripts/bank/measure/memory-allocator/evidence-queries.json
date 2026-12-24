@@ -562,5 +562,511 @@
    "scudo hardened allocator",
    null
   ]
+ ],
+ "TBBmalloc": [
+  [
+   "tbbmalloc",
+   null
+  ]
+ ],
+ "nano-malloc": [
+  [
+   "nano-malloc",
+   null
+  ],
+  [
+   "nanomalloc",
+   null
+  ],
+  [
+   "nano malloc",
+   "newlib"
+  ]
+ ],
+ "double buddy": [
+  [
+   "double buddy",
+   "allocator"
+  ]
+ ],
+ "bumpalo": [
+  [
+   "bumpalo",
+   null
+  ]
+ ],
+ "xzone malloc": [
+  [
+   "xzone malloc",
+   null
+  ]
+ ],
+ "libmalloc": [
+  [
+   "libmalloc",
+   "apple"
+  ],
+  [
+   "libmalloc",
+   "macos"
+  ]
+ ],
+ "memsys5": [
+  [
+   "memsys5",
+   "sqlite"
+  ]
+ ],
+ "uClibc malloc-simple": [
+  [
+   "malloc-simple",
+   "uclibc"
+  ]
+ ],
+ "Buddy system": [
+  [
+   "buddy allocator",
+   null
+  ],
+  [
+   "buddy system",
+   "allocator"
+  ],
+  [
+   "binary buddy",
+   null
+  ]
+ ],
+ "bget": [
+  [
+   "bget",
+   "allocator"
+  ]
+ ],
+ "Quick Fit": [
+  [
+   "quick fit",
+   "allocator"
+  ],
+  [
+   "quickfit",
+   "memory"
+  ]
+ ],
+ "Boundary tag method": [
+  [
+   "boundary tag",
+   "allocator"
+  ],
+  [
+   "boundary tags",
+   "malloc"
+  ]
+ ],
+ "Apache APR pools": [
+  [
+   "apr pools",
+   "apache"
+  ],
+  [
+   "apr_pool",
+   "apache"
+  ]
+ ],
+ "SlimGuard": [
+  [
+   "slimguard",
+   null
+  ]
+ ],
+ "FreeGuard": [
+  [
+   "freeguard",
+   "allocator"
+  ]
+ ],
+ "kalloc": [
+  [
+   "kalloc",
+   "kernel"
+  ]
+ ],
+ "FreeRTOS heap_5": [],
+ "FFmalloc": [
+  [
+   "ffmalloc",
+   null
+  ]
+ ],
+ "embedded-alloc": [
+  [
+   "embedded-alloc",
+   "rust"
+  ],
+  [
+   "embedded_alloc",
+   null
+  ]
+ ],
+ "Worst fit": [
+  [
+   "worst fit",
+   "allocation"
+  ],
+  [
+   "worst-fit",
+   "allocator"
+  ]
+ ],
+ "kalloc_type": [
+  [
+   "kalloc_type",
+   null
+  ]
+ ],
+ "FreeRTOS heap_1": [],
+ "PostgreSQL memory contexts": [
+  [
+   "memory contexts",
+   "postgresql"
+  ],
+  [
+   "memorycontext",
+   "postgres"
+  ]
+ ],
+ "kmem": [
+  [
+   "kmem",
+   "slab"
+  ]
+ ],
+ "XMalloc": [
+  [
+   "xmalloc",
+   "gpu"
+  ]
+ ],
+ "Ouroboros": [
+  [
+   "ouroboros",
+   "allocator"
+  ]
+ ],
+ "linked_list_allocator": [
+  [
+   "linked-list-allocator",
+   "rust"
+  ]
+ ],
+ "good-fit": [
+  [
+   "good-fit",
+   "allocator"
+  ]
+ ],
+ "ScatterAlloc": [
+  [
+   "scatteralloc",
+   null
+  ]
+ ],
+ "memheap": [
+  [
+   "memheap",
+   "rtthread"
+  ],
+  [
+   "memheap",
+   "rt-thread"
+  ]
+ ],
+ "o1heap": [
+  [
+   "o1heap",
+   null
+  ]
+ ],
+ "nano malloc zone": [
+  [
+   "nano malloc zone",
+   null
+  ],
+  [
+   "nanozone",
+   "malloc"
+  ]
+ ],
+ "LTalloc": [
+  [
+   "ltalloc",
+   null
+  ]
+ ],
+ "FreeRTOS heap_2": [],
+ "Region-based memory management": [
+  [
+   "region-based memory management",
+   null
+  ],
+  [
+   "region based memory management",
+   null
+  ]
+ ],
+ "mtmalloc": [
+  [
+   "mtmalloc",
+   null
+  ]
+ ],
+ "umm_malloc": [
+  [
+   "umm_malloc",
+   null
+  ]
+ ],
+ "TBB scalable allocator": [
+  [
+   "tbb scalable allocator",
+   null
+  ]
+ ],
+ "FreeRTOS heap_4": [],
+ "wee_alloc": [
+  [
+   "wee_alloc",
+   null
+  ],
+  [
+   "wee alloc",
+   "rust"
+  ]
+ ],
+ "oldmalloc": [
+  [
+   "oldmalloc",
+   "freebsd"
+  ]
+ ],
+ "Zephyr sys_heap": [
+  [
+   "sys_heap",
+   "zephyr"
+  ],
+  [
+   "sys_heap",
+   null
+  ]
+ ],
+ "isoalloc": [
+  [
+   "isoalloc",
+   null
+  ]
+ ],
+ "mallocMC": [
+  [
+   "mallocmc",
+   null
+  ]
+ ],
+ "tinyalloc": [
+  [
+   "tinyalloc",
+   null
+  ]
+ ],
+ "UMA": [
+  [
+   "uma",
+   "freebsd"
+  ]
+ ],
+ "Halloc": [
+  [
+   "halloc",
+   "allocator"
+  ]
+ ],
+ "Fibonacci buddy system": [
+  [
+   "fibonacci buddy",
+   null
+  ]
+ ],
+ "SLQB": [
+  [
+   "slqb",
+   null
+  ]
+ ],
+ "lwmem": [
+  [
+   "lwmem",
+   null
+  ]
+ ],
+ "Kingsley allocator": [
+  [
+   "kingsley allocator",
+   null
+  ]
+ ],
+ "emmalloc": [
+  [
+   "emmalloc",
+   null
+  ]
+ ],
+ "IsoHeap": [
+  [
+   "isoheap",
+   null
+  ]
+ ],
+ "mapmalloc": [
+  [
+   "mapmalloc",
+   null
+  ]
+ ],
+ "Guarder": [
+  [
+   "guarder",
+   "allocator"
+  ]
+ ],
+ "Talc": [
+  [
+   "talc",
+   "allocator"
+  ]
+ ],
+ "bmalloc": [
+  [
+   "bmalloc",
+   null
+  ]
+ ],
+ "NT Heap": [
+  [
+   "nt heap",
+   "windows"
+  ],
+  [
+   "windows nt heap",
+   null
+  ]
+ ],
+ "Kingsley malloc": [
+  [
+   "kingsley malloc",
+   null
+  ]
+ ],
+ "Zig GeneralPurposeAllocator": [
+  [
+   "generalpurposeallocator",
+   "zig"
+  ],
+  [
+   "gpa",
+   "zig"
+  ]
+ ],
+ "magazine malloc": [
+  [
+   "magazine malloc",
+   null
+  ],
+  [
+   "magazine_malloc",
+   null
+  ]
+ ],
+ "uClibc malloc-standard": [
+  [
+   "malloc-standard",
+   "uclibc"
+  ]
+ ],
+ "obstack": [
+  [
+   "obstack",
+   null
+  ]
+ ],
+ "Sequential fit": [
+  [
+   "sequential fit",
+   "allocator"
+  ]
+ ],
+ "LRMalloc": [
+  [
+   "lrmalloc",
+   null
+  ]
+ ],
+ "OffsetAllocator": [
+  [
+   "offsetallocator",
+   null
+  ],
+  [
+   "offset allocator",
+   "gpu"
+  ]
+ ],
+ "Weighted buddy system": [
+  [
+   "weighted buddy",
+   null
+  ]
+ ],
+ "AllocSet": [
+  [
+   "allocset",
+   null
+  ]
+ ],
+ "mozjemalloc": [
+  [
+   "mozjemalloc",
+   null
+  ]
+ ],
+ "libpas": [
+  [
+   "libpas",
+   null
+  ]
+ ],
+ "Memory Pool System": [
+  [
+   "memory pool system",
+   null
+  ]
+ ],
+ "nginx slab allocator": [
+  [
+   "nginx slab allocator",
+   null
+  ],
+  [
+   "ngx_slab_alloc",
+   null
+  ]
+ ],
+ "Address-ordered first fit": [
+  [
+   "address-ordered first fit",
+   null
+  ],
+  [
+   "address ordered first fit",
+   null
+  ]
  ]
 }

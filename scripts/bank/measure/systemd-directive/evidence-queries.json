@@ -3106,5 +3106,75 @@
    "smacklabelipout",
    "systemd"
   ]
+ ],
+ "BlockIOWriteBandwidth": [
+  [
+   "blockiowritebandwidth",
+   null
+  ]
+ ],
+ "IOReadIOPSMax": [
+  [
+   "ioreadiopsmax",
+   null
+  ]
+ ],
+ "StartupCPUShares": [
+  [
+   "startupcpushares",
+   null
+  ]
+ ],
+ "StartupBlockIOWeight": [
+  [
+   "startupblockioweight",
+   null
+  ]
+ ],
+ "MountImage": [
+  [
+   "mountimage",
+   "systemd"
+  ],
+  [
+   "mountimages",
+   "systemd"
+  ]
+ ],
+ "BlockIODeviceWeight": [
+  [
+   "blockiodeviceweight",
+   null
+  ]
+ ],
+ "IOWriteBandwidthMax": [
+  [
+   "iowritebandwidthmax",
+   null
+  ]
+ ],
+ "IOReadBandwidthMax": [
+  [
+   "ioreadbandwidthmax",
+   null
+  ]
+ ],
+ "BlockIOReadBandwidth": [
+  [
+   "blockioreadbandwidth",
+   null
+  ]
+ ],
+ "IOWriteIOPSMax": [
+  [
+   "iowriteiopsmax",
+   null
+  ]
+ ],
+ "IODeviceLatencyTargetSec": [
+  [
+   "iodevicelatencytargetsec",
+   null
+  ]
  ]
 }

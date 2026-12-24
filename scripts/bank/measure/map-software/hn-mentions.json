@@ -1,5 +1,5 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
   "2GIS": [
@@ -13,6 +13,14 @@
   "3D World Atlas": [
    "3d world atlas",
    2
+  ],
+  "A/B Street": [
+   "abstreet",
+   3
+  ],
+  "ATAK": [
+   "android team awareness kit",
+   1
   ],
   "AllTrails": [
    "alltrails",
@@ -58,9 +66,17 @@
    "arcview",
    1
   ],
+  "AutoNavi": [
+   "autonavi",
+   1
+  ],
   "Azure Maps": [
    "azure maps",
    1
+  ],
+  "BBBike": [
+   "bbbike",
+   2
   ],
   "Baidu Maps": [
    "baidu maps",
@@ -82,6 +98,14 @@
    "cartodb",
    5
   ],
+  "CalTopo": [
+   "caltopo",
+   16
+  ],
+  "Cartes.app": [
+   "cartes.app",
+   16
+  ],
   "Cartopy": [
    "cartopy",
    4
@@ -94,6 +118,10 @@
    "cityengine",
    1
   ],
+  "CityStrides": [
+   "citystrides",
+   3
+  ],
   "Citymapper": [
    "citymapper",
    36
@@ -102,8 +130,48 @@
    "comaps",
    214
   ],
+  "Copernicus Data Space Ecosystem (CDSE)": [
+   "copernicus data space ecosystem",
+   2
+  ],
+  "Cycle.Travel": [
+   "cycle.travel",
+   6
+  ],
+  "DeLorme": [
+   "delorme",
+   4
+  ],
+  "DuckDB Spatial": [
+   "duckdb spatial",
+   12
+  ],
+  "EJScreen": [
+   "ejscreen",
+   1
+  ],
   "ERDAS": [
    "erdas imagine",
+   1
+  ],
+  "Eniro": [
+   "eniro",
+   3
+  ],
+  "F4map": [
+   "f4map",
+   4
+  ],
+  "FATMAP": [
+   "fatmap",
+   9
+  ],
+  "FIRMS": [
+   "nasa firms",
+   7
+  ],
+  "FairwayMapper": [
+   "fairwaymapper",
    1
   ],
   "FalconView": [
@@ -114,12 +182,32 @@
    "flitsmeister",
    4
   ],
+  "ForeFlight": [
+   "foreflight",
+   31
+  ],
   "GDAL": [
    "gdal",
    77
   ],
+  "GNOME Maps": [
+   "gnome maps",
+   5
+  ],
+  "GPlates": [
+   "gplates",
+   3
+  ],
   "GRASS GIS": [
    "grass gis",
+   2
+  ],
+  "Gaia GPS": [
+   "gaia gps",
+   9
+  ],
+  "GenGIS": [
+   "gengis",
    2
   ],
   "Generic Mapping Tools": [
@@ -133,6 +221,10 @@
   "GeoDjango": [
    "geodjango",
    3
+  ],
+  "GeoNames": [
+   "geonames",
+   11
   ],
   "GeoNetwork opensource": [
    "geonetwork",
@@ -166,6 +258,14 @@
    "geohash",
    18
   ],
+  "Geosoft": [
+   "geosoft",
+   1
+  ],
+  "Global Forest Watch": [
+   "global forest watch",
+   2
+  ],
   "Global Mapper": [
    "global mapper",
    1
@@ -182,6 +282,14 @@
    "google maps",
    2948
   ],
+  "Google Maps JavaScript API": [
+   "maps javascript api",
+   1
+  ],
+  "Google Street View": [
+   "google street view",
+   168
+  ],
   "GraphHopper": [
    "graphhopper",
    15
@@ -190,9 +298,17 @@
    "uber h3",
    13
   ],
+  "HKmap.live": [
+   "hkmap.live",
+   3
+  ],
   "Here WeGo": [
    "here wego",
    8
+  ],
+  "ICEBlock": [
+   "iceblock",
+   136
   ],
   "JOSM": [
    "josm",
@@ -218,9 +334,17 @@
    "leaflet.js",
    18
   ],
+  "Liveuamap": [
+   "liveuamap",
+   15
+  ],
   "Locus Map": [
    "locus map",
    1
+  ],
+  "MapComplete": [
+   "mapcomplete",
+   22
   ],
   "MapKit": [
    "mapkit",
@@ -233,6 +357,10 @@
   "MapQuest": [
    "mapquest",
    123
+  ],
+  "MapRoulette": [
+   "maproulette",
+   3
   ],
   "MapServer": [
    "mapserver",
@@ -254,6 +382,10 @@
    "mapbox studio",
    1
   ],
+  "Mapcreator": [
+   "mapcreator",
+   1
+  ],
   "Mapillary": [
    "mapillary",
    31
@@ -266,9 +398,17 @@
    "mapnik",
    1
   ],
+  "Mappls": [
+   "mapmyindia",
+   1
+  ],
   "Maps.me": [
    "maps.me",
    58
+  ],
+  "Mapsforge": [
+   "mapsforge",
+   2
   ],
   "Mapshaper": [
    "mapshaper",
@@ -285,6 +425,14 @@
   "Mapzen": [
    "mapzen",
    4
+  ],
+  "MarineTraffic": [
+   "marinetraffic",
+   53
+  ],
+  "MetaCarta": [
+   "metacarta",
+   2
   ],
   "Microsoft MapPoint": [
    "microsoft mappoint",
@@ -310,6 +458,14 @@
    "nasa worldwind",
    1
   ],
+  "NAVITIME": [
+   "navitime",
+   4
+  ],
+  "NDrive": [
+   "ndrive",
+   1
+  ],
   "NTS Net Topology Suite": [
    "nettopologysuite",
    1
@@ -318,13 +474,65 @@
    "naturalearthdata",
    2
   ],
+  "Naver Map": [
+   "naver maps",
+   5
+  ],
+  "Naver Maps": [
+   "naver maps",
+   5
+  ],
+  "Navigon": [
+   "navigon",
+   2
+  ],
+  "Navionics": [
+   "navionics",
+   3
+  ],
+  "Navitia": [
+   "navitia",
+   1
+  ],
   "NextGIS": [
    "nextgis",
    1
   ],
+  "Nominatim": [
+   "nominatim",
+   54
+  ],
+  "Nukemap": [
+   "nukemap",
+   21
+  ],
   "Nutiteq Maps SDK": [
    "nutiteq",
    1
+  ],
+  "OS Maps": [
+   "ordnance survey maps",
+   4
+  ],
+  "OSM Go!": [
+   "osm go!",
+   1
+  ],
+  "OSM In Realtime": [
+   "osm in realtime",
+   1
+  ],
+  "OSM Statistics": [
+   "osmstats",
+   3
+  ],
+  "OSM ↔ Wikidata": [
+   "osm ↔ wikidata",
+   1
+  ],
+  "OSM2World": [
+   "osm2world",
+   3
   ],
   "OSRM": [
    "osrm",
@@ -334,9 +542,25 @@
    "ossim",
    1
   ],
+  "OnOSM": [
+   "onosm",
+   1
+  ],
+  "OneBusAway": [
+   "onebusaway",
+   7
+  ],
   "Open Location Code": [
    "plus codes",
    15
+  ],
+  "OpenCPN": [
+   "opencpn",
+   7
+  ],
+  "OpenCelliD": [
+   "opencellid",
+   3
   ],
   "OpenDroneMap": [
    "opendronemap",
@@ -366,9 +590,21 @@
    "openstreetmap",
    604
   ],
+  "OpenTripPlanner": [
+   "opentripplanner",
+   7
+  ],
   "Organic Maps": [
    "organic maps",
    253
+  ],
+  "OruxMaps": [
+   "oruxmaps",
+   2
+  ],
+  "OsmAPP": [
+   "osmapp",
+   5
   ],
   "OsmAnd": [
    "osmand",
@@ -378,6 +614,14 @@
    "libosmium",
    1
   ],
+  "Outdooractive": [
+   "outdooractive",
+   3
+  ],
+  "Overpass API": [
+   "overpass api",
+   11
+  ],
   "Overpass Turbo": [
    "overpass-turbo",
    14
@@ -386,6 +630,10 @@
    "overture maps",
    11
   ],
+  "PC Globe": [
+   "pc globe",
+   1
+  ],
   "PROJ": [
    "pyproj",
    10
@@ -393,6 +641,14 @@
   "Panoramax": [
    "panoramax",
    22
+  ],
+  "Panoramio": [
+   "panoramio",
+   7
+  ],
+  "PeakFinder": [
+   "peakfinder",
+   10
   ],
   "Planetiler": [
    "planetiler",
@@ -406,6 +662,14 @@
    "potree",
    2
   ],
+  "Protomaps": [
+   "protomaps",
+   45
+  ],
+  "QField": [
+   "qfield",
+   5
+  ],
   "QGIS": [
    "qgis",
    197
@@ -418,6 +682,10 @@
    "rasterio",
    10
   ],
+  "Roadtrippers": [
+   "roadtrippers",
+   1
+  ],
   "RustGIS": [
    "rustgis",
    5
@@ -425,6 +693,14 @@
   "S2 Geometry": [
    "s2geometry",
    11
+  ],
+  "Sentinel Hub": [
+   "sentinelhub",
+   2
+  ],
+  "Seznam Mapy.com": [
+   "mapy.cz",
+   13
   ],
   "SpatiaLite": [
    "spatialite",
@@ -434,13 +710,33 @@
    "spatial4j",
    1
   ],
+  "Stadia Maps": [
+   "stadia maps",
+   5
+  ],
   "StreetComplete": [
    "streetcomplete",
    116
   ],
+  "Streetdirectory.com": [
+   "streetdirectory.com",
+   1
+  ],
+  "Streets GL": [
+   "streets gl",
+   4
+  ],
   "SuperMap": [
    "supermap",
    1
+  ],
+  "Sygic": [
+   "sygic",
+   6
+  ],
+  "TOXMAP": [
+   "toxmap",
+   2
   ],
   "Tegola": [
    "tegola",
@@ -452,6 +748,10 @@
   ],
   "TerriaJS": [
    "terriajs",
+   1
+  ],
+  "Thunderforest": [
+   "thunderforest",
    1
   ],
   "Tile38": [
@@ -470,13 +770,29 @@
    "torchgeo",
    1
   ],
+  "Traccar": [
+   "traccar",
+   8
+  ],
   "Turf.js": [
    "turf.js",
    3
   ],
+  "US Census Geocoder": [
+   "census geocoder",
+   1
+  ],
+  "ViewRanger": [
+   "viewranger",
+   2
+  ],
   "Waze": [
    "waze",
    261
+  ],
+  "Wherobots": [
+   "wherobots",
+   4
   ],
   "Wikiloc": [
    "wikiloc",
@@ -502,6 +818,10 @@
    "deck.gl",
    27
   ],
+  "featureserver": [
+   "featureserver",
+   3
+  ],
   "geojson-vt": [
    "geojson-vt",
    1
@@ -518,6 +838,14 @@
    "gpsd",
    6
   ],
+  "gstat": [
+   "gstat",
+   2
+  ],
+  "iD": [
+   "id editor",
+   13
+  ],
   "iGO": [
    "magic lane",
    2
@@ -530,9 +858,33 @@
    "libpostal",
    8
   ],
+  "lidR": [
+   "lidr",
+   2
+  ],
   "lonboard": [
    "lonboard",
    1
+  ],
+  "mapgl": [
+   "mapgl",
+   1
+  ],
+  "micromap": [
+   "micromap",
+   1
+  ],
+  "ohsome Dashboard": [
+   "ohsome",
+   1
+  ],
+  "onX Hunt": [
+   "onx hunt",
+   3
+  ],
+  "openclimbing.org": [
+   "openclimbing.org",
+   4
   ],
   "openrouteservice": [
    "openrouteservice",
@@ -544,6 +896,10 @@
   ],
   "pg_tileserv": [
    "pg_tileserv",
+   1
+  ],
+  "prettymapp": [
+   "prettymapp",
    1
   ],
   "pygeoapi": [

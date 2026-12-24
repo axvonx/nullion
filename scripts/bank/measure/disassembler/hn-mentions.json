@@ -1,10 +1,22 @@
 {
- "hn": "local copy of Hacker News, indexed 2026-12-05",
+ "hn": "local copy of Hacker News, indexed 2026-12-22",
  "measured": "2026-12-01",
  "people": {
+  "Apktool": [
+   "apktool",
+   7
+  ],
+  "BAP": [
+   "binary analysis platform",
+   3
+  ],
   "Binary Ninja": [
    "binary ninja",
    31
+  ],
+  "Ddisasm": [
+   "ddisasm",
+   1
   ],
   "Fernflower": [
    "fernflower",
@@ -17,6 +29,10 @@
   "Hex-Rays": [
    "hexrays",
    10
+  ],
+  "Hiew": [
+   "hacker's view",
+   2
   ],
   "Hopper": [
    "hopper disassembler",
@@ -42,13 +58,41 @@
    "jd-gui",
    10
   ],
+  "JPEXS Free Flash Decompiler": [
+   "ffdec",
+   1
+  ],
+  "LLM4Decompile": [
+   "llm4decompile",
+   3
+  ],
+  "OllyDbg": [
+   "ollydbg",
+   13
+  ],
+  "PyLingual": [
+   "pylingual",
+   1
+  ],
   "RetDec": [
    "retdec",
    2
   ],
+  "SmartDec": [
+   "smartdec",
+   1
+  ],
+  "VB Decompiler": [
+   "vb decompiler",
+   1
+  ],
   "Vineflower": [
    "vineflower",
    9
+  ],
+  "W32Dasm": [
+   "w32dasm",
+   1
   ],
   "Zydis": [
    "zydis",
@@ -58,8 +102,16 @@
    "baksmali",
    1
   ],
+  "cuobjdump": [
+   "cuobjdump",
+   3
+  ],
   "da65": [
    "da65",
+   1
+  ],
+  "dewolf": [
+   "dewolf",
    1
   ],
   "dnSpy": [
@@ -69,6 +121,10 @@
   "dotPeek": [
    "dotpeek",
    4
+  ],
+  "dumpbin": [
+   "dumpbin",
+   3
   ],
   "iced-x86": [
    "iced-x86",
@@ -86,17 +142,41 @@
    "llvm-objdump",
    1
   ],
+  "m2c": [
+   "mips to c",
+   1
+  ],
   "ndisasm": [
    "ndisasm",
    3
+  ],
+  "nvdisasm": [
+   "nvdisasm",
+   2
+  ],
+  "obj2asm": [
+   "obj2asm",
+   1
   ],
   "objdump": [
    "objdump",
    51
   ],
+  "otool": [
+   "otool",
+   7
+  ],
+  "rev.ng": [
+   "rev.ng",
+   3
+  ],
   "rizin": [
    "rizin",
    6
+  ],
+  "wasm-decompile": [
+   "wasm-decompile",
+   1
   ]
  },
  "since": "2024-12-01"

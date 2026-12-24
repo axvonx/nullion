@@ -39,3 +39,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Sturm–Habicht sequence (suggested: heisenbug) — Sturm–Habicht sequence is a root-counting/algebraic tool, not an iterative method.
 - Thom encoding (suggested: heisenbug) — Thom encoding identifies real algebraic numbers symbolically; not numerical iteration.
 - Whittaker's Root Series (suggested: heisenbug) — Series expansion for a root, not an iterative method
+
+## 2026-12-24
+
+- Natural parameter continuation (suggested: race) — Generic path-tracing technique for solution branches, not a named root method.
+- Predictor–corrector continuation (suggested: leak) — Generic continuation scheme description, not a named root-finding method.
+- Pseudo-arclength continuation (suggested: race) — Keller's branch-tracing continuation technique, not a root-finding method itself.
+- Moore–Skelboe algorithm (suggested: heisenbug) — Interval global optimization branch-and-bound, not root-finding.

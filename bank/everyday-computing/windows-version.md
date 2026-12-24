@@ -20,7 +20,7 @@ lead: windows, windows nt
 ## Null pointer exception
 - Windows Mobile | WinMo | Windows Smartphone | Microsoft Windows Mobile | Win Mobile | MS Windows Mobile (auto)
 - Windows 3.1 | Win3.1 | Windows for Workgroups 3.11 | Windows for Workgroups 3.1 | Janus (auto)
-- Windows Me | Windows Millennium Edition | WinME | Me (auto)
+- Windows Me | Windows Millennium Edition | WinME | Me | Millennium (auto)
 - Windows NT 4.0 | NT4 | WinNT4 | Windows NT 4.0 Server | Windows NT 4.0 Server, Enterprise Edition | Windows NT 4.0 Server Enterprise | Windows NT 4.0 Terminal Server Edition | Windows NT 4.0 Workstation (auto)
 - Windows 2000 | Win2K | W2K | Win2000 | Windows NT 5.0 (auto)
 - Windows Vista (auto)

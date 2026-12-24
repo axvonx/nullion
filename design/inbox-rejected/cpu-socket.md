@@ -34,3 +34,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Slot (suggested: npe) — Generic slot term; Slot 1 and Slot 2 are out of scope.
 - rPGA (suggested: race) — Package-type name, not a socket.
+
+## 2026-12-24
+
+- Socket FP5 | Socket Fr5 (suggested: race) — FP5 is a soldered BGA package with no socket.
+- Socket FP6 | Socket Fr6 (suggested: race) — FP6 is a soldered BGA package with no socket.
