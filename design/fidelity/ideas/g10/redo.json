@@ -1,0 +1,34 @@
+[
+ {
+  "sketch": "hoop-snake-runtime",
+  "redo": "hoop-snake-runtime--grand",
+  "kind": "grand",
+  "differs": "Two snakes hold each other's tails in one hoop. A peg comes out of the wall to hold the green one, so its count is 2; when the peg slides back, both counts read 1 and the two snakes turn see-through, out of anyone's reach but still there.",
+  "done": "You liked it, so the only addition is that the snakes turn see-through while nothing outside holds them.",
+  "means": "Two objects that point at each other keep each other's count above zero, so counting alone never frees them, although nothing else can reach them."
+ },
+ {
+  "sketch": "mm-wire-kernel-mm",
+  "redo": "mm-wire-kernel-mm--grand",
+  "kind": "grand",
+  "differs": "A wire frame looks at a see-through block that is only promised to it, reaches in and touches it, and the block fills in solid under its hand. When the block is taken back, the see-through promise is left.",
+  "done": "You liked it, so the only addition is that the promised block is see-through until the first touch makes it real.",
+  "means": "Memory that is promised to a program takes up no real room until the program first touches it."
+ },
+ {
+  "sketch": "stuck-bell-drivers",
+  "redo": "stuck-bell-drivers--grand",
+  "kind": "grand",
+  "differs": "It rings hard, sound flying off both sides, until a big lid drops over it. The lid turns see-through and there it is, still ringing for all it is worth, but not a sound comes out.",
+  "done": "You liked it, so the changes are that it rings harder and longer, and that the lid turns see-through to show it still ringing unheard.",
+  "means": "A device that keeps raising an interrupt nobody handles gets that line switched off by the kernel; the device may go on ringing, but the kernel has stopped listening."
+ },
+ {
+  "sketch": "tortoise-firmware",
+  "redo": "tortoise-firmware--grand",
+  "kind": "grand",
+  "differs": "An update fills the bar in its brick shell, the bar turns red and it pulls everything in. The lights flicker out, one last spark shows, and the brick goes grey and dead before the next tortoise comes along.",
+  "done": "You liked it, so the only addition is a last flicker, after which the brick turns grey.",
+  "means": "A device whose update fails can be bricked and never start again."
+ }
+]

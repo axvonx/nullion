@@ -95,6 +95,106 @@
      "extra": "The quiet waddle from 0.0 to 1.5 s and some of the time under the cup."
     }
    }
+  },
+  "grand": {
+   "name": "The stuck bell",
+   "layer": "drivers",
+   "rarity": "rare",
+   "version": "grand",
+   "src": "ideas/g10/stuck-bell-drivers--grand.webp",
+   "seconds": 7.0,
+   "rule": "mend",
+   "sees": "yes",
+   "clicks": "partly",
+   "wait": 6.0,
+   "longest": 9.5,
+   "quick": false,
+   "fun": 3.0,
+   "took_for": "Masking an interrupt, or a stuck interrupt",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "near",
+    "loop1": "near",
+    "named0": "near",
+    "named1": "near"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "a pink one-eyed bell-shaped blob with an antenna",
+     "doing": "wobbling and buzzing, like it's ringing or vibrating"
+    },
+    "see1": {
+     "card": 2,
+     "is": "a pink one-eyed blob with an antenna, and a big grey cup",
+     "doing": "a ghostly cup comes down over it, then turns solid and covers it like a hat"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "a pink one-eyed ringing bell with little feet, and an upturned grey cup",
+     "happens": "The bell creature buzzes with sound waves until a cup drops over it and hides the noise, a see-through view shows it still sitting inside, and the cup lifts to reveal it ringing again.",
+     "guess": "Masking an interrupt: the device's signal is blocked from getting through for a while but is not lost, and it is still there when unmasked.",
+     "sure": "yes",
+     "beats": [
+      [
+       3.5,
+       4.5
+      ],
+      [
+       6.0,
+       6.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "Most of the first 3.5 s of plain ringing; about 1.5 s would set it up."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "pink one-eyed alarm bell creature under a grey cup",
+     "happens": "The pink bell rings and wobbles until a cup drops over it and hides its ringing, the cup turns see-through to show it still inside, and then lifts to reveal it ringing again.",
+     "guess": "Masking an interrupt: the device's signal is blocked for a while but stays pending and gets through once unmasked.",
+     "sure": "yes",
+     "beats": [
+      [
+       3.5,
+       6.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "Most of the first 3.5 s of ringing could be cut to about one second."
+    },
+    "named0": {
+     "card": 2,
+     "is": "a pink one-eyed bell creature ringing, then covered by a grey cup",
+     "happens": "The bell rings nonstop until an upturned cup is lowered over it and hides the ringing, but it is still under there and starts ringing again as soon as the cup lifts.",
+     "guess": "A stuck interrupt: a device keeps its interrupt line asserted because it is never acknowledged or cleared, and masking it only silences it until unmasked, when it fires again.",
+     "sure": "yes",
+     "beats": [
+      [
+       4.0,
+       6.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "Most of the identical ringing from 0.0 to 3.5 s could be cut to about a second and a half."
+    },
+    "named1": {
+     "card": 2,
+     "is": "a pink one-eyed bell creature ringing under a grey cup",
+     "happens": "The bell rings nonstop until a cup drops over it and hides the ringing, and when the cup lifts it is still ringing.",
+     "guess": "A device interrupt that stays asserted because the driver never acknowledges it: masking it only hides it, and it fires again as soon as it is unmasked.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       4.0,
+       6.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "Most of the first four seconds of identical ringing could be cut to about a second and a half."
+    }
+   }
   }
  },
  "gauge-crab-kernel-vfs": {
@@ -207,6 +307,118 @@
      ],
      "fun": 3,
      "extra": "The return trip repeats the point, and the long pause on the NTFS rails from 3.5 to 5.0 s could be shortened."
+    }
+   }
+  },
+  "fix": {
+   "name": "Any-rail trolley",
+   "layer": "kernel-vfs",
+   "rarity": "uncommon",
+   "version": "fix",
+   "src": "ideas/g7/gauge-crab-kernel-vfs--fix.webp",
+   "seconds": 4.1,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 2.8,
+   "longest": 4.0,
+   "quick": true,
+   "fun": 3.2,
+   "took_for": "Virtual file system: one interface, many file systems",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 6,
+     "is": "an orange robot cart with googly eyes",
+     "doing": "straddling NTFS and ext4 tracks, looking back and forth between them"
+    },
+    "see1": {
+     "card": 5,
+     "is": "an orange robot car with googly eyes",
+     "doing": "squeezing its wheels inward to move from NTFS rails onto ext4 rails, seemingly adjusting its width"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "a little orange cart with googly eyes and adjustable wheels",
+     "happens": "It moves between a narrow yellow track labelled ext4 and a wide blue track labelled NTFS, spreading or pulling in its wheels to fit each one.",
+     "guess": "The virtual file system lets the same operations work on different file systems such as ext4 and NTFS by adapting to each one underneath a common interface.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.0,
+       2.0
+      ],
+      [
+       2.5,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": ""
+    },
+    "loop1": {
+     "card": 3,
+     "is": "an orange wheeled robot between two rail tracks",
+     "happens": "A little orange cart hops from the yellow ext4 track to the blue NTFS track, spreading its wheels wider to fit, then hops back and pulls them in again.",
+     "guess": "The virtual file system layer gives one interface that adapts to different file system drivers, so the same operations work on ext4 and NTFS.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.0
+      ],
+      [
+       2.5,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The return trip could be left out."
+    },
+    "named0": {
+     "card": 2,
+     "is": "an orange cart with googly eyes over two sets of toy rails",
+     "happens": "The cart moves between the yellow ext4 track and the blue NTFS track, spreading its wheels wider for one and pulling them in for the other.",
+     "guess": "The virtual file system layer, which gives programs one common interface that works over different file systems such as ext4 and NTFS.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.0
+      ],
+      [
+       2.5,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The return trip repeats the point, though it closes the loop nicely."
+    },
+    "named1": {
+     "card": 3,
+     "is": "An orange cart with googly eyes on two sets of rails labelled NTFS and ext4",
+     "happens": "The cart hops from the ext4 rails to the NTFS rails, spreading its wheels to fit, then hops back and draws them in again.",
+     "guess": "The virtual file system layer giving one common interface that works over different filesystems such as NTFS and ext4.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.0,
+       2.0
+      ],
+      [
+       2.0,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The return trip mostly repeats the point, and the arrows could go since the wheels visibly move."
     }
    }
   }
@@ -511,6 +723,102 @@
      ],
      "fun": 3,
      "extra": "Some of the repeated scrubbing passes and extra foam puffs; one scrub and then the creature still there would do."
+    }
+   }
+  },
+  "grand": {
+   "name": "Flash tick",
+   "layer": "firmware",
+   "rarity": "legendary",
+   "version": "grand",
+   "src": "ideas/g4/barnacle-firmware--grand.webp",
+   "seconds": 5.5,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 7.2,
+   "longest": 10.0,
+   "quick": true,
+   "fun": 3.8,
+   "took_for": "A firmware rootkit that survives reinstalling",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 4,
+     "is": "a red devil bug sitting on a chip",
+     "doing": "getting scrubbed clean by a gloved hand with a brush, then the lights go out"
+    },
+    "see1": {
+     "card": 6,
+     "is": "an angry red bug on a circuit board, like a chip monster",
+     "doing": "getting scrubbed by a yellow-gloved hand with a brush while it glares"
+    },
+    "loop0": {
+     "card": 4,
+     "is": "a red bug-monster on a circuit board being scrubbed",
+     "happens": "A gloved hand scrubs the board until its red traces turn green, but the screen goes dark, the monster on the chip glows, and the red infection spreads back over the board.",
+     "guess": "A firmware rootkit (UEFI bootkit) that survives cleaning or reinstalling and reinfects the system on the next boot.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.0,
+       5.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Part of the dark stretch from 3.0 to 4.0 s could be shortened."
+    },
+    "loop1": {
+     "card": 4,
+     "is": "a red bug on a circuit board being scrubbed",
+     "happens": "A gloved hand scrubs the red infection off a board until the traces turn green, the power goes dark, and the bug on the chip relights and spreads red over the board again.",
+     "guess": "A firmware rootkit (UEFI bootkit) lives in the flash chip, so it survives cleaning or reinstalling and reinfects the system on the next boot.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.0,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Some of the repeated scrubbing and the second still frame of the reinfected board could be shortened."
+    },
+    "named0": {
+     "card": 4,
+     "is": "A red fanged tick sitting on a chip on a circuit board, being scrubbed by a gloved hand",
+     "happens": "A brush scrubs the red infected traces clean and green, but when the board goes dark and powers up again, the tick on the chip spreads the red back everywhere.",
+     "guess": "A UEFI rootkit living in the motherboard's SPI flash survives cleaning or reinstalling the operating system and reinfects the machine at the next boot.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       4.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "Some of the repeated scrubbing from 0.5 to 2.0 s and the long dark stretch."
+    },
+    "named1": {
+     "card": 4,
+     "is": "A red fanged bug clamped on a chip on a circuit board, with a yellow-gloved hand holding a brush",
+     "happens": "The brush scrubs the red infected traces green, the screen goes dark, and the bug lights the traces red again as the board comes back on.",
+     "guess": "A firmware rootkit or implant living in the flash chip that survives cleaning or reinstalling and reinfects the system on the next boot.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Some of the scrubbing time and foam puffs could be trimmed."
     }
    }
   }
@@ -827,6 +1135,102 @@
      ],
      "fun": 3,
      "extra": "The long hold with the solid box from 3.0 to 4.5 s."
+    }
+   }
+  },
+  "grand": {
+   "name": "The empty promise",
+   "layer": "kernel-mm",
+   "rarity": "rare",
+   "version": "grand",
+   "src": "ideas/g10/mm-wire-kernel-mm--grand.webp",
+   "seconds": 6.0,
+   "rule": "mend",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 4.5,
+   "longest": 7.5,
+   "quick": false,
+   "fun": 2.8,
+   "took_for": "Lazy memory allocation on first touch",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 3,
+     "is": "a googly-eyed wire cube with little legs",
+     "doing": "hugging a yellow box that goes from patchy and see-through to solid, then shutting its eyes contentedly"
+    },
+    "see1": {
+     "card": 2,
+     "is": "a yellow block inside a metal frame cage",
+     "doing": "splitting off or dissolving into a pixelated see-through copy of itself"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a box-shaped frame creature with eyes on top, holding a parcel",
+     "happens": "A see-through, speckled outline of a parcel sits inside the creature until its arm pokes it at about 2 s, when it flashes into a solid yellow box, and later, while the eyes are shut, it fades back to the speckled outline around 5 s.",
+     "guess": "Demand paging (lazy allocation): a page frame's contents are only promised until the first access faults them in and makes them real, and they can later be reclaimed.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.5,
+       3.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The long hold on the solid box from about 3.0 to 4.5 s could be shortened."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "a pale blue scaffold cube with eyes, holding a box",
+     "happens": "A see-through, speckled box inside the frame turns solid with a burst when the creature's arm pokes it, then fades back to speckled near the end while the eyes are shut.",
+     "guess": "Demand paging (lazy allocation): a page frame's contents only really materialise when they are first touched.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.5,
+       3.0
+      ]
+     ],
+     "fun": 2,
+     "extra": "The long hold on the solid box from about 3.0 to 4.5 s."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a pale blue wire-frame cage creature with googly eyes, holding a yellow parcel",
+     "happens": "A see-through, dithered ghost box inside the cage turns solid with a burst when the creature's little arm pokes it, stays solid while the eyes close, then fades back to a ghost.",
+     "guess": "Lazy allocation (demand paging): memory is only promised at first, and a real physical page is provided only when it is first touched.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       3.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The long stretch holding the solid box from 3.5 to 4.5 s could be shortened."
+    },
+    "named1": {
+     "card": 2,
+     "is": "a table-like wire frame with eyes, holding a see-through dotted box",
+     "happens": "The creature pokes the ghostly box, which bursts into a solid yellow one, then dozes while the box eventually fades back to a phantom.",
+     "guess": "Lazy allocation (demand paging): memory is promised up front, but a real physical page is only provided when it is first touched.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       3.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "Most of the dozing with the solid box, about 3.0 to 4.5 s."
     }
    }
   }
@@ -1335,6 +1739,150 @@
      "extra": "The blinking, the door and the body's colour shifts add charm but aren't needed."
     }
    }
+  },
+  "fix": {
+   "name": "Mostly-dark tower",
+   "layer": "cmos",
+   "rarity": "uncommon",
+   "version": "fix",
+   "src": "ideas/g9/cm-darkblock-cmos--fix.webp",
+   "seconds": 7.8,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "named",
+   "wait": 2.0,
+   "longest": 3.5,
+   "quick": true,
+   "fun": 2.5,
+   "took_for": "Heat from transistors switching (dynamic power)",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "near",
+    "loop1": "near",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 3,
+     "is": "a little building with eyes and a flame on top",
+     "doing": "bobbing its flame while its windows switch on and off"
+    },
+    "see1": {
+     "card": 6,
+     "is": "a little tower building with eyes and a flame on top",
+     "doing": "its flame shrinks and cools it to blue, then flares back up"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a little tower building with eyes and a flame on its roof",
+     "happens": "The flame swells big every couple of seconds while the building turns pinkish, then shrinks back, as its windows change which ones are lit and its eyes look around.",
+     "guess": "Transistors switching on and off as the clock runs, with each burst of switching drawing power and producing heat (dynamic power dissipation).",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0,
+       1
+      ],
+      [
+       2.5,
+       3.5
+      ],
+      [
+       4,
+       5
+      ],
+      [
+       6.5,
+       7.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The legs, door and eye movements; one flare with its window change would be enough."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "a little tower block with eyes and a flame on top",
+     "happens": "The building's windows light up in changing patterns while the flame on its roof periodically flares big and the walls flush pink.",
+     "guess": "Dynamic power: every time transistors switch state they burn energy as heat, so a chip full of flipping bits gets hot.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0.0,
+       0.5
+      ],
+      [
+       2.5,
+       3.0
+      ],
+      [
+       4.0,
+       4.5
+      ],
+      [
+       6.5,
+       7.0
+      ]
+     ],
+     "fun": 2,
+     "extra": "The repeated flare cycles; one or two would say it."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a little windowed tower with eyes, feet and a flame on top",
+     "happens": "The tower stands glancing about while its window lights change pattern, only a few lit at a time, and every couple of seconds the flame flares big as the tower's body turns pinkish.",
+     "guess": "Dark silicon: only a fraction of a chip's transistors can be powered at once because of heat limits, so most stay dark and the lit ones move around.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.0,
+       1.0
+      ],
+      [
+       2.5,
+       3.5
+      ],
+      [
+       4.0,
+       5.0
+      ],
+      [
+       6.5,
+       7.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "the door and the wandering eyes"
+    },
+    "named1": {
+     "card": 2,
+     "is": "A little tower block with googly eyes and a flame on its head",
+     "happens": "Only a few of its nine windows are lit at a time, the lit ones keep shuffling, and every so often the flame swells and the tower flushes reddish before calming down.",
+     "guess": "Dark silicon: a chip has more transistors than it can power at once without overheating, so most must stay off.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.0,
+       0.5
+      ],
+      [
+       2.5,
+       3.0
+      ],
+      [
+       4.0,
+       4.5
+      ],
+      [
+       6.5,
+       7.0
+      ]
+     ],
+     "fun": 2,
+     "extra": "The repeated flare-ups look much the same, so one or two per loop would be enough."
+    }
+   }
   }
  },
  "fern-runtime": {
@@ -1431,6 +1979,102 @@
      ],
      "fun": 4,
      "extra": "Most of the opening ride (0–2 s) and some of the walk back (5–6.5 s) could be shortened."
+    }
+   }
+  },
+  "grand": {
+   "name": "Lazarus fern",
+   "layer": "runtime",
+   "rarity": "epic",
+   "version": "grand",
+   "src": "ideas/g5/fern-runtime--grand.webp",
+   "seconds": 8.0,
+   "rule": "charm",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 7.5,
+   "longest": 11.5,
+   "quick": false,
+   "fun": 4.0,
+   "took_for": "Object resurrection during garbage collection",
+   "grades": {
+    "see0": "partly",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a cactus-like fuzzy ball in a flowerpot",
+     "doing": "riding a conveyor past a furnace, heating red, then charring black"
+    },
+    "see1": {
+     "card": 2,
+     "is": "a potted fern-like plant with eyes and legs",
+     "doing": "walking on a conveyor belt that leads to a furnace, trying not to get burned"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "potted cactus on a furnace conveyor",
+     "happens": "A dried-up brown cactus rides a belt toward a furnace, gets scorched black, turns green, bursts into a leafy plant with eyes and legs, and scurries back away from the fire before settling into its pot again.",
+     "guess": "Object resurrection in garbage collection: an object about to be reclaimed becomes live again, for example when its finalizer stores a new reference to it, and so escapes destruction.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       2.0,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The slow ride from 0.0 to 1.5 s and most of the walk back after 6.0 s could be shortened."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "dead potted plant on a furnace conveyor",
+     "happens": "A withered brown plant rides a conveyor to a furnace, chars, bursts back to green life, sprouts a face and limbs, and scrambles back away from the fire.",
+     "guess": "Object resurrection: an object about to be garbage-collected becomes live again, for example when its finalizer creates a new reference to it, and so escapes destruction.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       2.0,
+       6.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Much of the slow initial ride from 0.0 to 1.5 s."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a potted plant riding a conveyor belt toward a furnace",
+     "happens": "A dried brown ball of a plant is carried toward the fire, chars black, then bursts into a green fern with eyes and legs that scrambles back along the belt and starts to wilt again.",
+     "guess": "Object resurrection: an object about to be destroyed by the garbage collector becomes reachable again, typically because its finalizer stores a new reference to it, so it escapes collection.",
+     "sure": "yes",
+     "beats": [
+      [
+       3.0,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Most of the slow ride in during the first two seconds could be shortened."
+    },
+    "named1": {
+     "card": 2,
+     "is": "a dried-up potted plant on a conveyor to a furnace",
+     "happens": "A brown, dead-looking plant rides toward the fire, chars, bursts back to life as a green fern with eyes and legs, and scrambles back along the belt.",
+     "guess": "Object resurrection: an object about to be garbage-collected becomes reachable again, typically because its finalizer stores a new reference to it.",
+     "sure": "yes",
+     "beats": [
+      [
+       3.0,
+       5.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The slow ride in from 0.0 to 2.0 s could be much shorter."
     }
    }
   }
@@ -1641,6 +2285,102 @@
      "extra": "The long still wait from 2.5 to 4.0 s could be much shorter."
     }
    }
+  },
+  "fix": {
+   "name": "Dangling link",
+   "layer": "kernel-vfs",
+   "rarity": "uncommon",
+   "version": "fix",
+   "src": "ideas/g7/dangling-shadow-userspace--fix.webp",
+   "seconds": 3.9,
+   "rule": "mend",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 3.4,
+   "longest": 5.4,
+   "quick": false,
+   "fun": 3.0,
+   "took_for": "Dangling symbolic link",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a blue bendy lamp-like arm on two feet",
+     "doing": "looks down at an empty outline on the floor where a folder was, then seems puzzled"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a blue bendy desk-lamp-like arm with little feet",
+     "doing": "setting a yellow folder down on a marked square"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "blue gooseneck arm with a white pointing hand, and a walking folder",
+     "happens": "A folder with little feet stands on a white diamond outline, steps off to the side and vanishes, and then a yellow question mark pops up beside the arm that was pointing at the spot.",
+     "guess": "A dangling reference in the file system, such as a symbolic link whose target has been moved or deleted, so following the path finds nothing.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.0,
+       2.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The last half second or so of the empty spot after the question mark could be trimmed."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a blue bendy pointing arm and a walking folder",
+     "happens": "The arm points at a folder standing on a marked square, the folder walks off, and the arm keeps pointing at the empty square while a question mark appears.",
+     "guess": "A dangling symbolic link: it still points to a path after the file or directory there has been moved or removed.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.5,
+       2.5
+      ]
+     ],
+     "fun": 3,
+     "extra": ""
+    },
+    "named0": {
+     "card": 1,
+     "is": "a blue bent pipe-arm with a white pointing hand, over a floor marker",
+     "happens": "A folder with feet stands on a diamond outline under the pointing hand, then walks off and vanishes, leaving the hand still pointing at the empty spot until a question mark appears.",
+     "guess": "A dangling symbolic link: the link still points to a path after the target file or folder has been moved or deleted, so following it fails.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       2.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The final half second or so of waiting on the empty spot after the question mark."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a blue bendy arm on feet with a white pointing finger, beside a walking yellow folder",
+     "happens": "The folder on a marked floor tile walks away, the arm keeps pointing at the empty tile, and a question mark appears.",
+     "guess": "A dangling symbolic link: the link still holds the path after its target has been moved or deleted, so following it finds nothing.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.5,
+       2.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The later stretch of the arm pointing with nothing new happening could be shorter."
+    }
+   }
   }
  },
  "coil-bandgap": {
@@ -1847,6 +2587,106 @@
      ],
      "fun": 2,
      "extra": "Most of the unchanging hold from about 2.5 to 3.5 s."
+    }
+   }
+  },
+  "grand": {
+   "name": "Hoop snakes",
+   "layer": "runtime",
+   "rarity": "rare",
+   "version": "grand",
+   "src": "ideas/g10/hoop-snake-runtime--grand.webp",
+   "seconds": 5.0,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 4.0,
+   "longest": 6.5,
+   "quick": false,
+   "fun": 3.0,
+   "took_for": "A reference cycle counting can't free",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 5,
+     "is": "two snakes, green and pink, biting each other's tails in a ring",
+     "doing": "count drops from 2 to 1, then both start dissolving away"
+    },
+    "see1": {
+     "card": 2,
+     "is": "two snakes, green and pink, each with a number",
+     "doing": "biting each other's tails in a ring; one count ticks up to 2"
+    },
+    "loop0": {
+     "card": 3,
+     "is": "two snakes biting each other in a ring, with number badges",
+     "happens": "The two snakes hold each other in a loop while the upper badge drops from 2 to 1, both fade into a dotted ghost, then they return and the badge goes back to 2.",
+     "guess": "A reference cycle: two objects that reference each other keep their counts at 1 after the outside reference is dropped, so reference counting never frees them and a cycle-detecting garbage collector has to.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The bobbing and the floor stripes."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "green and pink snakes biting each other in a ring",
+     "happens": "The two creatures hold each other in a ring, the green one's count drops from 2 to 1 as something outside lets go, then both fade to a dotted ghost before coming back solid.",
+     "guess": "A reference cycle: two objects keep each other's reference counts at 1 though nothing else can reach them, so only a tracing cycle collector can free them.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       3.0
+      ]
+     ],
+     "fun": 3,
+     "extra": ""
+    },
+    "named0": {
+     "card": 3,
+     "is": "two snakes, green and pink, biting each other into a ring with number badges",
+     "happens": "The snakes' ring shows counts of 2 and 1, the top count drops to 1, both fade into a dotted ghost as if about to vanish, then return and the 2 comes back.",
+     "guess": "A reference cycle: two objects that point to each other keep their reference counts at 1 after outside references are gone, so reference counting never frees them and a cycle collector has to find them.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.0,
+       2.0
+      ],
+      [
+       1.5,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "the background panel and striped floor"
+    },
+    "named1": {
+     "card": 2,
+     "is": "a green and a pink snake biting each other's tails in a ring, with number badges",
+     "happens": "A small orange thing in the middle lets go of the green snake, its number drops from 2 to 1, both snakes fade to a speckled ghost, then they turn solid again and the number returns to 2.",
+     "guess": "A reference cycle: two objects keep each other's reference count at 1 after the outside reference is dropped, so counting alone never frees them and a cycle-detecting garbage collector has to.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       2.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The long faded stretch could be shortened."
     }
    }
   }
@@ -2417,6 +3257,102 @@
      ],
      "fun": 4,
      "extra": "The reading pose from 5.0 to 6.0 s and the big hop back into the cup could be trimmed."
+    }
+   }
+  },
+  "fix": {
+   "name": "Blocked dormouse",
+   "layer": "kernel-sched",
+   "rarity": "common",
+   "version": "fix",
+   "src": "ideas/g8/dormouse-kernel-sched--fix.webp",
+   "seconds": 6.7,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 4.4,
+   "longest": 7.7,
+   "quick": false,
+   "fun": 4.0,
+   "took_for": "A blocked task sleeping until woken",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "a squirrel-like critter on a teacup",
+     "doing": "waking with a start as mail arrives, then climbing out of the cup"
+    },
+    "see1": {
+     "card": 3,
+     "is": "a squirrel-like critter with a teacup bed and mailbox",
+     "doing": "gets mail, leaps up, and curls into the teacup to sleep"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "a squirrel-like dormouse asleep in a teacup",
+     "happens": "A letter pops out of a mailbox and wakes the sleeper, which hops out, reads it, posts a letter back and returns to the cup to curl up.",
+     "guess": "A blocked task sleeping until a message arrives in its mailbox, when the scheduler wakes it to handle it, send a reply and block again.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.0,
+       3.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long reading hold from 3.5 to 4.5 s could be shortened."
+    },
+    "loop1": {
+     "card": 3,
+     "is": "a dormouse asleep in a teacup beside a mailbox",
+     "happens": "A letter pops out of the mailbox, wakes the sleeping animal, which hops out, reads it, posts a letter back and curls up asleep in the cup again.",
+     "guess": "A sleeping (blocked) process that uses no CPU until an event wakes it, handles the event, and goes back to sleep.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       2.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long hold while reading the letter (about 4.0 to 4.5 s) could be shortened."
+    },
+    "named0": {
+     "card": 2,
+     "is": "A dormouse asleep in a teacup beside a red mailbox",
+     "happens": "The dormouse sleeps until a letter pops out of the mailbox, wakes with a start, reads it, posts a letter back and returns to sleep in the cup.",
+     "guess": "A blocked process or thread sleeps, using no CPU, until the message or I/O it is waiting for arrives and wakes it, then runs and blocks again.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       2.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Much of the reading pause from 3.5 to 4.5 s could be shortened."
+    },
+    "named1": {
+     "card": 3,
+     "is": "a dormouse asleep in a teacup next to a red mailbox",
+     "happens": "A letter arrives and wakes the dormouse, which reads it, posts a letter back, and hops into the cup to sleep again.",
+     "guess": "A blocked process or thread that sleeps, using no CPU, until the message or I/O it is waiting for arrives and wakes it to run.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       2.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The stretch of sitting and reading from 3.5 to 4.5 s could be shorter."
     }
    }
   }
@@ -6754,6 +7690,102 @@
      "extra": "The repeated barking (2.0–3.0 s) and the long belly-up stretch after the visitor has gone through (7.5–8.0 s)."
     }
    }
+  },
+  "fix": {
+   "name": "Silent Bob's guard dog",
+   "layer": "ring-3",
+   "rarity": "legendary",
+   "version": "fix",
+   "src": "ideas/g9/hound-ring-3--fix.webp",
+   "seconds": 9.0,
+   "rule": "mend",
+   "sees": "no",
+   "clicks": "alone",
+   "wait": 7.0,
+   "longest": 11.5,
+   "quick": false,
+   "fun": 4.0,
+   "took_for": "Intel AMT empty-password authentication bypass",
+   "grades": {
+    "see0": "partly",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "a big floppy-eared guard dog, with a small green-hooded person",
+     "doing": "the person gives a starred-out password at a cabinet; the dog barks at first (red X), then just watches"
+    },
+    "see1": {
+     "card": 2,
+     "is": "a fluffy cream animal lying belly-up, with a tiny green hooded figure",
+     "doing": "the green one sneaks into a door while the big one stays sprawled asleep or knocked out"
+    },
+    "loop0": {
+     "card": 4,
+     "is": "a guard dog between two doors and a small green hooded intruder",
+     "happens": "The dog barks away the intruder's four-star passwords, but when the intruder submits an empty one the dog accepts it, rolls over and lets them through the door.",
+     "guess": "The Intel Management Engine's AMT authentication bypass (CVE-2017-5689), where sending an empty password response was accepted as valid and granted remote admin access.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       6.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The repeated rejections (2.0–3.0 s) could be trimmed to a single one."
+    },
+    "loop1": {
+     "card": 4,
+     "is": "a guard dog between a door and a password post",
+     "happens": "A green hooded figure's starred passwords are barked away with red crosses, then it submits an empty one, gets a green tick, and slips through the door while the dog rolls over.",
+     "guess": "The Intel AMT authentication bypass (CVE-2017-5689), where sending an empty password response to the Management Engine's remote admin interface was accepted as correct.",
+     "sure": "yes",
+     "beats": [
+      [
+       3.5,
+       6.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Some of the repeated rejections (2.0 to 3.0) and the dog lying around from 7.5 on."
+    },
+    "named0": {
+     "card": 4,
+     "is": "a floppy-eared guard dog between a door and a kiosk, with a small green hooded visitor",
+     "happens": "The dog barks away the visitor's starred passwords, but when the visitor offers an empty one it gets a green tick, and the dog rolls over while the visitor walks through the door.",
+     "guess": "The Intel AMT \"Silent Bob is Silent\" flaw (CVE-2017-5689), where sending an empty authentication response got you in to the Management Engine's remote admin without the password.",
+     "sure": "yes",
+     "beats": [
+      [
+       4.0,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The wrong-password barking could be cut to about one second, but some of it is needed to contrast with the empty one."
+    },
+    "named1": {
+     "card": 4,
+     "is": "A spotted guard dog between a door and a booth, with a small hooded green intruder",
+     "happens": "The dog barks away the intruder's starred passwords, but when the intruder submits an empty one it gets a green tick, the dog rolls over, and the intruder strolls through the door.",
+     "guess": "The Intel AMT \"Silent Bob is Silent\" flaw (CVE-2017-5689), where sending an empty authentication response passed the password check and gave remote admin access.",
+     "sure": "yes",
+     "beats": [
+      [
+       4.0,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The repeated rejections from 2.0 to 3.0 s could be trimmed to one."
+    }
+   }
   }
  },
  "runaway-quill-libraries": {
@@ -8086,6 +9118,142 @@
      "extra": "The scribble line at the bottom and the binder rings could go."
     }
    }
+  },
+  "grand": {
+   "name": "The moth in the logbook",
+   "layer": "drivers",
+   "rarity": "legendary",
+   "version": "grand",
+   "src": "ideas/g4/relay-moth-drivers--grand.webp",
+   "seconds": 5.3,
+   "rule": "quick",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 1.7,
+   "longest": 4.2,
+   "quick": true,
+   "fun": 3.0,
+   "took_for": "The first computer bug, a moth",
+   "grades": {
+    "see0": "partly",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a golden moth on a notepad page",
+     "doing": "peeling up off the page, coming alive and growing, shedding a bandage"
+    },
+    "see1": {
+     "card": 6,
+     "is": "a moth taped onto a notebook page, like the first computer bug",
+     "doing": "sitting there as sparkly little butterflies burst outward and vanish, then squinting"
+    },
+    "loop0": {
+     "card": 3,
+     "is": "a taped moth pinned on a notebook page",
+     "happens": "A moth taped to a page marked 9/9 glows bright, rises larger, bursts into many small moths, and settles back as the taped moth.",
+     "guess": "The first actual computer \"bug\", the moth taped into the Harvard Mark II logbook on 9 September, standing for a bug, here in drivers, that can multiply.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       0.5
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1.5,
+       1.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The glow and burst into small moths, roughly 2 to 5 s."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "taped moth on a lined logbook page",
+     "happens": "A moth taped to a page dated 9/9 wiggles, glows gold and swells, then bursts into a ring of little moths while the original settles back under its tape.",
+     "guess": "The \"first computer bug\": the real moth taped into the Harvard Mark II logbook on 9 September 1947, standing for a bug.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       4.5,
+       4.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The golden glow and burst of little moths (2.0 to 4.5 s) could go without losing the reference."
+    },
+    "named0": {
+     "card": 3,
+     "is": "taped moth on a dated logbook page",
+     "happens": "A moth taped to a page marked 9/9 flutters its wings, swells into a glowing golden form, then bursts into many small moths while the taped one remains.",
+     "guess": "The first 'computer bug', the moth taped into the Harvard Mark II logbook on 9 September 1947, standing for software bugs, here in drivers, which may multiply.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.5,
+       0.5
+      ],
+      [
+       1.0,
+       1.0
+      ],
+      [
+       1.5,
+       1.5
+      ],
+      [
+       2.0,
+       2.0
+      ],
+      [
+       4.5,
+       4.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The golden glow and burst are not needed to identify the logbook moth."
+    },
+    "named1": {
+     "card": 2,
+     "is": "a moth taped into a lined logbook",
+     "happens": "A moth taped to a page dated 9/9 twitches, glows gold and swells, then bursts into a ring of little moths, leaving the taped one behind.",
+     "guess": "The first computer \"bug\": the real moth found in the Harvard Mark II relay and taped into the logbook on 9 September 1947, the story behind calling a fault a bug.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       4.5,
+       4.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The golden glow and the burst into little moths aren't needed for the point."
+    }
+   }
   }
  },
  "comment-mangle-bytecode": {
@@ -8750,6 +9918,102 @@
      ],
      "fun": 4,
      "extra": "The long stretch of chewing from 3.0 to 4.5 s could be shortened."
+    }
+   }
+  },
+  "fix": {
+   "name": "Thundering herd",
+   "layer": "kernel-sched",
+   "rarity": "uncommon",
+   "version": "fix",
+   "src": "ideas/g8/sheep-kernel-sched--fix.webp",
+   "seconds": 5.0,
+   "rule": "mend",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 5.5,
+   "longest": 8.0,
+   "quick": false,
+   "fun": 3.5,
+   "took_for": "The thundering herd problem",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 3,
+     "is": "a flock of pastel sheep",
+     "doing": "crowding in to eat one tuft of grass, which the middle sheep also has"
+    },
+    "see1": {
+     "card": 3,
+     "is": "five pastel sheep in a ring",
+     "doing": "standing around a little brown spot that shrinks away, then all ducking their heads down, seemingly to sleep or graze"
+    },
+    "loop0": {
+     "card": 3,
+     "is": "five pastel sheep and a tuft of grass",
+     "happens": "Grass sprouts in front of the white sheep, all the others wake and rush in around it, the white one eats the grass, and the rest wander off disappointed.",
+     "guess": "The thundering herd problem: one event wakes every waiting thread, but only one gets to handle it and the rest woke for nothing.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.0,
+       4.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The last second of milling about could be trimmed."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "five pastel sheep and a grass tuft",
+     "happens": "Five dozing sheep perk up when a tuft of grass sprouts by the white one, all crowd in toward it, only the white sheep gets to eat it, and the others turn away and drift back to their spots.",
+     "guess": "The thundering herd problem: one event wakes every waiting thread or process, only one can claim it, and the rest were woken for nothing and go back to sleep.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       3.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The end of the walk back (about 4.0 to 4.5 s) could be shortened, since the others turning away already shows they got nothing."
+    },
+    "named0": {
+     "card": 3,
+     "is": "Five pastel sheep and one tuft of grass",
+     "happens": "Sleeping sheep all wake when a single tuft of grass appears and crowd toward it, the white one eats it, and the others wander back with nothing.",
+     "guess": "The thundering herd problem: one event wakes every waiting thread or process, only one can take it, and the rest wasted a wake-up and go back to sleep.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The slow walk back after 3.5 s could be trimmed."
+    },
+    "named1": {
+     "card": 1,
+     "is": "five pastel sheep and a grass tuft",
+     "happens": "Five sleeping sheep see a grass tuft sprout by the white one, all wake and rush toward it, the white one eats it, and the others turn away and drift back.",
+     "guess": "The thundering herd problem: one event wakes every waiting process or thread, but only one gets the resource and the rest wake for nothing and go back to sleep.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       3.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Some of the slow walking back and the repeated crowded frames from 2.0 to 3.0 s could be shortened."
     }
    }
   }
@@ -16357,6 +17621,130 @@
      "extra": "The quiet holding poses between sounds, especially the extra bear stills from 4.0 to 4.5 s, could be shortened; one of the three forms could also go, though the third makes the pattern clearer."
     }
    }
+  },
+  "grand": {
+   "name": "The leshy",
+   "layer": "runtime",
+   "rarity": "mythic",
+   "version": "grand",
+   "src": "ideas/g0/leshy-runtime--grand.webp",
+   "seconds": 10.0,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 4.1,
+   "longest": 7.4,
+   "quick": true,
+   "fun": 4.0,
+   "took_for": "Polymorphism through dynamic dispatch",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a little bear with green leaf bits",
+     "doing": "saying \"roar!\" at a speak() call, then bursting into leaves"
+    },
+    "see1": {
+     "card": 5,
+     "is": "a bearded tree man labeled speak()",
+     "doing": "fading in and laughing \"HA HA!\" with his arms spread"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "an antlered, leafy forest spirit that shapeshifts",
+     "happens": "Under a constant \"speak()\" label it laughs \"ha ha!\", bursts into leaves and becomes a bear that roars, then an owl that hoots, then a big glowing tree-antlered version of itself that shouts HA, before shrinking back small.",
+     "guess": "Polymorphism (dynamic dispatch): the same speak() call runs a different method depending on the object's actual runtime type.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       5.5
+      ],
+      [
+       3.0,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The return of the big form (6.0-9.5 s) repeats the laughing creature and could be cut."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "antlered, leaf-bearded forest spirit shapeshifter",
+     "happens": "Under a constant \"speak()\" label, the creature bursts into leaves and turns into a bear, an owl and a giant tree-antlered version of itself, each answering with its own sound (\"ha ha!\", \"roar!\", \"hoo hoo!\", \"HA HA!\") before shrinking back.",
+     "guess": "Polymorphism with dynamic dispatch: the same method call, speak(), runs different behaviour depending on the object's actual type at runtime.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       3.0
+      ],
+      [
+       3.0,
+       5.0
+      ],
+      [
+       5.5,
+       8.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The giant tree form and its long dark reassembly (6.0 to 9.5 s) add spectacle, but the bear and owl already make the point."
+    },
+    "named0": {
+     "card": 1,
+     "is": "A bearded, antlered forest spirit that changes into a bear, an owl and a tree giant",
+     "happens": "Under a constant \"speak()\" label, the creature bursts into leaves, changes shape several times, and each form answers in its own way: \"ha ha!\", \"roar!\", \"hoo hoo!\" and a big \"HA HA!\" before shrinking tiny.",
+     "guess": "Polymorphism through dynamic dispatch: the same speak() call runs a different method depending on the object's actual type at runtime.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       3.0
+      ],
+      [
+       3.0,
+       5.0
+      ],
+      [
+       5.5,
+       8.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The tiny shrunken form at the end and some of the long leafy transformation between the owl and the giant."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a bearded, antlered forest spirit that shapeshifts",
+     "happens": "Under a constant speak() label, it laughs as a forest man, turns into a bear that roars, then an owl that hoots, bursts into leaves, grows into a giant tree-antlered form that laughs loudly, and shrinks back.",
+     "guess": "Polymorphism with dynamic dispatch: the same speak() call runs different behaviour depending on the object's actual type at runtime.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       3.0
+      ],
+      [
+       3.5,
+       5.0
+      ],
+      [
+       5.5,
+       8.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The giant final form and the shrinking could go, since man, bear and owl already show one call giving different results."
+    }
+   }
   }
  },
  "frozen-snail-application": {
@@ -17975,6 +19363,102 @@
      "extra": "Much of the opening walk in place before it approaches the stump."
     }
    }
+  },
+  "fix": {
+   "name": "Walking tree pot",
+   "layer": "kernel-vfs",
+   "rarity": "uncommon",
+   "version": "fix",
+   "src": "ideas/g7/mount-pot-kernel-vfs--fix.webp",
+   "seconds": 4.3,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 4.1,
+   "longest": 6.3,
+   "quick": false,
+   "fun": 3.2,
+   "took_for": "Mounting and unmounting a file system",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "a flowerpot with eyes, on a folder tree's branch",
+     "doing": "sprouting a little tree of blue folders"
+    },
+    "see1": {
+     "card": 4,
+     "is": "a flowerpot creature with eyes and a little blue sprout",
+     "doing": "hopping off a branch of a folder tree and walking away"
+    },
+    "loop0": {
+     "card": 4,
+     "is": "a potted folder plant beside a folder tree",
+     "happens": "A potted plant hops onto a stump branch of the big folder tree, its blue folders spread out, then they fold back and it hops off.",
+     "guess": "Mounting a file system: another volume is attached at a mount point in the directory tree, its contents become accessible, and it is later unmounted.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.5
+      ]
+     ],
+     "fun": 3,
+     "extra": ""
+    },
+    "loop1": {
+     "card": 2,
+     "is": "a potted plant with eyes beside a folder tree",
+     "happens": "A flowerpot with a small blue folder plant hops onto the cut stump of a branch on the yellow folder tree, sprouts into a bigger bunch of blue folders, then shrinks and hops off again.",
+     "guess": "Mounting a file system: a separate volume is attached at a mount point in the directory tree, its contents become accessible there, and it is later unmounted.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The unmounting hop at the end could be left out."
+    },
+    "named0": {
+     "card": 4,
+     "is": "potted plant with folders walking to a tree",
+     "happens": "A small pot with blue folder leaves hops onto a stump on a branch of a yellow folder tree, spreads its blue folders, then folds them and hops off.",
+     "guess": "Mounting a filesystem: a separate directory tree is attached at a mount point in the main tree, its contents appear there, and it is later unmounted.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       2.5
+      ]
+     ],
+     "fun": 3,
+     "extra": ""
+    },
+    "named1": {
+     "card": 2,
+     "is": "A potted plant with eyes and blue folders, beside a tree of yellow folders with a sawn-off branch",
+     "happens": "The pot hops onto the stump of the branch, its blue folders spread out as part of the big tree, then fold up again and it hops off.",
+     "guess": "Mounting a filesystem at a mount point in the directory tree, and later unmounting it.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.5
+      ]
+     ],
+     "fun": 4,
+     "extra": ""
+    }
+   }
   }
  },
  "glitch-spike-rtl": {
@@ -19207,6 +20691,102 @@
      ],
      "fun": 4,
      "extra": "The long hold on the two separated cows from 3.0 to 5.0 s."
+    }
+   }
+  },
+  "grand": {
+   "name": "Copy-on-write cow",
+   "layer": "kernel-mm",
+   "rarity": "epic",
+   "version": "grand",
+   "src": "ideas/g5/cow-kernel-mm--grand.webp",
+   "seconds": 7.0,
+   "rule": "charm",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 6.0,
+   "longest": 9.5,
+   "quick": false,
+   "fun": 3.8,
+   "took_for": "Copy-on-write",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "a spotted cow with an orange patch",
+     "doing": "splitting into two cows, copying itself square by square"
+    },
+    "see1": {
+     "card": 3,
+     "is": "two spotted cows with little horns",
+     "doing": "shuffling together until they overlap and merge, near a tuft of grass"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "cow that splits into two",
+     "happens": "A cow eats an orange flower, an orange patch appears on it, and it splits into two cows with only one carrying the patch, before the patch fades and they merge back.",
+     "guess": "Copy-on-write (COW): two users share the same memory until one writes to it, and only then is a separate copy made that holds the change.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       3.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long stretch with the two cows standing apart from 3.5 to 5.5 s could be cut down."
+    },
+    "loop1": {
+     "card": 3,
+     "is": "two-headed cow that splits in two",
+     "happens": "A cow with a head at each end eats an orange flower with one head, grows an orange patch and splits into two cows, only one of which carries the patch, before they merge back into one.",
+     "guess": "Copy-on-write (COW): two owners share the same memory until one writes to it, at which point it gets its own private, modified copy.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       3.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long stretch from 3.5 to 5.0 s where the two cows just stand apart."
+    },
+    "named0": {
+     "is": "a spotted cow that splits into two cows",
+     "card": 2,
+     "happens": "A cow eats a flower and gets an orange patch, a grid sweeps over it and it separates into two cows, only one of which has the patch, and then the patch fades and they merge back into one.",
+     "guess": "Copy-on-write: two users share the same memory until one writes to it, and only then is a private copy made for the writer.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The long stretch of the two cows standing apart, and perhaps the merge back, which only resets the loop."
+    },
+    "named1": {
+     "card": 3,
+     "is": "a two-headed cow that splits into two cows",
+     "happens": "A cow with a head at each end eats a flower, and when an orange patch is put on one side it splits into two separate cows, only one carrying the patch, which later fades before they merge back into one.",
+     "guess": "Copy-on-write: two owners share the same memory until one writes to it, and only then is a private copy made so the other stays unchanged.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       3.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long stand with two separate cows from 3.5 to 5.0 s could be shortened."
     }
    }
   }
@@ -22343,6 +23923,102 @@
      "extra": "The wandering and jumping back from about 3.0 to 6.0 s."
     }
    }
+  },
+  "fix": {
+   "name": "Barge-in goat",
+   "layer": "ring-2",
+   "rarity": "uncommon",
+   "version": "fix",
+   "src": "ideas/g9/goat-ring-2--fix.webp",
+   "seconds": 5.0,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "named",
+   "wait": 4.0,
+   "longest": 6.5,
+   "quick": false,
+   "fun": 3.0,
+   "took_for": "Unmaskable System Management Interrupt; or SMRAM attack",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "near",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a little orange horned goat",
+     "doing": "smashing straight through a no-entry barrier, sending the striped bars and sign flying"
+    },
+    "see1": {
+     "card": 2,
+     "is": "a brown goat with big yellow horns at a striped road barrier",
+     "doing": "standing by the knocked-down barrier, then dissolving into dots, and it's back with the barrier upright"
+    },
+    "loop0": {
+     "card": 3,
+     "is": "a brown goat with yellow horns facing a no-entry barrier",
+     "happens": "The goat lowers its head, rams through the striped barrier so the pieces fly off, and stands among the wreckage before everything resets.",
+     "guess": "An attack that breaks through the protections meant to keep other code out of System Management Mode's locked memory (SMRAM).",
+     "sure": "no",
+     "beats": [
+      [
+       1.0,
+       2.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The standing around after the crash (3.0–3.5 s) could be shortened."
+    },
+    "loop1": {
+     "card": 4,
+     "is": "goat headbutting a no-entry barrier",
+     "happens": "A goat butts a fence with a no-entry sign until it breaks apart, walks through to the other side, and the scene dissolves and resets.",
+     "guess": "A System Management Interrupt, which cannot be masked or refused and barges past whatever tries to block it to get into System Management Mode.",
+     "sure": "no",
+     "beats": [
+      [
+       1.0,
+       2.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The goat standing around after the break (3.0 to 4.0 s)."
+    },
+    "named0": {
+     "card": 3,
+     "is": "a brown goat with yellow horns facing a no-entry barrier",
+     "happens": "The goat lowers its head, smashes through the barrier, stands among the broken pieces, and then everything resets.",
+     "guess": "A System Management Interrupt, which barges in and takes over the CPU even when the operating system has blocked interrupts, because it can't be masked.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       2.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The standing around after the crash (3.0 to 3.5 s)."
+    },
+    "named1": {
+     "card": 4,
+     "is": "a brown goat at a no-entry barrier",
+     "happens": "A goat lowers its head, smashes through a barrier with a no-entry sign and stands among the pieces before the scene resets.",
+     "guess": "The System Management Interrupt, which barges into whatever the CPU is doing and which the operating system cannot block or mask.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.5,
+       2.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The standing around after the crash, from about 3.0 to 4.0 s."
+    }
+   }
   }
  },
  "two-armed-juggler-kernel-mm": {
@@ -22455,6 +24131,110 @@
      ],
      "fun": 3,
      "extra": "The sweat drops, since the reddening already shows the strain."
+    }
+   }
+  },
+  "fix": {
+   "name": "Two-armed juggler",
+   "layer": "kernel-mm",
+   "rarity": "uncommon",
+   "version": "fix",
+   "src": "ideas/g8/two-armed-juggler-kernel-mm--fix.webp",
+   "seconds": 7.0,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 9.0,
+   "longest": 12.5,
+   "quick": false,
+   "fun": 3.8,
+   "took_for": "Thrashing",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 3,
+     "is": "a stressed little pink blob office worker",
+     "doing": "juggling papers from a small shelf while a \"WORK\" progress bar drains"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a sweating red blob office worker",
+     "doing": "juggling colored files between a WORK screen and a cabinet, frantically"
+    },
+    "loop0": {
+     "card": 3,
+     "is": "round little worker juggling documents between a shelf and a WORK screen",
+     "happens": "A creature holding two pages keeps wanting a third that is on the shelf, so it swaps one out for it, then wants the one it just put back, getting redder and sweatier while the work bar barely moves.",
+     "guess": "Thrashing: the working set doesn't fit in RAM, so pages are constantly swapped out and back in and little real work gets done.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.0,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The calm opening second before it moves toward the shelf could be shortened."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a round blob with two hands juggling coloured documents between a WORK monitor and a shelf",
+     "happens": "It keeps walking to the shelf to swap one of its two documents for the one in its thought bubble, then finds it needs the one it just put back, while the work bar barely moves and it turns red and sweaty.",
+     "guess": "Thrashing: too little physical memory for the working set, so the system spends its time swapping pages in and out instead of doing work.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       4.0
+      ],
+      [
+       4.0,
+       6.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Much of the walking back and forth could be shortened, since the second swap repeats the first."
+    },
+    "named0": {
+     "card": 3,
+     "is": "a round two-armed worker juggling documents between a shelf and a monitor",
+     "happens": "Holding two pages but needing a third from the shelf, it swaps one out, then soon needs the one it just put back and swaps again, growing red and sweaty while the WORK bar barely moves.",
+     "guess": "Thrashing: the working set exceeds the available page frames, so the system spends its time swapping pages in and out instead of doing work.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.0,
+       5.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second half of the sweating after the second swap, around 5.5 to 7.0 s."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a round two-handed creature shuffling coloured documents between itself and a shelf, beside a WORK screen",
+     "happens": "It keeps wanting a third document, has to put one of its two back on the shelf to fetch it, then soon wants the one it just put down, getting redder and sweatier while the work bar barely moves.",
+     "guess": "Thrashing: with too few page frames to hold the working set, the system spends its time swapping pages in and out instead of doing work.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       3.5
+      ],
+      [
+       4.5,
+       7.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The second swap repeats the first, though it does show that the problem never ends."
     }
    }
   }
@@ -22981,6 +24761,102 @@
      ],
      "fun": 4,
      "extra": "The slow lift and stow after 4.0 s could be shortened."
+    }
+   }
+  },
+  "fix": {
+   "name": "Lost property box",
+   "layer": "kernel-vfs",
+   "rarity": "rare",
+   "version": "fix",
+   "src": "ideas/g7/lost-found-sack-kernel-vfs--fix.webp",
+   "seconds": 5.2,
+   "rule": "mend",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 5.6,
+   "longest": 8.2,
+   "quick": false,
+   "fun": 3.2,
+   "took_for": "fsck putting orphaned files in lost+found",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 6,
+     "is": "a lost+found box with eyes",
+     "doing": "grabbing a stray file and slapping a number tag, #12, on it"
+    },
+    "see1": {
+     "card": 4,
+     "is": "a cardboard lost+found box with eyes and numbered files",
+     "doing": "pulling out file #12, which turns into a.txt"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "a cardboard lost+found box with eyes and arms",
+     "happens": "Lightning strikes a file labelled a.txt, its name label is knocked off and replaced with the number #12, and the box picks the file up and puts it inside next to #11.",
+     "guess": "After a crash, fsck recovers an orphaned inode that has lost its filename and puts it in lost+found under its inode number.",
+     "sure": "yes",
+     "beats": [
+      [
+       0,
+       3
+      ]
+     ],
+     "fun": 4,
+     "extra": "The blink and arm reset after the file is stowed, from about 4 s."
+    },
+    "loop1": {
+     "card": 4,
+     "is": "a cardboard lost+found box with eyes and arms",
+     "happens": "Lightning strikes a file labelled a.txt, its name tag comes off, and the box tags it #12 and files it inside itself next to #11.",
+     "guess": "After a crash, fsck recovers an orphaned inode that has lost its directory entry and puts it in lost+found, named by its inode number.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The closing blink and arm settling after the file is stored."
+    },
+    "named0": {
+     "card": 2,
+     "is": "cardboard lost+found box with eyes",
+     "happens": "Lightning strikes near a file labelled a.txt, its name label comes off and drops into the box, a new label #12 goes on, and the box's arm lifts the file and files it inside next to #11.",
+     "guess": "After a crash, fsck finds an orphaned inode that has lost its filename and puts it in lost+found, named by its inode number.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       3.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The blink and the arm settling after the file is stored (4.0 to 5.0 s)."
+    },
+    "named1": {
+     "card": 4,
+     "is": "a cardboard box with eyes and an arm, labelled lost+found",
+     "happens": "Lightning strikes a file called a.txt, its name tag falls off, and the box tags it #12 and tucks it in beside #11.",
+     "guess": "After a crash, fsck puts orphaned files (inodes with no directory entry) into lost+found, named only by their inode numbers.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The final blink and arm tuck after the file is stored."
     }
    }
   }
@@ -27695,6 +29571,106 @@
      "extra": "The wandering before the nose turns red and after the visor clears."
     }
    }
+  },
+  "fix": {
+   "name": "Bunny suit",
+   "layer": "litho",
+   "rarity": "common",
+   "version": "fix",
+   "src": "ideas/g8/bunny-suit-litho--fix.webp",
+   "seconds": 5.5,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 4.8,
+   "longest": 7.5,
+   "quick": false,
+   "fun": 3.5,
+   "took_for": "Cleanroom contamination control in chip making",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 4,
+     "is": "a bunny in a cleanroom suit and face mask",
+     "doing": "bouncing, then squinting like it's about to sneeze"
+    },
+    "see1": {
+     "card": 3,
+     "is": "a bunny in a white cleanroom suit",
+     "doing": "turning sideways and waddling, mask pulled down under its nose"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "a bunny in a white cleanroom suit and mask",
+     "happens": "The bunny stands, then sneezes so hard that its mask flies loose and white puffs spray out, after which it recovers and turns sideways.",
+     "guess": "Contamination in chip fabrication: a single sneeze releases particles that can ruin a silicon wafer, which is why cleanroom bunny suits are worn.",
+     "sure": "yes",
+     "beats": [
+      [
+       2,
+       4
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long idle at the start and the side turn at the end."
+    },
+    "loop1": {
+     "card": 3,
+     "is": "a bunny in a white cleanroom suit with a face mask and blue gloves and boots",
+     "happens": "The bunny sneezes so hard that it squashes down and sprays a cloud of bits, then recovers and turns side-on.",
+     "guess": "Cleanroom contamination control: chips are made in bunny suits because even a tiny particle, such as from a sneeze, can cause a defect on the silicon.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       2.0,
+       4.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The side-on turn after about 4.5 s."
+    },
+    "named0": {
+     "card": 2,
+     "is": "a rabbit in a white cleanroom suit with mask and blue boots",
+     "happens": "The rabbit stands, sneezes so hard that it ducks and its mask and a puff of debris fly off, recovers, then turns sideways.",
+     "guess": "Cleanroom contamination control in chip fabrication: workers wear bunny suits because a single sneeze's particles can ruin wafers.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "the side turn at the end and the long idle at the start"
+    },
+    "named1": {
+     "card": 3,
+     "is": "a rabbit in a white cleanroom suit with a face mask and blue gloves and boots",
+     "happens": "The rabbit stands bobbing, sneezes so hard that its ears flatten and puffs fly out, recovers, and turns side-on.",
+     "guess": "The cleanroom in chip fabrication, where workers wear full-body \"bunny suits\" so that particles from their bodies don't contaminate the silicon wafers.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       2.0,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The side-on turn at 4.5 to 5.0 s."
+    }
+   }
   }
  },
  "fine-work-cabinet-microcode": {
@@ -29281,6 +31257,102 @@
      "extra": "The conveyor belt, and the small red x before the big one."
     }
    }
+  },
+  "grand": {
+   "name": "Brick tortoise",
+   "layer": "firmware",
+   "rarity": "rare",
+   "version": "grand",
+   "src": "ideas/g10/tortoise-firmware--grand.webp",
+   "seconds": 2.5,
+   "rule": "quick",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 2.7,
+   "longest": 4.0,
+   "quick": true,
+   "fun": 3.2,
+   "took_for": "Failed firmware update bricking the device",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 2,
+     "is": "a turtle with a brick battery-meter shell",
+     "doing": "riding a conveyor, its charge turns red and it gets rejected, going grey and tucking in"
+    },
+    "see1": {
+     "card": 3,
+     "is": "a turtle with a brick-like server box for a shell",
+     "doing": "riding a conveyor belt, getting scanned or powered up, lights coming on under a blue arrow"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "turtle with a brick for a shell on a conveyor belt",
+     "happens": "A blue arrow drops into the brick-shelled turtle, its bars fill green then red, a red X appears, and it pulls in and turns into a grey dead block.",
+     "guess": "A failed or interrupted firmware update that bricks the device.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.0
+      ]
+     ],
+     "fun": 4,
+     "extra": ""
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a turtle with a brick shell on a conveyor belt",
+     "happens": "A blue arrow drops onto the turtle's brick shell, its display fills from green to red bars, a red X appears, and the turtle pulls into the shell, which turns grey and dead.",
+     "guess": "Bricking a device: a firmware update (flash) goes wrong and leaves the machine an unbootable brick.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The conveyor belt could be left out."
+    },
+    "named0": {
+     "card": 2,
+     "is": "a tortoise with a brick shell on a conveyor belt",
+     "happens": "A blue arrow comes down onto the walking brick tortoise, its shell's progress bar fills green then red, a red X appears, and it pulls in and turns grey and lifeless.",
+     "guess": "A failed or interrupted firmware update (flash) that bricks the device.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The initial walk before the arrow arrives."
+    },
+    "named1": {
+     "card": 1,
+     "is": "A tortoise with a red brick for a shell, standing on a conveyor belt",
+     "happens": "A blue download arrow drops in, bars on the brick fill green and then red, a red X appears, and the tortoise pulls into its shell as the brick turns grey.",
+     "guess": "A failed or interrupted firmware update (flashing the UEFI) that bricks the machine.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The conveyor belt could go."
+    }
+   }
   }
  },
  "mushroom-litho": {
@@ -30289,6 +32361,106 @@
      ],
      "fun": 4,
      "extra": "The leg wiggle at 0.5 s, and the stamp's lingering hover at the end."
+    }
+   }
+  },
+  "grand": {
+   "name": "A beetle with a glass back",
+   "layer": "firmware",
+   "rarity": "epic",
+   "version": "grand",
+   "src": "ideas/g5/sun-beetle-firmware--grand.webp",
+   "seconds": 7.0,
+   "rule": "charm",
+   "sees": "partly",
+   "clicks": "alone",
+   "wait": 7.0,
+   "longest": 10.5,
+   "quick": false,
+   "fun": 4.0,
+   "took_for": "EPROM firmware chip erased by ultraviolet light",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 5,
+     "is": "a purple chip-shaped bug under a little sun",
+     "doing": "having the 0s and 1s on its dome wiped blank by the light"
+    },
+    "see1": {
+     "card": 5,
+     "is": "a green chip-bug with pin legs",
+     "doing": "having a red \"101\" lid lift off it, revealing a \"101\" dome underneath"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a green chip-shaped bug with metal pin legs and a domed window on its back showing 101",
+     "happens": "A sun appears and bathes the chip in purple light until the 101 in its dome breaks up and vanishes, then a red stamp marked 101 presses down and puts the digits back.",
+     "guess": "An EPROM holding firmware, erased by ultraviolet light through its quartz window and then programmed again.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The leg shuffles and some of the hold under the light (about 2.0 to 3.0 s) could be shortened; the stamping is a useful second half but isn't needed to show UV erasing."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a green chip-shaped bug with metal pin legs and a domed window reading 101",
+     "happens": "A sun appears overhead and bathes the bug in purple light until the 101 in its dome breaks up and vanishes, then a red stamp marked 101 presses down and prints the number back.",
+     "guess": "An EPROM firmware chip, whose contents are erased by ultraviolet light through its window and then programmed again.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The leg shuffles at the start and end could be shortened; the stamping is a nice payoff but the erasure already makes the point."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a green beetle-like chip with a glass dome marked 101, on pin legs",
+     "happens": "A sun appears above the beetle and shines purple ultraviolet light into its glass dome until the 101 breaks apart and vanishes, then a stamp marked 101 comes down and prints 101 back into the dome.",
+     "guess": "An EPROM holding firmware: ultraviolet light through its quartz window erases it, and it is then reprogrammed (flashed) with new code.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       4.5
+      ],
+      [
+       4.5,
+       6.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The idle leg-shuffling at the start and end of the loop."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a green pixel beetle chip with pin legs and a glass dome on its back showing 101",
+     "happens": "A sun appears and bathes the beetle in violet light until the 101 under its dome breaks up and vanishes, then a stamp marked 101 comes down and prints the digits back.",
+     "guess": "A UV-erasable EPROM: ultraviolet light through the chip's glass window wipes the stored firmware, and a programmer then writes it again.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       3.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The leg shuffling at the start and end of the loop."
     }
    }
   }
@@ -32455,6 +34627,750 @@
      ],
      "fun": 2,
      "extra": "The trip back to the middle adds nothing."
+    }
+   }
+  }
+ },
+ "heisenbug-runtime": {
+  "v1": {
+   "name": "The heisenbug",
+   "layer": "runtime",
+   "rarity": "error",
+   "version": "v1",
+   "src": "ideas/g6/heisenbug-runtime.webp",
+   "seconds": 7.5,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 2.9,
+   "longest": 6.0,
+   "quick": true,
+   "fun": 4.0,
+   "took_for": "Heisenbug",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 6,
+     "is": "a ladybug under a magnifying glass",
+     "doing": "being inspected, looking around while the lens settles over it"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a rainbow ladybug-like bug with a magnifying glass",
+     "doing": "scuttling out from behind the lens, glitching colors, as if dodging inspection"
+    },
+    "loop0": {
+     "card": 2,
+     "is": "a glitchy rainbow ladybug and a gold magnifying glass",
+     "happens": "A flickering, contorting rainbow bug turns into an ordinary, calm red ladybug while the magnifying glass is over it, then goes wild again as soon as the glass leaves.",
+     "guess": "A heisenbug: a bug that changes or disappears its misbehaviour when you try to observe or debug it.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       3.0
+      ],
+      [
+       4.0,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Some of the long still hold under the glass (3.0 to 4.0 s) and part of the later glitching (5.0 to 7.0 s) could be trimmed."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "glitchy rainbow ladybug and magnifying glass",
+     "happens": "A ladybug flickers and contorts in rainbow glitches, but whenever the magnifying glass is over it, it sits still as an ordinary red ladybug.",
+     "guess": "A heisenbug: a bug that misbehaves until you try to observe or debug it, and then behaves normally.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       2.5
+      ],
+      [
+       4.0,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Some of the repeated glitching from 5.0 to 7.0 s, where the glass moves but never settles on the bug."
+    },
+    "named0": {
+     "card": 2,
+     "is": "a glitchy rainbow ladybug and a magnifying glass",
+     "happens": "A shape-shifting rainbow bug flickers and contorts while the magnifying glass is off it, but becomes an ordinary red ladybug whenever the glass is over it, then goes wild again when the glass moves away.",
+     "guess": "A heisenbug: a bug that changes or disappears when you try to observe it, such as under a debugger or with added logging.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       2.5
+      ],
+      [
+       4.0,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Much of the repeated rainbow contorting from 5.0 to 7.0 s, where the glass moves aside without ever inspecting the bug again."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a glitchy rainbow ladybug and a magnifying glass",
+     "happens": "A bug flickers, flips and smears in rainbow colours until the magnifying glass is over it, when it sits still as an ordinary red ladybug, then goes haywire again once the glass leaves.",
+     "guess": "A heisenbug: a fault that disappears or changes its behaviour when you try to observe it, for example with a debugger or added logging.",
+     "sure": "yes",
+     "beats": [
+      [
+       2.0,
+       2.5
+      ],
+      [
+       4.0,
+       4.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Most of the still stretch under the glass (3.0 to 4.0 s) and some of the repeated glitching after 5.0 s could be trimmed."
+    }
+   }
+  }
+ },
+ "dead-beef-kernel-mm": {
+  "v1": {
+   "name": "Dead beef",
+   "layer": "kernel-mm",
+   "rarity": "error",
+   "version": "v1",
+   "src": "ideas/g6/dead-beef-kernel-mm.webp",
+   "seconds": 7.0,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 1.1,
+   "longest": 3.7,
+   "quick": true,
+   "fun": 3.2,
+   "took_for": "0xDEADBEEF marking freed or unset memory",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 3,
+     "is": "a glitchy ghost cow labelled DEAD BEEF",
+     "doing": "flipping from belly-up to standing, flickering and dissolving at the feet"
+    },
+    "see1": {
+     "card": 4,
+     "is": "a ghostly pale cow stamped \"DEAD BEEF\"",
+     "doing": "glitching and flickering, shedding rainbow hex letters"
+    },
+    "loop0": {
+     "card": 3,
+     "is": "glitchy ghost cow labelled DEAD BEEF",
+     "happens": "A pale cow with DEAD BEEF written on its side repeatedly flips onto its back with crossed-out eyes and then stands up again, amid bursts of rainbow hex letters.",
+     "guess": "The 0xDEADBEEF poison value written over freed memory, so that use of dead data (use-after-free) shows up as a recognisable pattern.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       1.5
+      ],
+      [
+       2.5,
+       3.0
+      ],
+      [
+       3.5,
+       4.0
+      ],
+      [
+       4.5,
+       5.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "One flip and recovery would be enough, and the rainbow letters could be toned down."
+    },
+    "loop1": {
+     "card": 4,
+     "is": "ghostly cow labelled DEAD BEEF",
+     "happens": "A pale cow with DEAD BEEF written on its side alternates between standing and lying belly-up with crossed eyes, while rainbow hex-like letters glitch around it.",
+     "guess": "0xDEADBEEF, the magic poison value written into freed or uninitialized memory so that use of dead data stands out when debugging.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.0,
+       1.0
+      ],
+      [
+       2.5,
+       2.5
+      ],
+      [
+       3.5,
+       3.5
+      ],
+      [
+       4.0,
+       4.0
+      ],
+      [
+       6.5,
+       6.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second flip and most of the rainbow letter bursts, which repeat what the label already says."
+    },
+    "named0": {
+     "card": 3,
+     "is": "a pale glitchy cow with DEAD BEEF written on its side",
+     "happens": "The cow stands trailing rainbow hex letters, flips onto its back with X eyes, gets up again, and repeats.",
+     "guess": "0xDEADBEEF, the recognisable magic value written into freed or uninitialised memory so that use of dead data shows up in debugging.",
+     "sure": "yes",
+     "beats": [
+      [
+       1.5,
+       1.5
+      ],
+      [
+       2.0,
+       2.0
+      ],
+      [
+       2.5,
+       2.5
+      ],
+      [
+       4.0,
+       4.0
+      ],
+      [
+       4.5,
+       4.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second flip repeats the first, and much of the rainbow letter noise could go."
+    },
+    "named1": {
+     "card": 4,
+     "is": "a pale ghostly cow labelled DEAD BEEF",
+     "happens": "A cow with DEAD BEEF written on its side glitches among scattering hex letters, flips onto its back with crossed-out eyes, gets up again, and repeats.",
+     "guess": "0xDEADBEEF, a recognisable magic value written into freed or uninitialised memory so that wrongly using it stands out in a debugger or crash dump.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.5,
+       1.5
+      ],
+      [
+       2.0,
+       2.0
+      ],
+      [
+       2.5,
+       2.5
+      ],
+      [
+       4.0,
+       4.0
+      ],
+      [
+       4.5,
+       4.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The second flip and recovery repeats the first and could be left out."
+    }
+   }
+  }
+ },
+ "half-flashed-dodo-firmware": {
+  "v1": {
+   "name": "The half-updated dodo",
+   "layer": "firmware",
+   "rarity": "error",
+   "version": "v1",
+   "src": "ideas/g6/half-flashed-dodo-firmware.webp",
+   "seconds": 7.5,
+   "rule": "mend",
+   "sees": "no",
+   "clicks": "alone",
+   "wait": 5.7,
+   "longest": 9.5,
+   "quick": false,
+   "fun": 3.0,
+   "took_for": "Interrupted firmware update",
+   "grades": {
+    "see0": "partly",
+    "see1": "partly",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 4,
+     "is": "a blue dodo-like bird, glitchy edges",
+     "doing": "sitting on a ledge, nodding its head down, rainbow static trailing below"
+    },
+    "see1": {
+     "card": 6,
+     "is": "a chubby blue dodo in a stone cup or pedestal",
+     "doing": "sitting and bobbing while glitchy rainbow static flickers off the base"
+    },
+    "loop0": {
+     "card": 4,
+     "is": "dodo half upgraded from blocky to smooth",
+     "happens": "A scan line sweeps down a grey blocky dodo, redrawing it as a detailed blue one, but stops halfway, leaving the bottom half blocky, sliding and glitching.",
+     "guess": "A firmware update interrupted partway through flashing, leaving part new and part old.",
+     "sure": "no",
+     "beats": [
+      [
+       0.5,
+       2.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The repeated glitching and sliding of the lower half from 3.0 to 7.0 s adds little."
+    },
+    "loop1": {
+     "card": 2,
+     "is": "a pixel dodo, half blue and colourful, half flat grey",
+     "happens": "A scan line sweeps down a grey dodo silhouette turning it into a colour dodo, stalls halfway, and the grey lower half then keeps slipping sideways and glitching with rainbow noise.",
+     "guess": "A firmware update interrupted partway through, leaving a half-new, half-old image that is corrupted and unstable.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0.0,
+       3.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "The repeated glitching after about 4.5 s adds little once the lower half has visibly stuck and slipped."
+    },
+    "named0": {
+     "card": 4,
+     "is": "a dodo that is half bright new art and half grey blocky old art",
+     "happens": "A scan line moves down a grey blocky dodo, redrawing it in blue, stops halfway, and the two mismatched halves then slide and glitch apart and back.",
+     "guess": "An interrupted firmware update: flashing stops partway, leaving a mix of new and old code that is broken or bricks the machine.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.0,
+       2.5
+      ],
+      [
+       3.0,
+       3.0
+      ],
+      [
+       3.5,
+       3.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The later repeated glitches from 4.0 s on add little."
+    },
+    "named1": {
+     "card": 2,
+     "is": "a pixel dodo, blue and new on top, grey and blocky underneath",
+     "happens": "A scan line redraws a grey dodo into a detailed blue one from the head down but stops halfway, leaving the two mismatched halves glitching and sliding apart.",
+     "guess": "A firmware update interrupted partway through flashing, leaving a mix of new and old code that doesn't work properly and may brick the device.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.5
+      ],
+      [
+       2.5,
+       2.5
+      ],
+      [
+       3.0,
+       3.0
+      ],
+      [
+       3.5,
+       3.5
+      ],
+      [
+       4.0,
+       4.0
+      ],
+      [
+       4.5,
+       4.5
+      ],
+      [
+       5.0,
+       5.0
+      ],
+      [
+       5.5,
+       5.5
+      ],
+      [
+       6.0,
+       6.0
+      ],
+      [
+       6.5,
+       6.5
+      ],
+      [
+       7.0,
+       7.0
+      ]
+     ],
+     "fun": 3,
+     "extra": "Most of the repeated glitching and rainbow noise after the halves first split, from about 4.5 s on."
+    }
+   }
+  }
+ },
+ "hahakigami-kernel-mm": {
+  "v1": {
+   "name": "The hahakigami",
+   "layer": "kernel-mm",
+   "rarity": "mythic",
+   "version": "v1",
+   "src": "ideas/g1/hahakigami-kernel-mm.webp",
+   "seconds": 9.5,
+   "rule": "charm",
+   "sees": "partly",
+   "clicks": "partly",
+   "wait": 11.7,
+   "longest": 16.5,
+   "quick": true,
+   "fun": 4.0,
+   "took_for": "Garbage collection",
+   "grades": {
+    "see0": "yes",
+    "see1": "partly",
+    "loop0": "near",
+    "loop1": "near",
+    "named0": "near",
+    "named1": "near"
+   },
+   "reads": {
+    "see0": {
+     "card": 4,
+     "is": "a one-eyed haystack creature",
+     "doing": "pulls out a little broom with stick arms, maybe to sweep up around the fallen leaves"
+    },
+    "see1": {
+     "card": 4,
+     "is": "a little haystack creature with a broom",
+     "doing": "losing its sparkly glow, shutting its eye, then getting grabbed from above by a claw or hanging broom"
+    },
+    "loop0": {
+     "card": 4,
+     "is": "broom that grows into a one-eyed straw monster holding a smaller broom",
+     "happens": "Leaves fall around a small broom, which swells into a shaggy straw creature that pulls out a broom, gathers the leaves, tosses them up as sparkles and shrinks back to a small broom.",
+     "guess": "Garbage collection: a collector wakes when litter piles up, sweeps away unused memory, frees it and goes back to sleep.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0.0,
+       7.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "The second overhead broom flourish and the slow shrink from 7.5 to 9.0 s could be shortened."
+    },
+    "loop1": {
+     "card": 4,
+     "is": "a little broom that swells into a one-eyed haystack monster with a hand broom",
+     "happens": "Autumn leaves fall around a small broom, which grows into a big straw creature that sweeps them up, tosses them away as sparkles and shrinks back to a small broom.",
+     "guess": "Garbage collection: unused memory piles up until the collector wakes, sweeps it up, frees it and goes back to sleep.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The second flourish with the sparkling leaves and the overhead broom pose, from about 6.0 to 8.5 s."
+    },
+    "named0": {
+     "card": 4,
+     "is": "a little broom that swells into a one-eyed straw monster",
+     "happens": "Leaves fall around a small broom, which grows into a big shaggy one-eyed creature that pulls out a broom, sweeps up the leaves, tosses them away in sparkles, and shrinks back into a small broom.",
+     "guess": "Garbage collection: a collector wakes when litter (unused memory) piles up, sweeps and reclaims it, then goes dormant again.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       0.0,
+       7.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Some of the transformation back and forth, such as the overhead broom-raising poses at 3.5 and 8.0 s."
+    },
+    "named1": {
+     "card": 4,
+     "is": "a little straw broom that grows into a shaggy one-eyed broom spirit",
+     "happens": "Leaves fall around a small broom, which swells into a big straw creature that pulls out its own broom, sweeps up the leaves, tosses them into sparkles and shrinks back down.",
+     "guess": "Garbage collection: a collector wakes when litter piles up, sweeps away objects no longer in use to reclaim their memory, and goes dormant again.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.5,
+       7.0
+      ]
+     ],
+     "fun": 4,
+     "extra": "Some of the repeated sweeping and the second raising of the broom at 8.0 s."
+    }
+   }
+  }
+ },
+ "golem-firmware": {
+  "v1": {
+   "name": "The golem",
+   "layer": "firmware",
+   "rarity": "mythic",
+   "version": "v1",
+   "src": "ideas/g2/golem-firmware.webp",
+   "seconds": 8.5,
+   "rule": "clear",
+   "sees": "yes",
+   "clicks": "alone",
+   "wait": 4.2,
+   "longest": 7.0,
+   "quick": true,
+   "fun": 4.0,
+   "took_for": "The 55 AA boot signature",
+   "grades": {
+    "see0": "yes",
+    "see1": "yes",
+    "loop0": "same",
+    "loop1": "same",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 5,
+     "is": "a clay golem with \"55 AA\" on its forehead",
+     "doing": "waking up, eyes lighting green, and rising to get moving"
+    },
+    "see1": {
+     "card": 5,
+     "is": "a clay golem with glowing green eyes and \"AA\" on its forehead",
+     "doing": "wiping the mark off its head and going grey, lifeless"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a grey boulder that unfolds into a clay golem",
+     "happens": "A sleeping rock gets \"55 AA\" stamped on its forehead, turns orange with a green glow, stands up and stretches, then wipes the mark off with its hand and turns back to stone and curls up.",
+     "guess": "The BIOS/firmware boot signature 0x55AA: a disk's boot sector is only treated as bootable and brought to life if it ends in those bytes (the golem's animating word).",
+     "sure": "yes",
+     "beats": [
+      [
+       0,
+       3
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long held arms-out pose from about 4.5 to 5.5 s."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "a sleeping boulder that becomes a clay golem",
+     "happens": "\"55 AA\" appears on a grey rock, which turns orange with green eyes, stands up and stretches, then wipes the mark off its forehead and slumps back into stone.",
+     "guess": "The boot signature 0x55 0xAA: firmware treats a disk's first sector as bootable (able to bring the machine to life) only if it ends in those two bytes, and without them it is just inert data.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       3.0
+      ],
+      [
+       6.0,
+       7.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Much of the arm-waving and posing from 3.0 to 5.5 could be shortened."
+    },
+    "named0": {
+     "card": 1,
+     "is": "grey boulder that becomes a clay golem",
+     "happens": "A sleeping grey rock shows '55 AA', glows green, turns orange-brown and rises into a golem that raises and spreads its arms, then wipes the mark off its forehead, turns grey and settles back into a rock.",
+     "guess": "The firmware checks for the 0x55 0xAA boot signature at the end of a boot sector (or option ROM), and only with that magic number does the inert code come alive and get run.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.0
+      ],
+      [
+       6.0,
+       7.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long held arms-out pose from 4.5 to 5.5 s could be shortened."
+    },
+    "named1": {
+     "card": 1,
+     "is": "A sleeping grey boulder that becomes a clay golem with green eyes",
+     "happens": "\"55 AA\" appears on a grey lump, which turns orange, stands up and flexes, then wipes the label off its forehead, turns grey and curls back into a rock.",
+     "guess": "The 55 AA boot signature: firmware only treats a boot sector (or option ROM) as runnable code if those magic bytes are there, and without them it is just inert data.",
+     "sure": "yes",
+     "beats": [
+      [
+       0.5,
+       2.0
+      ],
+      [
+       6.0,
+       7.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The long arms-out posing from about 4.5 to 6.0 s adds nothing to the point."
+    }
+   }
+  }
+ },
+ "gremlin-drivers": {
+  "v1": {
+   "name": "The gremlin",
+   "layer": "drivers",
+   "rarity": "mythic",
+   "version": "v1",
+   "src": "ideas/g3/gremlin-drivers.webp",
+   "seconds": 6.0,
+   "rule": "quick",
+   "sees": "partly",
+   "clicks": "named",
+   "wait": 3.8,
+   "longest": 6.0,
+   "quick": true,
+   "fun": 3.8,
+   "took_for": "DMA, or an intermittent heisenbug in a driver",
+   "grades": {
+    "see0": "partly",
+    "see1": "yes",
+    "loop0": "other",
+    "loop1": "other",
+    "named0": "same",
+    "named1": "same"
+   },
+   "reads": {
+    "see0": {
+     "card": 1,
+     "is": "a goggled cat-like critter beside a propeller fan",
+     "doing": "getting blown apart by the spinning fan until only its eyes are left"
+    },
+    "see1": {
+     "card": 1,
+     "is": "a little goblin-like aviator creature in goggles and scarf, next to a propeller on a tripod",
+     "doing": "goes to kick or grab the spinning propeller, and it stops with a red X, like a failure"
+    },
+    "loop0": {
+     "card": 1,
+     "is": "a goggled gremlin mechanic with a propeller on a stand",
+     "happens": "The creature shoves the propeller by hand and gets a red X, then pulls on glowing goggles and fades to just a pair of eyes while the propeller spins by itself under a green check, then comes back, grabs at it again, and it fails with sparks and an X.",
+     "guess": "DMA: the device moves data on its own once the processor stops pushing every piece by hand and only watches, though the goggles could also mean something else, so this is a weak guess.",
+     "sure": "no",
+     "beats": [
+      [
+       0.0,
+       3.5
+      ],
+      [
+       3.5,
+       5.5
+      ]
+     ],
+     "fun": 3,
+     "extra": "The repeated shoving from 0.0 to 1.0 s could be shorter."
+    },
+    "loop1": {
+     "card": 1,
+     "is": "blue gremlin in aviator gear with a propeller on a stand",
+     "happens": "The gremlin handles the propeller and gets a red X and smoke, then backs off until only its glowing eyes watch while the propeller spins and earns a green check, before it grabs the blades again and fails again.",
+     "guess": "A device should be left to do its work on its own, as with DMA, where the processor stays out of the transfer instead of moving everything by hand.",
+     "sure": "no",
+     "beats": [
+      [
+       1.0,
+       3.5
+      ],
+      [
+       4.0,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "The repeated half-second stills of pushing at the start could be shortened, and the see-through diagnostic stretch with only eyes could be briefer."
+    },
+    "named0": {
+     "card": 1,
+     "is": "a blue goggled gremlin beside a propeller on a tripod",
+     "happens": "The gremlin jams the propeller (smoke, red X), startles and looks out at the viewer, hides until only its glowing eyes show while the propeller spins with a green check, then comes back grinning and jams it again.",
+     "guess": "A heisenbug: an intermittent driver fault that vanishes when you try to observe or debug it and returns once you stop looking.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       3.5
+      ],
+      [
+       4.0,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Some of the repeated jamming at 0.0–1.0 s and the long stretch of eyes and spinning from 2.5 to 4.0 s could be shortened."
+    },
+    "named1": {
+     "card": 1,
+     "is": "a blue goggled gremlin meddling with a propeller on a stand",
+     "happens": "The gremlin holds the propeller still under a red X, turns to face the viewer and hides in the dark as a pair of eyes while the propeller spins under a green tick, then comes back, grabs it and breaks it again.",
+     "guess": "An intermittent driver bug (a heisenbug) that breaks the device but vanishes whenever you try to observe it, so everything seems to work until you stop looking.",
+     "sure": "somewhat",
+     "beats": [
+      [
+       1.0,
+       3.5
+      ],
+      [
+       3.5,
+       5.5
+      ]
+     ],
+     "fun": 4,
+     "extra": "Some of the opening hold on the jammed propeller and one of the eyes-only frames could be trimmed."
     }
    }
   }

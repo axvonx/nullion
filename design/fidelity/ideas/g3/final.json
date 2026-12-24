@@ -1,0 +1,55 @@
+[
+ {
+  "id": "gremlin",
+  "name": "The gremlin",
+  "tagline": "It was broken a second ago. Honest.",
+  "idea": "owner",
+  "look": "A pale blue imp with a long pink-tipped nose and three hairs on his head, in a leather flying cap, a red scarf and boots. The propeller of a small engine wants to turn, and he will not let it: it trembles and drags at his hands, he hauls it back and grins, while the engine smokes under a red cross. Then he notices you and lets go, and the propeller starts to turn at once. Up go his ears, down come his goggles, and he is sucked into them until only two glowing lenses are left. The engine runs as if nothing had happened. The lenses look about, blink and go out, and a green tick says all is well. Then the lenses light up again, he comes back out of them, laughing, and grabs the propeller once more.",
+  "why": "Airmen of the 1920s to 1940s blamed gremlins for faults in their machines that nobody could explain. Everybody who has had a device fail, and then work perfectly as soon as somebody came to look, has met him.",
+  "source": "checked: https://en.wikipedia.org/wiki/Gremlin (Royal Air Force slang of the 1920s; the earliest known print is a poem in the journal Aeroplane, Malta, 10 April 1929; blamed for otherwise inexplicable accidents and failures; said to take no sides) | checked: https://en.wikipedia.org/wiki/Heisenbug (faults that disappear when examined again) | checked: https://en.wikipedia.org/wiki/Device_driver (a driver is the software that operates a device) | own invention: that he vanishes into his goggles",
+  "dup": "The moth in the logbook is a fault that was caught and taped down. This is the one that is never caught. The unknown device is a thing the computer cannot name; here the device is known and fine, whenever you look.",
+  "refs": [
+   {
+    "file": "refs/fun-to-hurt.jpg",
+    "title": "Gremlins think it's fun to hurt you. Use care always. Back up our battleskies!",
+    "author": "Unknown author, War Production Board, about 1942 to 1943",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Gremlins_think_it's_fun_to_hurt_you._Use_care_always._Back_up_our_battleskies%5E_-_NARA_-_535381.jpg"
+   },
+   {
+    "file": "refs/pitch-things.jpg",
+    "title": "Gremlins love to pitch things at your eyes. Wear safety goggles. Back up our battleskies!",
+    "author": "Unknown author, War Production Board, about 1942 to 1943",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Gremlins_love_to_pitch_things_at_your_eyes._Wear_safety_goggles._Back_up_our_battleskies%5E_-_NARA_-_535379.jpg"
+   },
+   {
+    "file": "refs/watch-out.jpg",
+    "title": "The Gremlins will get you if you don't watch out!",
+    "author": "Kerr Eby, War Production Board, about 1942 to 1943",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Gremlins_will_get_you_if_you_don%27t_watch_out%5E_-_NARA_-_535062.jpg"
+   },
+   {
+    "file": "refs/why-help.jpg",
+    "title": "Why help gremlins?",
+    "author": "Unknown author, Navy Department, Bureau of Ships, 1944",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:%22WHY_HELP_GREMLINS%22_-_NARA_-_516157.jpg"
+   }
+  ],
+  "took": "From the American wartime posters: the pale blue skin, the long pointed nose and the three hairs. The pointed ears come from Kerr Eby's drawing, the big round staring eyes from the Navy's. The cap, goggles, scarf and boots are an airman's. Three ways of telling it were tried: he bites through a cable and a lamp goes out, he holds a propeller and sees you, and a torch beam finds the engine without him. The propeller won, because stopped or spinning shows from far away, and because it says aeroplane. The lamp could have been any prank, and the torch hid the engine it should have shown.",
+  "layers": [
+   {
+    "layer": "drivers",
+    "form": "The gremlin",
+    "differs": "He is what breaks the engine: he holds its propeller fast, but only while nobody looks. As soon as he sees you he lets go and vanishes into his goggles, and it runs perfectly; when he thinks you are gone, he is back at it.",
+    "rarity": "mythic",
+    "sketch": "gremlin-drivers",
+    "means": "A fault that comes and goes. A driver is the program that runs one piece of hardware, and its worst faults depend on timing: the device fails, somebody examines it, and everything works. The gremlin is what airmen called the cause when there was no other explanation, the red cross is the fault, and the green tick is the test that finds nothing wrong.",
+    "reason": "He is the oldest name there is for a fault nobody can explain, and his vanishing is the joke itself rather than an effect on top of it."
+   }
+  ],
+  "means": "A fault that comes and goes. A driver is the program that runs one piece of hardware, and its worst faults depend on timing: the device fails, somebody examines it, and everything works. The gremlin is what airmen called the cause when there was no other explanation, the red cross is the fault, and the green tick is the test that finds nothing wrong."
+ }
+]

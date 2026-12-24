@@ -1,0 +1,34 @@
+[
+ {
+  "sketch": "dangling-shadow-userspace",
+  "redo": "dangling-shadow-userspace--fix",
+  "kind": "fix",
+  "differs": "A long blue arm in a white glove points at a folder on its square. The folder walks off, and the glove goes on pointing at the empty square, pokes it and wonders.",
+  "done": "You asked for it quicker: the loop is down from 6.5 to under 4 seconds. It taps the folder once and pokes the empty square once, with less waiting in between.",
+  "means": "Dangling symbolic link: a shortcut stores only the path to a file, so when the file is moved or deleted it points at nothing. The arm is the shortcut, the square is the path, and if a folder turns up there again the link works again."
+ },
+ {
+  "sketch": "mount-pot-kernel-vfs",
+  "redo": "mount-pot-kernel-vfs--fix",
+  "kind": "fix",
+  "differs": "It hops onto the sawn-off branch of a big tree with yellow folders for leaves and opens out blue folders of its own. Later it folds up and walks off.",
+  "done": "You asked to speed it up: the loop is down from 7 to about 4.4 seconds, with shorter pauses and brisker hops.",
+  "means": "Mounting: a disk's whole tree of files is attached at one spot in the main tree, and can be taken off again. The big tree is the main one, the pot is the disk, and the sawn-off branch is the mount point."
+ },
+ {
+  "sketch": "gauge-crab-kernel-vfs",
+  "redo": "gauge-crab-kernel-vfs--fix",
+  "kind": "fix",
+  "differs": "It hops from a narrow yellow track marked ext4 to a wide blue one marked NTFS, its wheels spread to fit, and it rolls on; then it hops back and they close up.",
+  "done": "You asked to speed it up: the loop is down from 7 to 4 seconds, with much less waiting on either track.",
+  "means": "The virtual file system: one common way to open, read and write files, whichever file system (ext4, NTFS, a network share) lies underneath. The trolley fits its wheels to each track and rolls on as before."
+ },
+ {
+  "sketch": "lost-found-sack-kernel-vfs",
+  "redo": "lost-found-sack-kernel-vfs--fix",
+  "kind": "fix",
+  "differs": "Lightning knocks the name a.txt off a page and leaves an empty space. The box sticks the number #12 there and lowers the page in beside #11.",
+  "done": "You asked for it just a bit quicker: the loop is down from 7 to about 5.4 seconds, mostly by cutting the wait before the lightning and after the page goes in.",
+  "means": "lost+found: after a crash, the disk checker can find files that no longer have a name or a folder. It puts them in a folder called lost+found and names each by its number, such as #12. The lightning is the crash and the box is the folder."
+ }
+]

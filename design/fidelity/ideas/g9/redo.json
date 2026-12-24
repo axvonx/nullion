@@ -1,0 +1,51 @@
+[
+ {
+  "sketch": "goat-ring-2",
+  "redo": "goat-ring-2--fix",
+  "kind": "fix",
+  "differs": "It paws the ground, lowers its head, smashes through the barrier with the no-entry sign and stands proud in the wreck. Goat and wreck fade out, and a fresh goat and a whole barrier fade in.",
+  "done": "As you asked, it no longer walks back and the barrier no longer puts itself together: both simply fade in again, and the round takes five seconds instead of seven. The barrier now also breaks the moment the horns touch it.",
+  "means": "The unmaskable system management interrupt: the operating system can hold off ordinary interrupts, but it has no way to refuse this one. The goat goes straight through the no-entry barrier."
+ },
+ {
+  "sketch": "hound-ring-3",
+  "redo": "hound-ring-3--fix",
+  "kind": "fix",
+  "differs": "The dog barks a password away with a frown. Shown an empty box, it looks puzzled, lies down and rolls right over, head first and body after, and lies there with its eyes shut in bliss and its tongue out while the visitor walks in.",
+  "done": "The head now goes over with the body and ends upside down, with the ears fallen open on the floor, and the face changes as you watch: cross, puzzled, blissful.",
+  "means": "Silent Bob is Silent (CVE-2017-5689): Intel's remote management compared only as many characters of the login response as the visitor sent, so an empty one always passed. The dog barks at a wrong password and rolls over for a blank one.",
+  "refs": [
+   {
+    "file": "refs/dog-sofa.jpg",
+    "title": "I have a really lazy dog these days",
+    "author": "bgautrea",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://www.flickr.com/photos/75607279@N00/2891159964"
+   },
+   {
+    "file": "refs/pug-upside-down.jpg",
+    "title": "An Upside Down Pug",
+    "author": "DaPuglet",
+    "licence": "CC BY-SA 2.0",
+    "url": "https://www.flickr.com/photos/43810158@N07/37391268695"
+   },
+   {
+    "file": "refs/dog-carpet.jpg",
+    "title": "Every Morning",
+    "author": "Tobyotter",
+    "licence": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/78428166@N00/4794533309"
+   }
+  ],
+  "took": "From the three photographs: the head lies as upside down as the back, the ears fall open, the front paws fold and the hind legs splay."
+ },
+ {
+  "sketch": "cm-darkblock-cmos",
+  "redo": "cm-darkblock-cmos--fix",
+  "kind": "fix",
+  "name": "Mostly-dark tower",
+  "differs": "A tower block with nine windows and only ever enough for three. When a fourth lights, the little flame over the roof swells and settles on it; the tower puts another window out, and the flame shrinks and lifts off again.",
+  "done": "You were right that there are two: this is now the very same flame that sits on the feverish chip in Microarchitecture, in place of the thermometer. There it wins and the chip slows to a crawl; here the tower switches a light off in time. The feverish chip itself is unchanged.",
+  "means": "Dark silicon: a chip now holds more transistors than it can power and cool at once, so part of it must always stay dark. The tower can keep three of its nine windows lit; when another lights, the heat comes down on it until one goes out."
+ }
+]

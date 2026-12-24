@@ -1,0 +1,140 @@
+[
+ {
+  "id": "heisenbug",
+  "name": "The heisenbug",
+  "tagline": "It was doing it a moment ago.",
+  "idea": "owner",
+  "look": "A ladybird. Left alone it is all wrong: rainbow-coloured, upside down, too tall or too flat, grinning and jumping about. Under a magnifying glass it is plain red, sits still and smiles sweetly. When the glass goes away the fun starts again, and when the glass comes back to catch it, it is no longer there.",
+  "why": "A heisenbug is a fault that disappears or changes as soon as somebody tries to study it.",
+  "means": "A heisenbug: a fault in a program that goes away, or behaves differently, as soon as you look for it. Looking changes the program a little, above all its timing, and that is often enough. The magnifying glass stands for the debugger, the tool programmers look with. The name is a pun on the physicist Werner Heisenberg.",
+  "source": "checked: https://en.wikipedia.org/wiki/Heisenbug (disappears or changes when studied; the pun on Heisenberg; debuggers change the timing; the word was used in print by Jim Gray in 1985)",
+  "dup": "Different from the gremlin in Drivers, which only ever vanishes when watched: this one stays and pretends to be good. The tidy half inside the glass and the broken half outside can be seen at the same moment.",
+  "refs": [
+   {
+    "file": "refs/ladybird-2.jpg",
+    "title": "7-spot ladybird (FG) (13506236664).jpg",
+    "author": "David Short",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:7-spot_ladybird_(FG)_(13506236664).jpg"
+   },
+   {
+    "file": "refs/corrupted.jpg",
+    "title": "Corrupted Image.jpg",
+    "author": "The People's Internet",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Corrupted_Image.jpg"
+   },
+   {
+    "file": "refs/jackal.jpg",
+    "title": "Digital-Jackal glitch art.jpg",
+    "author": "Arielinson",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Digital-Jackal_glitch_art.jpg"
+   }
+  ],
+  "took": "The dark head with pale marks, the round red back and the spots either side of the seam come from the photograph; the bands of wrong colour from the spoilt picture. Two ways of telling it were tried: a big eye that comes to look, and a magnifying glass. The eye hid the ladybird just when it is good; through the glass you see it.",
+  "layers": [
+   {
+    "layer": "runtime",
+    "form": "The heisenbug",
+    "differs": "It is broken only where nobody is looking: the glass cuts it in two, plain red inside and rainbow outside. Its jumps are always 1, 2, 4 or 8 steps of the same length, as when one bit of a number flips, and each leaves a rainbow copy behind.",
+    "rarity": "error",
+    "sketch": "heisenbug-runtime",
+    "means": "A heisenbug: a fault in a program that goes away, or behaves differently, as soon as you look for it. Looking changes the program a little, above all its timing, and that is often enough. The magnifying glass stands for the debugger, the tool programmers look with. The name is a pun on the physicist Werner Heisenberg.",
+    "reason": "Everybody who has hunted a fault knows it, and good under the glass, wild outside it, is clear at once."
+   }
+  ]
+ },
+ {
+  "id": "dead-beef",
+  "name": "Dead beef",
+  "tagline": "Nothing here but us cows.",
+  "idea": "owner",
+  "look": "The ghost of the cow next door, pale, with hooves that thin out into nothing. Where the other cow has patches, she has the words DEAD BEEF. She jumps from place to place, on her feet one time and on her back with crosses for eyes the next, and the place she has left is filled with DEADBEEF over and over.",
+  "why": "Old systems wrote the number DEADBEEF into memory that was not in use, so that a program which used it by mistake could be found.",
+  "means": "0xDEADBEEF, a number that can be read as words. Some systems fill memory with it that nobody has set yet, or that has just been given back. If it turns up in the middle of a program, that program is using memory it should not. Where the cow has been, the empty place is filled with it.",
+  "source": "checked: https://en.wikipedia.org/wiki/Hexspeak and https://en.wikipedia.org/wiki/Magic_number_(programming) (marks new memory that was not yet set, and freed kernel memory on Solaris; used on IBM RS/6000, Mac OS on PowerPC and the Amiga)",
+  "dup": "The cow of the same layer is alive and is about sharing one copy until somebody writes. This is her ghost, and is about memory that nobody owns.",
+  "refs": [
+   {
+    "file": "refs/holstein.jpg",
+    "title": "\"Salo de Kol Pontiac\", vache Holstein-Friesian (27822622896).jpg",
+    "author": "Université de Caen Normandie",
+    "licence": "No known restrictions",
+    "url": "https://commons.wikimedia.org/wiki/File:\"Salo_de_Kol_Pontiac\",_vache_Holstein-Friesian_(27822622896).jpg"
+   },
+   {
+    "file": "refs/corrupted.jpg",
+    "title": "Corrupted Image.jpg",
+    "author": "The People's Internet",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Corrupted_Image.jpg"
+   },
+   {
+    "file": "refs/jackal.jpg",
+    "title": "Digital-Jackal glitch art.jpg",
+    "author": "Arielinson",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Digital-Jackal_glitch_art.jpg"
+   }
+  ],
+  "took": "The long straight back and black patches on white come from the old photograph of a prize cow, the pink muzzle and yellow horns from the cow next door. Two ways of telling it were tried: a blank white cow that only leaves the word behind, and one that wears it in place of her patches. Worn, it can be read even when she stands still.",
+  "layers": [
+   {
+    "layer": "kernel-mm",
+    "form": "Dead beef",
+    "differs": "Alive, dead, alive again, a different one after most jumps, and what she leaves behind is written full of DEADBEEF. Its jumps are always 1, 2, 4 or 8 steps of the same length, as when one bit of a number flips, and each leaves a rainbow copy behind.",
+    "rarity": "error",
+    "sketch": "dead-beef-kernel-mm",
+    "means": "0xDEADBEEF, a number that can be read as words. Some systems fill memory with it that nobody has set yet, or that has just been given back. If it turns up in the middle of a program, that program is using memory it should not. Where the cow has been, the empty place is filled with it.",
+    "reason": "The best-known joke number in computing, and a cow was already there to haunt the place."
+   }
+  ]
+ },
+ {
+  "id": "half-flashed-dodo",
+  "name": "The half-updated dodo",
+  "tagline": "Do not switch off your computer.",
+  "idea": "g6",
+  "look": "A grey, blocky old dodo. A bright line runs down it and turns it blue, smooth and new, but stops at the waist. The old legs jump away from under the new body and run about on their own, and the head looks down for them in horror. Body and legs come back together, one step off, and it starts again from the old one.",
+  "why": "The start-up program sits in a chip on the board. If the power fails while a new version is being written, half of it is new and half is old, and the two do not fit.",
+  "means": "An interrupted firmware update. The new version is written over the old one piece by piece; if that stops halfway, the chip holds the head of one and the legs of the other, and the computer may never start again. People call that a bricked machine. Some boards keep a spare copy to start over from.",
+  "source": "checked: https://en.wikipedia.org/wiki/Brick_(electronics) (an update cut off by a power failure leaves the firmware partly overwritten and unusable; some devices restore it from a backup) and https://en.wikipedia.org/wiki/Dodo (looks; last accepted sighting 1662)",
+  "dup": "The tortoise of this layer is a machine that is already bricked. This is the moment it happens.",
+  "refs": [
+   {
+    "file": "refs/dodo-mansur.jpg",
+    "title": "DodoMansur.jpg",
+    "author": "Ustad Mansur",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:DodoMansur.jpg"
+   },
+   {
+    "file": "refs/jackal.jpg",
+    "title": "Digital-Jackal glitch art.jpg",
+    "author": "Arielinson",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Digital-Jackal_glitch_art.jpg"
+   },
+   {
+    "file": "refs/corrupted.jpg",
+    "title": "Corrupted Image.jpg",
+    "author": "The People's Internet",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Corrupted_Image.jpg"
+   }
+  ],
+  "took": "The heavy hooked beak, round body on short legs and pale tuft of a tail come from the picture painted in India around 1625, when dodos were still alive. Two ways of telling it were tried: the whole bird in pieces in the wrong places, and one clean cut at the waist. The cut won, because you see at once which half is new and which is old.",
+  "layers": [
+   {
+    "layer": "firmware",
+    "form": "The half-updated dodo",
+    "differs": "Two halves that no longer agree where they are: each has a place of its own, and each jumps for itself. Its jumps are always 1, 2, 4 or 8 steps of the same length, as when one bit of a number flips, and each leaves a rainbow copy behind.",
+    "rarity": "error",
+    "sketch": "half-flashed-dodo-firmware",
+    "means": "An interrupted firmware update. The new version is written over the old one piece by piece; if that stops halfway, the chip holds the head of one and the legs of the other, and the computer may never start again. People call that a bricked machine. Some boards keep a spare copy to start over from.",
+    "reason": "Everybody has read the warning not to switch off; this shows what it is afraid of, on a bird that is already as dead as a dodo."
+   }
+  ]
+ }
+]

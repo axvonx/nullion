@@ -1,0 +1,48 @@
+[
+ {
+  "id": "golem",
+  "name": "The golem",
+  "tagline": "Just clay, until the last two bytes are right.",
+  "idea": "owner",
+  "look": "A grey lump of clay with a sleeping face. 55 AA is written on its brow in green light, and the light runs down through it and turns it to warm red clay. It opens its eyes, pushes itself up on its fists and is a giant. He stamps, spreads his arms and stands guard. Then he wipes the word off his own brow, goes grey from the head down and sinks back into a lump.",
+  "why": "In the legend a man of clay wakes when the right word is written on him and is clay again when it is taken away. A PC did the same with a disk for decades: two bytes at the end of the first sector decided whether it would be started.",
+  "source": "checked: https://en.wikipedia.org/wiki/Golem (made of clay, protector of the Jewish community in Prague, woken by a word on the brow or a slip of paper in the mouth, clay or dust again when it is removed, put to rest every Friday evening) | checked: https://en.wikipedia.org/wiki/Master_boot_record (the BIOS reads the first sector, checks that its last two bytes are 55 AA, and only then starts it) | our own: that he wipes the word away himself. In the tales the rabbi does it.",
+  "dup": "The leshy flows from one shape into the next because of who is asked. The golem has one shape, and only the word decides whether it is awake.",
+  "refs": [
+   {
+    "file": "refs/prague-figure.jpg",
+    "title": "Prague-golem-reproduction.jpg",
+    "author": "Thander (photograph)",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Prague-golem-reproduction.jpg"
+   },
+   {
+    "file": "refs/ales-1899.jpg",
+    "title": "Mikoláš Aleš - The Maharal of Prague and the Golem.jpg",
+    "author": "Mikoláš Aleš",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Mikol%C3%A1%C5%A1_Ale%C5%A1_-_The_Maharal_of_Prague_and_the_Golem.jpg"
+   },
+   {
+    "file": "refs/steiner-prag.jpg",
+    "title": "Steiner-Prag Golem.jpg",
+    "author": "Hugo Steiner-Prag",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Steiner-Prag_Golem.jpg"
+   }
+  ],
+  "took": "The domed head that grows out of the shoulders, the huge arms and the short legs come from the clay figure sold in Prague, the word across the brow from the drawing of 1899, and the heavy, hanging arms and stern face from Steiner-Prag. Three ways of telling it were tried: a statue that wakes where it stands, a sprawling heap whose arms draw in, and a closed lump that stands up. The lump won, because small and round to tall and broad shows best, even from far away, that something has come alive.",
+  "layers": [
+   {
+    "layer": "firmware",
+    "form": "The golem",
+    "differs": "Light from the two bytes on his brow runs through the clay and on into the ground, and a lump gets up as a giant. When the word is wiped off, the grey runs the same way.",
+    "rarity": "mythic",
+    "sketch": "golem-firmware",
+    "means": "The boot signature: before a PC with the classic BIOS starts from a disk, it looks at the last two bytes of the first sector. If they are 55 AA, it hands over control and the disk's code comes to life. If they are missing, the disk is just so much clay and is not started. Newer PCs with UEFI start in another way.",
+    "reason": "An old legend and an old rule of the PC tell the same story, and he makes the grandest entrance of any critter in this place."
+   }
+  ],
+  "means": "The boot signature: before a PC with the classic BIOS starts from a disk, it looks at the last two bytes of the first sector. If they are 55 AA, it hands over control and the disk's code comes to life. If they are missing, the disk is just so much clay and is not started. Newer PCs with UEFI start in another way."
+ }
+]

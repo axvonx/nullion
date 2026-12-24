@@ -11,11 +11,11 @@ MODEL='claude-sonnet-5-6'; ASK=['claude','-p','--model',MODEL,'--tools','','--in
  'You know computing well, from web pages down to transistors. You describe small animations plainly and honestly, first impressions included. Reply with only the JSON asked for, no code fences.']
 WHAT=dict(internet='networks and protocols',browser='web browsers and pages',application='desktop and phone programs and their windows',bytecode='compiled bytecode and its interpreter',jit='a just-in-time compiler',runtime='a language runtime: memory, objects, errors',libraries='code libraries and packages',
  linker='linking and loading programs',userspace='operating system userspace: processes, shell commands, daemons',kernel='the operating system kernel')
-LIMIT=dict(common=3,uncommon=4,rare=6,mythic=99) # seconds from any moment to the point. A guess until seen in the game.
+LIMIT=dict(common=3,uncommon=4,rare=6,epic=8,legendary=10,mythic=99,error=8) # seconds from any moment to the point. A guess until seen in the game.
 def cards():
-    h=(F/'critter-ideas.html').read_text(); out=[]; un=lambda t:html.unescape(re.sub('<[^>]+>','',t))
+    h=(F/('critter-ideas-draft.html' if '--draft' in sys.argv else 'critter-ideas.html')).read_text(); out=[]; un=lambda t:html.unescape(re.sub('<[^>]+>','',t))
     for sid,s in re.findall(r'<section id="([^"]+)">(.*?)</section>',h,re.S):
-        if sid=='share': continue
+        if sid in('share','rarity'): continue
         s=s.split('<details class="off ">')[0]; nm=un(re.search(r'<h2>(.*?)</h2>',s)[1])
         for a in re.findall(r'<article class="t.*?</article>',s,re.S):
             if '<article class="t gone' in a and '--gone' not in sys.argv and '--quick' not in sys.argv: continue

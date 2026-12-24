@@ -1,0 +1,48 @@
+[
+ {
+  "id": "hahakigami",
+  "name": "The hahakigami",
+  "tagline": "A hundred years of sweeping, and it still gets up for you.",
+  "idea": "owner",
+  "look": "An old broom stands asleep while red and gold leaves come down round it. Its one eye opens, and its bristles grow into a huge coat of straw with a tuft on top. The tuft opens like a flower, he draws the broom out through the top of his own head, sweeps, and spins until every leaf is in the air. Over his head the leaves turn to light and are gone. Then he slides the broom back in and is a broom again.",
+  "why": "In Japanese stories a tool that has served for a hundred years can come alive, and a hahakigami is the spirit in an old broom. The kernel has a helper like that: it sleeps while there is plenty of free memory, and when it runs low it wakes, clears pages out and goes back to sleep.",
+  "source": "checked: https://yokai.com/hahakigami/ (a spirit living in a very old broom, seen on windy autumn mornings sweeping at the blowing leaves; brooms were first holy tools for sweeping out evil) | checked: https://en.wikipedia.org/wiki/Tsukumogami (tools that gain a spirit after a hundred years) | checked: https://github.com/torvalds/linux/blob/master/Documentation/admin-guide/mm/concepts.rst (kswapd is woken when free pages fall to the low mark) | not checked: the year of Sekien's print, 1784.",
+  "dup": "The sweeper next door does the same work, but it is a low blue dome that shuffles over crumbs. This one is a tall spirit of straw with one eye, who grows out of a broom and spins the leaves into the air.",
+  "refs": [
+   {
+    "file": "refs/sekien-hahakigami.jpg",
+    "title": "SekienHahakigami.jpg",
+    "author": "Toriyama Sekien",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:SekienHahakigami.jpg"
+   },
+   {
+    "file": "refs/mino-honolulu.jpg",
+    "title": "Mino (rain cape) from Japan, Honolulu Museum of Art.JPG",
+    "author": "Hiart (photograph)",
+    "licence": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mino_(rain_cape)_from_Japan,_Honolulu_Museum_of_Art.JPG"
+   },
+   {
+    "file": "refs/kanzan-jittoku-jakuchu.jpg",
+    "title": "Hanshan and Shide (Japanese: Kanzan and Jittoku)",
+    "author": "Itō Jakuchū, inscription by Ike no Taiga",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:伊藤若冲筆_伝池大雅賛_寒山拾得図-Hanshan_and_Shide_(Japanese-_Kanzan_and_Jittoku)_MET_DP-12232-277.jpg"
+   }
+  ],
+  "took": "From Sekien's print: the great heap of straw, the crest of bristles, the single round eye in a dark whiskered face, the broom in his hands and the maple leaves in the wind. From the straw rain cape: long strands that fall in layers from a neck band, with a little red in it. From Jakuchū's painting: the broom standing straight up over the head. Three ways of telling it were tried: the straw giant with a broom in his hands, a broom that grows and whirls by itself, and a broom standing on its handle that turns over to sweep. The giant had by far the most presence and the small broom was the clearest beginning, so the one grows into the other.",
+  "layers": [
+   {
+    "layer": "kernel-mm",
+    "form": "The hahakigami",
+    "differs": "He sleeps as a plain broom until the leaves have piled up, grows into a giant of straw, sweeps them all into the air, where they turn to light, and is a broom again.",
+    "rarity": "mythic",
+    "sketch": "hahakigami-kernel-mm",
+    "means": "Clearing out memory in the background. The kernel's helper, kswapd, sleeps while there is plenty of free memory. When free memory runs low it wakes, frees pages that can be spared, and sleeps again. The leaves are those pages, and the light is memory that is free again.",
+    "reason": "A spirit people really told of, doing exactly what the kernel's own sleeping helper does, with an entrance and an exit nobody else has."
+   }
+  ],
+  "means": "Clearing out memory in the background. The kernel's helper, kswapd, sleeps while there is plenty of free memory. When free memory runs low it wakes, frees pages that can be spared, and sleeps again. The leaves are those pages, and the light is memory that is free again."
+ }
+]

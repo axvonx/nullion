@@ -1,5 +1,6 @@
 from PIL import Image, ImageChops
-import sys, glob, os, statistics
+import sys, glob, os, statistics, json
+MEANT = json.loads(os.environ['MEANT']) # moments where a sketch says it changes at once (sketch()'s last argument)
 out, tmp, ids = sys.argv[1], sys.argv[2], sys.argv[3:]; bad = 0; COLS = 12
 sheet, turns = (Image.new('RGB', (c * 150, len(ids) * 120), (43, 48, 66)) for c in (COLS, 8))
 def say(*a):
@@ -11,6 +12,7 @@ for r, i in enumerate(ids):
     n = len(fr); d = []
     for k, f in enumerate(fr):
         b = f.getbbox()
+        if not b and MEANT[i] and sum(not g.getbbox() for g in fr) <= 24: b = (1, 1, 2, 2) # one that vanishes on purpose may be gone for up to 0.4 s
         if not b: say('EMPTY', i, f'at {k / n:.2f}'); break
         if b[0] == 0 or b[1] == 0 or b[2] == 150 or b[3] == 120: say('CUT by the frame', i, f'at {k / n:.2f}', b); break
         x = ImageChops.difference(f, fr[k - 1]); m = x.convert('RGB').convert('L').point(lambda v: 255 if v > 24 else 0); al = x.getchannel('A').point(lambda v: 255 if v else 0)
@@ -18,6 +20,7 @@ for r, i in enumerate(ids):
     if len(d) == n:
         for k, v in enumerate(d): # a jump: far more change than the pictures on either side of it
             near = [d[(k + o) % n] for o in (-3, -2, 2, 3)]
+            if MEANT[i] == 'all' or any(min(abs(k / n - j), 1 - abs(k / n - j)) < 0.012 for j in MEANT[i]): continue
             if v > 220 and v > 3 * max(max(near), 40): say('JUMP', i, f'at u {k / n:.3f} ({v} px, neighbours {max(near)})')
         run = best = 0
         for v in d + d: run = run + 1 if v < 3 else 0; best = max(best, min(run, n))

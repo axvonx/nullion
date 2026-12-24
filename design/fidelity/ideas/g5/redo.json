@@ -1,0 +1,68 @@
+[
+ {
+  "sketch": "fern-runtime",
+  "redo": "fern-runtime--grand",
+  "kind": "grand",
+  "differs": "A dry brown fern rides a belt to a furnace and is scorched black at the door. Its heart glows green twice, then it bursts open, green from the middle to the tips, and walks home on its roots.",
+  "done": "You now see it die first: it burns black, lies still, and two beats of green light come from inside before it springs open and blows the fire down. The ride, the face and the walk home follow the version you picked.",
+  "means": "Object resurrection: in some languages an object about to be cleared away gets one last call, and in it can make the program hold on to it again, so it survives. The green heartbeat is that last call. The real resurrection plant also lies dry and curled like something dead, and opens and greens again when it gets water.",
+  "refs": [
+   {
+    "file": "refs/fern-dry.jpg",
+    "title": "Dornbirn-dryed up false Rose of Jericho (Selaginella lepidophylla)-01ASD.jpg",
+    "author": "Asurnipal",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dornbirn-dryed_up_false_Rose_of_Jericho_(Selaginella_lepidophylla)-01ASD.jpg"
+   },
+   {
+    "file": "refs/fern-6h.jpg",
+    "title": "Dornbirn-dryed up false Rose of Jericho (Selaginella lepidophylla)-after 6 hours wet-02ASD.jpg",
+    "author": "Asurnipal",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dornbirn-dryed_up_false_Rose_of_Jericho_(Selaginella_lepidophylla)-after_6_hours_wet-02ASD.jpg"
+   },
+   {
+    "file": "refs/fern-24h.jpg",
+    "title": "Dornbirn-dryed up false Rose of Jericho (Selaginella lepidophylla)-after 24 hours wet-11ASD.jpg",
+    "author": "Asurnipal",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dornbirn-dryed_up_false_Rose_of_Jericho_(Selaginella_lepidophylla)-after_24_hours_wet-11ASD.jpg"
+   }
+  ],
+  "took": "The real plant shows the same change: a tight brown ball when dry, and once wet it is green in the middle first while the outer tips are still brown. Two ways of telling it were tried: straight from brown to green, and burnt black first. Burnt black won, because the light inside shows best when everything round it is dark."
+ },
+ {
+  "sketch": "sun-beetle-firmware",
+  "redo": "sun-beetle-firmware--grand",
+  "kind": "grand",
+  "differs": "The sun comes out and its light turns the whole beetle violet. The 1, 0 and 1 on its glass back break into little squares that glow and fly off. It stays blank until a stamp presses them in again.",
+  "done": "The light you cannot see is now shown: violet, running down over the whole beetle, and the ones and zeros crumble and fly away as sparks instead of just shrinking. The stamp is as it was.",
+  "means": "EPROM: an old kind of chip that held start-up software and was wiped by ultraviolet light through a little window on top. Each bit is a tiny trapped electric charge, and the light gives the charges enough energy to escape, which is why the digits fly off as sparks. The data is only back once somebody writes it in again.",
+  "refs": [
+   {
+    "file": "refs/eprom-1702a.jpg",
+    "title": "EPROM Intel C1702A.jpg",
+    "author": "Poil",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:EPROM_Intel_C1702A.jpg"
+   },
+   {
+    "file": "refs/eprom-ti.jpg",
+    "title": "4Mbit EPROM Texas Instruments TMS27C040 (1).jpg",
+    "author": "yellowcloud from Germany",
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:4Mbit_EPROM_Texas_Instruments_TMS27C040_(1).jpg"
+   }
+  ],
+  "took": "The gold frame round the glass and the row of metal pins are those of the 1702A, the first chip of this kind; the second picture shows the coloured chip under its window. Two ways of telling it were tried: the digits fading in the light, and the digits breaking up and flying off. Flying off won, because it shows that something leaves the chip."
+ },
+ {
+  "sketch": "cow-kernel-mm",
+  "redo": "cow-kernel-mm--grand",
+  "kind": "grand",
+  "differs": "One of the two heads bites an orange flower and one black patch turns orange. From that patch, golden squares spread over the biting half until it is all squares, and it steps away as a cow of its own.",
+  "done": "The split is now a copy you can watch being made: square by square, starting at the patch that changed. The bite, the two cows and the way they join again are as before.",
+  "means": "Copy-on-write, COW for short: two programs share one copy of memory until one of them changes something, and only then is a copy made. Memory is copied in blocks of a fixed size called pages, and the golden squares stand for them. Really only the changed page is copied, not the whole animal.",
+  "took": "Two ways of telling it were tried: a ring of light running through both halves, and squares filling only the half that bit. The squares won, because they say what is being copied and for whom."
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "sketch": "relay-moth-drivers",
+  "redo": "relay-moth-drivers--grand",
+  "kind": "grand",
+  "name": "The moth in the logbook",
+  "differs": "The moth taped to the page tugs, the tape holds, and it gives up and shuts its eyes. Then a golden moth of light rises out of it, beats its wings over the darkening page and comes apart into nine small moths that fly off in all directions. The real one looks up after them, still taped down.",
+  "done": "I kept your moth, its tape and its tired look as they were, and gave it the legend on top: the moth stays on the page, but its light flies off everywhere.",
+  "means": "The first “actual case of bug being found”: on 9 September 1947 a moth was discovered in a relay of the Harvard Mark II computer and taped into the logbook. Engineers had called faults bugs long before, which is the joke in that note. The moth never left the page, but its story went round the world: that is the golden moth, and the small ones it turns into.",
+  "refs": [
+   {
+    "file": "refs/logbook-1947.jpg",
+    "title": "First Computer Bug, 1947.jpg",
+    "author": "Naval Surface Warfare Center, Dahlgren (U.S. Naval Historical Center photograph)",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1947.jpg"
+   }
+  ],
+  "took": "From the real page: the date 9/9 at the top, the wide strip of tape right across the moth, and the line of writing below it. Two ways of telling it were tried: the moth gets loose, flutters about and comes back, or it stays and its light leaves. The second won, because the real moth is still taped to that page today."
+ },
+ {
+  "sketch": "barnacle-firmware",
+  "redo": "barnacle-firmware--grand",
+  "kind": "grand",
+  "name": "Flash tick",
+  "differs": "The tick on the chip has red running out along the whole board. The glove scrubs over it twice, the red goes and every lamp turns green. Then the power goes off, two yellow eyes are left in the dark, and red creeps out of the tick again to every lamp. The lights come back, and it laughs.",
+  "done": "I kept your tick and the glove, and now the scrubbing really does clean everything else; then the lights go out, and you watch it take the whole board back.",
+  "means": "Firmware rootkit: malicious code hidden in the chip that starts the computer. The first one found in real use, in 2018, was named LoJax. Reinstalling the system, or even changing the disk, does not remove it, because it puts its malware back on the disk when the computer starts. The glove cleans the board but not the chip, and at the next start the red is everywhere again.",
+  "refs": [
+   {
+    "file": "refs/tick-bartz.jpg",
+    "title": "Ixodes ricinus.jpg",
+    "author": "Richard Bartz, Munich (Makro Freak)",
+    "licence": "CC BY-SA 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Ixodes_ricinus.jpg"
+   },
+   {
+    "file": "refs/circuit-board.jpg",
+    "title": "100_3602",
+    "author": "gpuhackr",
+    "licence": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/73923873@N05/8088399976"
+   }
+  ],
+  "took": "From the tick: the fat body with the legs bent over like hooks. From the circuit board: the thin lines that leave a chip, turn at a slant and end in a round dot, which are now the way the red spreads. Two ways of telling it were tried: the glove wipes the tick away and it comes back, or it never lets go and takes the board back in the dark. The second won, because cleaning the disk never touches the chip at all."
+ }
+]

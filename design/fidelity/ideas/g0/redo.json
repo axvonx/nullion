@@ -1,0 +1,18 @@
+[
+ {
+  "sketch": "leshy-runtime",
+  "redo": "leshy-runtime--grand",
+  "kind": "grand",
+  "differs": "Called with the same word each time, he laughs as himself, roars as a bear and hoots as an owl, and a gust of leaves runs up through him at every change. After the owl he blows away until only his glowing eyes are left; they rise, a giant with trees for antlers grows out of them in the dark and laughs, then he shrinks to the size of grass and pops back up as himself.",
+  "done": "You asked for more than text and a morphing guy: his changes now ride on a wind of leaves, he is gone for a moment but for his eyes, and he comes back as tall as the trees and shrinks to almost nothing, as the old tales say of him.",
+  "means": "Polymorphism: the same call can be made on different kinds of thing, and each kind answers in its own way. Each of his shapes stands for one kind. The call here is always speak(); what comes back depends on what he is at that moment, and the caller never has to change, not even when nobody seems to be there.",
+  "source": "checked: https://en.wikipedia.org/wiki/Leshy (as tall as a tree or as short as a blade of grass; takes the form of a whirlwind and travels with a strong wind; can turn invisible; vanishes, usually with laughter; takes the shapes of animals and mimics their voices; brilliant, bulging eyes) | from memory: polymorphism, and speak() as its classroom example. The antlers come from the modern statue, not from the old tales; the trees on them are ours.",
+  "refs": [
+   { "file": "refs/leshy-1904.jpg", "title": "Leshiy by Ivan Yizhakevych.jpg", "author": "Ivan Yizhakevych", "licence": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Leshiy_by_Ivan_Yizhakevych.jpg" },
+   { "file": "refs/leshy-1906.jpg", "title": "Leshy (1906).jpg", "author": "N. N. Brut, magazine \"Leshy\"", "licence": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Leshy_(1906).jpg" },
+   { "file": "refs/leszy-bolkow.jpg", "title": "Leszy, a statue by Dariusz Fluder in Bolków, Poland", "author": "Γραφέας (photograph)", "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Leszy,_autor_Dariusz_Fluder,_rzeźba_znajduje_się_w_Bolkowie_na_Dolnym_Śląsku.jpg" },
+   { "file": "refs/dust-devil.jpg", "title": "Dust devil Thailand.jpg", "author": "Ahoerstemeier", "licence": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Dust_devil_Thailand.jpg" }
+  ],
+  "took": "From the 1904 picture: the giant with tree limbs for horns, looming out of the dark over a man. From the 1906 one: the pale skin, staring eyes and forest worn on his head. From the statue: the antlers. From the dust devil: a wind that climbs in a screw from the ground. Three ways of telling it were tried: one spirit in three sizes, each shape answering in another's voice, and the wind with the eyes and the giant. The sizes alone lost the bear and the owl, and the swapped voices only worked if you read the words, so the wind won, with the sizes as its ending."
+ }
+]

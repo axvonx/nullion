@@ -1,0 +1,59 @@
+[
+ {
+  "sketch": "two-armed-juggler-kernel-mm",
+  "redo": "two-armed-juggler-kernel-mm--fix",
+  "kind": "fix",
+  "differs": "It runs to the shelf to swap a page, runs back, finds it needs the one it just put away, and runs again, getting redder. The screen says \"work\" over a progress bar that creeps a little and drops back every time it has to run.",
+  "done": "You said the \"0%\" read as memory usage from afar, so the screen now says \"work\" over a progress bar that never gets anywhere.",
+  "means": "Thrashing: when programs need more memory than there is, the computer keeps moving pages to and from the disk and hardly gets any work done."
+ },
+ {
+  "sketch": "dormouse-kernel-sched",
+  "redo": "dormouse-kernel-sched--fix",
+  "kind": "fix",
+  "differs": "Asleep in a teacup until a letter lands on it. It hops out, reads it, posts the answer back and goes to sleep again.",
+  "done": "You asked for it a bit quicker: same story, down from 10 seconds to under 7, with most of the cut taken from the naps.",
+  "means": "A blocked (sleeping) task: a task waiting for input takes no processor time and is woken only when something arrives for it."
+ },
+ {
+  "sketch": "sheep-kernel-sched",
+  "redo": "sheep-kernel-sched--fix",
+  "kind": "fix",
+  "differs": "All five sheep wake and run for one tuft of grass. The white one swallows it whole; the other four find bare ground, hang their heads and trudge back to sleep.",
+  "done": "You asked for it quicker: down from 7 seconds to 5, mostly by sleeping and chewing for less long.",
+  "means": "The thundering herd problem: many sleeping tasks are woken for one piece of work that only one can take, and the rest woke for nothing."
+ },
+ {
+  "sketch": "bunny-suit-litho",
+  "redo": "bunny-suit-litho--fix",
+  "kind": "fix",
+  "name": "Bunny suit",
+  "differs": "A real rabbit in a clean-room suit hops in, its ears up through the hood. Its nose turns red, it sneezes, the mask flies off and fur goes everywhere. It looks about, pulls the mask back up and hops away.",
+  "done": "You said it looked like a South Park character, so there is now a rabbit in the suit, with the same head and ears as the fork rabbit, and its sneeze lets out exactly what the suit is there to keep in.",
+  "means": "The bunny suit is what chip fab workers really call their clean-room coverall. It is there to keep hair and skin off the wafers, where one speck can ruin a chip.",
+  "refs": [
+   {
+    "file": "refs/KSC-20230626.jpg",
+    "title": "Psyche Prelaunch Spacecraft Processing",
+    "author": "NASA/Frank Michaux",
+    "licence": "Public domain (NASA)",
+    "url": "https://images.nasa.gov/details/KSC-20230626-PH-FMX01_0087"
+   },
+   {
+    "file": "refs/KSC-2010-2203.jpg",
+    "title": "KSC-2010-2203",
+    "author": "NASA/Jim Grossmann",
+    "licence": "Public domain (NASA)",
+    "url": "https://images.nasa.gov/details/2010-2203"
+   },
+   {
+    "file": "refs/hauskaninchen.jpg",
+    "title": "Hauskaninchen Tierpark Rheingönheim.JPG",
+    "author": "4028mdk09",
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hauskaninchen_Tierpark_Rheing%C3%B6nheim.JPG"
+   }
+  ],
+  "took": "From the clean-room photos: white hood, blue mask, blue gloves and overshoes, so it does not read as a snow suit. From the rabbit: long upright ears and a round sitting body. Of two tries, bare pink ears through the hood read as a rabbit at once; ears in white sleeves faded into the suit."
+ }
+]

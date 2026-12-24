@@ -1,0 +1,38 @@
+[
+ {
+  "name": "The hammering woodpecker",
+  "layer": "Extended page tables",
+  "what": "A woodpecker pecks the same row of a wall again and again, fast; that row stays whole, but the bricks in the row next to it, which it never touched, flip from dark to light, and at last the woodpecker flips over too.",
+  "true": "Rowhammer: reading one row of a memory chip very often can disturb the row beside it so much that bits there flip. It was described in 2014 and has been used to take over computers. One way is to flip a bit in a page table, which is why it would live here."
+ },
+ {
+  "name": "The endless yak",
+  "layer": "Kernel",
+  "what": "A yak trots off to the right and is suddenly at the far left, still trotting: its place has run out of bits, and only the top one had to turn over.",
+  "true": "A signed 32-bit number counts up to 2,147,483,647 and then usually turns into minus 2,147,483,648. Clocks that count seconds this way since 1970 reach that point on 19 January 2038."
+ },
+ {
+  "name": "The goose from space",
+  "layer": "SMRAM",
+  "what": "A sleeping goose is struck by one tiny spark from above, and one thing about her is changed: she wakes up with her neck twice as long, and honks as if it had always been so.",
+  "true": "A particle from space can flip a single bit in a memory chip. Memory with error correction finds such a flip and turns it back; most home computers have none."
+ },
+ {
+  "name": "The half-turned chameleon",
+  "layer": "Browser",
+  "what": "A chameleon turns from green to orange and lifts its head, but only below a sharp line: above it the old picture of it stands still, a little out of place, and the line jumps to another height.",
+  "true": "Screen tearing: when a new picture arrives while the screen is still being drawn, the upper part shows the old picture and the lower part the new one."
+ },
+ {
+  "name": "The question-mark fish",
+  "layer": "Libraries",
+  "what": "A fish opens its mouth to sing, and what comes out are black diamonds with question marks; with every note one more of its own scales turns into one.",
+  "true": "The replacement character: a program that finds bytes it cannot read as text puts a question mark in a diamond in their place, and what stood there is lost."
+ },
+ {
+  "name": "The not-a-number moth",
+  "layer": "Microcode",
+  "what": "A moth looks into a mirror and the mirror shows somebody else; it looks again, and it is somebody else again.",
+  "true": "NaN, the value that stands for \"not a number\", is not equal to anything, not even to itself. That is how programs test for it."
+ }
+]

@@ -19,7 +19,9 @@ export const INK = '#0b0c12', PALE = '#efe9d6';
 // model units; cy = the height the camera looks at; flat = 1 for a thing on a wall (the picture plane), seen nearly from the front.
 export const MODELS = {};
 // secs = how long one loop takes; give a story of several beats 5 to 8 seconds so every move has time to ease in and out.
-export const sketch = (id, make, half = 0.95, cy = 0.5, flat = 0, secs = 4) => { if (MODELS[id]) throw new Error('two sketches called ' + id); if (!(secs >= 1.5 && secs <= 10)) throw new Error('secs ' + secs); MODELS[id] = [make, half, cy, flat, secs]; };
+// jumps = the moments (u) where the picture is meant to change at once: a teleport, a flash. 'all' only for the Error critters.
+export const JUMPS = {};
+export const sketch = (id, make, half = 0.95, cy = 0.5, flat = 0, secs = 4, jumps = []) => { JUMPS[id] = jumps; if (MODELS[id]) throw new Error('two sketches called ' + id); if (!(secs >= 1.5 && secs <= 10)) throw new Error('secs ' + secs); MODELS[id] = [make, half, cy, flat, secs]; };
 const R = new THREE.WebGLRenderer({ alpha: true, antialias: false, preserveDrawingBuffer: true }); R.setSize(W, H); R.setClearColor(0, 0);
 function shot(o, half, cy, yaw, pitch) { // orthographic: `half` is half the picture's height in model units
   const s = new THREE.Scene(); s.add(o, new THREE.AmbientLight('#8d95c0', 0.9)); const key = new THREE.DirectionalLight('#fff2dc', 2.6); key.position.set(2, 4, 3.5); s.add(key); const rim = new THREE.DirectionalLight('#7fa8ff', 0.7); rim.position.set(-3, 2, -2); s.add(rim);
@@ -32,7 +34,7 @@ export const FPS = 60;
 window.FRAMES = (id) => Math.round((MODELS[id][4] ?? 4) * FPS);
 const live = new Map(); // one model per sketch, kept while its frames are drawn in order
 window.strip = (id, from, to, N, turn) => { const [mkm, half = 0.95, cy = 0.5, flat] = MODELS[id]; if (from === 0) { live.clear(); live.set(id, mkm()); } const M = live.get(id), out = document.createElement('canvas'); out.width = W * (to - from); out.height = H; const g = out.getContext('2d');
-  for (let i = from; i < to; i++) { M.tick(turn ? 0.2 : i / N); const yaw = flat ? (turn ? (i / (N - 1) - 0.5) * 2.2 : -0.25) : turn ? 0.6 + (i / N) * TAU : 0.55; g.drawImage(shot(M.G, half, cy, yaw, flat ? 0.12 : turn && i === N - 1 ? 1.2 : 0.32), (i - from) * W, 0); } return out.toDataURL('image/png'); };
+  for (let i = from; i < to; i++) { M.tick(turn ? 0.2 : i / N); const yaw = flat ? (turn ? (i / (N - 1) - 0.5) * 2.2 : -0.25) : turn ? 0.6 + (i / N) * TAU : 0.55; let c = shot(M.G, half, cy, yaw, flat ? 0.12 : turn && i === N - 1 ? 1.2 : 0.32); if (M.post && !turn) c = M.post(c, i / N); g.drawImage(c, (i - from) * W, 0); } return out.toDataURL('image/png'); };
 window.around = (id) => { const [mkm, half = 0.95, cy = 0.5, flat] = MODELS[id], M = mkm(), out = document.createElement('canvas'), H2 = half * 1.25; out.width = W * 8; out.height = H * 8; const g = out.getContext('2d'); // a little further back, so nothing is cut
   for (let r = 0; r < 8; r++) { M.tick(r / 8); for (let i = 0; i < 8; i++) g.drawImage(shot(M.G, H2, cy, flat ? (i / 7 - 0.5) * 2.2 : 0.55 + (i / 7) * TAU, i === 7 ? 1.2 : 0.2), i * W, r * H); } return out.toDataURL('image/png'); };
 // Which parts touch, over the loop. Each part stands for its simple shape (ellipsoid, box, cylinder; anything else its corners): good for finding places to look.
@@ -46,4 +48,4 @@ window.parts = (id, T = 32) => { const [mkm] = MODELS[id], M = mkm(), v = new TH
   for (const [K, ts] of touch) { const [i, j] = K.split(',').map(Number), n = seen.get(K); if (n < 4) continue; if (ts.length / n >= 0.6) { const off = []; F.forEach((L, t) => { const c = comps[t]; if (c.has(i) && c.has(j) && c.get(i) !== c.get(j)) off.push(t); }); if (off.length) { const L = F[off[0]]; loose.push(`${name(L.find((a) => a.i === i))} from ${name(L.find((a) => a.i === j))} at u ${off.slice(0, 5).map((t) => (t / T).toFixed(2)).join(' ')}${off.length > 5 ? ' ...' : ''}`); } }
     else if (ts.length / n <= 0.35) { let worst = 0, at = null; for (const t of ts) { const A = F[t].find((a) => a.i === i), B = F[t].find((a) => a.i === j); for (const [a, b] of [[A, B], [B, A]]) { inv.copy(b.matrixWorld).invert(); let c = 0; for (const p of a.pts) if (inside(v.copy(p).applyMatrix4(inv), b, -0.03)) c++; const f = c / a.pts.length; if (f > worst) { worst = f; at = [t, A, B]; } } } if (worst > 0.25) look.push([worst, `${name(at[1])} is ${Math.round(worst * 100)}% inside ${name(at[2])} at u ${(at[0] / T).toFixed(2)}`]); } }
   return { loose: loose.slice(0, 12), more: max(0, loose.length - 12), look: look.sort((a, b) => b[0] - a[0]).slice(0, 8).map((x) => x[1]) }; };
-window.IDS = () => Object.keys(MODELS); window.SP_BUILD_ALL = () => 1;
+window.MEANT = (id) => JUMPS[id]; window.IDS = () => Object.keys(MODELS); window.SP_BUILD_ALL = () => 1;
